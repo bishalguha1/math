@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>পাটিগণিত টাইপভিত্তিক অনুশীলন</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exam-focused, like a good tutor's notebook.
+   IDEA: the BCS written answer script — ruled sheet, red margin, solution in blue pen.
+   PICTURE: each type card is a page of the answer script; the worked example is the hero.
+   COLOUR and TYPE: paper white + ink blue lead, exam-red accent; Tiro Bangla titles, Hind Siliguri text.
+   LAYOUT: chapter rail on the left (top strip on phones), types stacked as sheets. */
+:root,:root[data-theme]{color-scheme:light;--bg:#f3f1ea;--paper:#ffffff;--ink:#1a1d26;--soft:#5d6273;--blue:#1f3a93;--red:#c8302c;--rule:#e3e8f2;--line:#d9d6cc;--band:#1f3a93;--hl:#fff4cf;--num:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Tiro Bangla","Hind Siliguri",serif;font-weight:400;line-height:1.2;text-wrap:balance;margin:0}
+button,input{font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+html{scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:#fff;padding:18px max(4vw,16px) 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.top h1{font-size:clamp(24px,3.4vw,34px)}
+.top p{margin:2px 0 0;opacity:.85;font-size:15px}
+.top .grow{flex:1 1 320px}
+.srch{flex:0 1 320px;display:flex}
+.srch input{width:100%;min-height:44px;border-radius:10px;border:0;padding:0 14px;font-size:16px;background:#fff;color:#1a1d26}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1320px;margin:0 auto}
+nav.rail{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:18px 10px 40px 16px}
+.rail a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:15.5px;line-height:1.3;min-height:44px}
+.rail a:hover{background:var(--paper)}
+.rail a.on{background:var(--paper);box-shadow:inset 3px 0 0 var(--red);font-weight:600}
+.rail .no{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:14px;background:var(--paper);border:1px solid var(--line);color:var(--blue)}
+.rail .pc{margin-left:auto;font-size:12.5px;color:var(--soft)}
+.rail .pc.done{color:var(--red);font-weight:600}
+main{padding:22px max(3vw,14px) 80px}
+@media(max-width:860px){.wrap{display:block}nav.rail{position:sticky;top:0;z-index:5;max-height:none;display:flex;overflow-x:auto;gap:6px;padding:8px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.rail a{flex:none;padding:6px 10px}.rail .pc{display:none}.rail .nm{white-space:nowrap}}
+</style>
+<header class="top">
+  <div class="grow">
+    <h1>পাটিগণিত — টাইপ ধরে শিখুন</h1>
+    <p>প্রতিটি অধ্যায়ের অঙ্কগুলোকে কয়েকটি টাইপে ভাগ করা হয়েছে। টাইপটি বুঝুন, নমুনা সমাধান দেখুন, তারপর ৩টি অনুশীলন নিজে করে মিলিয়ে নিন।</p>
+  </div>
+  <form class="srch" role="search" id="sf"><input id="q" type="search" placeholder="টাইপ খুঁজুন: যেমন ট্রেন, চক্রবৃদ্ধি, ল.সা.গু" aria-label="টাইপ খুঁজুন"></form>
+</header>
+
+<style>
+.chead{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:6px 0 14px}
+.chead .big{font-family:"Tiro Bangla",serif;font-size:clamp(48px,7vw,76px);line-height:.9;color:var(--red)}
+.chead h2{font-size:clamp(30px,4vw,44px)}
+.chead .en{color:var(--soft);font-size:15px}
+.intro{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 16px;font-size:16px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.toc a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px}
+.toc a b{color:var(--blue)}
+.toc a.ok{border-color:var(--red)}
+.toc a.ok::after{content:"✓";color:var(--red);font-weight:700}
+.empty{padding:40px 0;color:var(--soft)}
+</style>
+<main id="main" aria-live="polite"><p class="empty">লোড হচ্ছে…</p></main>
+
+<style>
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:0 0 28px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 30px -22px rgba(20,30,70,.35)}
+.sh{display:flex;gap:12px;align-items:flex-start;padding:16px 18px 12px;border-bottom:2px solid var(--red)}
+.tag{flex:none;background:var(--blue);color:#fff;border-radius:10px;padding:4px 10px;font-size:14px;font-weight:600;white-space:nowrap}
+.sh h3{font-size:clamp(21px,2.4vw,26px);flex:1}
+.mk{flex:none;display:flex;align-items:center;gap:6px;font-size:14px;color:var(--soft);cursor:pointer;min-height:44px;margin-top:-8px}
+.mk input{width:20px;height:20px;accent-color:var(--red)}
+.rule{font-family:var(--num);margin:12px 18px 0;padding:10px 14px;background:var(--hl);border-radius:10px;font-size:16px}
+.rule b{color:var(--red)}
+.ex{padding:6px 18px 4px}
+.lbl{font-size:14px;font-weight:600;color:var(--red);margin:14px 0 4px}
+.qq{font-family:var(--num);font-size:17px;font-weight:500}
+.sol{margin:8px 0 6px;padding:4px 14px 8px 14px;border-radius:10px;color:var(--blue);font-family:var(--num);font-size:17px;line-height:1.85;background:#fbfcff;border:1px solid var(--rule);border-left:3px solid var(--red)}
+.sol .ln{display:block;padding:5px 0;border-bottom:1px solid var(--rule)}.sol .ln:last-child{border-bottom:0}
+.sol .nt{color:var(--soft);font-size:15px}
+.ans{display:inline-block;margin-top:4px;border:2px solid var(--red);color:var(--red);border-radius:8px;padding:0 10px;font-weight:600}
+.prs{padding:4px 18px 18px;border-top:1px dashed var(--line);margin-top:12px}
+.pr{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0 0}
+.pr .ph{display:flex;gap:10px;align-items:flex-start}
+.pn{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px}
+.tw{display:inline-block;font-size:12.5px;color:var(--red);border:1px solid var(--red);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:2px}
+.shw{margin-top:8px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer;font-weight:600}
+.shw[aria-expanded=true]{background:var(--blue);color:var(--paper)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;margin:0 2px;font-size:.92em}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.fr>span:last-child{padding:0 3px}
+.rt,.nw{white-space:nowrap}.rt>span{border-top:1.5px solid currentColor;padding:0 2px}
+sup,sub{font-size:.7em}
+.pn,.tag,.ans,.rail .no,.rail .pc,.toc a b,.intro,.chead .en{font-family:var(--num)}
+.hit{outline:3px solid var(--red);outline-offset:4px}
+@media(max-width:600px){.sol{padding:4px 10px 8px;font-size:16px}.ex,.prs{padding-left:12px;padding-right:12px}.pr{padding:10px 8px}.sh{flex-wrap:wrap}.sh h3{flex-basis:100%;order:3}}
+</style>
+
+<script src="data/ch01.js"></script>
+<script src="data/ch02.js"></script>
+<script src="data/ch03.js"></script>
+<script src="data/ch04.js"></script>
+<script src="data/ch05.js"></script>
+<script src="data/ch06.js"></script>
+<script src="data/ch07.js"></script>
+<script src="data/ch08.js"></script>
+<script src="data/ch09.js"></script>
+<script src="data/ch10.js"></script>
+<script src="data/ch11.js"></script>
+<script src="data/ch12.js"></script>
+<script src="data/ch13.js"></script>
+<script src="data/ch14.js"></script>
+<script src="data/ch15.js"></script>
+<script src="data/ch16.js"></script>
+<script src="data/ch17.js"></script>
+<script src="data/ch18.js"></script>
+<script src="data/ch19.js"></script>
+<script src="data/ch20.js"></script>
+<script src="data/ch21.js"></script>
+<script>
+{
+const CH=(window.CH||[]).slice().sort((a,b)=>a.n-b.n);
+const BN='০১২৩৪৫৬৭৮৯';
+const bn=s=>String(s).replace(/[0-9]/g,d=>BN[d]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// markup: {a|b} fraction, √{x} root, ^{x} sup, _{x} sub, **x** bold
+function M(s){
+  let h=esc(bn(s));
+  h=h.replace(/([০-৯]+)\{([^{}|]*)\|([^{}|]*)\}/g,'<span class="nw">$1<span class="fr"><span>$2</span><span>$3</span></span></span>');
+  for(let i=0;i<4;i++){
+    h=h.replace(/(√|∛)\{([^{}]*)\}/g,'<span class="rt">$1<span>$2</span></span>')
+       .replace(/\{([^{}|]*)\|([^{}|]*)\}/g,'<span class="fr"><span>$1</span><span>$2</span></span>')
+       .replace(/\^\{([^{}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^{}]*)\}/g,'<sub>$1</sub>');
+  }
+  return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+}
+const solH=(s,a)=>'<div class="sol">'+s.map(l=>l.startsWith('# ')?'<span class="ln nt">'+M(l.slice(2))+'</span>':'<span class="ln">'+M(l)+'</span>').join('')+(a?'<span class="ln"><span class="ans">উত্তর: '+M(a)+'</span></span>':'')+'</div>';
+let store={};try{store=JSON.parse(localStorage.getItem('pg-done')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('pg-done',JSON.stringify(store))}catch(e){}};
+const id=(c,t)=>'ch-'+String(c).padStart(2,'0')+(t!=null?'-t'+(t+1):'');
+const main=document.getElementById('main'),rail=document.createElement('nav');
+rail.className='rail';rail.setAttribute('aria-label','অধ্যায়সমূহ');
+document.querySelector('.wrap')||(()=>{const w=document.createElement('div');w.className='wrap';main.before(w);w.append(rail,main)})();
+function drawRail(cur){
+  rail.innerHTML=CH.map(c=>{const d=c.types.filter((t,i)=>store[id(c.n,i)]).length;
+   return '<a href="#'+id(c.n)+'" class="'+(c.n===cur?'on':'')+'"><span class="no">'+bn(c.n)+'</span><span class="nm">'+esc(c.t)+'</span><span class="pc'+(d===c.types.length?' done':'')+'">'+bn(d)+'/'+bn(c.types.length)+'</span></a>'}).join('');
+}
+function typeH(c,t,i){
+  const k=id(c.n,i);
+  return '<article class="sheet" id="'+k+'"><div class="sh"><span class="tag">টাইপ '+bn(i+1)+'</span><h3>'+M(t.t)+'</h3><label class="mk"><input type="checkbox" data-k="'+k+'"'+(store[k]?' checked':'')+'> আয়ত্ত করেছি</label></div>'+
+  (t.f?'<div class="rule"><b>কৌশল/সূত্র:</b> '+M(t.f)+'</div>':'')+
+  '<div class="ex"><div class="lbl">নমুনা অঙ্ক</div><div class="qq">'+M(t.q)+'</div><div class="lbl">সমাধান</div>'+solH(t.s,t.a)+'</div>'+
+  '<div class="prs"><div class="lbl">অনুশীলনী — একই টাইপের ৩টি অঙ্ক</div>'+t.p.map((p,j)=>
+   '<div class="pr"><div class="ph"><span class="pn">'+bn(j+1)+'</span><div class="qq">'+M(p.q)+(p.x?'<span class="tw">একটু ভিন্ন</span>':'')+'</div></div>'+
+   '<button class="shw" aria-expanded="false" aria-controls="'+k+'-p'+j+'">সমাধান দেখুন</button><div id="'+k+'-p'+j+'" hidden>'+solH(p.s,p.a)+'</div></div>').join('')+'</div></article>';
+}
+function show(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  const m=/^ch-(\d+)(?:-t(\d+))?$/.exec(h);
+  const n=m?+m[1]:(CH[0]&&CH[0].n);
+  const c=CH.find(x=>x.n===n)||CH[0];
+  if(!c){main.innerHTML='<p class="empty">কোনো অধ্যায় পাওয়া যায়নি।</p>';return}
+  drawRail(c.n);
+  main.innerHTML='<div class="chead"><span class="big">'+bn(String(c.n).padStart(2,'0'))+'</span><div><h2>'+esc(c.t)+'</h2><div class="en">'+esc(c.e)+' · মোট '+bn(c.types.length)+'টি টাইপ</div></div></div>'+
+   (c.intro?'<div class="intro">'+M(c.intro)+'</div>':'')+
+   '<div class="toc">'+c.types.map((t,i)=>'<a href="#'+id(c.n,i)+'" class="'+(store[id(c.n,i)]?'ok':'')+'"><b>'+bn(i+1)+'</b>'+M(t.t)+'</a>').join('')+'</div>'+
+   c.types.map((t,i)=>typeH(c,t,i)).join('');
+  const el=m&&m[2]?document.getElementById(h):null;
+  if(el){el.scrollIntoView();el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1600)}else window.scrollTo(0,0);
+  const a=rail.querySelector('.on');a&&a.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+main.addEventListener('click',e=>{const b=e.target.closest('.shw');if(!b)return;const p=document.getElementById(b.getAttribute('aria-controls'));const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.textContent=o?'সমাধান দেখুন':'সমাধান লুকান';p.hidden=o});
+main.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;if(e.target.checked)store[k]=1;else delete store[k];save();const c=+k.slice(3,5);drawRail(c);const t=main.querySelector('.toc a[href="#'+k+'"]');t&&t.classList.toggle('ok',e.target.checked)});
+function search(v){
+  v=v.trim();if(!v){show();return}
+  const hits=[];CH.forEach(c=>c.types.forEach((t,i)=>{const txt=(c.t+' '+c.e+' '+t.t+' '+(t.f||'')+' '+t.q).toLowerCase();if(txt.includes(v.toLowerCase()))hits.push([c,t,i])}));
+  main.innerHTML='<div class="chead"><div><h2>খোঁজের ফল</h2><div class="en">“'+esc(v)+'” — '+bn(hits.length)+'টি টাইপ</div></div></div>'+
+   (hits.length?'<div class="toc">'+hits.map(([c,t,i])=>'<a href="#'+id(c.n,i)+'"><b>'+bn(c.n)+'.'+bn(i+1)+'</b>'+esc(c.t)+' — '+M(t.t)+'</a>').join('')+'</div>':'<p class="empty">কিছু পাওয়া যায়নি। অন্য শব্দে খুঁজুন।</p>');
+}
+const q=document.getElementById('q');
+q.addEventListener('input',()=>search(q.value));
+document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();search(q.value)});
+window.addEventListener('hashchange',()=>{q.value='';show()});
+show();
+}
+</script>
+</body>
+</html>
