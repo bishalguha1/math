@@ -98,6 +98,14 @@ sup,sub{font-size:.7em}
 @media(max-width:600px){.sol{padding:4px 10px 8px;font-size:16px}.ex,.prs{padding-left:12px;padding-right:12px}.pr{padding:10px 8px}.sh{flex-wrap:wrap}.sh h3{flex-basis:100%;order:3}}
 </style>
 
+<style>
+.foot{text-align:center;padding:22px 16px 30px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);font-family:system-ui,sans-serif}
+.foot a{color:var(--blue);font-weight:600;text-decoration:none}.foot a:hover{text-decoration:underline}
+.totop{position:fixed;right:14px;bottom:14px;z-index:20;width:34px;height:34px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:17px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(20,30,70,.25);display:grid;place-items:center}
+.totop:hover{background:var(--red)}
+</style>
+<footer class="foot">© 2026 Bishal Guha. All rights reserved. · Portfolio: <a href="https://bishalguha.com" target="_blank" rel="noopener">bishalguha.com</a></footer>
+<button class="totop" id="totop" type="button" aria-label="Scroll to top" title="Scroll to top">↑</button>
 <script src="data/ch01.js"></script>
 <script src="data/ch02.js"></script>
 <script src="data/ch03.js"></script>
@@ -183,6 +191,7 @@ const q=document.getElementById('q');
 q.addEventListener('input',()=>search(q.value));
 document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();search(q.value)});
 window.addEventListener('hashchange',()=>{q.value='';show()});
+document.getElementById('totop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 show();
 }
 </script>
