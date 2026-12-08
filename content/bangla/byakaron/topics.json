@@ -1,0 +1,41 @@
+{"groups":[
+{"id":"bhumika","name":"ভাষা ও ব্যাকরণ","icon":"ভা","topics":[
+ {"id":"bangla-bhasha","t":"বাংলা ভাষার উদ্ভব ও বিকাশ","file":"bangla-bhasha.json","imp":2},
+ {"id":"bhasharity","t":"সাধু ও চলিত ভাষারীতি","file":"bhasharity.json","imp":2},
+ {"id":"byakaron-bishoy","t":"ব্যাকরণ ও এর আলোচ্য বিষয়","file":"byakaron-bishoy.json","imp":1}]},
+{"id":"dhoni","name":"ধ্বনিতত্ত্ব","icon":"ধ্ব","topics":[
+ {"id":"dhoni-borno","t":"ধ্বনি ও বর্ণ","file":"dhoni-borno.json","imp":2},
+ {"id":"dhoni-poriborton","t":"ধ্বনি পরিবর্তন","file":"dhoni-poriborton.json","imp":2},
+ {"id":"sandhi","t":"সন্ধি","file":"sandhi.json","imp":3},
+ {"id":"natva-shatva","t":"ণ-ত্ব ও ষ-ত্ব বিধান","file":"natva-shatva.json","imp":2}]},
+{"id":"rup","name":"শব্দ ও রূপতত্ত্ব","icon":"শ","topics":[
+ {"id":"shobdo","t":"শব্দের শ্রেণিবিভাগ","file":"shobdo.json","imp":3},
+ {"id":"upasarga","t":"উপসর্গ","file":"upasarga.json","imp":2},
+ {"id":"protyoy","t":"প্রত্যয় (কৃৎ ও তদ্ধিত)","file":"protyoy.json","imp":3},
+ {"id":"samas","t":"সমাস","file":"samas.json","imp":3},
+ {"id":"dwirukto","t":"দ্বিরুক্ত শব্দ","file":"dwirukto.json","imp":1},
+ {"id":"bachan","t":"বচন","file":"bachan.json","imp":1},
+ {"id":"linga","t":"পুরুষবাচক ও স্ত্রীবাচক শব্দ","file":"linga.json","imp":2},
+ {"id":"songkha","t":"সংখ্যাবাচক শব্দ","file":"songkha.json","imp":1},
+ {"id":"nirdeshok","t":"পদাশ্রিত নির্দেশক","file":"nirdeshok.json","imp":1}]},
+{"id":"pod","name":"পদ ও বাক্য","icon":"প","topics":[
+ {"id":"pod","t":"পদ প্রকরণ","file":"pod.json","imp":3},
+ {"id":"kriya","t":"ক্রিয়া, কাল ও ক্রিয়ার ভাব","file":"kriya.json","imp":2},
+ {"id":"karok","t":"কারক ও বিভক্তি","file":"karok.json","imp":3},
+ {"id":"bakko","t":"বাক্য ও বাক্যান্তর","file":"bakko.json","imp":2},
+ {"id":"ukti","t":"উক্তি পরিবর্তন","file":"ukti.json","imp":1},
+ {"id":"birambiram","t":"বিরাম চিহ্ন","file":"biram.json","imp":1}]},
+{"id":"proyog","name":"শব্দার্থ ও শুদ্ধ প্রয়োগ","icon":"অ","topics":[
+ {"id":"somarthok","t":"সমার্থক শব্দ","file":"somarthok.json","imp":2},
+ {"id":"biporit","t":"বিপরীতার্থক শব্দ","file":"biporit.json","imp":2},
+ {"id":"ek-kothay","t":"এক কথায় প্রকাশ","file":"ek-kothay.json","imp":3},
+ {"id":"bagdhara","t":"বাগধারা ও প্রবাদ","file":"bagdhara.json","imp":3},
+ {"id":"banan","t":"বানানের নিয়ম ও শুদ্ধ বানান","file":"banan.json","imp":3},
+ {"id":"bakkoshuddhi","t":"বাক্যশুদ্ধি ও অপপ্রয়োগ","file":"bakkoshuddhi.json","imp":3},
+ {"id":"paribhashik","t":"পারিভাষিক শব্দ","file":"paribhashik.json","imp":2},
+ {"id":"alankar","t":"অলংকার","file":"alankar.json","imp":1}]},
+{"id":"nirmiti","name":"নির্মিতি","icon":"নি","intro":"রচনা ও চিঠি বাদ দিয়ে লিখিত পরীক্ষার বাকি নির্মিতি অংশ।","topics":[
+ {"id":"onubad","t":"অনুবাদ (ইংরেজি থেকে বাংলা)","file":"onubad.json","imp":2},
+ {"id":"sararsho","t":"সারাংশ ও সারমর্ম","file":"sararsho.json","imp":2},
+ {"id":"bhab","t":"ভাব-সম্প্রসারণ","file":"bhab.json","imp":2}]}
+]}

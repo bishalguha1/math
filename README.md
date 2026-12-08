@@ -1,15 +1,75 @@
-# পাটিগণিত — টাইপভিত্তিক অনুশীলন
+# BCS প্রস্তুতি
 
-BCS লিখিত পরীক্ষার প্রস্তুতির জন্য পাটিগণিতের ২১টি অধ্যায়, অধ্যায়ভিত্তিক টাইপে সাজানো।
-প্রতিটি টাইপে আছে কৌশল/সূত্র, লিখিত পরীক্ষার ধাঁচে একটি নমুনা সমাধান এবং সমাধানসহ ৩টি অনুশীলনী।
+A Bengali study site for BCS and other government-job exams. Each subject has its own page and every page shares the same header menu, footer and styles.
 
-## চালানোর নিয়ম
+| Subject | Status | What's inside |
+|---|---|---|
+| গণিত (পাটিগণিত) | ready | 21 chapters, 117 problem types, 468 practice problems with written-exam style solutions |
+| বাংলা | ready | সাহিত্য by era (প্রাচীন → বাংলাদেশ পর্ব), about 130 writers in birth order, a topic-wise fact bank, and 33 ব্যাকরণ/নির্মিতি topics. Each has MCQs, written questions and memory tricks |
+| English, বাংলাদেশ বিষয়াবলি, আন্তর্জাতিক, বিজ্ঞান, ICT, মানসিক দক্ষতা | coming soon | shown in the menu as “শীঘ্রই” |
 
-`index.html` ব্রাউজারে খুলুন। ইন্টারনেট ছাড়াও চলে (ইন্টারনেট থাকলে বাংলা ফন্ট আরও সুন্দর দেখায়)।
+## Running it
 
-## ফাইল
+Content is loaded with `fetch()`, so the site has to be served over HTTP. Opening `index.html` directly from disk will not load the content.
 
-- `index.html` — পুরো সাইট (ডিজাইন ও কোড)
-- `data/ch01.js` … `data/ch21.js` — প্রতিটি অধ্যায়ের টাইপ, নমুনা অঙ্ক ও অনুশীলনী
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
 
-নতুন অধ্যায় যোগ করতে `data/` ফোল্ডারে একই কাঠামোর একটি ফাইল রেখে `index.html` এ তার `<script>` ট্যাগ যোগ করুন।
+Any static host works: GitHub Pages, Netlify or Cloudflare Pages. There is no build step.
+
+## Folder structure
+
+```
+index.html                 home page (subject cards)
+assets/site.css            shared design tokens, header, footer, math components
+assets/core.js             shared header/menu, footer, Bengali digits, mini-markup, JSON loader
+math/                      গণিত page (index.html + app.js)
+bangla/                    বাংলা page (index.html + app.js + bangla.css)
+content/
+  math/patiganit/          index.json + ch01..ch21.json
+  bangla/
+    index.json             generated summary used for the sidebar and search
+    sahitya/eras.json      list of eras
+    sahitya/<era>.json     one file per era: intro, tricks, items (writers/topics)
+    byakaron/topics.json   grammar groups and topics
+    byakaron/<topic>.json  one file per grammar topic
+tools/build-index.js       regenerates content/*/index.json after editing content
+```
+
+### Adding a subject
+
+1. Add it to `SUBJECTS` in `assets/core.js` with `ready: true` and its folder path.
+2. Create `<subject>/index.html` (copy `bangla/index.html`) and a page script.
+3. Put the subject's content under `content/<subject>/`.
+
+### Editing content
+
+All content is plain JSON. After adding or changing a file, run:
+
+```bash
+node tools/build-index.js
+```
+
+Text fields support a small markup: `**bold**`, `==highlight==`, `{a|b}` for fractions, `√{x}`, `^{2}` and `_{2}`. Western digits are converted to Bengali digits automatically.
+
+Writer item shape (in `content/bangla/sahitya/<era>.json`):
+
+```json
+{ "id": "nazrul", "kind": "person", "name": "...", "b": 1899, "d": 1976, "imp": 3,
+  "alias": "...", "facts": [["label", "value"]], "intro": ["..."],
+  "table": { "title": "...", "head": ["..."], "rows": [["..."]] },
+  "works": [{ "t": "title", "k": "type", "y": "year", "imp": 3, "n": "note", "lines": [{ "l": "line", "s": "source" }] }],
+  "mcq": [{ "q": "...", "o": ["a", "b", "c", "d"], "a": 0 }],
+  "wq": [{ "q": "...", "a": ["paragraph"] }], "disc": ["..."] }
+```
+
+`imp` sets the importance marker: 3 = red (asked most often), 2 = yellow, 1 = grey.
+
+## Admin / CMS
+
+The content lives in JSON files inside the repo, so a git-based CMS such as Decap CMS can sit on top of it without any change to the site.
+
+---
+© 2026 Bishal Guha · [bishalguha.com](https://bishalguha.com)

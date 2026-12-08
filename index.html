@@ -1,198 +1,72 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-root="" data-subject="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>পাটিগণিত টাইপভিত্তিক অনুশীলন</title>
+<title>BCS প্রস্তুতি</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: calm, exam-focused, like a good tutor's notebook.
-   IDEA: the BCS written answer script — ruled sheet, red margin, solution in blue pen.
-   PICTURE: each type card is a page of the answer script; the worked example is the hero.
-   COLOUR and TYPE: paper white + ink blue lead, exam-red accent; Tiro Bangla titles, Hind Siliguri text.
-   LAYOUT: chapter rail on the left (top strip on phones), types stacked as sheets. */
-:root,:root[data-theme]{color-scheme:light;--bg:#f3f1ea;--paper:#ffffff;--ink:#1a1d26;--soft:#5d6273;--blue:#1f3a93;--red:#c8302c;--rule:#e3e8f2;--line:#d9d6cc;--band:#1f3a93;--hl:#fff4cf;--num:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Tiro Bangla","Hind Siliguri",serif;font-weight:400;line-height:1.2;text-wrap:balance;margin:0}
-button,input{font:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-html{scroll-padding-top:80px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<header id="bar" class="bar"><div class="bar-in"><a class="brand" href="index.html">BCS <b>প্রস্তুতি</b></a></div></header>
 <style>
-.top{background:var(--band);color:#fff;padding:18px max(4vw,16px) 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.top h1{font-size:clamp(24px,3.4vw,34px)}
-.top p{margin:2px 0 0;opacity:.85;font-size:15px}
-.top .grow{flex:1 1 320px}
-.srch{flex:0 1 320px;display:flex}
-.srch input{width:100%;min-height:44px;border-radius:10px;border:0;padding:0 14px;font-size:16px;background:#fff;color:#1a1d26}
-.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1320px;margin:0 auto}
-nav.rail{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:18px 10px 40px 16px}
-.rail a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:15.5px;line-height:1.3;min-height:44px}
-.rail a:hover{background:var(--paper)}
-.rail a.on{background:var(--paper);box-shadow:inset 3px 0 0 var(--red);font-weight:600}
-.rail .no{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:14px;background:var(--paper);border:1px solid var(--line);color:var(--blue)}
-.rail .pc{margin-left:auto;font-size:12.5px;color:var(--soft)}
-.rail .pc.done{color:var(--red);font-weight:600}
-main{padding:22px max(3vw,14px) 80px}
-@media(max-width:860px){.wrap{display:block}nav.rail{position:sticky;top:0;z-index:5;max-height:none;display:flex;overflow-x:auto;gap:6px;padding:8px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.rail a{flex:none;padding:6px 10px}.rail .pc{display:none}.rail .nm{white-space:nowrap}}
+.hero{background:linear-gradient(160deg,#1f3a93 0%,#284aa8 60%,#3157bd 100%);color:#fff;padding:clamp(34px,6vw,70px) max(5vw,16px)}
+.hero-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.1;color:#fff}
+.hero h1 b{color:#ffd88a;font-weight:400}
+.hero p{font-size:17px;opacity:.9;max-width:58ch;margin:14px 0 0}
+.sheetart{position:relative;height:260px}
+.sheetart .pg{position:absolute;inset:0;background:#fff;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);padding:18px 20px;color:#1a1d26;font-family:var(--num)}
+.sheetart .pg:nth-child(1){transform:rotate(-5deg) translate(-14px,10px);opacity:.55}
+.sheetart .pg:nth-child(2){transform:rotate(3deg) translate(10px,4px);opacity:.8}
+.sheetart .pg:nth-child(3){border-left:5px solid #c8302c}
+.pg h4{font-family:"Tiro Bangla",serif;font-size:20px;color:#1f3a93;margin-bottom:8px}
+.pg .ln{border-bottom:1px solid #e3e8f2;padding:6px 0;font-size:15px;color:#1f3a93}
+.pg .ans{display:inline-block;margin-top:8px;border:2px solid #c8302c;color:#c8302c;border-radius:8px;padding:0 10px;font-weight:600}
+@media(max-width:760px){.hero-in{grid-template-columns:1fr}.sheetart{height:220px;margin:0 8px}}
+.subj{max-width:1240px;margin:0 auto;padding:34px max(4vw,16px) 50px}
+.subj h2{font-size:clamp(26px,3.4vw,34px);color:var(--blue);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;color:var(--ink);position:relative;min-height:150px}
+.card:hover{border-color:var(--blue);box-shadow:0 10px 24px -18px rgba(20,30,70,.5)}
+.card h3{font-size:24px;color:var(--blue)}
+.card p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.card .st{position:absolute;top:14px;right:14px;font-size:12.5px;border-radius:999px;padding:1px 9px;font-weight:600}
+.card .ok{background:#e6f5ec;color:var(--ok)}
+.card .wait{background:#f1f2f6;color:var(--soft)}
+.card.off{opacity:.62;pointer-events:none}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.how div{background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:15.5px}
+.how b{color:var(--red);display:block;font-family:"Tiro Bangla",serif;font-size:19px;font-weight:400}
 </style>
-<header class="top">
-  <div class="grow">
-    <h1>পাটিগণিত — টাইপ ধরে শিখুন</h1>
-    <p>প্রতিটি অধ্যায়ের অঙ্কগুলোকে কয়েকটি টাইপে ভাগ করা হয়েছে। টাইপটি বুঝুন, নমুনা সমাধান দেখুন, তারপর ৩টি অনুশীলন নিজে করে মিলিয়ে নিন।</p>
+<section class="hero"><div class="hero-in">
+  <div>
+    <h1>বিসিএস ও চাকরির পরীক্ষার<br><b>বিষয়ভিত্তিক প্রস্তুতি</b></h1>
+    <p>প্রতিটি বিষয় এমনভাবে সাজানো যাতে কম সময়ে পুরো সিলেবাস ধরা যায়: অঙ্ক টাইপ ধরে, সাহিত্য যুগ ও কবি ধরে, ব্যাকরণ সহজ নিয়মে — সাথে পরীক্ষায় আসা প্রশ্ন, MCQ ও লিখিত উত্তর।</p>
   </div>
-  <form class="srch" role="search" id="sf"><input id="q" type="search" placeholder="টাইপ খুঁজুন: যেমন ট্রেন, চক্রবৃদ্ধি, ল.সা.গু" aria-label="টাইপ খুঁজুন"></form>
-</header>
-
-<style>
-.chead{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:6px 0 14px}
-.chead .big{font-family:"Tiro Bangla",serif;font-size:clamp(48px,7vw,76px);line-height:.9;color:var(--red)}
-.chead h2{font-size:clamp(30px,4vw,44px)}
-.chead .en{color:var(--soft);font-size:15px}
-.intro{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 16px;font-size:16px}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.toc a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px}
-.toc a b{color:var(--blue)}
-.toc a.ok{border-color:var(--red)}
-.toc a.ok::after{content:"✓";color:var(--red);font-weight:700}
-.empty{padding:40px 0;color:var(--soft)}
-</style>
-<main id="main" aria-live="polite"><p class="empty">লোড হচ্ছে…</p></main>
-
-<style>
-.sheet{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:0 0 28px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 30px -22px rgba(20,30,70,.35)}
-.sh{display:flex;gap:12px;align-items:flex-start;padding:16px 18px 12px;border-bottom:2px solid var(--red)}
-.tag{flex:none;background:var(--blue);color:#fff;border-radius:10px;padding:4px 10px;font-size:14px;font-weight:600;white-space:nowrap}
-.sh h3{font-size:clamp(21px,2.4vw,26px);flex:1}
-.mk{flex:none;display:flex;align-items:center;gap:6px;font-size:14px;color:var(--soft);cursor:pointer;min-height:44px;margin-top:-8px}
-.mk input{width:20px;height:20px;accent-color:var(--red)}
-.rule{font-family:var(--num);margin:12px 18px 0;padding:10px 14px;background:var(--hl);border-radius:10px;font-size:16px}
-.rule b{color:var(--red)}
-.ex{padding:6px 18px 4px}
-.lbl{font-size:14px;font-weight:600;color:var(--red);margin:14px 0 4px}
-.qq{font-family:var(--num);font-size:17px;font-weight:500}
-.sol{margin:8px 0 6px;padding:4px 14px 8px 14px;border-radius:10px;color:var(--blue);font-family:var(--num);font-size:17px;line-height:1.85;background:#fbfcff;border:1px solid var(--rule);border-left:3px solid var(--red)}
-.sol .ln{display:block;padding:5px 0;border-bottom:1px solid var(--rule)}.sol .ln:last-child{border-bottom:0}
-.sol .nt{color:var(--soft);font-size:15px}
-.ans{display:inline-block;margin-top:4px;border:2px solid var(--red);color:var(--red);border-radius:8px;padding:0 10px;font-weight:600}
-.prs{padding:4px 18px 18px;border-top:1px dashed var(--line);margin-top:12px}
-.pr{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0 0}
-.pr .ph{display:flex;gap:10px;align-items:flex-start}
-.pn{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px}
-.tw{display:inline-block;font-size:12.5px;color:var(--red);border:1px solid var(--red);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:2px}
-.shw{margin-top:8px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer;font-weight:600}
-.shw[aria-expanded=true]{background:var(--blue);color:var(--paper)}
-.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;margin:0 2px;font-size:.92em}
-.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
-.fr>span:last-child{padding:0 3px}
-.rt,.nw{white-space:nowrap}.rt>span{border-top:1.5px solid currentColor;padding:0 2px}
-sup,sub{font-size:.7em}
-.pn,.tag,.ans,.rail .no,.rail .pc,.toc a b,.intro,.chead .en{font-family:var(--num)}
-.hit{outline:3px solid var(--red);outline-offset:4px}
-@media(max-width:600px){.sol{padding:4px 10px 8px;font-size:16px}.ex,.prs{padding-left:12px;padding-right:12px}.pr{padding:10px 8px}.sh{flex-wrap:wrap}.sh h3{flex-basis:100%;order:3}}
-</style>
-
-<style>
-.foot{text-align:center;padding:22px 16px 30px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);font-family:system-ui,sans-serif}
-.foot a{color:var(--blue);font-weight:600;text-decoration:none}.foot a:hover{text-decoration:underline}
-.totop{position:fixed;right:14px;bottom:14px;z-index:20;width:34px;height:34px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:17px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(20,30,70,.25);display:grid;place-items:center}
-.totop:hover{background:var(--red)}
-</style>
-<footer class="foot">© 2026 Bishal Guha. All rights reserved. · Portfolio: <a href="https://bishalguha.com" target="_blank" rel="noopener">bishalguha.com</a></footer>
-<button class="totop" id="totop" type="button" aria-label="Scroll to top" title="Scroll to top">↑</button>
-<script src="data/ch01.js"></script>
-<script src="data/ch02.js"></script>
-<script src="data/ch03.js"></script>
-<script src="data/ch04.js"></script>
-<script src="data/ch05.js"></script>
-<script src="data/ch06.js"></script>
-<script src="data/ch07.js"></script>
-<script src="data/ch08.js"></script>
-<script src="data/ch09.js"></script>
-<script src="data/ch10.js"></script>
-<script src="data/ch11.js"></script>
-<script src="data/ch12.js"></script>
-<script src="data/ch13.js"></script>
-<script src="data/ch14.js"></script>
-<script src="data/ch15.js"></script>
-<script src="data/ch16.js"></script>
-<script src="data/ch17.js"></script>
-<script src="data/ch18.js"></script>
-<script src="data/ch19.js"></script>
-<script src="data/ch20.js"></script>
-<script src="data/ch21.js"></script>
+  <div class="sheetart" aria-hidden="true">
+    <div class="pg"></div><div class="pg"></div>
+    <div class="pg"><h4>নমুনা উত্তর</h4><div class="ln">চর্যাপদ আবিষ্কার: ১৯০৭, নেপাল</div><div class="ln">আবিষ্কারক: হরপ্রসাদ শাস্ত্রী</div><div class="ln">প্রকাশ: ১৯১৬, বঙ্গীয় সাহিত্য পরিষদ</div><span class="ans">মনে রাখো: ০৭ – ১৬</span></div>
+  </div>
+</div></section>
+<section class="subj">
+  <h2>বিষয়সমূহ</h2>
+  <div class="cards" id="cards"></div>
+  <div class="how">
+    <div><b>১. পড়ো</b>পরিচিতি, সূত্র বা নিয়মটি একবার মন দিয়ে পড়ো।</div>
+    <div><b>২. যাচাই করো</b>MCQ-তে ক্লিক করে সাথে সাথে সঠিক উত্তর মিলিয়ে নাও।</div>
+    <div><b>৩. লিখে দেখো</b>লিখিত প্রশ্নের উত্তর নিজে লিখে তারপর নমুনা উত্তর দেখো।</div>
+    <div><b>৪. চিহ্ন দাও</b>‘পড়া শেষ’ বা ‘আয়ত্ত করেছি’ টিক দিয়ে অগ্রগতি রাখো।</div>
+  </div>
+</section>
+<script src="assets/core.js"></script>
 <script>
 {
-const CH=(window.CH||[]).slice().sort((a,b)=>a.n-b.n);
-const BN='০১২৩৪৫৬৭৮৯';
-const bn=s=>String(s).replace(/[0-9]/g,d=>BN[d]);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// markup: {a|b} fraction, √{x} root, ^{x} sup, _{x} sub, **x** bold
-function M(s){
-  let h=esc(bn(s));
-  h=h.replace(/([০-৯]+)\{([^{}|]*)\|([^{}|]*)\}/g,'<span class="nw">$1<span class="fr"><span>$2</span><span>$3</span></span></span>');
-  for(let i=0;i<4;i++){
-    h=h.replace(/(√|∛)\{([^{}]*)\}/g,'<span class="rt">$1<span>$2</span></span>')
-       .replace(/\{([^{}|]*)\|([^{}|]*)\}/g,'<span class="fr"><span>$1</span><span>$2</span></span>')
-       .replace(/\^\{([^{}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^{}]*)\}/g,'<sub>$1</sub>');
-  }
-  return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
-}
-const solH=(s,a)=>'<div class="sol">'+s.map(l=>l.startsWith('# ')?'<span class="ln nt">'+M(l.slice(2))+'</span>':'<span class="ln">'+M(l)+'</span>').join('')+(a?'<span class="ln"><span class="ans">উত্তর: '+M(a)+'</span></span>':'')+'</div>';
-let store={};try{store=JSON.parse(localStorage.getItem('pg-done')||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem('pg-done',JSON.stringify(store))}catch(e){}};
-const id=(c,t)=>'ch-'+String(c).padStart(2,'0')+(t!=null?'-t'+(t+1):'');
-const main=document.getElementById('main'),rail=document.createElement('nav');
-rail.className='rail';rail.setAttribute('aria-label','অধ্যায়সমূহ');
-document.querySelector('.wrap')||(()=>{const w=document.createElement('div');w.className='wrap';main.before(w);w.append(rail,main)})();
-function drawRail(cur){
-  rail.innerHTML=CH.map(c=>{const d=c.types.filter((t,i)=>store[id(c.n,i)]).length;
-   return '<a href="#'+id(c.n)+'" class="'+(c.n===cur?'on':'')+'"><span class="no">'+bn(c.n)+'</span><span class="nm">'+esc(c.t)+'</span><span class="pc'+(d===c.types.length?' done':'')+'">'+bn(d)+'/'+bn(c.types.length)+'</span></a>'}).join('');
-}
-function typeH(c,t,i){
-  const k=id(c.n,i);
-  return '<article class="sheet" id="'+k+'"><div class="sh"><span class="tag">টাইপ '+bn(i+1)+'</span><h3>'+M(t.t)+'</h3><label class="mk"><input type="checkbox" data-k="'+k+'"'+(store[k]?' checked':'')+'> আয়ত্ত করেছি</label></div>'+
-  (t.f?'<div class="rule"><b>কৌশল/সূত্র:</b> '+M(t.f)+'</div>':'')+
-  '<div class="ex"><div class="lbl">নমুনা অঙ্ক</div><div class="qq">'+M(t.q)+'</div><div class="lbl">সমাধান</div>'+solH(t.s,t.a)+'</div>'+
-  '<div class="prs"><div class="lbl">অনুশীলনী — একই টাইপের ৩টি অঙ্ক</div>'+t.p.map((p,j)=>
-   '<div class="pr"><div class="ph"><span class="pn">'+bn(j+1)+'</span><div class="qq">'+M(p.q)+(p.x?'<span class="tw">একটু ভিন্ন</span>':'')+'</div></div>'+
-   '<button class="shw" aria-expanded="false" aria-controls="'+k+'-p'+j+'">সমাধান দেখুন</button><div id="'+k+'-p'+j+'" hidden>'+solH(p.s,p.a)+'</div></div>').join('')+'</div></article>';
-}
-function show(){
-  const h=decodeURIComponent(location.hash.slice(1));
-  const m=/^ch-(\d+)(?:-t(\d+))?$/.exec(h);
-  const n=m?+m[1]:(CH[0]&&CH[0].n);
-  const c=CH.find(x=>x.n===n)||CH[0];
-  if(!c){main.innerHTML='<p class="empty">কোনো অধ্যায় পাওয়া যায়নি।</p>';return}
-  drawRail(c.n);
-  main.innerHTML='<div class="chead"><span class="big">'+bn(String(c.n).padStart(2,'0'))+'</span><div><h2>'+esc(c.t)+'</h2><div class="en">'+esc(c.e)+' · মোট '+bn(c.types.length)+'টি টাইপ</div></div></div>'+
-   (c.intro?'<div class="intro">'+M(c.intro)+'</div>':'')+
-   '<div class="toc">'+c.types.map((t,i)=>'<a href="#'+id(c.n,i)+'" class="'+(store[id(c.n,i)]?'ok':'')+'"><b>'+bn(i+1)+'</b>'+M(t.t)+'</a>').join('')+'</div>'+
-   c.types.map((t,i)=>typeH(c,t,i)).join('');
-  const el=m&&m[2]?document.getElementById(h):null;
-  if(el){el.scrollIntoView();el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1600)}else window.scrollTo(0,0);
-  const a=rail.querySelector('.on');a&&a.scrollIntoView({block:'nearest',inline:'nearest'});
-}
-main.addEventListener('click',e=>{const b=e.target.closest('.shw');if(!b)return;const p=document.getElementById(b.getAttribute('aria-controls'));const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.textContent=o?'সমাধান দেখুন':'সমাধান লুকান';p.hidden=o});
-main.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;if(e.target.checked)store[k]=1;else delete store[k];save();const c=+k.slice(3,5);drawRail(c);const t=main.querySelector('.toc a[href="#'+k+'"]');t&&t.classList.toggle('ok',e.target.checked)});
-function search(v){
-  v=v.trim();if(!v){show();return}
-  const hits=[];CH.forEach(c=>c.types.forEach((t,i)=>{const txt=(c.t+' '+c.e+' '+t.t+' '+(t.f||'')+' '+t.q).toLowerCase();if(txt.includes(v.toLowerCase()))hits.push([c,t,i])}));
-  main.innerHTML='<div class="chead"><div><h2>খোঁজের ফল</h2><div class="en">“'+esc(v)+'” — '+bn(hits.length)+'টি টাইপ</div></div></div>'+
-   (hits.length?'<div class="toc">'+hits.map(([c,t,i])=>'<a href="#'+id(c.n,i)+'"><b>'+bn(c.n)+'.'+bn(i+1)+'</b>'+esc(c.t)+' — '+M(t.t)+'</a>').join('')+'</div>':'<p class="empty">কিছু পাওয়া যায়নি। অন্য শব্দে খুঁজুন।</p>');
-}
-const q=document.getElementById('q');
-q.addEventListener('input',()=>search(q.value));
-document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();search(q.value)});
-window.addEventListener('hashchange',()=>{q.value='';show()});
-document.getElementById('totop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-show();
+const {SUBJECTS,esc}=window.SITE;
+const DESC={bangla:'সাহিত্যের যুগ ও কবি-সাহিত্যিক, পরীক্ষায় আসা প্রশ্ন, সম্ভাব্য MCQ ও লিখিত প্রশ্ন; সহজ ব্যাকরণ।',math:'পাটিগণিতের ২১টি অধ্যায় টাইপ ধরে — নমুনা সমাধান ও ৩টি করে অনুশীলনী।',english:'Grammar, vocabulary ও literature।',bd:'ইতিহাস, সংবিধান, অর্থনীতি, ভূগোল।',intl:'আন্তর্জাতিক সংস্থা, চুক্তি, ভূরাজনীতি।',science:'ভৌত, জীব ও দৈনন্দিন বিজ্ঞান।',ict:'কম্পিউটার ও তথ্যপ্রযুক্তি।',mental:'যৌক্তিক ও বিশ্লেষণী দক্ষতা।'};
+document.getElementById('cards').innerHTML=SUBJECTS.map(s=>'<a class="card'+(s.ready?'':' off')+'" href="'+(s.ready?s.href+'index.html':'#')+'"><span class="st '+(s.ready?'ok">চালু':'wait">শীঘ্রই')+'</span><h3>'+esc(s.name)+'</h3><p>'+esc(DESC[s.id]||'')+'</p></a>').join('');
 }
 </script>
 </body>

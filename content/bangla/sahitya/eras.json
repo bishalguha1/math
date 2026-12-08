@@ -1,0 +1,12 @@
+{"eras":[
+{"id":"prachin","name":"প্রাচীন যুগ","period":"৬৫০–১২০০ খ্রিষ্টাব্দ","file":"prachin.json"},
+{"id":"andhakar","name":"অন্ধকার যুগ","period":"১২০১–১৩৫০ খ্রিষ্টাব্দ","file":"andhakar.json"},
+{"id":"moddho","name":"মধ্যযুগ","period":"১৩৫১–১৮০০ খ্রিষ্টাব্দ","file":"moddho.json"},
+{"id":"sandhi","name":"যুগসন্ধিক্ষণ","period":"১৭৬০–১৮৬০ খ্রিষ্টাব্দ","file":"sandhi.json"},
+{"id":"adhunik1","name":"আধুনিক যুগ: উন্মেষ পর্ব","period":"১৮০১–১৮৬০ খ্রিষ্টাব্দ","file":"adhunik1.json"},
+{"id":"adhunik2","name":"আধুনিক যুগ: বিকাশ পর্ব","period":"১৮৬১–১৯০০ খ্রিষ্টাব্দ","file":"adhunik2.json"},
+{"id":"adhunik3","name":"আধুনিক যুগ: রবীন্দ্র-নজরুল পর্ব","period":"১৯০১–১৯৪৭ খ্রিষ্টাব্দ","file":"adhunik3.json"},
+{"id":"adhunik4","name":"আধুনিক যুগ: পাকিস্তান পর্ব","period":"১৯৪৭–১৯৭১ খ্রিষ্টাব্দ","file":"adhunik4.json"},
+{"id":"adhunik5","name":"আধুনিক যুগ: বাংলাদেশ পর্ব","period":"১৯৭১–বর্তমান","file":"adhunik5.json"},
+{"id":"tottho","name":"বিষয়ভিত্তিক তথ্যভান্ডার","period":"উপাধি · ছদ্মনাম · প্রথম · পত্রিকা · চরিত্র","file":"tottho.json","special":true}
+]}
