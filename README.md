@@ -6,7 +6,8 @@ A Bengali study site for BCS and other government-job exams. Each subject has it
 |---|---|---|
 | গণিত (পাটিগণিত) | ready | 21 chapters, 117 problem types, 468 practice problems with written-exam style solutions |
 | বাংলা | ready | সাহিত্য by era (প্রাচীন → বাংলাদেশ পর্ব), about 130 writers in birth order, a topic-wise fact bank, and 33 ব্যাকরণ/নির্মিতি topics. Each has MCQs, written questions and memory tricks |
-| English, বাংলাদেশ বিষয়াবলি, আন্তর্জাতিক, বিজ্ঞান, ICT, মানসিক দক্ষতা | coming soon | shown in the menu as “শীঘ্রই” |
+| বাংলাদেশ বিষয়াবলি | ready (chapter 1) | Timeline of Bengal from the ancient janapadas to Plassey and the 1765 Diwani: each event has a short story and exam pinpoints |
+| English, আন্তর্জাতিক, বিজ্ঞান, ICT, মানসিক দক্ষতা | coming soon | shown in the menu as “শীঘ্রই” |
 
 ## Running it
 
@@ -27,6 +28,7 @@ assets/site.css            shared design tokens, header, footer, math components
 assets/core.js             shared header/menu, footer, Bengali digits, mini-markup, JSON loader
 math/                      গণিত page (index.html + app.js)
 bangla/                    বাংলা page (index.html + app.js + bangla.css)
+bd/                        বাংলাদেশ বিষয়াবলি page (index.html + app.js + bd.css)
 content/
   math/patiganit/          index.json + ch01..ch21.json
   bangla/
@@ -35,6 +37,8 @@ content/
     sahitya/<era>.json     one file per era: intro, tricks, items (writers/topics)
     byakaron/topics.json   grammar groups and topics
     byakaron/<topic>.json  one file per grammar topic
+  bd/index.json            chapter list (ready flag, parts)
+  bd/chNN.json             one chapter: parts → events {y, t, s (story), pts (pinpoints), imp, bcs, tbl}
 tools/build-index.js       regenerates content/*/index.json after editing content
 ```
 

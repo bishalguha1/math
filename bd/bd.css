@@ -1,0 +1,72 @@
+/* বাংলাদেশ বিষয়াবলি: chapter cards, part timeline, event cards */
+.lead{font-size:16.5px;color:var(--soft);margin:0 0 16px;max-width:74ch}
+.chead .en{color:var(--soft);font-family:var(--num);font-size:15px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:8px}
+.chc{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);position:relative;overflow:hidden}
+.chc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--blue)}
+.chc:hover{border-color:var(--blue)}
+.chc .k{font-family:var(--num);font-size:13.5px;color:var(--red);font-weight:600}
+.chc h3{font-size:21px;margin:2px 0}
+.chc .m{font-family:var(--num);font-size:13.5px;color:var(--soft)}
+.chc.soon{opacity:.55;pointer-events:none}
+.note{background:#eef1f8;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;color:var(--soft);margin:0 0 16px}
+/* parts nav */
+.subnav{position:sticky;top:58px;z-index:4;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg);margin-bottom:8px}
+.subnav a{flex:none;text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--ink);font-family:var(--num)}
+.subnav a:hover{border-color:var(--blue);color:var(--blue)}
+/* part */
+.part{margin:22px 0 8px;scroll-margin-top:110px}
+.ph{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:14px}
+.ph .pn{font-family:"Tiro Bangla",serif;color:var(--red);font-size:30px;line-height:1}
+.ph h2{font-size:clamp(22px,2.8vw,29px);color:var(--blue)}
+.ph .pp{font-family:var(--num);color:var(--soft);font-size:14.5px}
+/* timeline */
+.tl{position:relative;margin:0;padding:0 0 0 0;list-style:none}
+.tl::before{content:"";position:absolute;left:96px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev{display:grid;grid-template-columns:84px 1fr;gap:24px;margin:0 0 16px;position:relative;scroll-margin-top:110px}
+.ev::before{content:"";position:absolute;left:90px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--blue)}
+.ev.i3::before{border-color:var(--red);background:#fde8e6}
+.yr{font-family:var(--num);font-weight:700;color:var(--blue);font-size:15px;line-height:1.35;text-align:right;padding-top:9px}
+.ev.i3 .yr{color:var(--red)}
+.ec{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.ev.i3 .ec{border-color:#f0c3bd;box-shadow:inset 4px 0 0 var(--red)}
+.ev.i2 .ec{box-shadow:inset 4px 0 0 var(--gold)}
+.ec h3{font-size:19.5px;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.tag{font-family:var(--num);font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.tag.bcs{background:var(--red);color:#fff}
+.tag.imp{background:#fde8e6;color:var(--red);border:1px solid #f3b8b2}
+.tag.sup{background:#eef1f8;color:var(--soft);border:1px solid var(--line)}
+.story{margin:4px 0 8px;color:#2b2f3a;font-size:16.5px}
+.pin{background:#fbfaf6;border:1px dashed #d8cfb8;border-radius:10px;padding:8px 12px 8px 12px;margin-top:6px}
+.pin b.ttl{display:block;font-size:13px;color:var(--gold);letter-spacing:.2px;margin-bottom:2px}
+.pin ul{margin:0;padding-left:20px;font-family:var(--num);font-size:15.5px}
+.pin li{margin:3px 0}
+mark{background:var(--hl);padding:0 2px;border-radius:3px;color:inherit;box-shadow:inset 0 -2px 0 #f2c94c}
+.tbl{width:100%;border-collapse:collapse;margin:6px 0 8px;font-family:var(--num);font-size:15px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.tbl th{background:#eef1f8;color:var(--blue)}
+/* recap + tricks */
+.blk{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:24px 0 18px;scroll-margin-top:110px}
+.blk>h3{font-size:22px;color:var(--blue);margin-bottom:8px}
+.recap{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.recap div{display:flex;gap:10px;align-items:baseline;border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:#fbfaf6}
+.recap b{font-family:var(--num);color:var(--red);white-space:nowrap;font-size:15px}
+.recap span{font-size:15px}
+.trick{background:#fff8e6;border:1px solid #f0d28c;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:16px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin:-4px 0 14px;font-family:var(--num)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--blue);vertical-align:-1px;margin-right:5px;background:#fff}
+.legend i.r{border-color:var(--red);background:#fde8e6}
+.legend i.g{border-color:var(--gold)}
+.hits a{display:block;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);margin:6px 0;text-decoration:none;color:var(--ink)}
+.hits a b{font-family:var(--num);color:var(--red);margin-right:8px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin:20px 0}
+.pager a{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 14px;text-decoration:none}
+@media(max-width:640px){
+ .tl::before{left:7px}
+ .ev{grid-template-columns:1fr;gap:4px;padding-left:24px}
+ .ev::before{left:1px;top:4px}
+ .yr{text-align:left;padding-top:0}
+ .ec{padding:10px 12px}
+}
+@media print{.bar,.rail,.subnav,.srch,.totop,.foot{display:none!important}.wrap{display:block}.ev{break-inside:avoid}}
+@media(max-width:860px){.subnav{display:none}.part,.ev,.blk{scroll-margin-top:170px}}

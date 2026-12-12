@@ -6,7 +6,7 @@ const SUBJECTS=[
   {id:'bangla',name:'বাংলা',href:'bangla/',ready:true},
   {id:'english',name:'English',ready:false},
   {id:'math',name:'গণিত',href:'math/',ready:true},
-  {id:'bd',name:'বাংলাদেশ বিষয়াবলি',ready:false},
+  {id:'bd',name:'বাংলাদেশ বিষয়াবলি',href:'bd/',ready:true},
   {id:'intl',name:'আন্তর্জাতিক বিষয়াবলি',ready:false},
   {id:'science',name:'সাধারণ বিজ্ঞান',ready:false},
   {id:'ict',name:'কম্পিউটার ও আইসিটি',ready:false},
