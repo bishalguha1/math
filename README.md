@@ -27,10 +27,12 @@ index.html                 home page (subject cards)
 assets/site.css            shared design tokens, header, footer, math components
 assets/core.js             shared header/menu, footer, Bengali digits, mini-markup, JSON loader
 math/                      গণিত page (index.html + app.js)
+math/test/                 দৈনিক টেস্ট (index.html + app.js + gen.js variant generators + test.css)
 bangla/                    বাংলা page (index.html + app.js + bangla.css)
 bd/                        বাংলাদেশ বিষয়াবলি page (index.html + app.js + bd.css)
 content/
   math/patiganit/          index.json + ch01..ch21.json
+  math/test/               chNN.json = book problems {id, q, src, a, s[]}; index.json is generated
   bangla/
     index.json             generated summary used for the sidebar and search
     sahitya/eras.json      list of eras
@@ -40,7 +42,12 @@ content/
   bd/index.json            chapter list (ready flag, parts)
   bd/chNN.json             one chapter: parts → events {y, t, s (story), pts (pinpoints), imp, bcs, tbl}
 tools/build-index.js       regenerates content/*/index.json after editing content
+tools/build-test-index.py  regenerates content/math/test/index.json after editing test chapters
 ```
+
+### Daily math test
+
+`math/test/` gives 10 problems per chapter per set. Book problems are served first, in an order shuffled per browser; once a chapter's book problems are used up, `gen.js` makes fresh variants with new numbers, so sets never run out. A new set starts each day after the last one is finished, and the "নতুন ১০টি" button makes another at any time. Progress is saved in the browser's localStorage (key `mtest-v1`).
 
 ### Adding a subject
 

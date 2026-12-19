@@ -98,3 +98,5 @@ sup,sub{font-size:.7em}
 .foot a{font-weight:600;text-decoration:none}.foot a:hover{text-decoration:underline}
 .totop{position:fixed;right:14px;bottom:14px;z-index:40;width:34px;height:34px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:17px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(20,30,70,.25);display:grid;place-items:center}
 .totop:hover{background:var(--red)}
+
+.top .tlink{margin-top:10px}.top .tlink a{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:7px 14px;border-radius:8px;margin-right:8px}.top .tlink a:hover{filter:brightness(1.1)}.top .tlink span{font-size:14px}

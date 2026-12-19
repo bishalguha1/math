@@ -1,0 +1,49 @@
+/* দৈনিক গণিত টেস্ট */
+.top .sw{margin-top:8px}.top .sw a{font-weight:600;text-decoration:none}
+.lead{font-size:16.5px;color:var(--soft);margin:0 0 16px;max-width:74ch}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-family:var(--num);font-size:24px;color:var(--blue);line-height:1.2}
+.stat span{font-size:13.5px;color:var(--soft)}
+.mix{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(135deg,#1f3a93,#3157bd);color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 20px;text-decoration:none}
+.mix h3{font-size:22px}.mix p{margin:2px 0 0;opacity:.9;font-size:15px}
+.mix .go{margin-left:auto;background:#fff;color:var(--blue);border-radius:10px;padding:8px 16px;font-weight:700}
+.tcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tc{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);position:relative}
+.tc:hover{border-color:var(--blue)}
+.tc .n{font-family:"Tiro Bangla",serif;color:var(--red);font-size:22px;line-height:1}
+.tc h3{font-size:18px;margin:2px 0 4px}
+.tc .m{font-family:var(--num);font-size:13px;color:var(--soft)}
+.tc .bar2{height:5px;background:#eef1f8;border-radius:9px;margin-top:8px;overflow:hidden}.tc .bar2 i{display:block;height:100%;background:var(--ok)}
+/* set view */
+.shd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:58px;z-index:4;background:var(--bg);padding:8px 0;margin-bottom:6px}
+.shd .pg{flex:1;min-width:160px;height:10px;background:#e4e7f0;border-radius:9px;overflow:hidden}.shd .pg i{display:block;height:100%;background:var(--ok);transition:width .3s}
+.shd .tx{font-family:var(--num);font-size:14.5px;color:var(--soft);white-space:nowrap}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px;scroll-margin-top:120px}
+.q.ok{border-color:#a9d8bd;box-shadow:inset 4px 0 0 var(--ok)}.q.no{border-color:#f0c3bd;box-shadow:inset 4px 0 0 var(--red)}
+.qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--blue);color:var(--blue);font-weight:700;font-family:var(--num)}
+.q.ok .qn{background:var(--ok);border-color:var(--ok);color:#fff}.q.no .qn{background:var(--red);border-color:var(--red);color:#fff}
+.qt{flex:1;font-family:var(--num);font-size:17.5px;font-weight:500;line-height:1.75}
+.chip{display:inline-block;font-family:var(--num);font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;margin:6px 6px 0 0}
+.chip.src{background:#eef1f8;color:var(--blue);border:1px solid #d3dbef}
+.chip.gen{background:#fff3d6;color:#8a5a00;border:1px solid #f0d28c}
+.chip.ch{background:#fde8e6;color:var(--red);border:1px solid #f3b8b2}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0 44px}
+.btn{min-height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer;font-weight:600;font-family:inherit;font-size:15px}
+.btn[aria-expanded=true]{background:var(--blue);color:#fff}
+.btn.ok{border-color:var(--ok);color:var(--ok)}.btn.ok.on{background:var(--ok);color:#fff}
+.btn.no{border-color:var(--red);color:var(--red)}.btn.no.on{background:var(--red);color:#fff}
+.btn.big{min-height:50px;padding:0 22px;font-size:17px;background:var(--blue);color:#fff}
+.rev{margin:8px 0 0 44px}
+.ansbox{display:inline-block;margin-top:6px;border:2px solid var(--red);color:var(--red);border-radius:8px;padding:2px 12px;font-weight:700;font-family:var(--num)}
+.mkq{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 0 44px;font-size:14.5px;color:var(--soft)}
+.fin{background:var(--paper);border:2px solid var(--ok);border-radius:16px;padding:18px;margin:10px 0 18px;text-align:center}
+.fin .sc{font-family:var(--num);font-size:44px;font-weight:700;color:var(--ok);line-height:1.1}
+.fin p{margin:6px 0 14px;color:var(--soft)}
+.fin .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hist{margin-top:26px}.hist h3{font-size:20px;color:var(--blue);margin-bottom:8px}
+.hist a{display:flex;gap:12px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);margin:6px 0;text-decoration:none;color:var(--ink);font-family:var(--num);font-size:15px}
+.hist a b{color:var(--blue)}.hist a span{margin-left:auto;color:var(--soft)}
+.note{background:#eef1f8;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;color:var(--soft);margin:0 0 14px}
+@media(max-width:600px){.acts,.rev,.mkq{margin-left:0}.q{padding:12px}}
