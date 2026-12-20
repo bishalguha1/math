@@ -52,6 +52,7 @@ function drawRail(cur){
     if(d.g!==g){g=d.g;h+='<h4>'+esc(g)+'</h4>'}
     h+=a('d-'+d.id,d.ic,esc(d.t),bn(d.n));
   });
+  h+='<h4>Fill in the Blank</h4>'+a('g-pos','▢','Parts of Speech-এর অবস্থান')+a('g-missing','✎','Missing Word');
   rail.innerHTML=h;
 }
 
@@ -290,6 +291,62 @@ async function search(q){
    (hits.length?'<div class="cards">'+hits.map(x=>cardH(x.it,x.deck)).join('')+'</div>':'<p class="empty">কিছু পাওয়া যায়নি।</p>');
 }
 
+/* ---------- fill in the blank: position rules ---------- */
+let GR=null,MW=null;
+const blankH=s=>esc(s).replace(/___/g,'<u class="bl"></u>');
+function mcqH(q,key){
+  return '<div class="mcq" data-key="'+key+'" data-a="'+q.a+'"><div class="mq" lang="en">'+esc(q.q)+'</div>'+(q.src?'<span class="tg">'+esc(bn(q.src))+'</span>':'')+
+   '<div class="opts">'+q.o.map((o,k)=>'<button class="opt" data-mo="'+k+'" lang="en">'+esc(o)+'</button>').join('')+'</div>'+
+   '<div class="why" hidden>'+(q.full?'<div lang="en">'+esc(q.full).replace(/\[([^\]]+)\]/g,'<mark>$1</mark>')+'</div>':'')+esc(q.why)+
+   (q.rule&&GR?' <a href="#g-pos-'+q.rule+'">নিয়ম '+bn(q.rule.slice(1))+' দেখুন →</a>':'')+'</div></div>';
+}
+async function posPage(anchor){
+  drawRail('g-pos');
+  GR=GR||await load(B+'grammar.json');
+  const g=GR;
+  let h='<div class="chead"><div><h2>Parts of Speech-এর অবস্থান</h2><div class="en">Fill in the blank-এর ভিত্তি · Position & Identification of Parts of Speech</div></div></div>'+
+   '<p class="lead">'+esc(g.intro)+'</p>'+
+   '<div class="steps"><h3>যেকোনো শূন্যস্থান — ৫ ধাপে</h3><ol>'+g.steps.map(x=>'<li><b>'+esc(x.t)+'</b> — '+esc(x.d)+'</li>').join('')+'</ol></div>'+
+   '<div class="gnav">'+g.groups.map(x=>'<a href="#g-pos-'+x.id+'" class="chip" data-jump="gp-'+x.id+'"><b>'+esc(x.k)+'</b> '+esc(x.t)+'</a>').join('')+'</div>';
+  g.groups.forEach(gr=>{
+    h+='<section class="gsec" id="gp-'+gr.id+'"><h2 class="gh"><span>'+esc(gr.k)+'</span>'+esc(gr.t)+'</h2>';
+    g.rules.filter(r=>r.g===gr.id).forEach(r=>{
+      const n=r.id.slice(1);
+      h+='<article class="rule" id="'+r.id+'"><div class="rh"><span class="rn">নিয়ম '+bn(n)+'</span><h3>'+esc(r.t)+'</h3></div>'+
+       '<div class="formula" lang="en">'+esc(r.f)+'</div><p class="rbn">'+esc(r.bn)+'</p>'+
+       '<div class="tip"><b>🧠 মনে রাখার কৌশল</b> '+esc(r.trick)+'</div>'+
+       '<div class="exs"><b class="lbl">উদাহরণ — আগে নিজে ভাবুন, তারপর চাপুন</b>'+r.ex.map(e=>'<button class="exq" type="button"><span lang="en">'+blankH(e.s)+'</span><span class="exa" hidden><b lang="en">'+esc(e.a)+'</b> — '+esc(e.why)+'</span></button>').join('')+'</div>'+
+       (r.q&&r.q.length?'<div class="qs"><b class="lbl">পরীক্ষায় যেমন এসেছে</b>'+r.q.map((q,i)=>mcqH(q,r.id+'-'+i)).join('')+'</div>':'')+
+       '</article>';
+    });
+    if(gr.id==='form')h+='<div class="sfx"><h3>Suffix চার্ট</h3><table><thead><tr><th>জাত</th><th>Suffix</th><th>উদাহরণ</th></tr></thead><tbody>'+g.suffix.map(x=>'<tr><td><b>'+esc(x.pos)+'</b></td><td lang="en">'+esc(x.s)+'</td><td lang="en">'+esc(x.eg)+'</td></tr>').join('')+'</tbody></table></div>';
+    h+='</section>';
+  });
+  h+='<p class="note">পরের ধাপ: <a href="#g-missing">Missing Word অধ্যায়</a> — এই নিয়মগুলো সেখানে বাস্তব প্রশ্নে কাজে লাগান।</p>';
+  main.innerHTML=h;
+  const tgt=anchor&&(document.getElementById(anchor)||document.getElementById('gp-'+anchor));
+  if(tgt)tgt.scrollIntoView();else window.scrollTo(0,0);
+}
+/* ---------- fill in the blank: missing word ---------- */
+const MV={ty:'',set:null,ok:0,done:0};
+async function missingPage(){
+  drawRail('g-missing');
+  MW=MW||await load(B+'missing.json');GR=GR||await load(B+'grammar.json');
+  const m=MW;
+  let items=m.items.map((x,i)=>Object.assign({i},x));
+  if(MV.set)items=MV.set.map(i=>items[i]);
+  else if(MV.ty)items=items.filter(x=>x.ty===MV.ty);
+  const cnt=t=>m.items.filter(x=>x.ty===t).length;
+  let h='<div class="chead"><div><h2>Identifying the Missing Word</h2><div class="en">বাক্যে কোন শব্দ বাদ পড়েছে — বইয়ের '+bn(m.items.filter(x=>x.src!=='অনুশীলনী').length)+'টি পরীক্ষার প্রশ্ন + অনুশীলনী</div></div></div>'+
+   '<p class="lead">'+esc(m.intro)+'</p>'+
+   '<div class="mtypes">'+m.types.map(t=>'<div class="mt"><b>'+esc(t.t)+'</b> <span class="cnt">'+bn(cnt(t.id))+'টি</span><br><span>'+esc(t.d)+'</span></div>').join('')+'</div>'+
+   '<div class="tb"><button class="chip'+(!MV.ty&&!MV.set?' on':'')+'" data-mty="">সব</button>'+m.types.map(t=>'<button class="chip'+(MV.ty===t.id&&!MV.set?' on':'')+'" data-mty="'+t.id+'">'+esc(t.t)+'</button>').join('')+
+   '<span class="sp"></span><button class="btn pri" data-mrand="1">এলোমেলো ১০টি দিয়ে টেস্ট</button></div>'+
+   '<div class="mscore">উত্তর দিয়েছেন <b>'+bn(MV.done)+'</b> · সঠিক <b>'+bn(MV.ok)+'</b></div>'+
+   '<div class="mlist">'+items.map((x,k)=>'<div class="mcard"><span class="mn">'+bn(k+1)+'</span>'+mcqH(x,'m'+x.i)+'</div>').join('')+'</div>';
+  main.innerHTML=h;window.scrollTo(0,0);
+}
+
 /* ---------- routing & events ---------- */
 async function go(){
   const h=(location.hash||'#home').slice(1);
@@ -298,10 +355,23 @@ async function go(){
     else if(h==='review')await review();
     else if(h==='quiz')await quiz('');
     else if(h.startsWith('quiz-'))await quiz(h.slice(5));
+    else if(h==='g-pos'||h.startsWith('g-pos-'))await posPage(h.slice(6));
+    else if(h==='g-missing'){Object.assign(MV,{ty:'',set:null,ok:0,done:0});await missingPage();}
     else await home();
   }catch(e){main.innerHTML='<p class="empty">লোড করা যায়নি: '+esc(e.message)+'</p>';console.error(e)}
 }
 main.addEventListener('click',e=>{
+  const ex=e.target.closest('.exq');if(ex){const a=ex.querySelector('.exa');a.hidden=!a.hidden;ex.classList.toggle('open',!a.hidden);return}
+  const mo=e.target.closest('[data-mo]');
+  if(mo){const box=mo.closest('.mcq');if(box.classList.contains('done'))return;box.classList.add('done');
+    const k=Number(mo.dataset.mo),a=Number(box.dataset.a);
+    box.querySelectorAll('.opt').forEach((o,i)=>{o.disabled=true;if(i===a)o.classList.add('ok');else if(i===k)o.classList.add('no')});
+    box.querySelector('.why').hidden=false;
+    if(location.hash==='#g-missing'){MV.done++;if(k===a)MV.ok++;const sc=main.querySelector('.mscore');if(sc)sc.innerHTML='উত্তর দিয়েছেন <b>'+bn(MV.done)+'</b> · সঠিক <b>'+bn(MV.ok)+'</b>'}
+    return}
+  const mt=e.target.closest('[data-mty]');if(mt){MV.ty=mt.dataset.mty;MV.set=null;missingPage();return}
+  if(e.target.closest('[data-mrand]')){MV.set=shuffle(MW.items.map((x,i)=>i)).slice(0,10);MV.ok=0;MV.done=0;missingPage();return}
+  const jp=e.target.closest('[data-jump]');if(jp){e.preventDefault();const t=document.getElementById(jp.dataset.jump);t&&t.scrollIntoView({behavior:'smooth'});return}
   const b=e.target.closest('button,[data-flip],[data-rflip]');if(!b)return;
   const ds=b.dataset;
   if(ds.add){const id=ds.add;if(S.c[id])delete S.c[id];else S.c[id]={i:0,e:2.5,r:0,l:0,d:today()};save();

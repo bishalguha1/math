@@ -1,0 +1,1165 @@
+{
+"intro": "Fill in the blank-এ শব্দটা আন্দাজ করার আগে বুঝতে হয় ফাঁকা জায়গাটা কোন ধরনের শব্দ চাইছে — noun, adjective, verb, নাকি adverb। বাক্যের প্রতিটি parts of speech-এর একটা নির্দিষ্ট 'বসার জায়গা' আছে। ফাঁকার আগের আর পরের শব্দটা দেখলেই বেশিরভাগ সময় বোঝা যায় কোন জাতের শব্দ বসবে; তারপর চারটি অপশনের মধ্যে শুধু সেই জাতের শব্দটা বেছে নিলেই হলো।",
+"steps": [
+{
+"t": "বাঁয়ে-ডানে তাকান",
+"d": "ফাঁকার ঠিক আগের ও পরের শব্দটা পড়ুন। a/the/my আগে থাকলে noun আসছে; is/seems আগে থাকলে adjective; to বা can আগে থাকলে verb-এর মূল রূপ।"
+},
+{
+"t": "জায়গার জাত ঠিক করুন",
+"d": "নিয়মগুলো দিয়ে ঠিক করুন ফাঁকায় noun, adjective, verb, adverb, preposition না conjunction লাগবে। অপশনে একই শব্দের চার রূপ থাকলে (success, succeed, successful, successfully) এই ধাপেই উত্তর হয়ে যায়।"
+},
+{
+"t": "রূপ মেলান",
+"d": "একবচন না বহুবচন (few + plural), কোন tense (had + V3), কোন degree (the + superlative), subject-verb agreement — এগুলো দিয়ে বাকি অপশন বাদ দিন।"
+},
+{
+"t": "জোড়া শব্দ খুঁজুন",
+"d": "কিছু শব্দের সাথে নির্দিষ্ট preposition/শব্দ বসে: aim at, weary of, abound with, no sooner … than, used to। এগুলো মুখস্থের অংশ — শব্দভান্ডারের Preposition আর Group Verb অংশে আছে।"
+},
+{
+"t": "অর্থ দিয়ে যাচাই",
+"d": "শেষে পুরো বাক্যটা মনে মনে বাংলা করে পড়ুন। দুটো অপশন ব্যাকরণে ঠিক হলে অর্থে যেটা মেলে সেটাই উত্তর। 'No word missing' অপশন থাকলে আগে দেখুন বাক্যটা নিজেই সম্পূর্ণ কিনা।"
+}
+],
+"groups": [
+{
+"id": "noun",
+"t": "Noun বসবে কোথায়",
+"k": "N"
+},
+{
+"id": "adj",
+"t": "Adjective বসবে কোথায়",
+"k": "Adj"
+},
+{
+"id": "verb",
+"t": "Verb বসবে কোথায়",
+"k": "V"
+},
+{
+"id": "adv",
+"t": "Adverb বসবে কোথায়",
+"k": "Adv"
+},
+{
+"id": "link",
+"t": "Preposition ও Conjunction",
+"k": "P/C"
+},
+{
+"id": "form",
+"t": "শব্দ দেখে জাত চেনা",
+"k": "ID"
+}
+],
+"rules": [
+{
+"id": "r1",
+"g": "noun",
+"t": "Determiner-এর পরে একটি শব্দ = Noun",
+"f": "a / the / this / my / some + ▢ + (verb / preposition / .)  →  Noun",
+"bn": "a, an, the, this, that, these, those, my, your, his, some, any, each, every, much, many — এগুলো determiner; এরা সবসময় একটা noun-কে নির্দেশ করে। তাই determiner-এর পরে যদি মাত্র একটি শব্দ থাকে এবং তার পরেই verb, preposition বা বাক্যের শেষ আসে, তাহলে ওই শব্দটি অবশ্যই noun। অপশনে success / succeed / successful / successfully থাকলে success-ই বসবে।",
+"trick": "Determiner হলো 'আঙুল' — আঙুল সবসময় কোনো 'জিনিস' (noun) দেখায়। আঙুলের পরে একটাই শব্দ = জিনিসটার নাম।",
+"ex": [
+{
+"s": "Bangladesh has a good ___ in cricket.",
+"a": "prospect",
+"why": "a + ▢ + in → noun। prospect (সম্ভাবনা) noun; prosperous, prospective adjective।"
+},
+{
+"s": "The ___ of the bridge took eight years.",
+"a": "construction",
+"why": "The + ▢ + of → noun।"
+},
+{
+"s": "His ___ surprised everyone.",
+"a": "success",
+"why": "Possessive his + ▢ + verb → noun।"
+}
+],
+"q": [
+{
+"q": "Bangladesh has a good — in cricket.",
+"o": [
+"prospectus",
+"prosperous",
+"prospective",
+"prospect"
+],
+"a": 3,
+"src": "সরকারি চাকরি (2019)",
+"why": "a-এর পরে একটিমাত্র শব্দ, তারপর in (preposition) → noun। prospectus-ও noun কিন্তু অর্থ 'বিবরণপুস্তিকা'; সম্ভাবনা অর্থে prospect।"
+},
+{
+"q": "He sleeps a sound sleep. The underlined word 'sleep' is a/an —",
+"o": [
+"Noun",
+"Verb",
+"Adjective",
+"Adverb"
+],
+"a": 0,
+"src": "সরকারি চাকরি (2011)",
+"why": "a sound ▢ — determiner a + adjective sound + ▢ → noun (cognate object)।"
+}
+]
+},
+{
+"id": "r2",
+"g": "noun",
+"t": "Determiner-এর পরে দুটি শব্দ = Adjective + Noun",
+"f": "a / the / my + ▢ + ▢  →  Adjective + Noun",
+"bn": "determiner আর verb/preposition-এর মাঝে দুটি শব্দ থাকলে প্রথমটি সাধারণত adjective আর দ্বিতীয়টি noun। কারণ noun-এর আগে তার গুণ বোঝাতে adjective বসে। তাই 'a ▢ decision' হলে ফাঁকায় adjective (wise, hasty), আর 'a wise ▢' হলে ফাঁকায় noun।",
+"trick": "D-A-N: Determiner → Adjective → Noun। 'দাদা-আনন্দে-নাচে' — ক্রমটা কখনো বদলায় না।",
+"ex": [
+{
+"s": "She took a ___ decision.",
+"a": "wise",
+"why": "a + ▢ + noun → adjective।"
+},
+{
+"s": "It was a beautiful ___.",
+"a": "day",
+"why": "a + adjective + ▢ → noun।"
+},
+{
+"s": "The ___ students got scholarships.",
+"a": "meritorious",
+"why": "The + ▢ + noun → adjective।"
+}
+],
+"q": [
+{
+"q": "A somewhat afraid soldier. The underlined word 'somewhat' is a/an —",
+"o": [
+"noun",
+"adverb",
+"adjective",
+"preposition"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2012)",
+"why": "a + ▢ + afraid (adjective) + soldier — adjective-কে modify করছে বলে somewhat adverb। Determiner-এর পরে দুটির বেশি শব্দ থাকলে প্রথমটি adjective-কে বিশেষায়িত করা adverb হতে পারে।"
+}
+]
+},
+{
+"id": "r3",
+"g": "noun",
+"t": "Preposition-এর পরে Noun / Pronoun / V-ing",
+"f": "in / of / for / without / after + ▢  →  Noun, Object pronoun, অথবা V-ing",
+"bn": "Preposition-এর কাজই হলো একটা noun বা pronoun-কে বাক্যের বাকি অংশের সাথে জোড়া দেওয়া। তাই preposition-এর পরে noun, object form-এর pronoun (me, him, them) বা verb-এর ing রূপ (gerund) বসে — কখনো verb-এর মূল রূপ বা adjective একা বসে না। interested in learning, without saying, fond of reading।",
+"trick": "Preposition = 'সেতু'; সেতুর ওপারে সবসময় একটা 'জিনিস' দাঁড়িয়ে থাকে — নাম (noun), তার বদলি (him/her) বা কাজের নাম (V-ing)।",
+"ex": [
+{
+"s": "He left without ___ goodbye.",
+"a": "saying",
+"why": "without (preposition) + ▢ → V-ing।"
+},
+{
+"s": "I am tired of ___.",
+"a": "waiting",
+"why": "of + ▢ → gerund।"
+},
+{
+"s": "Between you and ___, he is not honest.",
+"a": "me",
+"why": "between-এর পরে object form → me (I নয়)।"
+}
+],
+"q": [
+{
+"q": "He is interested — in the new project.",
+"o": [
+"to work",
+"working",
+"in working",
+"work"
+],
+"a": 2,
+"src": "অনুশীলনী",
+"why": "interested-এর পরে in বসে, আর preposition-এর পরে V-ing → interested in working।"
+}
+]
+},
+{
+"id": "r4",
+"g": "noun",
+"t": "বাক্যের শুরুতে verb-এর আগে = Noun / Pronoun / V-ing (Subject)",
+"f": "▢ + verb …  →  Noun, Pronoun বা Gerund",
+"bn": "বাক্যের subject সবসময় noun জাতের — noun, pronoun বা gerund (V-ing)। তাই বাক্যের শুরুতে verb-এর ঠিক আগে ফাঁকা থাকলে সেখানে noun-জাতীয় শব্দ বসে। 'Swimming is good exercise' — swimming এখানে noun-এর কাজ করছে।",
+"trick": "বাক্যের প্রথম ঘর = 'কর্তার চেয়ার'; চেয়ারে বসতে পারে শুধু মানুষ/জিনিস বা কাজের নাম (V-ing), কাজ (V1) নিজে নয়।",
+"ex": [
+{
+"s": "___ is a good exercise.",
+"a": "Swimming",
+"why": "বাক্যের শুরুতে, is-এর আগে → gerund।"
+},
+{
+"s": "___ of the poor is our duty.",
+"a": "Help",
+"why": "▢ + of → noun; শুরুতে subject।"
+},
+{
+"s": "___ makes a man perfect.",
+"a": "Practice",
+"why": "verb makes-এর আগে subject → noun।"
+}
+],
+"q": [
+{
+"q": "Cycling is certainly healthier than driving. 'Cycling' is a —",
+"o": [
+"verb",
+"noun (gerund)",
+"adjective",
+"participle"
+],
+"a": 1,
+"src": "সরকারি চাকরি",
+"why": "বাক্যের শুরুতে verb 'is'-এর subject → gerund (noun-এর কাজ)।"
+}
+]
+},
+{
+"id": "r5",
+"g": "noun",
+"t": "Transitive verb-এর পরে = Object (Noun / Pronoun)",
+"f": "subject + verb (has / like / need / want) + ▢  →  Noun / Object pronoun",
+"bn": "যে verb-এর একটা কর্ম লাগে (transitive), তার পরে object হিসেবে noun বা pronoun-এর object রূপ বসে। has/have/had-এর পরে মূল verb হিসেবে noun বসে: I have enough of this. like, need, want, enjoy, love-এর পরে noun বসে।",
+"trick": "Verb যদি জিজ্ঞেস করে 'কী?' বা 'কাকে?' — উত্তরটাই object, আর object মানেই noun।",
+"ex": [
+{
+"s": "We need more ___ to finish the work.",
+"a": "time",
+"why": "need + more + ▢ → noun।"
+},
+{
+"s": "She loves ___ very much.",
+"a": "him",
+"why": "verb-এর পরে object form → him।"
+}
+],
+"q": [
+{
+"q": "The girls water the plants. Here 'plants' is a/an —",
+"o": [
+"noun",
+"verb",
+"adjective",
+"adverb"
+],
+"a": 0,
+"src": "অনুশীলনী",
+"why": "water (verb) + the + ▢ → object noun।"
+}
+]
+},
+{
+"id": "r6",
+"g": "noun",
+"t": "পাশাপাশি দুই Noun: প্রথমটি Adjective-এর কাজ করে",
+"f": "Noun + Noun  →  প্রথম noun বিশেষণের কাজ করে (একবচনে)",
+"bn": "school bus, gold ring, cotton shirt — দুটো noun পাশাপাশি বসলে প্রথমটা দ্বিতীয়টার বিশেষণ হিসেবে কাজ করে এবং সাধারণত একবচনে থাকে। তাই 'a three-hour examination', 'a five-taka note' — hour, taka বহুবচন হয় না। ব্যতিক্রম: যে শব্দ নিজেই s দিয়ে শেষ (mathematics, physics, sports, arms) — mathematics teachers।",
+"trick": "'আগের noun = জামা-পরা বিশেষণ' — বিশেষণ কখনো বহুবচন হয় না, তাই hyphen দেওয়া সংখ্যাও একবচন: two-day trip।",
+"ex": [
+{
+"s": "I took part in a three-___ examination.",
+"a": "hour",
+"why": "সংখ্যা + hyphen + noun বিশেষণের কাজে → একবচন hour।"
+},
+{
+"s": "His younger brother is a ___ boy.",
+"a": "school",
+"why": "school (noun) এখানে boy-এর বিশেষণ।"
+}
+],
+"q": [
+{
+"q": "I took part in a —",
+"o": [
+"Three hours examinations",
+"Three hours examination",
+"Three-hours examination",
+"Three-hour examination"
+],
+"a": 3,
+"src": "সরকারি চাকরি (2006)",
+"why": "সংখ্যা + hyphen + noun বিশেষণ হলে একবচন: three-hour examination।"
+},
+{
+"q": "All of the people at the conference are —.",
+"o": [
+"mathematics teachers",
+"mathematic teachers",
+"mathematics teacher",
+"mathematic's teachers"
+],
+"a": 0,
+"src": "18th BCS",
+"why": "mathematics শব্দটা নিজেই s-যুক্ত, তাই s থাকবে; people বহুবচন → teachers।"
+},
+{
+"q": "His younger brother is a school boy. Here 'school' is a/an —",
+"o": [
+"noun",
+"adverb",
+"adjective",
+"pronoun"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2019)",
+"why": "দুই noun পাশাপাশি — প্রথমটি দ্বিতীয়টিকে বিশেষায়িত করছে → adjective-এর কাজ।"
+}
+]
+},
+{
+"id": "r7",
+"g": "adj",
+"t": "Noun-এর আগে = Adjective",
+"f": "(determiner) + ▢ + Noun  →  Adjective",
+"bn": "কোনো noun-এর ঠিক আগে ফাঁকা থাকলে সেখানে সেই noun-এর গুণ, অবস্থা বা পরিমাণ বোঝানো adjective বসে: a careful driver, heavy rain, important documents। অপশনে carefully (adverb) আর careful (adjective) থাকলে noun-এর আগে careful।",
+"trick": "Adjective হলো noun-এর 'টুপি' — টুপি সবসময় মাথার ঠিক উপরে (আগে) বসে।",
+"ex": [
+{
+"s": "He is a ___ driver.",
+"a": "careful",
+"why": "a + ▢ + noun → adjective (carefully নয়)।"
+},
+{
+"s": "There was ___ rain last night.",
+"a": "heavy",
+"why": "▢ + noun → adjective।"
+}
+],
+"q": [
+{
+"q": "Kamal is the most intelligent boy in the class. 'intelligent' is a/an —",
+"o": [
+"Adverb",
+"Noun",
+"Adjective",
+"Pronoun"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2007)",
+"why": "the most + ▢ + boy (noun) → adjective।"
+},
+{
+"q": "Depression is often hereditary. The underlined word 'hereditary' is a/an —",
+"o": [
+"Adverb",
+"Noun",
+"Adjective",
+"Verb"
+],
+"a": 2,
+"src": "BCS",
+"why": "is (linking verb) + often + ▢ → adjective (নিয়ম ৮)।"
+}
+]
+},
+{
+"id": "r8",
+"g": "adj",
+"t": "Linking verb-এর পরে = Adjective (Adverb নয়!)",
+"f": "be / seem / look / feel / smell / taste / sound / become / grow / get / remain + ▢  →  Adjective",
+"bn": "কিছু verb কোনো কাজ বোঝায় না, শুধু subject-এর অবস্থা বা গুণের সাথে জোড়া দেয় — এদের linking verb বলে। এদের পরে adverb নয়, adjective বসে: The flower smells sweet (sweetly নয়), She looks angry, The food tastes good, He became famous। BCS ও ব্যাংকে এই ফাঁদ খুব বেশি আসে।",
+"trick": "'ইন্দ্রিয় + হওয়া' verb মনে রাখুন: look (চোখ), sound (কান), smell (নাক), taste (জিভ), feel (ত্বক) + be, seem, become, grow, get, remain — এদের পরে ly বাদ! সূত্র: 'পাঁচ ইন্দ্রিয়ে ly নেই'।",
+"ex": [
+{
+"s": "The flower smells ___.",
+"a": "sweet",
+"why": "smell (linking) + adjective।"
+},
+{
+"s": "She looked ___ but did not speak angrily.",
+"a": "angry",
+"why": "look (দেখতে লাগা) linking → angry; speak (action) → angrily।"
+},
+{
+"s": "The milk has turned ___.",
+"a": "sour",
+"why": "turn = হয়ে যাওয়া (linking) → adjective।"
+}
+],
+"q": [
+{
+"q": "The flower smells —.",
+"o": [
+"sweet",
+"sweetly",
+"fragrantly",
+"pleasantly"
+],
+"a": 0,
+"src": "সরকারি চাকরি",
+"why": "smell এখানে linking verb (গন্ধ লাগা) → adjective sweet।"
+},
+{
+"q": "Choose the correct sentence.",
+"o": [
+"He looked angry but did not speak angrily.",
+"He looked angrily but did not speak angrily.",
+"He looked angry but did not speak angry.",
+"He looked angrily but did not speak angry."
+],
+"a": 0,
+"src": "সরকারি চাকরি",
+"why": "look (linking) + adjective; speak (action verb) + adverb।"
+},
+{
+"q": "The journey was pleasant. Here 'pleasant' is —",
+"o": [
+"Verb",
+"Adverb",
+"Adjective",
+"Noun"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2015)",
+"why": "was (be verb) + ▢ → adjective।"
+}
+]
+},
+{
+"id": "r9",
+"g": "adj",
+"t": "very / too / so / quite / more / most + ▢ (+ noun / শেষ) = Adjective বা Adverb",
+"f": "very / too / extremely + ▢  →  Adjective (be-এর পরে) অথবা Adverb (action verb-এর পরে)",
+"bn": "very, too, so, quite, extremely, rather, fairly — এগুলো degree adverb; এরা adjective বা অন্য adverb-কে জোর দেয়, কখনো verb-কে নয়। তাই 'He is very ▢' হলে adjective, 'He runs very ▢' হলে adverb। মনে রাখবেন: very + verb কখনো বসে না — 'I very like it' ভুল, 'I like it very much' ঠিক।",
+"trick": "very হলো 'লাউডস্পিকার' — শুধু বিশেষণ বা ক্রিয়াবিশেষণের আওয়াজ বাড়ায়, ক্রিয়ার নয়।",
+"ex": [
+{
+"s": "The question was too ___ for me.",
+"a": "difficult",
+"why": "was + too + ▢ → adjective।"
+},
+{
+"s": "She sings very ___.",
+"a": "sweetly",
+"why": "sings (action) + very + ▢ → adverb।"
+}
+],
+"q": [
+{
+"q": "She sings well enough. Here 'enough' is —",
+"o": [
+"a verb",
+"an adjective",
+"an adverb",
+"a noun"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2018)",
+"why": "well (adverb)-কে modify করছে → enough adverb।"
+}
+]
+},
+{
+"id": "r10",
+"g": "adj",
+"t": "make / keep / find / consider + object + ▢ = Adjective",
+"f": "make / keep / find / think / consider / leave + object + ▢  →  Adjective",
+"bn": "এই verbগুলো object-এর অবস্থা বোঝাতে object-এর পরে adjective নেয়: Keep the room clean. The news made her happy. I found the book interesting. এখানে adverb (cleanly, happily) বসালে অর্থ বদলে যায়, তাই ভুল।",
+"trick": "'MKF' — Make, Keep, Find: object-কে কী 'বানালো', কী অবস্থায় 'রাখলো', কেমন 'পেলো' — উত্তর সবসময় অবস্থা = adjective।",
+"ex": [
+{
+"s": "Keep your surroundings ___.",
+"a": "clean",
+"why": "keep + object + adjective।"
+},
+{
+"s": "I find this chapter ___.",
+"a": "difficult",
+"why": "find + object + adjective।"
+}
+],
+"q": [
+{
+"q": "I like my tea hot. Here 'hot' is a/an —",
+"o": [
+"adverb",
+"adjective",
+"noun",
+"verb"
+],
+"a": 1,
+"src": "অনুশীলনী",
+"why": "object 'tea'-এর অবস্থা বোঝাচ্ছে → adjective।"
+}
+]
+},
+{
+"id": "r11",
+"g": "adj",
+"t": "Noun-এর পরে Adjective — বিশেষ ক্ষেত্র",
+"f": "something / anything / nothing + ▢ ;  20 years ▢ ;  President ▢",
+"bn": "সাধারণত adjective noun-এর আগে বসে। কিন্তু কয়েকটি ক্ষেত্রে পরে বসে: (১) something, anything, nothing, someone-এর পরে: something new, nothing special; (২) মাপ বোঝাতে: 20 years old, 10 feet long, 3 metres deep; (৩) কিছু বাঁধাধরা শব্দে: President elect, Attorney General, heir apparent, God almighty। তাই 'Helen is 20 years ▢' → old।",
+"trick": "'-thing বা -one'-এর পরে adjective পিছনে দাঁড়ায় — something NEW, nothing SPECIAL। মাপের পরে মাপের গুণ — 20 years OLD।",
+"ex": [
+{
+"s": "Tell me something ___.",
+"a": "new",
+"why": "something + adjective।"
+},
+{
+"s": "Helen is 20 years ___.",
+"a": "old",
+"why": "মাপ (years) + adjective।"
+}
+],
+"q": [
+{
+"q": "Select the missing word. Helen is 20 years —.",
+"o": [
+"age",
+"old",
+"of old",
+"aged"
+],
+"a": 1,
+"src": "পরিবেশ অধিদপ্তর (2020)",
+"why": "বয়স বোঝাতে number + years + old।"
+}
+]
+},
+{
+"id": "r12",
+"g": "adj",
+"t": "Degree-র সংকেত: than → Comparative, the … in/of → Superlative",
+"f": "▢ + than → comparative ;  the + ▢ + in / of / among → superlative ;  one of the + superlative + plural noun",
+"bn": "বাক্যে than থাকলে তার আগে comparative (better, more beautiful) বসবে। the আর in/of/among থাকলে superlative (the best, the tallest)। 'one of the + superlative + plural noun' একটি বাঁধা কাঠামো। আর 'the + comparative …, the + comparative' মানে 'যত … তত'। missing word প্রশ্নে প্রায়ই the বাদ দেওয়া থাকে।",
+"trick": "than দেখলে -er/more; 'the … in' দেখলে -est/most; 'one of' দেখলে 'the -est + s'।",
+"ex": [
+{
+"s": "Runa is ___ tallest girl in the class.",
+"a": "the",
+"why": "superlative-এর আগে the।"
+},
+{
+"s": "Women are ___ suitable for some types of work than men.",
+"a": "more",
+"why": "than → comparative।"
+},
+{
+"s": "It is one of the ___ rivers in the world.",
+"a": "longest",
+"why": "one of the + superlative + plural noun।"
+}
+],
+"q": [
+{
+"q": "Currently the banking sector is one of largest job providers in Bangladesh. The missing word is —",
+"o": [
+"the",
+"credit",
+"financial",
+"remuneration"
+],
+"a": 0,
+"src": "Bangladesh Gas Fields (2011)",
+"why": "one of + the + superlative + plural noun।"
+},
+{
+"q": "The more you read, the more you learn. Here 'more' is —",
+"o": [
+"adjective",
+"adverb",
+"interjection",
+"none"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2010)",
+"why": "'যত … তত' অর্থে the + comparative — verb-কে modify করে বলে adverb।"
+}
+]
+},
+{
+"id": "r13",
+"g": "verb",
+"t": "Subject-এর পরে কাজ বা অবস্থা = Verb",
+"f": "Subject + ▢ + (object / adverb)  →  Verb (tense ও agreement মিলিয়ে)",
+"bn": "Subject-এর পরে যে শব্দ কাজ করা, হওয়া বা থাকা বোঝায় সেটাই verb। প্রতিটি পূর্ণ বাক্যে অন্তত একটি finite verb লাগে। তাই subject-এর পরে আর কোনো verb না থাকলে ফাঁকায় verb বসবে, এবং subject একবচন হলে present-এ verb + s/es (He goes)। অপশনে noun, adjective, verb রূপ থাকলে verb রূপটি বাছুন।",
+"trick": "'কর্তা আছে, কাজ নেই?' — তাহলে ফাঁকায় কাজ (verb)। একবচন কর্তা + present = verb-এ s (He walkS — 'Singular Subject, S লাগে')।",
+"ex": [
+{
+"s": "The new law will ___ the rights of workers.",
+"a": "protect",
+"why": "will + ▢ + object → verb-এর মূল রূপ।"
+},
+{
+"s": "He ___ to school every day.",
+"a": "goes",
+"why": "subject + ▢ → verb; he + present → goes।"
+}
+],
+"q": [
+{
+"q": "The captain has to man the ship carefully. Here 'man' is used as a —",
+"o": [
+"noun",
+"verb",
+"adjective",
+"adverb"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2011)",
+"why": "has to + ▢ + object (the ship) → verb (পরিচালনা করা)।"
+}
+]
+},
+{
+"id": "r14",
+"g": "verb",
+"t": "to / modal / let-make-help-এর পরে = Verb-এর মূল রূপ (V1)",
+"f": "to + ▢ ;  can / could / should / must / will / may / might + ▢ ;  let / make / help + object + ▢  →  V1",
+"bn": "to-infinitive-এর পরে, modal auxiliary (can, could, shall, should, will, would, may, might, must, need, dare)-এর পরে এবং let, make, help, have, bid, watch, see, hear + object-এর পরে verb-এর মূল রূপ বসে — s, ed বা ing নয়। ব্যতিক্রম: be used to, look forward to, object to, with a view to — এখানে to preposition, তাই V-ing।",
+"trick": "'to আর modal হলো গেট — গেট দিয়ে শুধু খালি-পায়ের verb (V1) ঢোকে।' আর 'Let Make Help — LMH = এল-এম-এইচ, এরপরে to ছাড়া V1'।",
+"ex": [
+{
+"s": "He made me ___ the letter again.",
+"a": "write",
+"why": "make + object + V1 (to write নয়)।"
+},
+{
+"s": "You should ___ yourself of this opportunity.",
+"a": "avail",
+"why": "should + V1।"
+},
+{
+"s": "I am looking forward to ___ you.",
+"a": "meeting",
+"why": "look forward to — এখানে to preposition → V-ing।"
+}
+],
+"q": [
+{
+"q": "When I was at the university, I used study regularly. The missing word is —",
+"o": [
+"to",
+"had to",
+"have",
+"into"
+],
+"a": 0,
+"src": "বাংলাদেশ লোক প্রশাসন প্রশিক্ষণ কেন্দ্র (2019)",
+"why": "অতীতের অভ্যাস: used to + V1।"
+}
+]
+},
+{
+"id": "r15",
+"g": "verb",
+"t": "Relative pronoun (who / which / that)-এর পরে = Verb",
+"f": "noun + who / which / that + ▢ + …  →  Verb (antecedent অনুযায়ী agreement)",
+"bn": "who, which, that যখন subject হিসেবে বসে, তখন তার পরের কাজ-বোঝানো শব্দটি verb। verb-এর number নির্ভর করে who/which/that কোন noun-কে বোঝাচ্ছে তার উপর: the boy who WORKS hard, the boys who WORK hard। 'one of the boys who …' হলে boys বহুবচন → verb বহুবচন।",
+"trick": "who/which/that = আগের noun-এর 'ছায়া' — ছায়া যেমন, verb-ও তেমন (একবচন/বহুবচন)।",
+"ex": [
+{
+"s": "I know the man who ___ next door.",
+"a": "lives",
+"why": "who (= man, একবচন) + verb + s।"
+},
+{
+"s": "These are the books that ___ me most.",
+"a": "helped",
+"why": "that + verb।"
+}
+],
+"q": [
+{
+"q": "Nabid has asked me to convey his heartfelt thanks to all those who stood and supported him. The missing word is —",
+"o": [
+"by",
+"on",
+"after",
+"back"
+],
+"a": 0,
+"src": "BWDB (2019)",
+"why": "who + verb (stood) — তারপর stand by = পাশে থাকা: who stood by and supported him।"
+}
+]
+},
+{
+"id": "r16",
+"g": "adv",
+"t": "Action verb (+ object)-এর পরে = Adverb",
+"f": "Subject + action verb + (object) + ▢  →  Adverb (-ly)",
+"bn": "যে verb কাজ বোঝায় (run, speak, write, work, do, drive), সেই কাজ কীভাবে হলো বোঝাতে তার পরে (object থাকলে object-এর পরে) adverb বসে: He drives carefully. She did badly in the test. Linking verb-এর সাথে এর পার্থক্যটা মনে রাখুন — look angry কিন্তু speak angrily।",
+"trick": "প্রশ্ন করুন 'কীভাবে?' — কাজ কীভাবে হলো = adverb (ly); কেমন দেখাল/লাগল = adjective।",
+"ex": [
+{
+"s": "Rahim did ___ in the test.",
+"a": "badly",
+"why": "did (action) + ▢ → adverb।"
+},
+{
+"s": "Please speak ___.",
+"a": "slowly",
+"why": "speak + ▢ → adverb।"
+}
+],
+"q": [
+{
+"q": "He has done — in the examination.",
+"o": [
+"bad",
+"badly",
+"unwell",
+"worse"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2007)",
+"why": "done (action verb) কীভাবে? → adverb badly।"
+},
+{
+"q": "The mother sat vigilantly beside the sick baby. Here 'vigilantly' is —",
+"o": [
+"a noun",
+"an adverb",
+"an adjective",
+"none of the three"
+],
+"a": 1,
+"src": "37th BCS",
+"why": "sat (action) কীভাবে? vigilantly → adverb।"
+},
+{
+"q": "I know better. The underlined word 'better' is —",
+"o": [
+"an adjective",
+"an adverb",
+"a preposition",
+"a noun"
+],
+"a": 1,
+"src": "ব্যাংক (2013)",
+"why": "know (action verb)-কে modify করছে → adverb।"
+}
+]
+},
+{
+"id": "r17",
+"g": "adv",
+"t": "Adjective বা অন্য Adverb-এর আগে = Adverb",
+"f": "▢ + Adjective / Adverb  →  Adverb (extremely, unusually, highly …)",
+"bn": "কোনো adjective-এর আগে তার মাত্রা বোঝাতে adverb বসে: extremely careful, highly qualified, unusually quiet, commonly held belief। missing word প্রশ্নে 'It's a commonly ▢ misconception' ধরনের ফাঁদ আসে — adverb + adjective (held/used) + noun।",
+"trick": "Adverb হলো adjective-এর 'ভলিউম বাটন' — কতটা careful? EXTREMELY careful।",
+"ex": [
+{
+"s": "She is ___ qualified for the post.",
+"a": "highly",
+"why": "▢ + adjective → adverb।"
+},
+{
+"s": "It's a commonly ___ misconception.",
+"a": "held",
+"why": "adverb commonly + adjective/participle (held) + noun।"
+}
+],
+"q": [
+{
+"q": "It's a commonly misconception that it takes more muscles to frown than to smile. The missing word is —",
+"o": [
+"told",
+"held",
+"this",
+"at"
+],
+"a": 1,
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"why": "adverb commonly-এর পরে participle adjective held: a commonly held misconception।"
+}
+]
+},
+{
+"id": "r18",
+"g": "adv",
+"t": "Frequency adverb-এর জায়গা: main verb-এর আগে, be/auxiliary-র পরে",
+"f": "Subject + always / often / never / seldom + main verb ;  Subject + be / have / can + always + …",
+"bn": "always, often, usually, sometimes, seldom, rarely, hardly, never — এরা main verb-এর আগে বসে (He always comes late), কিন্তু be verb বা auxiliary-র পরে (He is always late; We have always had to wear a uniform)। hardly, never, seldom, no sooner বাক্যের শুরুতে এলে inversion হয়: Hardly do I go there।",
+"trick": "'BAM' — Be ও Auxiliary-র পরে, Main verb-এর আগে।",
+"ex": [
+{
+"s": "We ___ had to wear a uniform at school.",
+"a": "always",
+"why": "main verb had-এর আগে।"
+},
+{
+"s": "He is ___ late for office.",
+"a": "always",
+"why": "be verb is-এর পরে।"
+}
+],
+"q": [
+{
+"q": "Choose the correct sentence.",
+"o": [
+"We had always to wear a uniform at school.",
+"We always had to wear an uniform at school.",
+"We always had to wear a uniform at school.",
+"We had always wear uniform to school."
+],
+"a": 2,
+"src": "সরকারি চাকরি (2006)",
+"why": "always main verb had-এর আগে; uniform-এর উচ্চারণ 'ইউ' (consonant sound) → a uniform।"
+},
+{
+"q": "Hardly do I go to the New Market. The underlined word 'Hardly' is —",
+"o": [
+"a noun",
+"an adverb",
+"a preposition",
+"an adjective"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2015)",
+"why": "negative frequency adverb; বাক্যের শুরুতে বলে inversion (do I go)।"
+}
+]
+},
+{
+"id": "r19",
+"g": "adv",
+"t": "Preposition-এর পরে কিছু না থাকলে সেটি Adverb",
+"f": "verb + in / out / down / up / inside (পরে কোনো noun নেই)  →  Adverb",
+"bn": "in, on, down, up, inside, before, after — এগুলো পরে noun/pronoun থাকলে preposition (He went down the road), না থাকলে adverb (The sun has gone down)। একই শব্দের জাত বদলে যায় শুধু অবস্থানে।",
+"trick": "'পেছনে সঙ্গী noun আছে? → preposition। একা দাঁড়িয়ে? → adverb।'",
+"ex": [
+{
+"s": "The boys went ___ to eat dinner.",
+"a": "inside",
+"why": "inside-এর পরে কোনো noun নেই → adverb।"
+},
+{
+"s": "He went down ___ road.",
+"a": "the",
+"why": "down + the road → preposition।"
+}
+],
+"q": [
+{
+"q": "The sun has gone down. Here 'down' is —",
+"o": [
+"adverb",
+"adjective",
+"noun",
+"preposition"
+],
+"a": 0,
+"src": "সরকারি চাকরি (2012)",
+"why": "down-এর পরে কোনো noun নেই → adverb।"
+},
+{
+"q": "He went down the road. The underlined word 'down' is —",
+"o": [
+"Noun",
+"Verb",
+"Preposition",
+"Adverb"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2018)",
+"why": "down + the road (noun) → preposition।"
+}
+]
+},
+{
+"id": "r20",
+"g": "link",
+"t": "Noun phrase-এর আগে Preposition, Clause-এর আগে Conjunction",
+"f": "▢ + (the / my) noun  →  Preposition ;  ▢ + subject + verb  →  Conjunction",
+"bn": "ফাঁকার পরে শুধু একটা noun phrase থাকলে (the rain, his illness) সেখানে preposition বসবে: because of, despite, in spite of, during, due to। আর পরে subject + verb থাকলে (it rained, he was ill) conjunction বসবে: because, although, though, while। 'because it is cheaper' — because-এর পরে clause, তাই subject 'it' লাগবে।",
+"trick": "জোড়া মুখস্থ: because of ↔ because, despite ↔ although, during ↔ while। 'of / -ing / noun = preposition দল; subject + verb = conjunction দল'।",
+"ex": [
+{
+"s": "The match was cancelled ___ the rain.",
+"a": "because of",
+"why": "পরে noun phrase → preposition।"
+},
+{
+"s": "He came ___ he was ill.",
+"a": "although",
+"why": "পরে clause (he was ill) → conjunction।"
+},
+{
+"s": "Most people travel by air because ___ is cheaper.",
+"a": "it",
+"why": "because-এর পরে clause, তাই subject দরকার।"
+}
+],
+"q": [
+{
+"q": "Most people travel by air nowadays because is cheaper and quicker. The missing word is —",
+"o": [
+"when",
+"during",
+"it",
+"by"
+],
+"a": 2,
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"why": "because (conjunction) + clause (subject + verb) — subject 'it' নেই।"
+},
+{
+"q": "I will watch while you sleep. 'while' is a —",
+"o": [
+"Conjunction",
+"Adverb",
+"Preposition",
+"Interjection"
+],
+"a": 0,
+"src": "সরকারি চাকরি (2010)",
+"why": "পরে clause (you sleep) → conjunction।"
+},
+{
+"q": "The guests arrived after we had left for the market. 'after' is —",
+"o": [
+"a preposition",
+"a conjunction",
+"an adverb",
+"an adjective"
+],
+"a": 1,
+"src": "ব্যাংক (2018)",
+"why": "after-এর পরে clause (we had left) → conjunction; after my departure হলে preposition।"
+}
+]
+},
+{
+"id": "r21",
+"g": "link",
+"t": "জোড়ায় বসা Conjunction ও কাঠামো",
+"f": "no sooner … than ;  hardly / scarcely … when ;  so + adj … that ;  as … as ;  not only … but also ;  either … or",
+"bn": "কিছু conjunction সবসময় জোড়ায় আসে। প্রথমটা দেখলে দ্বিতীয়টা কী হবে নিশ্চিত: No sooner had he left than it rained. Hardly had he entered when the light went off. It was so hot that we stayed in. 'shameful that …' — adjective-এর পরে clause শুরু করতে that। missing word প্রশ্নে এগুলোর একটা অংশ বাদ রাখা হয়।",
+"trick": "'No sooner–than, Hardly–when' — 'নো সুনার? দ্যান!' 'হার্ডলি? হোয়েন!' জোড়া ভাঙে না।",
+"ex": [
+{
+"s": "No sooner had Kashem left ___ Karim came.",
+"a": "than",
+"why": "no sooner … than।"
+},
+{
+"s": "It was shameful ___ he was such a coward.",
+"a": "that",
+"why": "adjective + that-clause।"
+},
+{
+"s": "Do exactly ___ your doctor says.",
+"a": "as",
+"why": "যেভাবে-সেভাবে অর্থে conjunction as।"
+}
+],
+"q": [
+{
+"q": "No sooner had Kashem left Karim came. The missing word is —",
+"o": [
+"than",
+"when",
+"then",
+"after"
+],
+"a": 0,
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"why": "No sooner-এর সাথে সবসময় than।"
+},
+{
+"q": "Scarcely had we reached the station — the train left.",
+"o": [
+"than",
+"when",
+"then",
+"while"
+],
+"a": 1,
+"src": "অনুশীলনী",
+"why": "Scarcely/Hardly … when; No sooner … than।"
+}
+]
+},
+{
+"id": "r22",
+"g": "form",
+"t": "Suffix দেখে Parts of Speech চেনা",
+"f": "-tion / -ment / -ness / -ity → Noun ;  -ous / -ful / -ive / -able → Adj ;  -ify / -ize / -en / -ate → Verb ;  -ly → Adverb",
+"bn": "অপশনে একই মূলের চার রূপ থাকলে suffix দেখে জাত চিনুন, তারপর অবস্থান নিয়ম দিয়ে মিলান। তবে সাবধান: friendly, lovely, manly, costly, homely, timely, likely — noun + ly হলে adjective। আর fast, hard, late, early, daily — একই রূপে adjective ও adverb দুটোই।",
+"trick": "'Noun + ly = Adjective, Adjective + ly = Adverb' — friend + ly = friendly (adj), quick + ly = quickly (adv)।",
+"ex": [
+{
+"s": "___ is the mother of success. (failure / fail / failed / failing)",
+"a": "Failure",
+"why": "বাক্যের শুরুতে subject → noun (-ure)।"
+},
+{
+"s": "The government will ___ the roads. (wide / widen / width / widely)",
+"a": "widen",
+"why": "will + V1 → verb (-en)।"
+}
+],
+"q": [
+{
+"q": "Which one is an adjective?",
+"o": [
+"Freedom",
+"Cheerful",
+"Beautify",
+"Attentively"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2013)",
+"why": "-ful adjective suffix; -dom noun, -ify verb, -ly adverb।"
+},
+{
+"q": "Which one of the following is not an adjective?",
+"o": [
+"Intelligent",
+"Poor",
+"Heavily",
+"Cunning"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2019)",
+"why": "heavy + ly = heavily → adverb।"
+},
+{
+"q": "What part of speech is the word 'manly'?",
+"o": [
+"Noun",
+"Verb",
+"Adjective",
+"Adverb"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2017)",
+"why": "man (noun) + ly = adjective (পুরুষোচিত)।"
+},
+{
+"q": "Which one is the verb?",
+"o": [
+"Openly",
+"Reopen",
+"Openness",
+"Closely"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2019)",
+"why": "re + open (verb) — বাকিগুলো adverb বা noun।"
+},
+{
+"q": "Which of the following words can be used as a verb?",
+"o": [
+"Mister",
+"Mistress",
+"Master",
+"Mastery"
+],
+"a": 2,
+"src": "35th BCS",
+"why": "master = আয়ত্ত করা (verb) ও শিক্ষক/প্রভু (noun)।"
+}
+]
+},
+{
+"id": "r23",
+"g": "form",
+"t": "একই শব্দ, ভিন্ন জাত — অবস্থানই ঠিক করে",
+"f": "water, home, fast, fine, round, after, well, still, that — অবস্থান দেখে জাত",
+"bn": "অনেক শব্দ বানান না বদলেই ভিন্ন parts of speech হয়। কোন জাত, তা ঠিক করে বাক্যে তার অবস্থান: I water the plants (verb) / Give me water (noun); He went home (adverb) / a home life (adjective) / my home (noun); He runs fast (adverb) / a fast train (adjective)। পরীক্ষায় 'underlined word is' প্রশ্নের প্রায় সবই এই নিয়মে।",
+"trick": "শব্দের বানান নয়, 'চেয়ার' দেখুন — সে কোন চেয়ারে বসেছে (determiner-এর পরে? verb-এর পরে? noun-এর আগে?), জাত সেটাই।",
+"ex": [
+{
+"s": "I ___ the garden every morning. (water)",
+"a": "verb",
+"why": "subject + ▢ + object → verb।"
+},
+{
+"s": "He went ___ early. (home)",
+"a": "adverb",
+"why": "go + home — কোথায়? → adverb (to home নয়)।"
+}
+],
+"q": [
+{
+"q": "The girls water the plants. Here 'water' is —",
+"o": [
+"noun",
+"pronoun",
+"verb",
+"preposition"
+],
+"a": 2,
+"src": "সরকারি চাকরি (2016)",
+"why": "subject + ▢ + object → verb।"
+},
+{
+"q": "Which underlined word is an adverb?",
+"o": [
+"This house is fine.",
+"This shirt suits me fine.",
+"The bottle has to be fine.",
+"He had to pay a fine."
+],
+"a": 1,
+"src": "ব্যাংক (2017)",
+"why": "suits (action) কীভাবে? fine → adverb; is fine (adjective), a fine (noun)।"
+},
+{
+"q": "Which underlined word is an adjective? (home)",
+"o": [
+"I have a good home.",
+"He went home.",
+"Have a happy home life.",
+"Is he home yet?"
+],
+"a": 2,
+"src": "ব্যাংক (2015)",
+"why": "home life — noun-এর আগে → adjective।"
+},
+{
+"q": "Which word is both a noun and a verb?",
+"o": [
+"believe",
+"water",
+"advise",
+"maker"
+],
+"a": 1,
+"src": "সরকারি চাকরি (2016)",
+"why": "water = পানি (noun), পানি দেওয়া (verb)।"
+}
+]
+}
+],
+"suffix": [
+{
+"pos": "Noun",
+"s": "-tion, -sion, -ment, -ness, -ity, -ance, -ence, -ism, -ist, -hood, -ship, -dom, -age, -ure, -er/-or",
+"eg": "education, movement, kindness, equality, childhood, freedom, failure"
+},
+{
+"pos": "Adjective",
+"s": "-ous, -ful, -less, -ive, -able, -ible, -al, -ic, -ish, -y, -ent, -ant, -ary, -ly (noun + ly)",
+"eg": "famous, careful, useless, active, readable, national, heroic, childish, friendly"
+},
+{
+"pos": "Verb",
+"s": "-ify, -ize/-ise, -en, -ate, en- / em- (শুরুতে)",
+"eg": "beautify, modernize, widen, activate, enrich, empower"
+},
+{
+"pos": "Adverb",
+"s": "adjective + -ly, -ward(s), -wise",
+"eg": "quickly, carefully, backward, clockwise"
+},
+{
+"pos": "দুটোই (Adj + Adv)",
+"s": "fast, hard, late, early, daily, weekly, high, low, straight, well",
+"eg": "a fast train / runs fast; a hard task / works hard"
+}
+]
+}

@@ -1,0 +1,822 @@
+{
+"intro": "এই অধ্যায়ে বাক্যে একটি শব্দ বাদ থাকে, কিন্তু কোথায় বাদ — তা দেখানো হয় না। প্রথম কাজ ফাঁকটা খুঁজে বের করা: বাক্যটা ধীরে পড়ুন আর দেখুন কোথায় 'হোঁচট' খাচ্ছেন — determiner-এর পরে noun নেই, because-এর পরে subject নেই, verb-এর পরে তার নির্দিষ্ট preposition নেই। তারপর অপশন থেকে মিলিয়ে নিন। মাঝে মাঝে বাক্যটা নিজেই ঠিক থাকে — তখন উত্তর 'No word missing'।",
+"types": [
+{
+"id": "prep",
+"t": "Preposition / Group verb বাদ",
+"d": "verb বা adjective-এর নির্দিষ্ট সঙ্গী preposition নেই (aim at, weary of, see off)।",
+"rule": ""
+},
+{
+"id": "struct",
+"t": "কাঠামোর শব্দ বাদ",
+"d": "the, it, than, that, as, to, many — বাক্যের গঠনের জন্য দরকারি ছোট শব্দ নেই।",
+"rule": "r12"
+},
+{
+"id": "pos",
+"t": "Parts of speech-এর ঘর খালি",
+"d": "adverb-এর পরে adjective নেই, determiner-এর পরে noun নেই ইত্যাদি।",
+"rule": "r17"
+},
+{
+"id": "tense",
+"t": "Tense-এর অংশ বাদ",
+"d": "would have + V3-এর have, had + V3-এর had ইত্যাদি।",
+"rule": ""
+},
+{
+"id": "idiom",
+"t": "Idiom অসম্পূর্ণ",
+"d": "leave no stone unturned-এর unturned নেই।",
+"rule": ""
+},
+{
+"id": "meaning",
+"t": "অর্থের শব্দ বাদ",
+"d": "ব্যাকরণ নয়, অর্থ বুঝে শব্দ বসাতে হবে।",
+"rule": ""
+},
+{
+"id": "none",
+"t": "কোনো শব্দ বাদ নেই",
+"d": "বাক্যটি নিজেই সম্পূর্ণ — resemble, despite, attribute to।",
+"rule": ""
+}
+],
+"items": [
+{
+"q": "Before Mamun left Bangladesh, his father had gone to the airport to see him.",
+"o": [
+"on",
+"of",
+"off",
+"in"
+],
+"a": 2,
+"full": "… to see him [off].",
+"why": "see off = বিদায় জানানো। Group verb-এর object pronoun হলে pronoun মাঝখানে বসে: see him off (see off him নয়)।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"ty": "prep"
+},
+{
+"q": "Turn the oven, I want to bake a cake.",
+"o": [
+"on",
+"in",
+"of",
+"out"
+],
+"a": 0,
+"full": "Turn [on] the oven, …",
+"why": "turn on / switch on = চালু করা; turn off = বন্ধ করা।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"ty": "prep"
+},
+{
+"q": "Please do exactly your doctor says.",
+"o": [
+"like",
+"as",
+"so",
+"such"
+],
+"a": 1,
+"full": "Please do exactly [as] your doctor says.",
+"why": "পরে clause (your doctor says) → conjunction। 'যেভাবে-সেভাবে' অর্থে as; like preposition হিসেবে noun নেয়।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"ty": "struct",
+"rule": "r21"
+},
+{
+"q": "No sooner had Kashem left Karim came.",
+"o": [
+"than",
+"when",
+"then",
+"after"
+],
+"a": 0,
+"full": "No sooner had Kashem left [than] Karim came.",
+"why": "No sooner … than — জোড়া কখনো ভাঙে না।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"ty": "struct",
+"rule": "r21"
+},
+{
+"q": "It's no use talking with you.",
+"o": [
+"of",
+"to",
+"on",
+"No missing word"
+],
+"a": 3,
+"full": "It's no use talking with you. (সম্পূর্ণ)",
+"why": "It's no use + V-ing — বাক্যটি সম্পূর্ণ।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ (2020)",
+"ty": "none"
+},
+{
+"q": "Facing sharp increase in fuel prices, the bus drivers decided to go on a strike.",
+"o": [
+"out",
+"for",
+"down",
+"No word is missing"
+],
+"a": 3,
+"full": "(সম্পূর্ণ বাক্য)",
+"why": "go on (a) strike = ধর্মঘট করা — বাক্য সম্পূর্ণ।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ সহকারী পরিচালক (2020)",
+"ty": "none"
+},
+{
+"q": "There are pertinent issues that need to be raised at the faculty meeting tomorrow.",
+"o": [
+"a",
+"an",
+"few",
+"much"
+],
+"a": 2,
+"full": "There are [few] pertinent issues …",
+"why": "issues বহুবচন countable noun → few; a/an একবচনে, much uncountable-এ।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ সহকারী পরিচালক (2020)",
+"ty": "struct",
+"rule": "r1"
+},
+{
+"q": "It's a commonly misconception that it takes more muscles to frown than it does to smile.",
+"o": [
+"told",
+"held",
+"this",
+"at"
+],
+"a": 1,
+"full": "It's a commonly [held] misconception …",
+"why": "adverb commonly-এর পরে adjective/participle দরকার: a commonly held belief।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ সহকারী পরিচালক (2020)",
+"ty": "pos",
+"rule": "r17"
+},
+{
+"q": "Number of people at the event was quite surprising as it had been raining heavily.",
+"o": [
+"an",
+"the",
+"a",
+"during"
+],
+"a": 1,
+"full": "[The] number of people … was …",
+"why": "the number of + plural noun + singular verb (was); a number of + plural noun + plural verb।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ সহকারী পরিচালক (2020)",
+"ty": "struct",
+"rule": "r1"
+},
+{
+"q": "Will the drought have effect on the rice production this year?",
+"o": [
+"to",
+"upon",
+"any",
+"towards"
+],
+"a": 2,
+"full": "Will the drought have [any] effect on …",
+"why": "have + determiner + noun: প্রশ্নবোধক বাক্যে any। effect-এর আগে determiner লাগে।",
+"src": "বাংলাদেশ সেতু কর্তৃপক্ষ সহকারী পরিচালক (2020)",
+"ty": "struct",
+"rule": "r1"
+},
+{
+"q": "Select the missing word. Helen is 20 years —.",
+"o": [
+"age",
+"old",
+"of old",
+"aged"
+],
+"a": 1,
+"full": "Helen is 20 years [old].",
+"why": "মাপের পরে adjective: 20 years old।",
+"src": "পরিবেশ অধিদপ্তর ল্যাবরেটরি অ্যাটেনডেন্ট (2020)",
+"ty": "pos",
+"rule": "r11"
+},
+{
+"q": "Most people travel by air nowadays because is cheaper and quicker.",
+"o": [
+"when",
+"during",
+"it",
+"by"
+],
+"a": 2,
+"full": "… because [it] is cheaper and quicker.",
+"why": "because (conjunction)-এর পরে clause = subject + verb; subject 'it' নেই।",
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"ty": "struct",
+"rule": "r20"
+},
+{
+"q": "Her relatives dislike Rina because she unduly emphasizes their mistakes.",
+"o": [
+"in",
+"on",
+"by",
+"at",
+"to"
+],
+"a": 1,
+"full": "… unduly emphasizes [on] their mistakes.",
+"why": "বই অনুযায়ী on। মনে রাখুন: verb emphasize-এর পরে সাধারণত preposition লাগে না (emphasis on লাগে) — অপশনে 'none' থাকলে সেটাই বেশি শুদ্ধ।",
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"ty": "prep"
+},
+{
+"q": "My wife is very sincere in her belief that women are suitable for some types of works than men.",
+"o": [
+"is",
+"high",
+"more",
+"despite",
+"most"
+],
+"a": 2,
+"full": "… women are [more] suitable … than men.",
+"why": "than থাকলে comparative: more suitable।",
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"ty": "struct",
+"rule": "r12"
+},
+{
+"q": "When having a problem it is best to the situation then act.",
+"o": [
+"dissect",
+"gobble",
+"leave",
+"end",
+"none"
+],
+"a": 0,
+"full": "… it is best to [dissect] the situation, then act.",
+"why": "to + V1 দরকার; অর্থে মেলে dissect (বিশ্লেষণ করা) — সমস্যায় পড়লে পরিস্থিতি বিশ্লেষণ করে তারপর কাজ।",
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"ty": "meaning",
+"rule": "r14"
+},
+{
+"q": "I had this since I was a child.",
+"o": [
+"man",
+"dream",
+"few",
+"fight",
+"long"
+],
+"a": 1,
+"full": "I had this [dream] since I was a child.",
+"why": "this (determiner)-এর পরে noun লাগে; অর্থে dream মেলে — ছোটবেলা থেকে এই স্বপ্ন।",
+"src": "CGDF জুনিয়র অডিটর (2019)",
+"ty": "meaning",
+"rule": "r1"
+},
+{
+"q": "He could not succeed despite working hard.",
+"o": [
+"to",
+"by",
+"of",
+"No word is missing"
+],
+"a": 3,
+"full": "(সম্পূর্ণ বাক্য)",
+"why": "despite + V-ing — of লাগে না (despite of ভুল)।",
+"src": "NSI ওয়াচার কনস্টেবল (2019)",
+"ty": "none",
+"rule": "r20"
+},
+{
+"q": "You can ask help by dialing the hotline number.",
+"o": [
+"of",
+"for",
+"what",
+"in"
+],
+"a": 1,
+"full": "You can ask [for] help …",
+"why": "ask for = চাওয়া।",
+"src": "NSI ওয়াচার কনস্টেবল (2019)",
+"ty": "prep"
+},
+{
+"q": "Runa is tallest girl in the class.",
+"o": [
+"a",
+"at",
+"the",
+"of"
+],
+"a": 2,
+"full": "Runa is [the] tallest girl …",
+"why": "superlative-এর আগে the।",
+"src": "NSI ওয়াচার কনস্টেবল (2019)",
+"ty": "struct",
+"rule": "r12"
+},
+{
+"q": "He was born a rich family.",
+"o": [
+"on",
+"in",
+"at",
+"of"
+],
+"a": 3,
+"full": "He was born [of / into] a rich family.",
+"why": "born into a family; born of parents। অপশনে into নেই, তাই of। (বইয়ে উত্তর দেওয়া নেই।)",
+"src": "NSI ওয়াচার কনস্টেবল (2019)",
+"ty": "prep"
+},
+{
+"q": "Vision-20 aims making Bangladesh a middle income country.",
+"o": [
+"on",
+"in",
+"at",
+"of"
+],
+"a": 2,
+"full": "Vision-20 aims [at] making …",
+"why": "aim at + noun/V-ing = লক্ষ্য স্থির করা।",
+"src": "NSI ওয়াচার কনস্টেবল (2019)",
+"ty": "prep"
+},
+{
+"q": "Nabid has asked me to convey his heartfelt thanks to all those who stood and supported him.",
+"o": [
+"by",
+"on",
+"after",
+"back",
+"None"
+],
+"a": 0,
+"full": "… who stood [by] and supported him.",
+"why": "stand by = পাশে থাকা, সমর্থন করা।",
+"src": "BWDB ডেটা এন্ট্রি অপারেটর (2019)",
+"ty": "prep",
+"rule": "r15"
+},
+{
+"q": "The wood abounds wildlife, including badgers, foxes, shrews, butterflies and an array of birds.",
+"o": [
+"of",
+"to",
+"with",
+"by",
+"None"
+],
+"a": 2,
+"full": "The wood abounds [with] wildlife …",
+"why": "abound in / with = প্রচুর পরিমাণে থাকা।",
+"src": "BWDB ডেটা এন্ট্রি অপারেটর (2019)",
+"ty": "prep"
+},
+{
+"q": "Now however, she has grown weary the media which she knows will make capital out of her marital split.",
+"o": [
+"of",
+"angry",
+"bored",
+"irritated",
+"None"
+],
+"a": 0,
+"full": "… grown weary [of] the media …",
+"why": "weary of = ক্লান্ত, বিরক্ত।",
+"src": "BWDB ডেটা এন্ট্রি অপারেটর (2019)",
+"ty": "prep"
+},
+{
+"q": "In order to make a creature that even vaguely resembles the comic book version, special effects are obviously necessary.",
+"o": [
+"to",
+"much",
+"of",
+"so",
+"None"
+],
+"a": 4,
+"full": "(সম্পূর্ণ বাক্য)",
+"why": "resemble-এর পরে preposition লাগে না; বাক্য সম্পূর্ণ।",
+"src": "BWDB ডেটা এন্ট্রি অপারেটর (2019)",
+"ty": "none"
+},
+{
+"q": "The explosion of global trade in the postwar era is attributed to lowering tariffs and other trade barriers.",
+"o": [
+"of",
+"off",
+"into",
+"in",
+"None"
+],
+"a": 4,
+"full": "(সম্পূর্ণ বাক্য)",
+"why": "attribute to — to আছে, বাক্য সম্পূর্ণ।",
+"src": "BWDB ডেটা এন্ট্রি অপারেটর (2019)",
+"ty": "none"
+},
+{
+"q": "Considering how long she yearned to see Italy, her first reaction was curiously tepid.",
+"o": [
+"almost",
+"should",
+"rather",
+"had"
+],
+"a": 3,
+"full": "Considering how long she [had] yearned …",
+"why": "দুটো অতীত কাজের আগেরটি past perfect: had + V3।",
+"src": "পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব (2019)",
+"ty": "tense"
+},
+{
+"q": "Which method of organizing content points did you feel more comfortable?",
+"o": [
+"among",
+"with",
+"have",
+"between"
+],
+"a": 1,
+"full": "… did you feel more comfortable [with]?",
+"why": "comfortable with (sth/sb) = স্বচ্ছন্দ বোধ করা।",
+"src": "পল্লী বিদ্যুতায়ন বোর্ড (2019)",
+"ty": "prep"
+},
+{
+"q": "He felt no qualms borrowing money from his friends.",
+"o": [
+"to",
+"for",
+"of",
+"about"
+],
+"a": 3,
+"full": "He felt no qualms [about] borrowing …",
+"why": "qualms about = দ্বিধা, বিবেকের অস্বস্তি।",
+"src": "পল্লী বিদ্যুতায়ন বোর্ড (2019)",
+"ty": "prep"
+},
+{
+"q": "The ultimate test of a good education is supposed to be that it teaches to think.",
+"o": [
+"you",
+"all",
+"if",
+"by"
+],
+"a": 1,
+"full": "… it teaches [all] to think.",
+"why": "teach + object + to-infinitive — teaches-এর object নেই; বই অনুযায়ী all। (you-ও অর্থে চলে।)",
+"src": "পল্লী বিদ্যুতায়ন বোর্ড (2019)",
+"ty": "struct",
+"rule": "r5"
+},
+{
+"q": "Rajshahi has one of lowest motor fatality rates in the country.",
+"o": [
+"is",
+"the",
+"of",
+"between"
+],
+"a": 1,
+"full": "… one of [the] lowest …",
+"why": "one of the + superlative + plural noun।",
+"src": "পল্লী বিদ্যুতায়ন বোর্ড (2019)",
+"ty": "struct",
+"rule": "r12"
+},
+{
+"q": "Working under pressure and stress always brings the best in him.",
+"o": [
+"up",
+"in",
+"on",
+"out",
+"No word missing"
+],
+"a": 3,
+"full": "… always brings [out] the best in him.",
+"why": "bring out = প্রকাশ করা, বের করে আনা।",
+"src": "DESCO অ্যাসিস্ট্যান্ট কমপ্লেইন্ট সুপারভাইজার (2019)",
+"ty": "prep"
+},
+{
+"q": "The man exclaimed with sorrow that it was shameful he was such a coward.",
+"o": [
+"as",
+"that",
+"so",
+"of",
+"No word missing"
+],
+"a": 1,
+"full": "… it was shameful [that] he was such a coward.",
+"why": "adjective-এর পরের clause that দিয়ে শুরু হয়।",
+"src": "DESCO (2019)",
+"ty": "struct",
+"rule": "r21"
+},
+{
+"q": "The second anniversary celebration of our school comes on December 16.",
+"o": [
+"of",
+"off",
+"that",
+"at",
+"No word missing"
+],
+"a": 1,
+"full": "… celebration of our school comes [off] on December 16.",
+"why": "come off = অনুষ্ঠিত হওয়া।",
+"src": "DESCO (2019)",
+"ty": "prep"
+},
+{
+"q": "He left no stone to achieve his objective.",
+"o": [
+"thrown",
+"hit",
+"broken",
+"unturned",
+"No word missing"
+],
+"a": 3,
+"full": "He left no stone [unturned] …",
+"why": "idiom: leave no stone unturned = চেষ্টার ত্রুটি না করা।",
+"src": "DESCO (2019)",
+"ty": "idiom"
+},
+{
+"q": "You should never look down the poor.",
+"o": [
+"to",
+"at",
+"upon",
+"on",
+"No word missing"
+],
+"a": 2,
+"full": "You should never look down [upon] the poor.",
+"why": "look down upon/on = হেয় চোখে দেখা।",
+"src": "DESCO (2019)",
+"ty": "prep"
+},
+{
+"q": "The Southern part of Bangladesh has so beautiful places to visit.",
+"o": [
+"many",
+"lot",
+"long",
+"much"
+],
+"a": 0,
+"full": "… has so [many] beautiful places …",
+"why": "so many + plural countable noun।",
+"src": "বাংলাদেশ লোক প্রশাসন প্রশিক্ষণ কেন্দ্র (2019)",
+"ty": "struct"
+},
+{
+"q": "When I was at the university, I used study regularly.",
+"o": [
+"to",
+"had to",
+"have",
+"into"
+],
+"a": 0,
+"full": "… I used [to] study regularly.",
+"why": "অতীতের অভ্যাস: used to + V1।",
+"src": "বাংলাদেশ লোক প্রশাসন প্রশিক্ষণ কেন্দ্র (2019)",
+"ty": "struct",
+"rule": "r14"
+},
+{
+"q": "Would you mind checking the dictionary the meaning of the word?",
+"o": [
+"of",
+"for",
+"to",
+"in"
+],
+"a": 1,
+"full": "… checking the dictionary [for] the meaning …",
+"why": "check the dictionary for = কিছুর জন্য অভিধান দেখা।",
+"src": "বাংলাদেশ লোক প্রশাসন প্রশিক্ষণ কেন্দ্র (2019)",
+"ty": "prep"
+},
+{
+"q": "You resemble your father.",
+"o": [
+"to",
+"at",
+"for",
+"No word missing"
+],
+"a": 3,
+"full": "(সম্পূর্ণ বাক্য)",
+"why": "resemble-এর পরে preposition লাগে না (resemble to ভুল)।",
+"src": "বাংলাদেশ লোক প্রশাসন প্রশিক্ষণ কেন্দ্র (2019)",
+"ty": "none"
+},
+{
+"q": "Fahim was looking to the authority for the confirmation of his status.",
+"o": [
+"forward",
+"in",
+"onto",
+"around",
+"None"
+],
+"a": 0,
+"full": "Fahim was looking [forward] to …",
+"why": "look forward to = সাগ্রহে অপেক্ষা করা।",
+"src": "বাংলাদেশ গ্যাস ফিল্ডস সহকারী ব্যবস্থাপক (2011)",
+"ty": "prep"
+},
+{
+"q": "But for your timely help, I would failed and I am forever indebted to you.",
+"o": [
+"of",
+"have",
+"without",
+"since",
+"None"
+],
+"a": 1,
+"full": "… I would [have] failed …",
+"why": "But for + noun, subject + would have + V3 (অতীতে না হলে কী হতো)।",
+"src": "বাংলাদেশ গ্যাস ফিল্ডস (2011)",
+"ty": "tense"
+},
+{
+"q": "Currently the banking sector is one of largest job providers in Bangladesh.",
+"o": [
+"the",
+"credit",
+"financial",
+"remuneration",
+"None"
+],
+"a": 0,
+"full": "… one of [the] largest job providers …",
+"why": "one of the + superlative + plural noun।",
+"src": "বাংলাদেশ গ্যাস ফিল্ডস (2011)",
+"ty": "struct",
+"rule": "r12"
+},
+{
+"q": "You should avail yourself this opportunity.",
+"o": [
+"of",
+"to",
+"in",
+"from",
+"None"
+],
+"a": 0,
+"full": "You should avail yourself [of] this opportunity.",
+"why": "avail oneself of = সুযোগ কাজে লাগানো।",
+"src": "বাংলাদেশ গ্যাস ফিল্ডস (2011)",
+"ty": "prep"
+},
+{
+"q": "The news made everyone.",
+"o": [
+"happily",
+"happy",
+"happiness",
+"No word missing"
+],
+"a": 1,
+"full": "The news made everyone [happy].",
+"why": "make + object + adjective (MKF নিয়ম)।",
+"src": "অনুশীলনী",
+"ty": "pos",
+"rule": "r10"
+},
+{
+"q": "The soup tastes after adding lemon.",
+"o": [
+"better",
+"well",
+"nicely",
+"good taste"
+],
+"a": 0,
+"full": "The soup tastes [better] …",
+"why": "taste (linking verb) + adjective; comparison বোঝাতে better।",
+"src": "অনুশীলনী",
+"ty": "pos",
+"rule": "r8"
+},
+{
+"q": "She is interested learning French.",
+"o": [
+"on",
+"in",
+"at",
+"for"
+],
+"a": 1,
+"full": "She is interested [in] learning French.",
+"why": "interested in + V-ing।",
+"src": "অনুশীলনী",
+"ty": "prep",
+"rule": "r3"
+},
+{
+"q": "He made me the whole story again.",
+"o": [
+"to tell",
+"telling",
+"tell",
+"told"
+],
+"a": 2,
+"full": "He made me [tell] the whole story again.",
+"why": "make + object + V1 (to ছাড়া)।",
+"src": "অনুশীলনী",
+"ty": "struct",
+"rule": "r14"
+},
+{
+"q": "The match was postponed the heavy rain.",
+"o": [
+"because",
+"because of",
+"although",
+"while"
+],
+"a": 1,
+"full": "… postponed [because of] the heavy rain.",
+"why": "পরে noun phrase → preposition because of।",
+"src": "অনুশীলনী",
+"ty": "struct",
+"rule": "r20"
+},
+{
+"q": "Hardly had the train left the platform the passengers started shouting.",
+"o": [
+"than",
+"when",
+"then",
+"so"
+],
+"a": 1,
+"full": "Hardly had the train left … [when] …",
+"why": "Hardly … when।",
+"src": "অনুশীলনী",
+"ty": "struct",
+"rule": "r21"
+},
+{
+"q": "He drives his car very.",
+"o": [
+"careful",
+"carefully",
+"care",
+"No word missing"
+],
+"a": 1,
+"full": "He drives his car very [carefully].",
+"why": "drive (action verb) + object + adverb।",
+"src": "অনুশীলনী",
+"ty": "pos",
+"rule": "r16"
+},
+{
+"q": "Tell me interesting about your trip.",
+"o": [
+"something",
+"anything new",
+"thing",
+"No word missing"
+],
+"a": 0,
+"full": "Tell me [something] interesting …",
+"why": "something + adjective (adjective পরে বসে)।",
+"src": "অনুশীলনী",
+"ty": "pos",
+"rule": "r11"
+}
+]
+}
