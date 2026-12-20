@@ -11,7 +11,7 @@
 .chc.soon{opacity:.55;pointer-events:none}
 .note{background:#eef1f8;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px;color:var(--soft);margin:0 0 16px}
 /* parts nav */
-.subnav{position:sticky;top:58px;z-index:4;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg);margin-bottom:8px}
+.subnav{position:sticky;top:var(--barh,58px);z-index:4;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg);margin-bottom:8px}
 .subnav a{flex:none;text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--ink);font-family:var(--num)}
 .subnav a:hover{border-color:var(--blue);color:var(--blue)}
 /* part */
@@ -70,3 +70,5 @@ mark{background:var(--hl);padding:0 2px;border-radius:3px;color:inherit;box-shad
 }
 @media print{.bar,.rail,.subnav,.srch,.totop,.foot{display:none!important}.wrap{display:block}.ev{break-inside:avoid}}
 @media(max-width:860px){.subnav{display:none}.part,.ev,.blk{scroll-margin-top:170px}}
+
+@media(max-width:860px){.subnav{top:calc(var(--barh,58px) + var(--railh,0px))}}

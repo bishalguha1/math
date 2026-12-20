@@ -49,5 +49,13 @@ f.innerHTML='© 2026 Bishal Guha. All rights reserved. · Portfolio: <a href="ht
 document.body.appendChild(f);
 const t=document.createElement('button');t.className='totop';t.type='button';t.title='Scroll to top';t.setAttribute('aria-label','Scroll to top');t.textContent='↑';
 t.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));document.body.appendChild(t);
+// keep sticky offsets equal to the real header / rail height (header wraps to two rows on phones, font scaling varies)
+const rs=document.documentElement.style;
+function fit(){const b=document.getElementById('bar'),r=document.getElementById('rail');
+  if(b)rs.setProperty('--barh',b.getBoundingClientRect().height+'px');
+  rs.setProperty('--railh',(r&&getComputedStyle(r).position==='sticky'&&innerWidth<=860?r.getBoundingClientRect().height:0)+'px');}
+fit();addEventListener('resize',fit);addEventListener('load',fit);
+if(window.ResizeObserver){const ro=new ResizeObserver(fit);['bar','rail'].forEach(id=>{const e=document.getElementById(id);e&&ro.observe(e)})}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 window.SITE={ROOT,SUBJECTS,bn,esc,M,store,load};
 })();
