@@ -4,7 +4,7 @@ const ROOT=document.documentElement.dataset.root||'';
 const CUR=document.documentElement.dataset.subject||'';
 const SUBJECTS=[
   {id:'bangla',name:'বাংলা',href:'bangla/',ready:true},
-  {id:'english',name:'English',ready:false},
+  {id:'english',name:'English',href:'english/',ready:true},
   {id:'math',name:'গণিত',href:'math/',ready:true},
   {id:'bd',name:'বাংলাদেশ বিষয়াবলি',href:'bd/',ready:true},
   {id:'intl',name:'আন্তর্জাতিক বিষয়াবলি',ready:false},

@@ -30,6 +30,7 @@ math/                      গণিত page (index.html + app.js)
 math/test/                 দৈনিক টেস্ট (index.html + app.js + gen.js variant generators + test.css)
 bangla/                    বাংলা page (index.html + app.js + bangla.css)
 bd/                        বাংলাদেশ বিষয়াবলি page (index.html + app.js + bd.css)
+english/                   English vocabulary page (index.html + app.js + english.css): decks, flashcards, spaced review, quiz
 content/
   math/patiganit/          index.json + ch01..ch21.json
   math/test/               chNN.json = book problems {id, q, src, a, s[]}; index.json is generated
@@ -39,11 +40,18 @@ content/
     sahitya/<era>.json     one file per era: intro, tricks, items (writers/topics)
     byakaron/topics.json   grammar groups and topics
     byakaron/<topic>.json  one file per grammar topic
+  english/index.json       deck list (generated)
+  english/<deck>.json      words, idioms, gv, prep, foreign, oneword — items {id, w, bn, ex, exbn, syn, ant, t, cz/ca, df, or, note}
   bd/index.json            chapter list (ready flag, parts)
   bd/chNN.json             one chapter: parts → events {y, t, s (story), pts (pinpoints), imp, bcs, tbl}
 tools/build-index.js       regenerates content/*/index.json after editing content
+tools/build-english.py     builds content/english/ from tools/src/eng/ (adds exam tags from master_syn.json)
 tools/build-test-index.py  regenerates content/math/test/index.json after editing test chapters
 ```
+
+### English vocabulary
+
+Edit the source files in `tools/src/eng/` (words_*.json, idioms.json, gv.json, prep.json, foreign.json, oneword.json), then run `python3 tools/build-english.py`. Review progress (spaced repetition) is stored in the browser's localStorage (key `eng-v1`): new cards per day (default 12), intervals grow 1 → 3 → ×ease days, a wrong answer resets the card. Wrong quiz answers are added to review automatically.
 
 ### Daily math test
 
