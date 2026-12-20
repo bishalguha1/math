@@ -51,7 +51,7 @@ tools/build-test-index.py  regenerates content/math/test/index.json after editin
 
 ### English vocabulary
 
-Edit the source files in `tools/src/eng/` (words_*.json, idioms.json, gv.json, prep.json, foreign.json, oneword.json), then run `python3 tools/build-english.py`. Review progress (spaced repetition) is stored in the browser's localStorage (key `eng-v1`): new cards per day (default 12), intervals grow 1 → 3 → ×ease days, a wrong answer resets the card. Wrong quiz answers are added to review automatically.
+Edit the source files in `tools/src/eng/` (words_*.json, idioms.json, gv.json, prep.json, foreign.json, oneword.json; aug_*.json = English meaning + memory trick per word; relbn_*.json = Bengali meaning of synonym/antonym words), then run `python3 tools/build-english.py`. The build also scores importance (imp 0–3) from exam tags: repeats, BCS, 2018–20 papers and 2021–26 papers weigh more. Review progress (spaced repetition) is stored in the browser's localStorage (key `eng-v1`): new cards per day (default 12), intervals grow 1 → 3 → ×ease days, a wrong answer resets the card. Wrong quiz answers are added to review automatically.
 
 ### Daily math test
 

@@ -13,7 +13,7 @@ def ordn(n):
     n=int(n); suf='th' if 10<=n%100<=13 else {1:'st',2:'nd',3:'rd'}.get(n%10,'th'); return f'{n}{suf}'
 def yr(y):
     y=int(y); return 2000+y if y<=26 else (1900+y if y>=90 else None)
-MS=L('master_syn.json')
+MSALL=L('master_syn.json');MS=MSALL['syn'];MI=MSALL['idi']
 def mtags(w):
     m=MS.get(w.lower())
     if not m: return []
@@ -35,6 +35,29 @@ def dedupe_tags(t):
         if x not in out: out.append(x)
     return out
 decks=[]
+AUG={}
+for f in sorted(glob.glob(S+'aug_*.json')): AUG.update(json.load(open(f)))
+REL={}
+for f in sorted(glob.glob(S+'relbn_*.json')): REL.update(json.load(open(f)))
+HEAD={}
+def rel_bn(w,over=None):
+    k=w.lower()
+    if over and k in over: return over[k]
+    if k in REL: return REL[k]
+    if k in HEAD: return HEAD[k]
+    return ''
+def recent(t): return bool(re.search(r'\b20(2[1-6])\b',t)) or bool(re.match(r'4[1-9](st|nd|rd|th) ', t))
+def importance(it,bookn=0):
+    sc=0
+    for t in it.get('t',[]):
+        ys=[int(y) for y in re.findall(r'\b(?:19|20)\d\d\b',t)]
+        sc+=max(1,len(ys))                      # each exam appearance (years listed in one tag = repeats)
+        if any(2018<=y<=2020 for y in ys): sc+=1 # latest years covered by the book
+        if 'BCS' in t: sc+=2
+        if recent(t): sc+=3                     # 2021-2026 papers
+    sc+=max(0,bookn-1)*2
+    if it.get('hot'): sc+=2
+    return 3 if sc>=5 else 2 if sc>=2 else 1 if sc>=1 else 0
 # words
 seen=set();words=[]
 for f in sorted(glob.glob(S+'words_*.json')):
@@ -44,19 +67,44 @@ for f in sorted(glob.glob(S+'words_*.json')):
         seen.add(k);it=clean(it)
         it['t']=dedupe_tags((it.get('t') or [])+mtags(it['w']))
         if not it['t']: it.pop('t')
-        it['id']='w-'+slug(it['w']);words.append(it)
+        it['id']='w-'+slug(it['w'])
+        a=AUG.get(it['w'])
+        if a:
+            it.setdefault('def',a[0]);it.setdefault('tip',a[1])
+        words.append(it)
 words.sort(key=lambda x:x['w'].lower())
+for f in ['idioms.json','gv.json','prep.json','foreign.json','oneword.json']:
+    for it in L(f): HEAD.setdefault(it['w'].lower(),it['bn'].split(';')[0].strip())
+for it in words: HEAD[it['w'].lower()]=it['bn'].split(';')[0].strip()
+miss=set()
+for it in words:
+    m=MS.get(it['w'].lower())
+    it['imp']=importance(it,m['n'] if m else 0)
+    for key in ('syn','ant'):
+        if it.get(key):
+            out=[]
+            for r in it[key]:
+                b=rel_bn(r,it.get('relbn'))
+                if not b: miss.add(r)
+                out.append([r,b] if b else [r])
+            it[key]=out
+    it.pop('relbn',None);it.pop('hot',None)
+if miss: print('no bn for',sorted(miss))
 def deck(id,items,prefix,meta):
     ids=set()
     for it in items:
         it=clean(it)
+        if 'imp' not in it:
+            bn_=MI.get(it['w'].lower().replace("'",'')) if id=='idioms' else None
+            it['imp']=importance(it,bn_['n'] if bn_ else 0)
+            it.pop('hot',None)
         if 'id' not in it:
             i=prefix+slug(it['w'])
             while i in ids: i+='-2'
             it['id']=i
         ids.add(it['id'])
     json.dump({'id':id,'items':items},open(O+id+'.json','w'),ensure_ascii=False,separators=(',',':'))
-    m=dict(meta);m.update(id=id,file=id+'.json',n=len(items),exam=sum(1 for x in items if x.get('t')))
+    m=dict(meta);m.update(id=id,file=id+'.json',n=len(items),exam=sum(1 for x in items if x.get('t')),imp=sum(1 for x in items if x.get('imp',0)>=2))
     decks.append(m)
 deck('words',words,'w-',dict(g='শব্দভান্ডার',ic='≈',t='Synonym & Antonym',k='শব্দ · অর্থ · সমার্থক · বিপরীত',intro='প্রতিটি শব্দের কার্ডে বাংলা অর্থ, ব্যবহারের বাক্য, Synonym (≈) ও Antonym (≠) একসাথে। আলাদা আলাদা তালিকা মুখস্থ না করে একটি শব্দকে তার পরিবারসহ চিনুন।'))
 idi=L('idioms.json')
@@ -74,4 +122,7 @@ ow=L('oneword.json')
 for it in ow: it['id']='o-'+slug(it['w'])
 deck('oneword',ow,'o-',dict(g='Phrases',ic='①',t='One-word Substitution',k='সংজ্ঞা → এক শব্দ',intro='বাঁ দিকের সংজ্ঞা দেখে এক শব্দটি মনে করুন। -cide (হত্যা), -logy (বিদ্যা), omni- (সব), miso- (বিদ্বেষ) ধরনের মূল দিয়ে মনে রাখা সহজ।'))
 json.dump({'decks':decks},open(O+'index.json','w'),ensure_ascii=False,indent=1)
-for d in decks: print(d['id'],d['n'],'tagged',d['exam'])
+for d in decks: print(d['id'],d['n'],'tagged',d['exam'],'important',d['imp'])
+import collections
+for d in decks:
+    it=json.load(open(O+d['file']))['items'];print(d['id'],collections.Counter(x.get('imp',0) for x in it))

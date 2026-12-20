@@ -91,3 +91,14 @@
 .score b{font-family:var(--num);font-size:44px;color:var(--blue);display:block}
 
 @media(max-width:860px){.tb{top:calc(var(--barh,58px) + var(--railh,0px))}}
+
+/* importance, chips with Bengali, memory tip */
+.imp{font-size:12px;border-radius:999px;padding:1px 9px;font-weight:600;white-space:nowrap}
+.imp.i1{background:#eef1f8;color:var(--soft);font-weight:500}
+.imp.i2{background:#fff4cf;color:#8a5a00}
+.imp.i3{background:var(--red);color:#fff}
+.wc .w{display:inline-flex;flex-direction:column;line-height:1.25;padding:2px 8px}
+.wc .w small{font-family:"Hind Siliguri",sans-serif;font-size:12.5px;color:var(--soft)}
+.wc .def .lb{font-family:"Hind Siliguri",sans-serif;font-size:13px;color:var(--blue);font-weight:600}
+.wc .tip{font-size:14.5px;background:#eefaf3;border:1px dashed #9fd3b5;border-radius:8px;padding:6px 10px}
+.wc .tip b{color:var(--syn);font-size:13px}
