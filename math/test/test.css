@@ -11,7 +11,7 @@
 .tcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .tc{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);position:relative}
 .tc:hover{border-color:var(--blue)}
-.tc .n{font-family:"Tiro Bangla",serif;color:var(--red);font-size:22px;line-height:1}
+.tc .n{font-family:BnDigits,"Tiro Bangla",serif;color:var(--red);font-size:22px;line-height:1}
 .tc h3{font-size:18px;margin:2px 0 4px}
 .tc .m{font-family:var(--num);font-size:13px;color:var(--soft)}
 .tc .bar2{height:5px;background:#eef1f8;border-radius:9px;margin-top:8px;overflow:hidden}.tc .bar2 i{display:block;height:100%;background:var(--ok)}

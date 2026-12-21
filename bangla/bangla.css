@@ -68,7 +68,7 @@ mark{background:#ffe9a8;padding:0 2px;border-radius:3px}
 .wk .wt .k{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:0 8px}
 .wk .wt .y{font-family:var(--num);font-size:14px;color:var(--red)}
 .wk .nt{font-size:15.5px;margin-top:4px;font-family:var(--num)}
-.wk blockquote{margin:8px 0 4px;padding:6px 12px;border-left:3px solid var(--gold);background:#fffaf0;font-family:"Tiro Bangla",serif;font-size:16.5px;color:#4a3a10}
+.wk blockquote{margin:8px 0 4px;padding:6px 12px;border-left:3px solid var(--gold);background:#fffaf0;font-family:BnDigits,"Tiro Bangla",serif;font-size:16.5px;color:#4a3a10}
 .wk blockquote small{display:block;font-family:var(--num);font-size:13px;color:var(--soft)}
 .wk .xq{margin-top:6px;font-family:var(--num);font-size:15px}
 .wk .xq div{padding:3px 0}
