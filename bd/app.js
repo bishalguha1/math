@@ -82,7 +82,7 @@ function evHTML(e,cid,pi,ei){
   return '<li class="ev i'+(e.imp||1)+'" id="'+id+'"><div class="yr">'+M(e.y)+'</div><div class="ec"'+((m=>m?' data-y="'+m[m.length-1]+'"':'')(bn(e.y).match(/[০-৯]{4}/g)))+'>'+
    '<h3>'+esc(e.t)+(e.bcs?'<span class="tag bcs">'+esc(e.bcs)+'-এ এসেছে</span>':'')+(e.imp===3&&!e.bcs?'<span class="tag imp">★ গুরুত্বপূর্ণ</span>':'')+(e.supp?'<span class="tag sup" title="ভিডিওর ট্রান্সক্রিপ্টে এই অংশ ছিল না; প্রচলিত পাঠ্য থেকে যোগ করা">সংযোজিত</span>':'')+'</h3>'+
    (e.s?'<p class="story">'+M(e.s)+'</p>':'')+
-   (e.hubs?hubsH(e.hubs):'')+(e.dates?datesH(e.dates):'')+(e.six?sixH(e.six):'')+(e.bars?barsH(e.bars):'')+(e.org?orgH(e.org):'')+(e.card?cardH(e.card):'')+(e.viz?vizH(e):'')+
+   (e.hubs?hubsH(e.hubs):'')+(e.dates?datesH(e.dates):'')+(e.six?sixH(e.six):'')+(e.bars?[].concat(e.bars).map(barsH).join(''):'')+(e.org?orgH(e.org):'')+(e.card?cardH(e.card):'')+(e.viz?vizH(e):'')+
    (e.tbl?'<table class="tbl"><thead><tr>'+e.tbl.head.map(x=>'<th>'+M(x)+'</th>').join('')+'</tr></thead><tbody>'+e.tbl.rows.map(r=>'<tr>'+r.map(x=>'<td>'+M(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table>':'')+
    (e.firsts?firstsH(e.firsts):'')+
    (e.pts&&e.pts.length?'<div class="pin"><b class="ttl">📌 পরীক্ষার পিনপয়েন্ট</b><ul>'+e.pts.map(x=>'<li>'+M(x)+'</li>').join('')+'</ul></div>':'')+
