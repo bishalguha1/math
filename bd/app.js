@@ -79,7 +79,7 @@ async function initSreshtho(el,ch){
 function vizH(e){return e.viz==='titles'?titlesH():'<div class="viz" data-viz="'+e.viz+'"><p class="hint">মানচিত্র লোড হচ্ছে…</p></div>'}
 function evHTML(e,cid,pi,ei){
   const id=cid+'-e'+pi+'-'+ei;
-  return '<li class="ev i'+(e.imp||1)+'" id="'+id+'"><div class="yr">'+M(e.y)+'</div><div class="ec">'+
+  return '<li class="ev i'+(e.imp||1)+'" id="'+id+'"><div class="yr">'+M(e.y)+'</div><div class="ec"'+((m=>m?' data-y="'+m[m.length-1]+'"':'')(bn(e.y).match(/[০-৯]{4}/g)))+'>'+
    '<h3>'+esc(e.t)+(e.bcs?'<span class="tag bcs">'+esc(e.bcs)+'-এ এসেছে</span>':'')+(e.imp===3&&!e.bcs?'<span class="tag imp">★ গুরুত্বপূর্ণ</span>':'')+(e.supp?'<span class="tag sup" title="ভিডিওর ট্রান্সক্রিপ্টে এই অংশ ছিল না; প্রচলিত পাঠ্য থেকে যোগ করা">সংযোজিত</span>':'')+'</h3>'+
    (e.s?'<p class="story">'+M(e.s)+'</p>':'')+
    (e.hubs?hubsH(e.hubs):'')+(e.dates?datesH(e.dates):'')+(e.six?sixH(e.six):'')+(e.bars?barsH(e.bars):'')+(e.org?orgH(e.org):'')+(e.card?cardH(e.card):'')+(e.viz?vizH(e):'')+

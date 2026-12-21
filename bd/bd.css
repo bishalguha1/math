@@ -21,16 +21,19 @@
 .ph h2{font-size:clamp(22px,2.8vw,29px);color:var(--blue)}
 .ph .pp{font-family:var(--num);color:var(--soft);font-size:14.5px}
 /* timeline */
-.tl{position:relative;margin:0;padding:0 0 0 0;list-style:none}
-.tl::before{content:"";position:absolute;left:96px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.ev{display:grid;grid-template-columns:84px 1fr;gap:24px;margin:0 0 16px;position:relative;scroll-margin-top:110px}
-.ev::before{content:"";position:absolute;left:90px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--blue)}
-.ev.i3::before{border-color:var(--red);background:#fde8e6}
-.yr{font-family:var(--num);font-weight:700;color:var(--blue);font-size:15px;line-height:1.35;text-align:right;padding-top:9px}
-.ev.i3 .yr{color:var(--red)}
-.ec{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
-.ev.i3 .ec{border-color:#f0c3bd;box-shadow:inset 4px 0 0 var(--red)}
-.ev.i2 .ec{box-shadow:inset 4px 0 0 var(--gold)}
+.tl{margin:0;padding:0;list-style:none;counter-reset:ev}
+/* year = a folder tab on the card; cards chained by a dashed thread */
+.ev{position:relative;margin:0;scroll-margin-top:110px;counter-increment:ev}
+.ev+.ev{margin-top:6px}
+.ev+.ev::before{content:"";display:block;height:16px;margin-left:34px;border-left:2px dashed #c3cadb}
+.yr{display:inline-flex;align-items:center;gap:8px;position:relative;z-index:1;margin-left:18px;padding:4px 14px 5px 10px;border-radius:12px 12px 0 0;background:var(--blue);color:#fff;font-family:var(--num);font-weight:700;font-size:14.5px;line-height:1.3;max-width:calc(100% - 36px)}
+.yr::before{content:counter(ev,bengali);display:grid;place-items:center;min-width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.22);font-size:12.5px}
+.ev.i3 .yr{background:var(--red)}
+.ev.i2 .yr{background:var(--gold)}
+.ec{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:4px 16px 16px 16px;padding:12px 16px}
+.ec[data-y]::after{content:attr(data-y);position:absolute;right:10px;top:-6px;font-family:"Tiro Bangla",serif;font-size:64px;line-height:1;color:rgba(31,58,147,.06);pointer-events:none}
+.ev.i3 .ec{border-top-color:var(--red)}.ev.i3 .ec[data-y]::after{color:rgba(200,48,44,.07)}
+.ev.i2 .ec{border-top-color:var(--gold)}
 .ec h3{font-size:19.5px;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .tag{font-family:var(--num);font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap}
 .tag.bcs{background:var(--red);color:#fff}
@@ -54,19 +57,18 @@ mark{background:var(--hl);padding:0 2px;border-radius:3px;color:inherit;box-shad
 .recap span{font-size:15px}
 .trick{background:#fff8e6;border:1px solid #f0d28c;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:16px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin:-4px 0 14px;font-family:var(--num)}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--blue);vertical-align:-1px;margin-right:5px;background:#fff}
-.legend i.r{border-color:var(--red);background:#fde8e6}
-.legend i.g{border-color:var(--gold)}
+.legend i{display:inline-block;width:18px;height:11px;border-radius:5px 5px 0 0;background:var(--blue);vertical-align:-1px;margin-right:5px}
+.legend i.r{background:var(--red)}
+.legend i.g{background:var(--gold)}
 .hits a{display:block;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);margin:6px 0;text-decoration:none;color:var(--ink)}
 .hits a b{font-family:var(--num);color:var(--red);margin-right:8px}
 .pager{display:flex;justify-content:space-between;gap:10px;margin:20px 0}
 .pager a{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 14px;text-decoration:none}
 @media(max-width:640px){
- .tl::before{left:7px}
- .ev{grid-template-columns:1fr;gap:4px;padding-left:24px}
- .ev::before{left:1px;top:4px}
- .yr{text-align:left;padding-top:0}
+ .yr{margin-left:10px;font-size:14px}
+ .ev+.ev::before{margin-left:26px}
  .ec{padding:10px 12px}
+ .ec[data-y]::after{font-size:48px}
 }
 @media print{.bar,.rail,.subnav,.srch,.totop,.foot{display:none!important}.wrap{display:block}.ev{break-inside:avoid}}
 @media(max-width:860px){.subnav{display:none}.part,.ev,.blk{scroll-margin-top:170px}}
