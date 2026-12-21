@@ -6,7 +6,7 @@ const KEY='eng-v1';
 const main=document.getElementById('main'),rail=document.getElementById('rail'),qin=document.getElementById('q');
 let IDX=null;const D={};               // deck id -> items
 const ALL={};                          // item id -> {it,deck}
-let S={c:{},nd:12,days:{},seen:{}};    // c: srs cards {d:due day,i:interval,e:ease,r:reps,l:lapses}
+let S={c:{},nd:12,days:{},seen:{},my:{},ms:{},mq:{n:10,t:['mean','bn','syn','ant','rev','fill'],d:'',weak:0}};    // c: srs cards {d:due day,i:interval,e:ease,r:reps,l:lapses}
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/864e5);
@@ -46,7 +46,7 @@ function learned(id){return (D[id]||[]).filter(it=>S.c[it.id]&&S.c[it.id].r>=2).
 function drawRail(cur){
   const a=(h,no,nm,pc)=>'<a href="#'+h+'" class="'+(cur===h?'on':'')+'"><span class="no">'+no+'</span><span class="nm">'+nm+'</span>'+(pc!=null?'<span class="pc">'+pc+'</span>':'')+'</a>';
   const t=today(),nd=due().length+(Object.keys(ALL).length?Math.max(0,S.nd-((S.days[t]&&S.days[t].n)||0)):0);
-  let h=a('home','⌂','শুরু')+a('review','↻','প্রতিদিনের রিভিউ',nd?bn(nd)+' বাকি':'')+a('quiz','?','কুইজ');
+  let h=a('home','⌂','শুরু')+a('review','↻','প্রতিদিনের রিভিউ',nd?bn(nd)+' বাকি':'')+a('my','✓','আমার কুইজ',Object.keys(ALL).length?bn(myIds().length)+'টি':null)+a('quiz','?','কুইজ (সব শব্দ)');
   let g='';
   IDX.decks.forEach(d=>{
     if(d.g!==g){g=d.g;h+='<h4>'+esc(g)+'</h4>'}
@@ -89,8 +89,8 @@ function filtered(id){
 function cardH(it,d){
   const s=S.c[it.id];
   const head=d==='oneword'
-    ? '<div class="def" lang="en">'+esc(it.df)+'</div><div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+addB(it)+'</div>'
-    : '<div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+addB(it)+'</div>';
+    ? '<div class="def" lang="en">'+esc(it.df)+'</div><div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>'
+    : '<div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>';
   return '<article class="wc'+(s?' lrn':'')+'" id="c-'+esc(it.id)+'">'+head+
    (it.lit?'<div class="def">আক্ষরিক: <span lang="en">'+esc(it.lit)+'</span></div>':'')+
    '<div class="bn">'+esc(it.bn)+'</div>'+
@@ -119,7 +119,7 @@ async function deck(id){
    '<div class="tb">'+chips.map(c=>'<button class="chip'+(view.f===c[0]?' on':'')+'" data-f="'+c[0]+'">'+c[1]+'</button>').join('')+
    '<span class="sp"></span><span class="cnt">'+bn(a.length)+'টি</span>'+
    '<button class="chip'+(view.mode==='list'?' on':'')+'" data-mode="list">তালিকা</button><button class="chip'+(view.mode==='fc'?' on':'')+'" data-mode="fc">ফ্ল্যাশকার্ড</button>'+
-   '<a class="chip" href="#quiz-'+id+'" style="text-decoration:none">কুইজ</a></div>';
+   '<a class="chip" href="#my" style="text-decoration:none">আমার কুইজ</a></div>';
   if(id==='gv'){
     const used=PARTS.filter(p=>D.gv.some(it=>it.w.toLowerCase().split(/\s+/).includes(p)));
     h+='<div class="tb" style="position:static;padding-top:0"><span style="font-size:14px;color:var(--soft)">Particle:</span><button class="chip'+(view.part?'':' on')+'" data-part="">সব</button>'+used.map(p=>'<button class="chip'+(view.part===p?' on':'')+'" data-part="'+p+'" lang="en">'+p+'</button>').join('')+'</div>';
@@ -127,19 +127,23 @@ async function deck(id){
   if(!a.length)h+='<p class="empty">কিছু পাওয়া যায়নি।</p>';
   else if(view.mode==='fc')h+=fcH(a,id);
   else{
-    h+='<div class="cards">'+a.slice(0,view.lim).map(it=>cardH(it,id)).join('')+'</div>';
+    const shown=a.slice(0,view.lim);
+    h+='<div class="bulk">'+bulkH(shown)+'</div>';
+    h+='<div class="cards">'+shown.map(it=>cardH(it,id)).join('')+'</div>';
     if(a.length>view.lim)h+='<button class="btn more" data-more="1">আরও দেখুন ('+bn(a.length-view.lim)+'টি)</button>';
     h+='<p class="note" style="margin-top:16px">আগে থেকে জানা শব্দ রিভিউতে যোগ করার দরকার নেই — যেগুলো নতুন বা গুলিয়ে যায়, সেগুলোই „＋ রিভিউতে যোগ“ করুন। রিভিউ পাতাতেও প্রতিদিন নিজে থেকে নতুন শব্দ আসবে।</p>';
   }
-  main.innerHTML=h;
+  main.innerHTML=h+myBar();
 }
+function bulkH(shown){return shown.some(it=>!inMy(it.id))?'<button class="chip" data-myall="1">＋ দেখানো '+bn(shown.length)+'টির সবগুলো কুইজে যোগ করুন</button>':'<button class="chip" data-myall="0">দেখানো '+bn(shown.length)+'টি কুইজ থেকে সরান</button>'}
+function myBar(){const n=Object.keys(S.my).length;return n?'<a class="mybar" href="#my"><span>আমার কুইজে <b>'+bn(n)+'</b>টি শব্দ</span><span class="go">কুইজ দিন →</span></a>':''}
 function fcH(a,id){
   if(view.fi>=a.length)view.fi=0;
   const it=a[view.fi];
   const front=id==='oneword'?'<div class="cloze" lang="en">'+esc(it.df)+'</div><div class="hint">এক কথায় কী?</div>':'<div class="big">'+esc(it.w)+'</div><div class="hint">অর্থ মনে করুন, তারপর কার্ডে চাপুন</div>';
   return '<div class="fcw"><div class="prog">'+bn(view.fi+1)+' / '+bn(a.length)+'</div><div class="fc" data-flip="1">'+front+
    (view.flip?'<div class="back">'+cardH(it,id).replace('<article class="wc','<div class="wc" style="border:0;padding:0"').replace(/<\/article>$/,'</div>')+'</div>':'')+
-   '</div><div class="fcn"><button class="btn" data-fc="-1">← আগের</button><button class="btn pri" data-flip="1">'+(view.flip?'লুকান':'উত্তর দেখুন')+'</button><button class="btn" data-fc="1">পরের →</button><button class="btn" data-fc="r">এলোমেলো</button></div></div>';
+   '</div><div class="fcn"><button class="btn" data-fc="-1">← আগের</button><button class="btn pri" data-flip="1">'+(view.flip?'লুকান':'উত্তর দেখুন')+'</button><button class="btn" data-fc="1">পরের →</button><button class="btn" data-fc="r">এলোমেলো</button><button class="btn'+(inMy(it.id)?' pri':'')+'" data-my="'+esc(it.id)+'">'+(inMy(it.id)?'✓ কুইজে আছে':'＋ কুইজে যোগ')+'</button></div></div>';
 }
 
 /* ---------- spaced review ---------- */
@@ -264,7 +268,7 @@ async function quiz(sel){
 }
 function drawQuiz(){
   const head='<div class="chead"><div><h2>কুইজ</h2><div class="en">পরীক্ষার ধরনে ১০টি MCQ</div></div></div>'+
-   '<div class="qsel"><a class="chip'+(QZ.sel?'':' on')+'" href="#quiz" style="text-decoration:none">মিশ্র</a>'+IDX.decks.map(d=>'<a class="chip'+(QZ.sel===d.id?' on':'')+'" href="#quiz-'+d.id+'" style="text-decoration:none">'+esc(d.t)+'</a>').join('')+'</div>';
+   '<p class="note">এখানে পুরো অধ্যায় থেকে প্রশ্ন আসে। শুধু নিজের পড়া শব্দ থেকে চাইলে <a href="#my">আমার কুইজ</a> ব্যবহার করুন।</p><div class="qsel"><a class="chip'+(QZ.sel?'':' on')+'" href="#quiz" style="text-decoration:none">মিশ্র</a>'+IDX.decks.map(d=>'<a class="chip'+(QZ.sel===d.id?' on':'')+'" href="#quiz-'+d.id+'" style="text-decoration:none">'+esc(d.t)+'</a>').join('')+'</div>';
   if(QZ.i>=QZ.qs.length){
     main.innerHTML=head+'<div class="qz"><div class="score"><b>'+bn(QZ.ok)+' / '+bn(QZ.qs.length)+'</b>'+(QZ.ok>=8?'চমৎকার!':QZ.ok>=5?'ভালো — ভুলগুলো রিভিউতে যোগ হয়ে গেছে।':'ভুলগুলো রিভিউতে যোগ হয়ে গেছে — কাল আবার দেখবেন।')+
      '<div class="fcn"><button class="btn pri" data-qagain="1">আবার ১০টি</button><a class="btn" href="#review">রিভিউ</a></div></div></div>';
@@ -280,6 +284,141 @@ function answer(k){
   if(q.o[k]===q.a)QZ.ok++;
   else if(!S.c[q.it.id]){S.c[q.it.id]={i:0,e:2.5,r:0,l:0,d:today()};save()}   // wrong → straight into review
   drawQuiz();
+}
+
+/* ---------- my quiz list: only the words I picked ---------- */
+const MT={mean:'English অর্থ',bn:'বাংলা অর্থ',syn:'Synonym',ant:'Antonym',rev:'অর্থ দেখে শব্দ',fill:'শূন্যস্থান'};
+const NOUN={words:'word',idioms:'idiom',gv:'phrasal verb',prep:'phrase',foreign:'phrase',oneword:'word'};
+const inMy=id=>!!S.my[id];
+function myB(it){return inMy(it.id)?'<button class="myq in" data-my="'+esc(it.id)+'" title="কুইজ তালিকা থেকে সরান">✓ কুইজে আছে</button>':'<button class="myq" data-my="'+esc(it.id)+'" title="এই শব্দটি আমার কুইজে যোগ করুন">＋ কুইজে</button>'}
+function myIds(){return Object.keys(S.my).filter(id=>ALL[id]).sort((a,b)=>S.my[b]-S.my[a])}
+function canT(deck,it,t){
+  if(t==='mean')return !!(it.def||it.df);
+  if(t==='bn')return !!it.bn;
+  if(t==='syn')return deck==='words'&&!!(it.syn&&it.syn.length);
+  if(t==='ant')return deck==='words'&&!!(it.ant&&it.ant.length);
+  if(t==='rev')return !!(it.def||it.df);
+  if(t==='fill')return !!it.cz;
+  return false;
+}
+function mkT(deck,it,t){
+  const pool=D[deck],others=pool.filter(o=>o.id!==it.id);
+  const uniq=a=>a.filter((v,i)=>v&&a.findIndex(z=>String(z).toLowerCase()===String(v).toLowerCase())===i);
+  const pick=(arr,n,bad)=>uniq(shuffle(arr.filter(v=>v&&!bad.has(String(v).toLowerCase())))).slice(0,n);
+  const SY=(it.syn||[]).map(rw),AN=(it.ant||[]).map(rw);
+  const fam=new Set([it.w].concat(SY,AN).map(s=>s.toLowerCase()));
+  // words that are synonyms of this one (either direction) must never be wrong options in meaning/reverse questions
+  const near=o=>fam.has(o.w.toLowerCase())||(o.syn||[]).map(rw).some(s=>s.toLowerCase()===it.w.toLowerCase());
+  const W='<b lang="en">'+esc(it.w)+'</b>';
+  const mean=it.def||it.df;
+  let q;
+  if(t==='mean'){
+    const dis=pick(others.filter(o=>!near(o)).map(o=>o.def||o.df),3,new Set([String(mean).toLowerCase()]));
+    q={st:'What is the meaning of '+W+'?',a:mean,o:[mean].concat(dis),en:1};
+  }else if(t==='bn'){
+    const dis=pick(others.filter(o=>!near(o)).map(o=>o.bn),3,new Set([it.bn.toLowerCase()]));
+    q={st:W+' — এর বাংলা অর্থ কোনটি?',a:it.bn,o:[it.bn].concat(dis)};
+  }else if(t==='syn'){
+    const a=shuffle(SY)[0];
+    let dis=pick(others.flatMap(o=>[o.w].concat((o.syn||[]).map(rw))),3,fam);
+    if(AN.length&&Math.random()<.5)dis[0]=shuffle(AN)[0];          // exam trap: an antonym among the options
+    q={st:'Which one is the synonym of '+W+'?',a:a,o:[a].concat(dis.slice(0,3)),en:1};
+  }else if(t==='ant'){
+    const a=shuffle(AN)[0];
+    const trap=SY.length?[shuffle(SY)[0]]:[];                       // exam trap: a synonym among the options
+    const dis=trap.concat(pick(others.flatMap(o=>[o.w].concat((o.syn||[]).map(rw))),3-trap.length,fam));
+    q={st:'Which one is the antonym of '+W+'?',a:a,o:[a].concat(dis),en:1};
+  }else if(t==='rev'){
+    const dis=pick(others.filter(o=>!near(o)).map(o=>o.w),3,new Set([it.w.toLowerCase()]));
+    const st=deck==='oneword'?'One word for: <span lang="en">“'+esc(it.df)+'”</span>':'Which '+NOUN[deck]+' means <span lang="en">“'+esc(it.def)+'”</span>?';
+    q={st:st,a:it.w,o:[it.w].concat(dis),en:1};
+  }else{
+    const dis=pick(PARTS.concat(['in','on','at','with','for','to','of','from']),3,new Set([it.ca.toLowerCase()]));
+    q={st:'Fill in the blank: <span lang="en">'+esc(it.cz).replace('___','<b>_____</b>')+'</span>',a:it.ca,o:[it.ca].concat(dis),en:1};
+  }
+  if(q.o.length<4)return null;
+  q.o=shuffle(q.o);q.ty=MT[t];q.t=t;q.it=it;q.deck=deck;
+  return q;
+}
+// build n questions from my list: every picked word comes before any word repeats, weak words first,
+// and a repeated word gets a different question type.
+function buildMy(ids,types,n){
+  const st=id=>S.ms[id]||{ok:0,no:0};
+  const order=shuffle(ids).sort((a,b)=>{const x=st(a),y=st(b);return (y.no-y.ok)-(x.no-x.ok)||(x.ok+x.no)-(y.ok+y.no)});
+  const used={},out=[];let guard=0;
+  while(out.length<n&&guard<12){
+    let added=0;
+    for(const id of order){
+      if(out.length>=n)break;
+      const x=ALL[id];const left=shuffle(types.filter(t=>canT(x.deck,x.it,t)&&!(used[id]||[]).includes(t)));
+      for(const t of left){const q=mkT(x.deck,x.it,t);if(q){(used[id]=used[id]||[]).push(t);out.push(q);added++;break}}
+    }
+    if(!added)break;guard++;
+  }
+  return out;
+}
+let MQ=null;
+function myPage(){
+  drawRail('my');
+  const all=myIds();
+  const per={};all.forEach(id=>{const d=ALL[id].deck;per[d]=(per[d]||0)+1});
+  if(S.mq.d&&!per[S.mq.d])S.mq.d='';
+  const ids=all.filter(id=>!S.mq.d||ALL[id].deck===S.mq.d).filter(id=>!S.mq.weak||((S.ms[id]||{}).no||0)>0);
+  const avail=Object.keys(MT).filter(t=>ids.some(id=>canT(ALL[id].deck,ALL[id].it,t)));
+  const types=S.mq.t.filter(t=>avail.includes(t));
+  const pairs=ids.reduce((s,id)=>s+types.filter(t=>canT(ALL[id].deck,ALL[id].it,t)).length,0);
+  const tot=Object.values(S.ms).reduce((s,x)=>[s[0]+x.ok,s[1]+x.no],[0,0]);
+  let h='<div class="chead"><div><h2>আমার কুইজ</h2><div class="en">শুধু আপনার পড়া ও বেছে নেওয়া শব্দ থেকে প্রশ্ন</div></div></div>';
+  if(!all.length){
+    main.innerHTML=h+'<div class="myempty"><p>তালিকা এখনও খালি।</p><ol><li>যেকোনো অধ্যায় খুলুন (Synonym & Antonym, Idioms, Group Verbs…)।</li><li>যে শব্দগুলো পড়লেন, প্রতিটির কার্ডে <span class="myq demo">＋ কুইজে</span> চাপুন — অথবা উপরের „দেখানো সবগুলো কুইজে“ বোতামে একসাথে।</li><li>তারপর এখানে এসে ১০/১৫/২০টি প্রশ্নের কুইজ দিন — প্রশ্ন আসবে শুধু ওই শব্দগুলো থেকে।</li></ol>'+
+     '<div class="decks">'+IDX.decks.map(d=>'<a class="dk" href="#d-'+d.id+'"><div class="k">'+esc(d.g)+'</div><h3>'+esc(d.t)+'</h3><div class="m">'+bn(D[d.id].length)+'টি</div></a>').join('')+'</div></div>';
+    return;
+  }
+  const opt=(k,v,l,on)=>'<button class="chip'+(on?' on':'')+'" data-mq="'+k+'" data-v="'+v+'">'+l+'</button>';
+  h+='<div class="stats"><div class="stat"><b>'+bn(all.length)+'</b><span>শব্দ তালিকায়</span></div><div class="stat"><b>'+bn(tot[0]+tot[1])+'</b><span>প্রশ্নের উত্তর দিয়েছেন</span></div><div class="stat"><b>'+(tot[0]+tot[1]?bn(Math.round(tot[0]*100/(tot[0]+tot[1])))+'%':'—')+'</b><span>সঠিক</span></div><div class="stat"><b>'+bn(all.filter(id=>((S.ms[id]||{}).no||0)>((S.ms[id]||{}).ok||0)).length)+'</b><span>দুর্বল শব্দ</span></div></div>'+
+   '<div class="mset"><div class="mrow"><span class="ml">কোন অংশ</span>'+opt('d','','সব ('+bn(all.length)+')',!S.mq.d)+IDX.decks.filter(d=>per[d.id]).map(d=>opt('d',d.id,esc(d.t)+' ('+bn(per[d.id])+')',S.mq.d===d.id)).join('')+'</div>'+
+   '<div class="mrow"><span class="ml">শব্দ</span>'+opt('weak','0','সবগুলো',!S.mq.weak)+opt('weak','1','শুধু যেগুলো ভুল করেছি',S.mq.weak)+'</div>'+
+   '<div class="mrow"><span class="ml">প্রশ্নের ধরন</span>'+avail.map(t=>opt('t',t,MT[t],types.includes(t))).join('')+'</div>'+
+   '<div class="mrow"><span class="ml">কয়টি প্রশ্ন</span>'+[10,15,20,25,30,50].map(n=>opt('n',n,bn(n),S.mq.n===n)).join('')+opt('n',0,'প্রতি শব্দে ১টি ('+bn(ids.length)+')',S.mq.n===0)+'</div>'+
+   '<div class="mgo"><button class="btn pri big" data-mstart="1"'+(ids.length&&types.length?'':' disabled')+'>কুইজ শুরু করুন →</button><span class="mhint">'+
+   (!ids.length?'এই বাছাইয়ে কোনো শব্দ নেই।':!types.length?'অন্তত একটি প্রশ্নের ধরন বেছে নিন।':
+    bn(ids.length)+'টি শব্দ থেকে '+bn(Math.min(S.mq.n||ids.length,pairs))+'টি প্রশ্ন'+((S.mq.n||0)>ids.length?' — প্রতিটি শব্দ আগে একবার আসবে, তারপর অন্য ধরনের প্রশ্নে আবার':'')+((S.mq.n||0)>pairs?' (এই ধরনগুলোতে এর বেশি আলাদা প্রশ্ন হয় না)':''))+'</span></div></div>';
+  h+='<div class="mlh"><h3>তালিকার শব্দ</h3><button class="chip" data-mclear="1">তালিকা খালি করুন</button></div><div class="mlist">'+ids.map(id=>{const x=ALL[id],s=S.ms[id];
+    return '<div class="mi"><div><b lang="en">'+esc(x.it.w)+'</b> <span class="md">'+esc(deckMeta(x.deck).t)+'</span><div class="mb">'+esc(x.it.bn)+'</div></div>'+
+     (s?'<span class="msc"><i class="o">✓'+bn(s.ok)+'</i><i class="x">✕'+bn(s.no)+'</i></span>':'<span class="msc new">নতুন</span>')+
+     '<button class="mrm" data-my="'+esc(id)+'" title="তালিকা থেকে সরান">✕</button></div>'}).join('')+'</div>';
+  main.innerHTML=h;
+}
+function myStart(retry){
+  let qs;
+  if(retry)qs=shuffle(retry.map(q=>mkT(q.deck,q.it,q.t)).filter(Boolean));
+  else{
+    const ids=myIds().filter(id=>!S.mq.d||ALL[id].deck===S.mq.d).filter(id=>!S.mq.weak||((S.ms[id]||{}).no||0)>0);
+    qs=buildMy(ids,S.mq.t,S.mq.n||ids.length);
+  }
+  MQ={qs,i:0,ok:0,ans:null,wrong:[]};location.hash='#my-quiz';drawMy();
+}
+function drawMy(){
+  if(!MQ||!MQ.qs.length){location.hash='#my';return}
+  drawRail('my');
+  const head='<div class="chead"><div><h2>আমার কুইজ</h2><div class="en">আপনার বেছে নেওয়া শব্দ থেকে</div></div><a class="chip" href="#my" style="text-decoration:none;margin-left:auto">✕ বন্ধ</a></div>';
+  if(MQ.i>=MQ.qs.length){
+    const n=MQ.qs.length,p=Math.round(MQ.ok*100/n);
+    main.innerHTML=head+'<div class="qz"><div class="score"><b>'+bn(MQ.ok)+' / '+bn(n)+'</b>'+(p>=80?'চমৎকার! এই শব্দগুলো ভালোভাবে মনে আছে।':p>=50?'ভালো — নিচের ভুলগুলো আরেকবার দেখে নিন।':'ভুলগুলো আরেকবার পড়ে আবার চেষ্টা করুন।')+
+     '<div class="fcn">'+(MQ.wrong.length?'<button class="btn pri" data-mretry="1">শুধু ভুলগুলো আবার ('+bn(MQ.wrong.length)+')</button>':'')+'<button class="btn'+(MQ.wrong.length?'':' pri')+'" data-mstart="1">নতুন সেট</button><a class="btn" href="#my" style="display:inline-flex;align-items:center;text-decoration:none">তালিকায় ফিরুন</a></div></div>'+
+     (MQ.wrong.length?'<h3 class="mwh">যেগুলো ভুল হয়েছে</h3>'+MQ.wrong.map(q=>'<div class="mw"><div class="ty">'+esc(q.ty)+'</div><div>'+q.st+'</div><div class="ma">সঠিক: <b'+(q.en?' lang="en"':'')+'>'+esc(q.a)+'</b> · আপনি দিয়েছিলেন: <s'+(q.en?' lang="en"':'')+'>'+esc(q.your)+'</s></div><div class="mb"><b lang="en">'+esc(q.it.w)+'</b> — '+esc(q.it.bn)+(q.it.tip?' · 🧠 '+esc(q.it.tip):'')+'</div></div>').join(''):'')+'</div>';
+    window.scrollTo(0,0);return;
+  }
+  const q=MQ.qs[MQ.i];
+  main.innerHTML=head+'<div class="qz"><div class="prog">প্রশ্ন '+bn(MQ.i+1)+' / '+bn(MQ.qs.length)+' · সঠিক '+bn(MQ.ok)+'</div><div class="pbar"><i style="width:'+(MQ.i*100/MQ.qs.length)+'%"></i></div><div class="qq2"><div class="ty">'+esc(q.ty)+'</div><div class="st">'+q.st+'</div><div class="opts">'+
+   q.o.map((o,k)=>{let c='';if(MQ.ans!=null){if(o===q.a)c=' ok';else if(k===MQ.ans)c=' no'}return '<button class="opt'+c+'" data-mo2="'+k+'"'+(MQ.ans!=null?' disabled':'')+(q.en?' lang="en"':'')+'><span class="ok-k">'+'কখগঘ'[k]+'</span>'+esc(o)+'</button>'}).join('')+'</div>'+
+   (MQ.ans!=null?'<div class="why"><b lang="en">'+esc(q.it.w)+'</b> — '+esc(q.it.bn)+(q.it.def?' · <span lang="en">'+esc(q.it.def)+'</span>':'')+relH(q.it.syn,'s','≈')+relH(q.it.ant,'a','≠')+(q.it.ex?'<div lang="en" class="mex">'+esc(q.it.ex)+'</div>':'')+(q.it.tip?'<div>🧠 '+esc(q.it.tip)+'</div>':'')+'</div><div class="fcn"><button class="btn pri" data-mnext="1">'+(MQ.i+1<MQ.qs.length?'পরের প্রশ্ন →':'ফলাফল দেখুন')+'</button></div>':'<p class="khint">কী-বোর্ডে ১–৪ চেপেও উত্তর দিতে পারেন</p>')+'</div></div>';
+}
+function myAnswer(k){
+  const q=MQ.qs[MQ.i];if(MQ.ans!=null)return;MQ.ans=k;
+  const s=S.ms[q.it.id]=S.ms[q.it.id]||{ok:0,no:0};
+  if(q.o[k]===q.a){MQ.ok++;s.ok++}else{s.no++;MQ.wrong.push(Object.assign({},q,{your:q.o[k]}))}
+  save();drawMy();
 }
 
 /* ---------- search across decks ---------- */
@@ -353,6 +492,8 @@ async function go(){
   try{
     if(h.startsWith('d-'))await deck(h.slice(2));
     else if(h==='review')await review();
+    else if(h==='my'){await ensureAll();myPage()}
+    else if(h==='my-quiz'){await ensureAll();MQ&&MQ.qs.length?drawMy():myPage()}
     else if(h==='quiz')await quiz('');
     else if(h.startsWith('quiz-'))await quiz(h.slice(5));
     else if(h==='g-pos'||h.startsWith('g-pos-'))await posPage(h.slice(6));
@@ -374,6 +515,23 @@ main.addEventListener('click',e=>{
   const jp=e.target.closest('[data-jump]');if(jp){e.preventDefault();const t=document.getElementById(jp.dataset.jump);t&&t.scrollIntoView({behavior:'smooth'});return}
   const b=e.target.closest('button,[data-flip],[data-rflip]');if(!b)return;
   const ds=b.dataset;
+  if(ds.my){e.stopPropagation();const id=ds.my;if(S.my[id])delete S.my[id];else S.my[id]=Date.now();save();
+    const h=location.hash.slice(1);
+    if(h==='my'){myPage();return}
+    if(h.startsWith('d-')&&view.mode==='fc'){deck(view.deck);return}
+    const x=ALL[id];const el=document.getElementById('c-'+id);if(el&&x){const t=document.createElement('div');t.innerHTML=cardH(x.it,x.deck);el.replaceWith(t.firstChild)}
+    if(h.startsWith('d-')){const bl=main.querySelector('.bulk'),mb=main.querySelector('.mybar');if(bl)bl.innerHTML=bulkH(filtered(view.deck).slice(0,view.lim));if(mb)mb.remove();main.insertAdjacentHTML('beforeend',myBar())}
+    drawRail(h);return}
+  if(ds.myall!=null){const shown=filtered(view.deck).slice(0,view.lim);const t=Date.now();shown.forEach((it,i)=>{if(ds.myall==='1'){if(!S.my[it.id])S.my[it.id]=t+i}else delete S.my[it.id]});save();const y=window.scrollY;deck(view.deck).then(()=>window.scrollTo(0,y));return}
+  if(ds.mq){const k=ds.mq,v=ds.v;
+    if(k==='t'){const s=new Set(S.mq.t);s.has(v)?s.delete(v):s.add(v);S.mq.t=Object.keys(MT).filter(t=>s.has(t))}
+    else if(k==='n')S.mq.n=Number(v);else if(k==='weak')S.mq.weak=Number(v);else S.mq.d=v;
+    save();myPage();return}
+  if(ds.mstart){myStart();return}
+  if(ds.mretry){myStart(MQ.wrong);return}
+  if(ds.mclear){if(confirm('তালিকার সব শব্দ সরিয়ে ফেলবেন? (আগের সঠিক/ভুলের হিসাব থেকে যাবে)')){S.my={};save();myPage()}return}
+  if(ds.mo2!=null){myAnswer(Number(ds.mo2));return}
+  if(ds.mnext){MQ.i++;MQ.ans=null;drawMy();window.scrollTo(0,0);return}
   if(ds.add){const id=ds.add;if(S.c[id])delete S.c[id];else S.c[id]={i:0,e:2.5,r:0,l:0,d:today()};save();
     const x=ALL[id];const el=document.getElementById('c-'+id);if(el&&x){const t=document.createElement('div');t.innerHTML=cardH(x.it,x.deck);el.replaceWith(t.firstChild)}drawRail(view.mode&&location.hash.slice(1));return}
   if(ds.f){view.f=ds.f;view.lim=60;view.fi=0;view.flip=false;deck(view.deck);return}
@@ -392,6 +550,10 @@ main.addEventListener('click',e=>{
 main.addEventListener('change',e=>{if(e.target.id==='nd'){S.nd=Number(e.target.value);save()}});
 document.addEventListener('keydown',e=>{
   if(e.target.matches('input,select,textarea'))return;
+  if(location.hash==='#my-quiz'&&MQ&&MQ.i<MQ.qs.length){
+    if(MQ.ans==null&&e.key.length===1&&'1234'.includes(e.key))myAnswer(Number(e.key)-1);
+    else if(MQ.ans!=null&&(e.key==='Enter'||e.key===' ')){e.preventDefault();MQ.i++;MQ.ans=null;drawMy();window.scrollTo(0,0)}
+    return}
   if(location.hash==='#review'&&RV&&RV.q.length){
     if(!RV.flip&&(e.key===' '||e.key==='Enter')){e.preventDefault();RV.flip=true;drawReview()}
     else if(RV.flip&&'1234'.includes(e.key))grade(Number(e.key)-1);

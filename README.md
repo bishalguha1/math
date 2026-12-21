@@ -101,3 +101,6 @@ The content lives in JSON files inside the repo, so a git-based CMS such as Deca
 - `content/bd/ch03.json`: 10 parts, 38 events. Extra event blocks rendered by `bd/app.js`: `hubs` (year-centred date infographic), `dates` (dated steps), `six`, `bars`, `org`, `card`, `firsts`, `viz` (`sectors`, `sreshtho`, `titles`).
 - `content/bd/map.json`: 64-district outlines + 1971 sector data (from the bd-map project), used by the sector and Bir Sreshtho maps.
 - `content/bd/ch03-quiz.json`: 120 MCQs (54 past BCS) — route `#ch03-quiz`, modes: random 20 / BCS only / all / by part; best score in localStorage `bd-quiz`.
+
+### English — আমার কুইজ (My Quiz)
+Every vocabulary card (Synonym & Antonym, Idioms, Group Verbs, Prepositions, Foreign Phrases, One-word) has a **＋ কুইজে** button, and each deck page has a bulk “add all shown” button. `#my` lists the picked words with per-word ✓/✕ counts and sets up a quiz (section, weak words only, question types, 10–50 questions or one per word). Questions come only from the picked words: English meaning, Bengali meaning, synonym, antonym, meaning → word, and fill-in-the-blank for phrases. Every picked word is asked once before any repeats, a repeated word gets a different question type, and weak words come first. Stored in localStorage (`eng-v1`: `my`, `ms`, `mq`).
