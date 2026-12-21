@@ -76,7 +76,7 @@ async function qCard(it,i,s,ro){
   return '<article class="q'+(m===1?' ok':m===0?' no':'')+'" id="q-'+i+'" data-k="'+esc(k)+'"><div class="qh"><span class="qn">'+bn(i+1)+'</span><div class="qt">'+M(it.q)+'<div>'+ch+src+gen+'</div></div></div>'+
    '<div class="acts"><button class="btn" data-a="ans" aria-expanded="'+(op>=1)+'">উত্তর দেখুন</button><button class="btn" data-a="sol" aria-expanded="'+(op>=2)+'">সমাধান দেখুন</button></div>'+
    '<div class="rev"'+(op>=1?'':' hidden')+' data-r="ans"><span class="ansbox">উত্তর: '+M(it.a)+'</span></div>'+
-   '<div class="rev"'+(op>=2?'':' hidden')+' data-r="sol">'+solH(it.s,'')+'</div>'+
+   '<div class="rev"'+(op>=2?'':' hidden')+' data-r="sol">'+(it.w?'<div class="wr"><b class="wl">সমাধান (লিখিত পদ্ধতি):</b>'+solH(it.w,it.a)+'</div><details class="sc"><summary>MCQ-এর জন্য দ্রুত পদ্ধতি</summary>'+solH(it.s,'')+'</details>':solH(it.s,it.a))+'</div>'+
    (ro?'':'<div class="mkq">নিজের উত্তর মিলিয়ে চিহ্ন দিন: <button class="btn ok'+(m===1?' on':'')+'" data-a="ok">✓ পেরেছি</button><button class="btn no'+(m===0?' on':'')+'" data-a="no">✗ পারিনি</button></div>')+'</article>';
 }
 async function setView(key,idx,ro){

@@ -49,3 +49,9 @@
 @media(max-width:600px){.acts,.rev,.mkq{margin-left:0}.q{padding:12px}}
 
 @media(max-width:860px){.shd{top:calc(var(--barh,58px) + var(--railh,0px))}}
+
+.wr .wl{display:block;font-size:14.5px;color:var(--red);margin:10px 0 2px}
+.wr .sol .ln{border-bottom:0;padding:3px 0}
+details.sc{margin-top:10px;border:1px dashed var(--line);border-radius:10px;padding:4px 12px;background:#fbfaf5}
+details.sc summary{cursor:pointer;font-size:14px;color:var(--soft);padding:6px 0}
+details.sc .sol{margin-top:4px}

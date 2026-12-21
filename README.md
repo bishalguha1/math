@@ -92,3 +92,7 @@ The content lives in JSON files inside the repo, so a git-based CMS such as Deca
 
 ---
 © 2026 Bishal Guha · [bishalguha.com](https://bishalguha.com)
+
+### Daily math test — written solutions
+- Every book problem in `content/math/test/chNN.json` has `w`: a step-by-step written (লিখিত) solution using the easiest exam method (ধরি 100 / ঐকিক নিয়ম / simple equations). `s` keeps the short MCQ method, shown collapsed under it.
+- Every generator in `math/test/gen.js` also returns `w` (built from the same random values, so saved sets reproduce exactly).
