@@ -96,3 +96,8 @@ The content lives in JSON files inside the repo, so a git-based CMS such as Deca
 ### Daily math test — written solutions
 - Every book problem in `content/math/test/chNN.json` has `w`: a step-by-step written (লিখিত) solution using the easiest exam method (ধরি 100 / ঐকিক নিয়ম / simple equations). `s` keeps the short MCQ method, shown collapsed under it.
 - Every generator in `math/test/gen.js` also returns `w` (built from the same random values, so saved sets reproduce exactly).
+
+### বাংলাদেশ বিষয়াবলি — অধ্যায় ৩ (পাকিস্তান আমল ও মুক্তিযুদ্ধ)
+- `content/bd/ch03.json`: 10 parts, 38 events. Extra event blocks rendered by `bd/app.js`: `hubs` (year-centred date infographic), `dates` (dated steps), `six`, `bars`, `org`, `card`, `firsts`, `viz` (`sectors`, `sreshtho`, `titles`).
+- `content/bd/map.json`: 64-district outlines + 1971 sector data (from the bd-map project), used by the sector and Bir Sreshtho maps.
+- `content/bd/ch03-quiz.json`: 120 MCQs (54 past BCS) — route `#ch03-quiz`, modes: random 20 / BCS only / all / by part; best score in localStorage `bd-quiz`.
