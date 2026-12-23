@@ -177,3 +177,20 @@ u.bl{display:inline-block;min-width:60px;border-bottom:2px solid var(--red);text
 .mw .ma{margin-top:4px}.mw .ma b{color:var(--syn)}.mw .ma s{color:var(--red)}
 .mw .mb{font-size:14px;color:var(--soft);margin-top:2px}
 @media(max-width:560px){.ml{min-width:100%}.mybar{font-size:14px}}
+
+/* ---------- pronunciation ---------- */
+.spk{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;min-width:32px;padding:0;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--blue);cursor:pointer;vertical-align:middle;transition:background .15s,color .15s}
+.spk svg{width:17px;height:17px}
+.spk:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.spk.saying,.w.saying{animation:say 1s ease-in-out infinite}
+.spk.saying{background:var(--blue);color:#fff}
+@keyframes say{50%{box-shadow:0 0 0 5px rgba(31,58,147,.18)}}
+.wc .hd h3+.spk{align-self:center}
+.fc .big .spk{margin-left:10px;width:40px;height:40px;vertical-align:middle}.fc .big .spk svg{width:22px;height:22px}
+.why .spk{width:26px;height:26px;min-width:26px;margin:0 4px}.why .spk svg{width:14px;height:14px}
+.w.say{cursor:pointer;transition:transform .1s}
+.w.say:hover{transform:translateY(-1px);box-shadow:0 3px 8px -4px rgba(20,30,70,.35)}
+.w .wt{display:inline-flex;align-items:center;gap:4px}
+.w .si{display:inline-flex;font-style:normal;opacity:.45}.w .si svg{width:12px;height:12px}
+.rel.s .w .si{color:var(--syn)}.rel.a .w .si{color:var(--ant)}
+.w.say:hover .si,.w.saying .si{opacity:1}

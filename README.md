@@ -104,3 +104,6 @@ The content lives in JSON files inside the repo, so a git-based CMS such as Deca
 
 ### English — আমার কুইজ (My Quiz)
 Every vocabulary card (Synonym & Antonym, Idioms, Group Verbs, Prepositions, Foreign Phrases, One-word) has a **＋ কুইজে** button, and each deck page has a bulk “add all shown” button. `#my` lists the picked words with per-word ✓/✕ counts and sets up a quiz (section, weak words only, question types, 10–50 questions or one per word). Questions come only from the picked words: English meaning, Bengali meaning, synonym, antonym, meaning → word, and fill-in-the-blank for phrases. Every picked word is asked once before any repeats, a repeated word gets a different question type, and weak words come first. Stored in localStorage (`eng-v1`: `my`, `ms`, `mq`).
+
+### English — pronunciation
+Every headword has a 🔊 button and every synonym/antonym chip is clickable; both speak the word with the browser's built-in text-to-speech (Web Speech API — no audio files, works offline once the device has an English voice). Prefers a natural en-US/en-GB voice; tapping the same word again within 4 s plays it slower. Also on flashcards, the review front and the My Quiz explanation. Hidden if the browser has no speech support.

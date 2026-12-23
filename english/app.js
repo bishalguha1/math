@@ -14,6 +14,29 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const PARTS=['up','down','out','off','in','into','on','upon','over','away','back','through','after','for','with','at','by','about','across','to','from','of'];
 const view={deck:null,f:'all',part:'',mode:'list',lim:60,fi:0,flip:false};
 
+/* ---------- pronunciation (browser text-to-speech, no audio files) ---------- */
+const TTS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+let VOICE=null;
+function pickVoice(){
+  if(!TTS)return;const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
+  const score=v=>(/en[-_]US/i.test(v.lang)?4:/en[-_]GB/i.test(v.lang)?3:1)+(/natural|neural|online|google|samantha|aria|jenny|guy|libby|sonia/i.test(v.name)?5:0)+(v.localService===false?1:0);
+  VOICE=vs.sort((x,y)=>score(y)-score(x))[0]||null;
+}
+if(TTS){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+let lastSay='',lastT=0;
+function say(w,el){
+  if(!TTS)return;
+  const now=Date.now(),slow=w===lastSay&&now-lastT<4000;lastSay=w;lastT=now;   // tap again within a few seconds = slower
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(w.replace(/\(.*?\)/g,'').replace(/[‘’]/g,"'"));
+  if(VOICE){u.voice=VOICE;u.lang=VOICE.lang}else u.lang='en-US';
+  u.rate=slow?.55:.9;
+  if(el){el.classList.add('saying');u.onend=u.onerror=()=>el.classList.remove('saying');setTimeout(()=>el.classList.remove('saying'),4000)}
+  speechSynthesis.speak(u);
+}
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const spk=w=>TTS?'<button class="spk" data-say="'+esc(w)+'" title="উচ্চারণ শুনুন (আবার চাপলে ধীরে)" aria-label="'+esc(w)+' — উচ্চারণ শুনুন">'+SPK+'</button>':'';
+
 /* ---------- helpers ---------- */
 function en(s){return '<span lang="en">'+esc(s)+'</span>'}
 function hlz(it){                     // highlight using the cloze: word before the blank + answer
@@ -89,8 +112,8 @@ function filtered(id){
 function cardH(it,d){
   const s=S.c[it.id];
   const head=d==='oneword'
-    ? '<div class="def" lang="en">'+esc(it.df)+'</div><div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>'
-    : '<div class="hd"><h3>'+esc(it.w)+'</h3>'+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>';
+    ? '<div class="def" lang="en">'+esc(it.df)+'</div><div class="hd"><h3>'+esc(it.w)+'</h3>'+spk(it.w)+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>'
+    : '<div class="hd"><h3>'+esc(it.w)+'</h3>'+spk(it.w)+(it.p?'<span class="pos">'+esc(it.p)+'</span>':'')+IMP[it.imp||0]+'<span class="btns">'+myB(it)+addB(it)+'</span></div>';
   return '<article class="wc'+(s?' lrn':'')+'" id="c-'+esc(it.id)+'">'+head+
    (it.lit?'<div class="def">আক্ষরিক: <span lang="en">'+esc(it.lit)+'</span></div>':'')+
    '<div class="bn">'+esc(it.bn)+'</div>'+
@@ -104,7 +127,7 @@ function cardH(it,d){
 const rw=x=>Array.isArray(x)?x[0]:x;
 function relH(a,c,lbl){
   if(!a||!a.length)return '';
-  return '<div class="rel '+c+'"><b>'+lbl+'</b>'+a.map(x=>{const w=rw(x),b=Array.isArray(x)?x[1]:'';return '<span class="w"><span lang="en">'+esc(w)+'</span>'+(b?'<small>'+esc(b)+'</small>':'')+'</span>'}).join('')+'</div>';
+  return '<div class="rel '+c+'"><b>'+lbl+'</b>'+a.map(x=>{const w=rw(x),b=Array.isArray(x)?x[1]:'';return '<span class="w'+(TTS?' say':'')+'"'+(TTS?' data-say="'+esc(w)+'" title="উচ্চারণ শুনুন"':'')+'><span class="wt"><span lang="en">'+esc(w)+'</span>'+(TTS?'<i class="si">'+SPK+'</i>':'')+'</span>'+(b?'<small>'+esc(b)+'</small>':'')+'</span>'}).join('')+'</div>';
 }
 const IMP=['','<span class="imp i1" title="পরীক্ষায় এসেছে">✓ এসেছে</span>','<span class="imp i2" title="একাধিকবার বা সাম্প্রতিক পরীক্ষায় এসেছে">★ গুরুত্বপূর্ণ</span>','<span class="imp i3" title="বারবার, বিসিএসে বা ২০২১-এর পরের পরীক্ষায় এসেছে">🔥 সবচেয়ে গুরুত্বপূর্ণ</span>'];
 function addB(it){return inSRS(it.id)?'<button class="add in" data-add="'+esc(it.id)+'" title="রিভিউ থেকে সরান">✓ রিভিউতে আছে</button>':'<button class="add" data-add="'+esc(it.id)+'">＋ রিভিউতে যোগ</button>'}
@@ -140,7 +163,7 @@ function myBar(){const n=Object.keys(S.my).length;return n?'<a class="mybar" hre
 function fcH(a,id){
   if(view.fi>=a.length)view.fi=0;
   const it=a[view.fi];
-  const front=id==='oneword'?'<div class="cloze" lang="en">'+esc(it.df)+'</div><div class="hint">এক কথায় কী?</div>':'<div class="big">'+esc(it.w)+'</div><div class="hint">অর্থ মনে করুন, তারপর কার্ডে চাপুন</div>';
+  const front=id==='oneword'?'<div class="cloze" lang="en">'+esc(it.df)+'</div><div class="hint">এক কথায় কী?</div>':'<div class="big">'+esc(it.w)+spk(it.w)+'</div><div class="hint">অর্থ মনে করুন, তারপর কার্ডে চাপুন</div>';
   return '<div class="fcw"><div class="prog">'+bn(view.fi+1)+' / '+bn(a.length)+'</div><div class="fc" data-flip="1">'+front+
    (view.flip?'<div class="back">'+cardH(it,id).replace('<article class="wc','<div class="wc" style="border:0;padding:0"').replace(/<\/article>$/,'</div>')+'</div>':'')+
    '</div><div class="fcn"><button class="btn" data-fc="-1">← আগের</button><button class="btn pri" data-flip="1">'+(view.flip?'লুকান':'উত্তর দেখুন')+'</button><button class="btn" data-fc="1">পরের →</button><button class="btn" data-fc="r">এলোমেলো</button><button class="btn'+(inMy(it.id)?' pri':'')+'" data-my="'+esc(it.id)+'">'+(inMy(it.id)?'✓ কুইজে আছে':'＋ কুইজে যোগ')+'</button></div></div>';
@@ -196,7 +219,7 @@ function drawReview(){
   let front;
   if(x.deck==='oneword')front='<div class="cloze" lang="en">'+esc(it.df)+'</div><div class="hint">'+esc(it.bn)+' — ইংরেজি এক শব্দটি কী?</div>';
   else if(x.deck==='words'){const cz=cloze(it);front='<div class="hint">'+esc(dm.t)+'</div><div style="font-size:22px;font-weight:500">'+esc(it.bn)+'</div>'+(cz?'<div class="cloze" lang="en">'+cz+'</div>':'')+'<div class="hint">ইংরেজি শব্দটি মনে করুন</div>';}
-  else front='<div class="hint">'+esc(dm.t)+'</div><div class="big" style="font-size:30px">'+esc(it.w)+'</div><div class="hint">বাংলা অর্থ ও ব্যবহার মনে করুন</div>';
+  else front='<div class="hint">'+esc(dm.t)+'</div><div class="big" style="font-size:30px">'+esc(it.w)+spk(it.w)+'</div><div class="hint">বাংলা অর্থ ও ব্যবহার মনে করুন</div>';
   const g=[0,1,2,3].map(k=>{const d=ivl(c,k);return '<button class="g'+k+'" data-g="'+k+'">'+['আবার','কঠিন','পেরেছি','সহজ'][k]+'<small>'+(d?bn(d)+' দিন পর':'আজই আবার')+'</small></button>'}).join('');
   main.innerHTML='<div class="chead"><div><h2>প্রতিদিনের রিভিউ</h2><div class="en">'+bn(nd)+'টি বাকি'+(isNew?' · নতুন শব্দ':'')+'</div></div></div>'+
    '<div class="fcw"><div class="fc" data-rflip="1">'+front+
@@ -412,7 +435,7 @@ function drawMy(){
   const q=MQ.qs[MQ.i];
   main.innerHTML=head+'<div class="qz"><div class="prog">প্রশ্ন '+bn(MQ.i+1)+' / '+bn(MQ.qs.length)+' · সঠিক '+bn(MQ.ok)+'</div><div class="pbar"><i style="width:'+(MQ.i*100/MQ.qs.length)+'%"></i></div><div class="qq2"><div class="ty">'+esc(q.ty)+'</div><div class="st">'+q.st+'</div><div class="opts">'+
    q.o.map((o,k)=>{let c='';if(MQ.ans!=null){if(o===q.a)c=' ok';else if(k===MQ.ans)c=' no'}return '<button class="opt'+c+'" data-mo2="'+k+'"'+(MQ.ans!=null?' disabled':'')+(q.en?' lang="en"':'')+'><span class="ok-k">'+'কখগঘ'[k]+'</span>'+esc(o)+'</button>'}).join('')+'</div>'+
-   (MQ.ans!=null?'<div class="why"><b lang="en">'+esc(q.it.w)+'</b> — '+esc(q.it.bn)+(q.it.def?' · <span lang="en">'+esc(q.it.def)+'</span>':'')+relH(q.it.syn,'s','≈')+relH(q.it.ant,'a','≠')+(q.it.ex?'<div lang="en" class="mex">'+esc(q.it.ex)+'</div>':'')+(q.it.tip?'<div>🧠 '+esc(q.it.tip)+'</div>':'')+'</div><div class="fcn"><button class="btn pri" data-mnext="1">'+(MQ.i+1<MQ.qs.length?'পরের প্রশ্ন →':'ফলাফল দেখুন')+'</button></div>':'<p class="khint">কী-বোর্ডে ১–৪ চেপেও উত্তর দিতে পারেন</p>')+'</div></div>';
+   (MQ.ans!=null?'<div class="why"><b lang="en">'+esc(q.it.w)+'</b>'+spk(q.it.w)+' — '+esc(q.it.bn)+(q.it.def?' · <span lang="en">'+esc(q.it.def)+'</span>':'')+relH(q.it.syn,'s','≈')+relH(q.it.ant,'a','≠')+(q.it.ex?'<div lang="en" class="mex">'+esc(q.it.ex)+'</div>':'')+(q.it.tip?'<div>🧠 '+esc(q.it.tip)+'</div>':'')+'</div><div class="fcn"><button class="btn pri" data-mnext="1">'+(MQ.i+1<MQ.qs.length?'পরের প্রশ্ন →':'ফলাফল দেখুন')+'</button></div>':'<p class="khint">কী-বোর্ডে ১–৪ চেপেও উত্তর দিতে পারেন</p>')+'</div></div>';
 }
 function myAnswer(k){
   const q=MQ.qs[MQ.i];if(MQ.ans!=null)return;MQ.ans=k;
@@ -501,6 +524,7 @@ async function go(){
     else await home();
   }catch(e){main.innerHTML='<p class="empty">লোড করা যায়নি: '+esc(e.message)+'</p>';console.error(e)}
 }
+main.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s){e.stopPropagation();e.preventDefault();say(s.dataset.say,s)}},true);
 main.addEventListener('click',e=>{
   const ex=e.target.closest('.exq');if(ex){const a=ex.querySelector('.exa');a.hidden=!a.hidden;ex.classList.toggle('open',!a.hidden);return}
   const mo=e.target.closest('[data-mo]');
