@@ -26616,5 +26616,4237 @@
 }
 ],
 "mem": "ASSISTANT — যে পাশে দাঁড়িয়ে (sist = দাঁড়ানো) সাহায্য করে 🤝।"
+},
+"w-atrocious": {
+"core": {
+"en": "Extremely cruel or wicked; (informal) very bad in quality.",
+"bn": "অর্থাৎ, নৃশংস, জঘন্য — অত্যন্ত নিষ্ঠুর; (কথ্য) খুবই নিম্নমানের।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Crimes",
+"tb": "অপরাধ",
+"ex": [
+"The atrocious crimes of 1971 shocked the world.",
+"It was an atrocious act of cruelty."
+],
+"bn": "একাত্তরের নৃশংস অপরাধ বিশ্বকে স্তম্ভিত করেছিল।"
+},
+{
+"ic": "🌧️",
+"t": "Very bad (informal)",
+"tb": "খুব খারাপ (কথ্য)",
+"ex": [
+"The weather was atrocious.",
+"His handwriting is atrocious."
+],
+"bn": "আবহাওয়া ছিল জঘন্য।"
+},
+{
+"ic": "🛣️",
+"t": "Conditions",
+"tb": "অবস্থা",
+"ex": [
+"The roads are in atrocious condition.",
+"Workers faced atrocious conditions."
+],
+"bn": "রাস্তাগুলো ভয়াবহ অবস্থায় আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"atrocious",
+"নৃশংস; জঘন্য",
+"crime, weather"
+],
+[
+"heinous",
+"ঘৃণ্য",
+"crime"
+],
+[
+"brutal",
+"পাশবিক",
+"attack"
+],
+[
+"kind / humane / admirable",
+"দয়ালু, মানবিক (বিপরীত)",
+"act"
+]
+],
+"ex": [
+[
+"Murder is a heinous crime.",
+"হত্যা একটি ঘৃণ্য অপরাধ।"
+]
+],
+"note": "Noun: atrocity (নৃশংসতা) — বহুবচনে atrocities।"
+},
+"pat": {
+"rows": [
+[
+"atrocious + crime/act/conditions",
+"atrocious conditions"
+]
+],
+"tip": "Noun: atrocity।",
+"forms": [
+[
+"Adjective",
+"atrocious"
+],
+[
+"Noun",
+"atrocity"
+]
+]
+},
+"err": [
+[
+"It was an atrocious act of kindness.",
+"It was an act of great kindness.",
+"বিরোধ।"
+],
+[
+"atrocius",
+"atrocious",
+"বানান।"
+]
+],
+"acad": [
+[
+"The atrocities committed in 1971 have been documented as genocide.",
+"১৯৭১ সালে সংঘটিত নৃশংসতা গণহত্যা হিসেবে নথিভুক্ত হয়েছে।"
+],
+[
+"Atrocious working conditions led to new labour reforms.",
+"জঘন্য কর্মপরিবেশ নতুন শ্রম সংস্কারের জন্ম দিয়েছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘atrocious’ is —",
+"o": [
+"heinous",
+"humane",
+"kind"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘atrocious’ is —",
+"o": [
+"brutal",
+"humane",
+"cruel"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"atrocity",
+"atrociousness only",
+"atrocism"
+],
+"a": 0
+}
+],
+"mem": "ATROCIOUS → ATROCITY = নৃশংসতা ⚠️।"
+},
+"w-audacious": {
+"core": {
+"en": "Showing a willingness to take bold risks; daring (can also mean disrespectfully bold).",
+"bn": "অর্থাৎ, দুঃসাহসী — ঝুঁকি নিতে ভয় পায় না; আবার কখনো বেপরোয়া বা ধৃষ্ট।"
+},
+"ctx": [
+{
+"ic": "🎯",
+"t": "Plans",
+"tb": "পরিকল্পনা",
+"ex": [
+"It was an audacious plan.",
+"The guerrillas carried out an audacious attack."
+],
+"bn": "গেরিলারা দুঃসাহসী অভিযান চালাল।"
+},
+{
+"ic": "🚀",
+"t": "Goals",
+"tb": "লক্ষ্য",
+"ex": [
+"The company set audacious targets.",
+"Building the Padma Bridge was audacious."
+],
+"bn": "পদ্মা সেতু নির্মাণ ছিল দুঃসাহসী উদ্যোগ।"
+},
+{
+"ic": "😳",
+"t": "Impudence",
+"tb": "ধৃষ্টতা",
+"ex": [
+"What an audacious lie!",
+"His audacious remark offended the elders."
+],
+"bn": "কী দুঃসাহসী মিথ্যা!"
+}
+],
+"cmp": {
+"rows": [
+[
+"audacious",
+"দুঃসাহসী; ধৃষ্ট",
+"plan, lie"
+],
+[
+"bold",
+"সাহসী",
+"decision"
+],
+[
+"daring",
+"দুঃসাহসী",
+"rescue"
+],
+[
+"timid / cautious / cowardly",
+"ভীরু, সতর্ক (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"The timid boy never spoke in class.",
+"ভীরু ছেলেটি ক্লাসে কখনো কথা বলত না।"
+]
+],
+"note": "Noun: audacity (দুঃসাহস; ধৃষ্টতা — He had the audacity to…)।"
+},
+"pat": {
+"rows": [
+[
+"an audacious + plan/attempt",
+"an audacious attempt"
+],
+[
+"have the audacity to + verb",
+"had the audacity to lie"
+]
+],
+"tip": "Noun: audacity।",
+"forms": [
+[
+"Adjective",
+"audacious"
+],
+[
+"Noun",
+"audacity"
+]
+]
+},
+"err": [
+[
+"The audacious soldier was too timid to fight.",
+"The timid soldier was too scared to fight.",
+"বিপরীত।"
+],
+[
+"audacius",
+"audacious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Operation Jackpot was one of the most audacious naval operations of 1971.",
+"অপারেশন জ্যাকপট ছিল ১৯৭১-এর সবচেয়ে দুঃসাহসী নৌ-অভিযানগুলোর একটি।"
+],
+[
+"Audacious goals can inspire innovation if backed by planning.",
+"পরিকল্পনা থাকলে দুঃসাহসী লক্ষ্য উদ্ভাবনে অনুপ্রেরণা দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘audacious’ is —",
+"o": [
+"daring",
+"timid",
+"cautious"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘audacious’ is —",
+"o": [
+"bold",
+"timid",
+"fearless"
+],
+"a": 1
+},
+{
+"q": "He had the _____ to call me a liar.",
+"o": [
+"audacity",
+"audacious",
+"audit"
+],
+"a": 0
+}
+],
+"mem": "AUDACIOUS → ‘অদম্য সাহসী’ — ঝুঁকির মুখে ঝাঁপ 🦅।"
+},
+"w-augment": {
+"core": {
+"en": "To make something greater by adding to it; increase.",
+"bn": "অর্থাৎ, বৃদ্ধি করা — কিছু যোগ করে পরিমাণ বা মাত্রা বাড়ানো।"
+},
+"ctx": [
+{
+"ic": "💰",
+"t": "Income",
+"tb": "আয়",
+"ex": [
+"He took a part-time job to augment his income.",
+"Remittance augments family income."
+],
+"bn": "আয় বাড়াতে সে খণ্ডকালীন চাকরি নিল।"
+},
+{
+"ic": "⚡",
+"t": "Capacity",
+"tb": "সক্ষমতা",
+"ex": [
+"New plants will augment power supply.",
+"The army augmented its forces."
+],
+"bn": "নতুন কেন্দ্র বিদ্যুৎ সরবরাহ বাড়াবে।"
+},
+{
+"ic": "📱",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"Augmented reality adds digital images to the real world.",
+"AI can augment human work."
+],
+"bn": "অগমেন্টেড রিয়ালিটি বাস্তব দৃশ্যে ডিজিটাল ছবি যোগ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"augment",
+"বৃদ্ধি করা (যোগ করে)",
+"income, supply"
+],
+[
+"increase",
+"বাড়ানো",
+"price"
+],
+[
+"boost",
+"চাঙ্গা করা",
+"economy"
+],
+[
+"decrease / reduce / diminish",
+"কমানো (বিপরীত)",
+"cost"
+]
+],
+"ex": [
+[
+"The firm reduced costs.",
+"প্রতিষ্ঠানটি খরচ কমাল।"
+]
+],
+"note": "Noun: augmentation; augmented reality (AR)।"
+},
+"pat": {
+"rows": [
+[
+"augment + income/supply/forces",
+"augment revenue"
+]
+],
+"tip": "formal শব্দ।",
+"forms": [
+[
+"Verb",
+"augment / augmented"
+],
+[
+"Noun",
+"augmentation"
+]
+]
+},
+"err": [
+[
+"augument",
+"augment",
+"বানান।"
+],
+[
+"They augmented costs by cutting them.",
+"They reduced costs by cutting them.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Solar power can augment electricity supply in remote areas.",
+"সৌরবিদ্যুৎ প্রত্যন্ত এলাকায় বিদ্যুৎ সরবরাহ বাড়াতে পারে।"
+],
+[
+"Revenue must be augmented to finance development without excessive borrowing.",
+"অতিরিক্ত ঋণ ছাড়া উন্নয়নে অর্থায়নে রাজস্ব বাড়াতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘augment’ is —",
+"o": [
+"increase",
+"reduce",
+"diminish"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘augment’ is —",
+"o": [
+"boost",
+"decrease",
+"enlarge"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"augmentation",
+"augmention",
+"augmentance"
+],
+"a": 0
+}
+],
+"mem": "AUG-MENT → AUGUST মাসে নদীর পানি বাড়ে 🌊⬆️।"
+},
+"w-authentic": {
+"core": {
+"en": "Genuine and real; known to be true or original.",
+"bn": "অর্থাৎ, খাঁটি, প্রামাণিক — আসল ও সত্য বলে প্রমাণিত।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Documents",
+"tb": "দলিল",
+"ex": [
+"The certificate is authentic.",
+"Historians verified the authentic letter."
+],
+"bn": "সনদটি আসল।"
+},
+{
+"ic": "🍛",
+"t": "Food and culture",
+"tb": "খাবার ও সংস্কৃতি",
+"ex": [
+"This restaurant serves authentic Old Dhaka biryani.",
+"Authentic jamdani is handwoven."
+],
+"bn": "এখানে খাঁটি পুরান ঢাকার বিরিয়ানি পাওয়া যায়।"
+},
+{
+"ic": "📰",
+"t": "Information",
+"tb": "তথ্য",
+"ex": [
+"Use authentic sources in your essay.",
+"Is this news authentic?"
+],
+"bn": "রচনায় প্রামাণিক উৎস ব্যবহার করো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"authentic",
+"খাঁটি, প্রামাণিক",
+"document, food"
+],
+[
+"genuine",
+"আসল",
+"leather"
+],
+[
+"valid",
+"বৈধ",
+"ticket"
+],
+[
+"fake / spurious / counterfeit",
+"নকল, জাল (বিপরীত)",
+"note"
+]
+],
+"ex": [
+[
+"Counterfeit notes were seized.",
+"জাল নোট জব্দ করা হলো।"
+]
+],
+"note": "Noun: authenticity; verb: authenticate (সত্যায়ন করা)।"
+},
+"pat": {
+"rows": [
+[
+"an authentic + document/source/dish",
+"an authentic source"
+]
+],
+"tip": "Verb: authenticate।",
+"forms": [
+[
+"Adjective",
+"authentic"
+],
+[
+"Noun",
+"authenticity"
+],
+[
+"Verb",
+"authenticate"
+]
+]
+},
+"err": [
+[
+"The authentic note was counterfeit.",
+"The counterfeit note was fake.",
+"বিরোধ।"
+],
+[
+"autentic",
+"authentic",
+"বানান (th)।"
+]
+],
+"acad": [
+[
+"Students should cite authentic sources to avoid spreading misinformation.",
+"ভুয়া তথ্য ছড়ানো এড়াতে শিক্ষার্থীদের প্রামাণিক উৎস উল্লেখ করা উচিত।"
+],
+[
+"GI tags protect authentic products like jamdani and Rajshahi silk.",
+"ভৌগোলিক নির্দেশক জামদানি ও রাজশাহী সিল্কের মতো খাঁটি পণ্যকে সুরক্ষা দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘authentic’ is —",
+"o": [
+"genuine",
+"fake",
+"spurious"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘authentic’ is —",
+"o": [
+"real",
+"counterfeit",
+"valid"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"authenticity",
+"authentication only",
+"authentism"
+],
+"a": 0
+}
+],
+"mem": "AUTHOR নিজে সই করেছে = AUTHENTIC — আসল ✅।"
+},
+"w-aversion": {
+"core": {
+"en": "A strong dislike or unwillingness.",
+"bn": "অর্থাৎ, বিতৃষ্ণা, অনীহা — তীব্র অপছন্দ বা অনিচ্ছা।"
+},
+"ctx": [
+{
+"ic": "🙅",
+"t": "Dislike",
+"tb": "অপছন্দ",
+"ex": [
+"He has an aversion to spicy food.",
+"She has an aversion to crowds."
+],
+"bn": "ঝাল খাবারে তার অনীহা।"
+},
+{
+"ic": "📉",
+"t": "Risk",
+"tb": "ঝুঁকি",
+"ex": [
+"Investors showed risk aversion.",
+"Banks' aversion to risk limits lending."
+],
+"bn": "বিনিয়োগকারীরা ঝুঁকি এড়ানোর প্রবণতা দেখালেন।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"He has an aversion to hard work.",
+"An aversion to change slows reform."
+],
+"bn": "পরিবর্তনে অনীহা সংস্কারকে ধীর করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"aversion",
+"বিতৃষ্ণা",
+"food, risk"
+],
+[
+"antipathy",
+"বিরাগ",
+"person"
+],
+[
+"distaste",
+"অরুচি",
+"violence"
+],
+[
+"liking / fondness / attraction",
+"পছন্দ, আকর্ষণ (বিপরীত)",
+"music"
+]
+],
+"ex": [
+[
+"She has a fondness for music.",
+"সংগীতের প্রতি তার অনুরাগ আছে।"
+]
+],
+"note": "aversion TO; adjective averse (to)।"
+},
+"pat": {
+"rows": [
+[
+"an aversion to + noun/V-ing",
+"an aversion to waking early"
+],
+[
+"risk aversion",
+"high risk aversion"
+]
+],
+"tip": "Adjective: averse।",
+"forms": [
+[
+"Noun",
+"aversion"
+],
+[
+"Adjective",
+"averse"
+]
+]
+},
+"err": [
+[
+"an aversion for sweets",
+"an aversion to sweets",
+"to।"
+],
+[
+"He has an aversion to music, so he loves concerts.",
+"He loves music, so he loves concerts.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Risk aversion among banks makes it hard for start-ups to get credit.",
+"ব্যাংকের ঝুঁকি এড়ানোর প্রবণতা স্টার্টআপের ঋণ পাওয়া কঠিন করে।"
+],
+[
+"An aversion to reading among youth worries educators.",
+"তরুণদের পড়ার প্রতি অনীহা শিক্ষাবিদদের চিন্তিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘aversion’ is —",
+"o": [
+"antipathy",
+"fondness",
+"liking"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘aversion’ is —",
+"o": [
+"distaste",
+"fondness",
+"dislike"
+],
+"a": 1
+},
+{
+"q": "He has an aversion _____ noise.",
+"o": [
+"to",
+"for",
+"from"
+],
+"a": 0
+}
+],
+"mem": "A-VERSION → মুখ ফিরিয়ে নেওয়া (verse = turn) 🙅।"
+},
+"w-benevolent": {
+"core": {
+"en": "Kind, helpful and generous to others.",
+"bn": "অর্থাৎ, পরোপকারী, দয়ালু — অন্যের মঙ্গল চায় ও সাহায্য করে এমন।"
+},
+"ctx": [
+{
+"ic": "🤲",
+"t": "Charity",
+"tb": "দান",
+"ex": [
+"A benevolent man built a school in the village.",
+"The benevolent fund helps poor students."
+],
+"bn": "এক পরোপকারী ব্যক্তি গ্রামে স্কুল গড়লেন।"
+},
+{
+"ic": "👑",
+"t": "Rulers",
+"tb": "শাসক",
+"ex": [
+"He was a benevolent ruler.",
+"Benevolent leadership earns trust."
+],
+"bn": "তিনি ছিলেন দয়ালু শাসক।"
+},
+{
+"ic": "🙂",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"She gave a benevolent smile.",
+"Benevolent neighbours helped after the fire."
+],
+"bn": "আগুনের পর দয়ালু প্রতিবেশীরা সাহায্য করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"benevolent",
+"পরোপকারী",
+"man, fund"
+],
+[
+"charitable",
+"দানশীল",
+"trust"
+],
+[
+"philanthropic",
+"মানবহিতৈষী",
+"foundation"
+],
+[
+"malevolent / cruel",
+"অনিষ্টকামী, নিষ্ঠুর (বিপরীত)",
+"spirit"
+]
+],
+"ex": [
+[
+"The witch had a malevolent smile.",
+"ডাইনির হাসি ছিল অনিষ্টকর।"
+]
+],
+"note": "BENE (ভালো) ↔ MALE (খারাপ) — benevolent ↔ malevolent।"
+},
+"pat": {
+"rows": [
+[
+"a benevolent + person/fund/ruler",
+"a benevolent fund"
+]
+],
+"tip": "Noun: benevolence।",
+"forms": [
+[
+"Adjective",
+"benevolent"
+],
+[
+"Noun",
+"benevolence"
+]
+]
+},
+"err": [
+[
+"The benevolent king tortured his people.",
+"The cruel king tortured his people.",
+"বিপরীত।"
+],
+[
+"benevolant",
+"benevolent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Benevolent funds support families of deceased government employees.",
+"কল্যাণ তহবিল মৃত সরকারি কর্মচারীদের পরিবারকে সহায়তা করে।"
+],
+[
+"Philanthropy by benevolent citizens complements state welfare.",
+"পরোপকারী নাগরিকদের দান রাষ্ট্রীয় কল্যাণ কার্যক্রমের পরিপূরক।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘benevolent’ is —",
+"o": [
+"charitable",
+"malevolent",
+"cruel"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘benevolent’ is —",
+"o": [
+"kind",
+"malevolent",
+"philanthropic"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"benevolence",
+"benevolency",
+"benevolentness"
+],
+"a": 0
+}
+],
+"mem": "BENE (ভালো — benefit) + VOLENT (ইচ্ছা) = ভালো চায় যে 🤲।"
+},
+"w-biased": {
+"core": {
+"en": "Unfairly favouring one side or person over another; prejudiced.",
+"bn": "অর্থাৎ, পক্ষপাতদুষ্ট — অন্যায্যভাবে একপক্ষকে সমর্থন করে এমন।"
+},
+"ctx": [
+{
+"ic": "📰",
+"t": "Media",
+"tb": "গণমাধ্যম",
+"ex": [
+"The report was biased.",
+"Biased news misleads readers."
+],
+"bn": "প্রতিবেদনটি পক্ষপাতদুষ্ট ছিল।"
+},
+{
+"ic": "⚖️",
+"t": "Judges and referees",
+"tb": "বিচারক ও রেফারি",
+"ex": [
+"The referee was accused of being biased.",
+"A judge must not be biased."
+],
+"bn": "বিচারক পক্ষপাতদুষ্ট হতে পারেন না।"
+},
+{
+"ic": "🏢",
+"t": "Workplace",
+"tb": "কর্মক্ষেত্র",
+"ex": [
+"Biased hiring hurts merit.",
+"She felt the boss was biased against her."
+],
+"bn": "পক্ষপাতমূলক নিয়োগ মেধার ক্ষতি করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"biased",
+"পক্ষপাতদুষ্ট",
+"report, judge"
+],
+[
+"partial",
+"পক্ষপাতী",
+"referee"
+],
+[
+"prejudiced",
+"পূর্বধারণাপুষ্ট",
+"attitude"
+],
+[
+"impartial / neutral / unbiased",
+"নিরপেক্ষ (বিপরীত)",
+"judge"
+]
+],
+"ex": [
+[
+"A judge must be impartial.",
+"বিচারককে নিরপেক্ষ হতে হবে।"
+]
+],
+"note": "biased AGAINST / IN FAVOUR OF / TOWARDS।"
+},
+"pat": {
+"rows": [
+[
+"be biased against/towards + someone",
+"biased against women"
+]
+],
+"tip": "Noun: bias।",
+"forms": [
+[
+"Adjective",
+"biased"
+],
+[
+"Noun / Verb",
+"bias"
+]
+]
+},
+"err": [
+[
+"biased to women (against)",
+"biased against women",
+"against।"
+],
+[
+"The biased judge was completely impartial.",
+"The biased judge favoured one side.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Biased recruitment undermines public trust in institutions.",
+"পক্ষপাতমূলক নিয়োগ প্রতিষ্ঠানের প্রতি জনআস্থা নষ্ট করে।"
+],
+[
+"AI systems can be biased if trained on unfair data.",
+"অন্যায্য তথ্যে প্রশিক্ষিত হলে কৃত্রিম বুদ্ধিমত্তাও পক্ষপাতদুষ্ট হতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘biased’ is —",
+"o": [
+"prejudiced",
+"impartial",
+"neutral"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘biased’ is —",
+"o": [
+"partial",
+"impartial",
+"one-sided"
+],
+"a": 1
+},
+{
+"q": "The manager was biased _____ her.",
+"o": [
+"against",
+"on",
+"with"
+],
+"a": 0
+}
+],
+"mem": "BIAS → দাঁড়িপাল্লা এক দিকে হেলে থাকা ⚖️↘️।"
+},
+"w-bizarre": {
+"core": {
+"en": "Very strange or unusual.",
+"bn": "অর্থাৎ, অদ্ভুত, বিচিত্র — একেবারে অস্বাভাবিক।"
+},
+"ctx": [
+{
+"ic": "😵",
+"t": "Events",
+"tb": "ঘটনা",
+"ex": [
+"It was a bizarre accident.",
+"A bizarre thing happened today."
+],
+"bn": "আজ এক অদ্ভুত ঘটনা ঘটল।"
+},
+{
+"ic": "👗",
+"t": "Appearance",
+"tb": "চেহারা",
+"ex": [
+"He wore a bizarre costume.",
+"The building has a bizarre design."
+],
+"bn": "সে এক অদ্ভুত পোশাক পরেছিল।"
+},
+{
+"ic": "🗣️",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"His bizarre behaviour worried us.",
+"She gave a bizarre excuse."
+],
+"bn": "সে এক অদ্ভুত অজুহাত দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bizarre",
+"অদ্ভুত",
+"event, costume"
+],
+[
+"weird",
+"আজব",
+"noise"
+],
+[
+"eccentric",
+"খামখেয়ালি",
+"person"
+],
+[
+"normal / ordinary / usual",
+"স্বাভাবিক (বিপরীত)",
+"day"
+]
+],
+"ex": [
+[
+"He is an eccentric old man.",
+"সে এক খামখেয়ালি বৃদ্ধ।"
+]
+],
+"note": "bizarre (অদ্ভুত) ≠ bazaar (বাজার) — বানান ও উচ্চারণ কাছাকাছি।"
+},
+"pat": {
+"rows": [
+[
+"a bizarre + event/idea",
+"a bizarre idea"
+]
+],
+"tip": "উচ্চারণ: ‘বিজার’।",
+"forms": [
+[
+"Adjective",
+"bizarre"
+]
+]
+},
+"err": [
+[
+"We went to the bizarre to buy vegetables.",
+"We went to the bazaar to buy vegetables.",
+"বাজার = bazaar।"
+],
+[
+"It was a bizarre, completely ordinary day.",
+"It was a completely ordinary day.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Bizarre rumours on social media can spark real violence.",
+"সামাজিক মাধ্যমের অদ্ভুত গুজব বাস্তবে সহিংসতা উসকে দিতে পারে।"
+],
+[
+"The bizarre rules confused applicants.",
+"অদ্ভুত নিয়মগুলো আবেদনকারীদের বিভ্রান্ত করল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘bizarre’ is —",
+"o": [
+"weird",
+"normal",
+"usual"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘bizarre’ is —",
+"o": [
+"strange",
+"ordinary",
+"odd"
+],
+"a": 1
+},
+{
+"q": "A market is a —",
+"o": [
+"bazaar",
+"bizarre",
+"bizzare"
+],
+"a": 0
+}
+],
+"mem": "BIZARRE → ‘বিজার’ — বাজারে (bazaar) দেখা অদ্ভুত জিনিস 🤪।"
+},
+"w-bless": {
+"core": {
+"en": "To ask God to protect someone or something; to make holy; (be blessed with) to be lucky to have something.",
+"bn": "অর্থাৎ, আশীর্বাদ করা — কারও মঙ্গল কামনা করা; পবিত্র করা; (be blessed with) কোনো কিছুর সৌভাগ্য পাওয়া।"
+},
+"ctx": [
+{
+"ic": "🙏",
+"t": "Prayers",
+"tb": "প্রার্থনা",
+"ex": [
+"Mother blessed me before the exam.",
+"May God bless you."
+],
+"bn": "পরীক্ষার আগে মা আমাকে দোয়া করলেন।"
+},
+{
+"ic": "🌾",
+"t": "Gifts of nature",
+"tb": "প্রকৃতির দান",
+"ex": [
+"Bangladesh is blessed with fertile land.",
+"She is blessed with a sweet voice."
+],
+"bn": "বাংলাদেশ উর্বর ভূমির আশীর্বাদপুষ্ট।"
+},
+{
+"ic": "🤧",
+"t": "Everyday",
+"tb": "দৈনন্দিন",
+"ex": [
+"‘Bless you!’ he said when I sneezed.",
+"Count your blessings."
+],
+"bn": "হাঁচি দিলে ইংরেজিতে ‘Bless you!’ বলা হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bless",
+"আশীর্বাদ করা",
+"child, couple"
+],
+[
+"consecrate",
+"পবিত্র করা",
+"temple"
+],
+[
+"favour",
+"অনুগ্রহ করা",
+"fortune"
+],
+[
+"curse / damn",
+"অভিশাপ দেওয়া (বিপরীত)",
+"enemy"
+]
+],
+"ex": [
+[
+"The witch cursed the prince.",
+"ডাইনি রাজকুমারকে অভিশাপ দিল।"
+]
+],
+"note": "be blessed WITH something। Noun: blessing।"
+},
+"pat": {
+"rows": [
+[
+"bless + someone",
+"bless the child"
+],
+[
+"be blessed with + noun",
+"blessed with talent"
+]
+],
+"tip": "Noun: blessing (a blessing in disguise)।",
+"forms": [
+[
+"Verb",
+"bless / blessed (blest)"
+],
+[
+"Noun",
+"blessing"
+]
+]
+},
+"err": [
+[
+"Bangladesh is blessed by fertile land.",
+"Bangladesh is blessed with fertile land.",
+"with।"
+],
+[
+"The angry man blessed his enemy with curses.",
+"The angry man cursed his enemy.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Bangladesh is blessed with abundant water resources but must manage them wisely.",
+"বাংলাদেশ প্রচুর পানিসম্পদের অধিকারী, তবে তা বিচক্ষণভাবে ব্যবস্থাপনা করতে হবে।"
+],
+[
+"Countries blessed with natural resources still need good governance to prosper.",
+"প্রাকৃতিক সম্পদে সমৃদ্ধ দেশকেও সমৃদ্ধির জন্য সুশাসন প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘bless’ is —",
+"o": [
+"praise",
+"curse",
+"favour"
+],
+"a": 1
+},
+{
+"q": "She is blessed _____ a good memory.",
+"o": [
+"with",
+"by",
+"of"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"blessing",
+"blessness",
+"blissful"
+],
+"a": 0
+}
+],
+"mem": "BLESS → মাথায় হাত রেখে দোয়া 🙏✨।"
+},
+"w-bombastic": {
+"core": {
+"en": "Using high-sounding, pompous language with little meaning.",
+"bn": "অর্থাৎ, বাগাড়ম্বরপূর্ণ — জাঁকালো, ভারী শব্দে ভরা কিন্তু সারবস্তু কম।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speeches",
+"tb": "বক্তৃতা",
+"ex": [
+"His bombastic speech impressed no one.",
+"Politicians often make bombastic promises."
+],
+"bn": "তার বাগাড়ম্বরপূর্ণ বক্তৃতা কাউকে মুগ্ধ করেনি।"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Avoid bombastic language in essays.",
+"The article was bombastic and empty."
+],
+"bn": "রচনায় বাগাড়ম্বর এড়িয়ে চলো।"
+},
+{
+"ic": "📺",
+"t": "Advertising",
+"tb": "বিজ্ঞাপন",
+"ex": [
+"The advertisement made bombastic claims.",
+"Bombastic slogans hide weak products."
+],
+"bn": "বিজ্ঞাপনে বাগাড়ম্বরপূর্ণ দাবি ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bombastic",
+"বাগাড়ম্বরপূর্ণ",
+"speech, claim"
+],
+[
+"pompous",
+"আড়ম্বরপূর্ণ, দাম্ভিক",
+"official"
+],
+[
+"grandiloquent",
+"জমকালো ভাষায়",
+"orator"
+],
+[
+"simple / plain / modest",
+"সহজ, সরল (বিপরীত)",
+"language"
+]
+],
+"ex": [
+[
+"Use plain English.",
+"সহজ ইংরেজি ব্যবহার করো।"
+]
+],
+"note": "Noun: bombast (বাগাড়ম্বর)। BOMB-এর মতো শব্দ, ভেতরে ফাঁপা।"
+},
+"pat": {
+"rows": [
+[
+"bombastic + speech/language/claims",
+"bombastic rhetoric"
+]
+],
+"tip": "Noun: bombast।",
+"forms": [
+[
+"Adjective",
+"bombastic"
+],
+[
+"Noun",
+"bombast"
+]
+]
+},
+"err": [
+[
+"His bombastic speech was simple and modest.",
+"His speech was simple and modest.",
+"বিরোধ।"
+],
+[
+"bombestic",
+"bombastic",
+"বানান।"
+]
+],
+"acad": [
+[
+"Bombastic promises without implementation erode public trust.",
+"বাস্তবায়নহীন বাগাড়ম্বরপূর্ণ প্রতিশ্রুতি জনআস্থা নষ্ট করে।"
+],
+[
+"Good academic writing is clear rather than bombastic.",
+"ভালো একাডেমিক লেখা বাগাড়ম্বরপূর্ণ নয়, স্পষ্ট।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘bombastic’ is —",
+"o": [
+"pompous",
+"plain",
+"simple"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘bombastic’ is —",
+"o": [
+"grandiloquent",
+"plain",
+"inflated"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"bombast",
+"bombardment",
+"bombasticity"
+],
+"a": 0
+}
+],
+"mem": "BOMB-ASTIC → বোমার মতো শব্দ, ভেতরে ফাঁকা 💣🎈।"
+},
+"w-brevity": {
+"core": {
+"en": "The use of few words; shortness of time or expression.",
+"bn": "অর্থাৎ, সংক্ষিপ্ততা — অল্প কথায় প্রকাশ; সময়ের স্বল্পতা।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Brevity is the soul of wit.",
+"Write with clarity and brevity."
+],
+"bn": "সংক্ষিপ্ততাই রসবোধের প্রাণ।"
+},
+{
+"ic": "🎤",
+"t": "Speeches",
+"tb": "বক্তৃতা",
+"ex": [
+"The audience liked the brevity of his speech.",
+"For brevity, I will skip the details."
+],
+"bn": "সংক্ষেপের জন্য বিস্তারিত বাদ দিচ্ছি।"
+},
+{
+"ic": "⏳",
+"t": "Time",
+"tb": "সময়",
+"ex": [
+"The brevity of life makes it precious.",
+"Despite its brevity, the visit was useful."
+],
+"bn": "জীবনের ক্ষণস্থায়িত্বই একে মূল্যবান করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"brevity",
+"সংক্ষিপ্ততা",
+"speech, life"
+],
+[
+"conciseness",
+"সংক্ষিপ্ত ও সারগর্ভ",
+"writing"
+],
+[
+"succinctness",
+"সংহত প্রকাশ",
+"answer"
+],
+[
+"verbosity / wordiness",
+"বাগাড়ম্বর, শব্দবাহুল্য (বিপরীত)",
+"essay"
+]
+],
+"ex": [
+[
+"Verbosity makes essays boring.",
+"শব্দবাহুল্য রচনাকে একঘেয়ে করে।"
+]
+],
+"note": "শেক্সপিয়রের Hamlet থেকে: Brevity is the soul of wit। Adjective: brief।"
+},
+"pat": {
+"rows": [
+[
+"for brevity / for the sake of brevity",
+"for the sake of brevity"
+]
+],
+"tip": "Adjective: brief।",
+"forms": [
+[
+"Noun",
+"brevity"
+],
+[
+"Adjective",
+"brief"
+]
+]
+},
+"err": [
+[
+"His brevity made the speech three hours long.",
+"His verbosity made the speech three hours long.",
+"বিপরীত।"
+],
+[
+"brevety",
+"brevity",
+"বানান।"
+]
+],
+"acad": [
+[
+"Precis writing tests a candidate's ability to combine brevity with accuracy.",
+"সারাংশ লিখন প্রার্থীর সংক্ষিপ্ততা ও নির্ভুলতা মেলানোর সক্ষমতা যাচাই করে।"
+],
+[
+"Official letters should value brevity and clarity.",
+"সরকারি চিঠিতে সংক্ষিপ্ততা ও স্পষ্টতাকে গুরুত্ব দেওয়া উচিত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘brevity’ is —",
+"o": [
+"conciseness",
+"verbosity",
+"wordiness"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘brevity’ is —",
+"o": [
+"shortness",
+"verbosity",
+"succinctness"
+],
+"a": 1
+},
+{
+"q": "‘Brevity is the soul of _____.’",
+"o": [
+"wit",
+"life",
+"art"
+],
+"a": 0
+}
+],
+"mem": "BREV ≈ BRIEF → সংক্ষেপে বলো ✂️।"
+},
+"w-brochure": {
+"core": {
+"en": "A small thin book or magazine with pictures and information about a product, place or service.",
+"bn": "অর্থাৎ, পুস্তিকা — কোনো পণ্য, স্থান বা সেবা সম্পর্কে ছবি ও তথ্যসংবলিত ছোট বই।"
+},
+"ctx": [
+{
+"ic": "🏖️",
+"t": "Travel",
+"tb": "ভ্রমণ",
+"ex": [
+"The travel brochure showed Cox's Bazar.",
+"Pick up a brochure at the counter."
+],
+"bn": "ভ্রমণ পুস্তিকায় কক্সবাজারের ছবি ছিল।"
+},
+{
+"ic": "🎓",
+"t": "Education",
+"tb": "শিক্ষা",
+"ex": [
+"The university sent me its admission brochure.",
+"Read the brochure before applying."
+],
+"bn": "আবেদনের আগে পুস্তিকাটি পড়ো।"
+},
+{
+"ic": "🏢",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"The company printed a new product brochure.",
+"Brochures were distributed at the fair."
+],
+"bn": "মেলায় পুস্তিকা বিতরণ করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"brochure",
+"পুস্তিকা (ছবিসহ, প্রচারমূলক)",
+"travel, product"
+],
+[
+"pamphlet",
+"প্রচারপত্র (ছোট পুস্তিকা)",
+"campaign"
+],
+[
+"leaflet",
+"লিফলেট (এক পাতা)",
+"notice"
+],
+[
+"booklet",
+"ছোট বই",
+"guide"
+]
+],
+"ex": [
+[
+"Activists handed out leaflets.",
+"কর্মীরা লিফলেট বিতরণ করলেন।"
+]
+],
+"note": "ফরাসি শব্দ; উচ্চারণ: ‘ব্রোশার’।"
+},
+"pat": {
+"rows": [
+[
+"a brochure about/on + noun",
+"a brochure about the course"
+]
+],
+"tip": "বহুবচন: brochures।",
+"forms": [
+[
+"Noun",
+"brochure"
+]
+]
+},
+"err": [
+[
+"broshure",
+"brochure",
+"বানান।"
+],
+[
+"a brochure of 500 pages",
+"a thick book of 500 pages",
+"brochure ছোট হয়।"
+]
+],
+"acad": [
+[
+"Tourism brochures can promote lesser-known heritage sites.",
+"পর্যটন পুস্তিকা কম পরিচিত ঐতিহ্যবাহী স্থানের প্রচার করতে পারে।"
+],
+[
+"Digital brochures reduce paper waste.",
+"ডিজিটাল পুস্তিকা কাগজের অপচয় কমায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘brochure’ is —",
+"o": [
+"pamphlet",
+"novel",
+"dictionary"
+],
+"a": 0
+},
+{
+"q": "A single printed sheet of information is a —",
+"o": [
+"leaflet",
+"brochure",
+"manual"
+],
+"a": 0
+},
+{
+"q": "Correct spelling:",
+"o": [
+"brochure",
+"broshure",
+"brocure"
+],
+"a": 0
+}
+],
+"mem": "BROCHURE → ‘ব্রোশার’ — হোটেলের কাউন্টারে রাখা রঙিন বই 📘।"
+},
+"w-bustle": {
+"core": {
+"en": "Excited activity and movement; (verb) to move busily.",
+"bn": "অর্থাৎ, ব্যস্ততা, হইচই — কর্মচঞ্চলতা; (ক্রিয়া) ব্যস্তভাবে চলাফেরা করা।"
+},
+"ctx": [
+{
+"ic": "🏙️",
+"t": "Cities",
+"tb": "শহর",
+"ex": [
+"I love the hustle and bustle of Dhaka.",
+"The market was full of bustle."
+],
+"bn": "ঢাকার ব্যস্ত কোলাহল আমার ভালো লাগে।"
+},
+{
+"ic": "🎉",
+"t": "Festivals",
+"tb": "উৎসব",
+"ex": [
+"There was much bustle before Eid.",
+"Shops bustled with customers."
+],
+"bn": "ঈদের আগে ব্যাপক ব্যস্ততা ছিল।"
+},
+{
+"ic": "🏠",
+"t": "Home",
+"tb": "ঘর",
+"ex": [
+"Mother bustled about the kitchen.",
+"The house bustled with guests."
+],
+"bn": "মা রান্নাঘরে ব্যস্তভাবে ঘোরাফেরা করছিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bustle",
+"কর্মচাঞ্চল্য",
+"market, city"
+],
+[
+"hustle and bustle",
+"কোলাহল ও ব্যস্ততা",
+"city life"
+],
+[
+"commotion",
+"হইচই, গোলমাল",
+"crowd"
+],
+[
+"quiet / calm / inactivity",
+"নীরবতা, শান্তি (বিপরীত)",
+"village"
+]
+],
+"ex": [
+[
+"The village was calm and quiet.",
+"গ্রামটি শান্ত ও নীরব ছিল।"
+]
+],
+"note": "hustle and bustle — জোড়া বাগধারা। Adjective: bustling (ব্যস্ত)।"
+},
+"pat": {
+"rows": [
+[
+"the hustle and bustle of + place",
+"the hustle and bustle of city life"
+],
+[
+"bustle with + people",
+"bustled with shoppers"
+]
+],
+"tip": "Adjective: bustling।",
+"forms": [
+[
+"Noun / Verb",
+"bustle"
+],
+[
+"Adjective",
+"bustling"
+]
+]
+},
+"err": [
+[
+"The bustling market was empty and silent.",
+"The bustling market was crowded and noisy.",
+"বিরোধ।"
+],
+[
+"bussle",
+"bustle",
+"বানান (t নীরব)।"
+]
+],
+"acad": [
+[
+"Many migrants are drawn to the bustle of urban economic hubs.",
+"অনেক অভিবাসী শহুরে অর্থনৈতিক কেন্দ্রের কর্মচাঞ্চল্যে আকৃষ্ট হন।"
+],
+[
+"Bustling local markets reflect a vibrant informal economy.",
+"ব্যস্ত স্থানীয় বাজার প্রাণবন্ত অনানুষ্ঠানিক অর্থনীতির প্রতিফলন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘bustle’ is —",
+"o": [
+"commotion",
+"quiet",
+"calm"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘bustle’ is —",
+"o": [
+"activity",
+"quiet",
+"stir"
+],
+"a": 1
+},
+{
+"q": "The market was _____ with people.",
+"o": [
+"bustling",
+"bustled off",
+"bustle"
+],
+"a": 0
+}
+],
+"mem": "BUS-TLE → বাসস্ট্যান্ডের ভিড় আর হইচই 🚌🗣️।"
+},
+"w-callous": {
+"core": {
+"en": "Showing no concern for other people's feelings or suffering; cruel and insensitive.",
+"bn": "অর্থাৎ, নির্দয়, অনুভূতিহীন — অন্যের কষ্টে সাড়া দেয় না এমন।"
+},
+"ctx": [
+{
+"ic": "💔",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"His callous remark hurt the victims.",
+"It was callous to laugh at her pain."
+],
+"bn": "তার নির্দয় মন্তব্য ভুক্তভোগীদের আহত করল।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"Callous officials ignored the flood victims.",
+"The callous response angered the public."
+],
+"bn": "নির্দয় কর্মকর্তারা বন্যার্তদের উপেক্ষা করলেন।"
+},
+{
+"ic": "🏭",
+"t": "Employers",
+"tb": "মালিক",
+"ex": [
+"Callous owners ignored safety warnings.",
+"Callous disregard for workers led to the disaster."
+],
+"bn": "শ্রমিকদের প্রতি নির্দয় অবহেলাই দুর্ঘটনা ঘটাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"callous",
+"নির্দয়, অনুভূতিহীন",
+"remark, disregard"
+],
+[
+"heartless",
+"হৃদয়হীন",
+"act"
+],
+[
+"insensitive",
+"অসংবেদনশীল",
+"joke"
+],
+[
+"compassionate / sensitive / kind",
+"সহানুভূতিশীল (বিপরীত)",
+"doctor"
+]
+],
+"ex": [
+[
+"Nurses must be compassionate.",
+"নার্সদের সহানুভূতিশীল হতে হয়।"
+]
+],
+"note": "callous disregard — প্রচলিত গঠন। callus (noun) = কড়া পড়া চামড়া।"
+},
+"pat": {
+"rows": [
+[
+"callous + remark/disregard/attitude",
+"callous disregard for safety"
+]
+],
+"tip": "Noun: callousness।",
+"forms": [
+[
+"Adjective",
+"callous"
+],
+[
+"Noun",
+"callousness"
+]
+]
+},
+"err": [
+[
+"The callous nurse comforted every patient kindly.",
+"The compassionate nurse comforted every patient kindly.",
+"বিপরীত।"
+],
+[
+"callus attitude",
+"callous attitude",
+"বানান।"
+]
+],
+"acad": [
+[
+"Callous disregard for building codes caused the factory collapse.",
+"নির্মাণবিধির প্রতি নির্দয় অবহেলাই কারখানা ধসের কারণ।"
+],
+[
+"Public services must replace callous attitudes with empathy.",
+"সরকারি সেবায় নির্দয় মনোভাবের জায়গায় সহমর্মিতা আনতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘callous’ is —",
+"o": [
+"heartless",
+"compassionate",
+"kind"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘callous’ is —",
+"o": [
+"insensitive",
+"compassionate",
+"unfeeling"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"callousness",
+"callosity only",
+"callousity"
+],
+"a": 0
+}
+],
+"mem": "CALLUS (কড়া পড়া চামড়া) → মনেও কড়া পড়েছে, অনুভূতি নেই 🪨।"
+},
+"w-capable": {
+"core": {
+"en": "Having the ability, skill or power to do something.",
+"bn": "অর্থাৎ, সক্ষম, দক্ষ — কিছু করার সামর্থ্য বা দক্ষতা আছে এমন।"
+},
+"ctx": [
+{
+"ic": "👩‍💼",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"She is a capable manager.",
+"He is capable of handling pressure."
+],
+"bn": "সে একজন দক্ষ ব্যবস্থাপক।"
+},
+{
+"ic": "🏭",
+"t": "Systems",
+"tb": "ব্যবস্থা",
+"ex": [
+"The port is capable of handling large ships.",
+"The machine is capable of high speed."
+],
+"bn": "বন্দরটি বড় জাহাজ সামলাতে সক্ষম।"
+},
+{
+"ic": "⚠️",
+"t": "Potential",
+"tb": "সম্ভাবনা",
+"ex": [
+"He is capable of anything when angry.",
+"Is she capable of lying?"
+],
+"bn": "রেগে গেলে সে যা খুশি করতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"capable (of + V-ing)",
+"সক্ষম",
+"manager, port"
+],
+[
+"able (to + V)",
+"পারদর্শী",
+"swimmer"
+],
+[
+"competent",
+"যোগ্য",
+"staff"
+],
+[
+"incapable / incompetent / inept",
+"অক্ষম, অযোগ্য (বিপরীত)",
+"worker"
+]
+],
+"ex": [
+[
+"The new clerk is incompetent.",
+"নতুন কেরানি অযোগ্য।"
+]
+],
+"note": "capable OF + V-ing; able TO + V — পরীক্ষার প্রিয় ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"be capable of + noun/V-ing",
+"capable of winning"
+],
+[
+"a capable + person",
+"a capable leader"
+]
+],
+"tip": "Noun: capability।",
+"forms": [
+[
+"Adjective",
+"capable"
+],
+[
+"Noun",
+"capability"
+]
+]
+},
+"err": [
+[
+"She is capable to manage it.",
+"She is capable of managing it.",
+"of + V-ing।"
+],
+[
+"The capable worker couldn't do anything.",
+"The incapable worker couldn't do anything.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"A capable civil service is essential for effective governance.",
+"কার্যকর শাসনের জন্য দক্ষ সিভিল সার্ভিস অপরিহার্য।"
+],
+[
+"Women are fully capable of leading in every sector.",
+"নারীরা প্রতিটি খাতে নেতৃত্ব দিতে পুরোপুরি সক্ষম।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘capable’ is —",
+"o": [
+"competent",
+"incapable",
+"inept"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘capable’ is —",
+"o": [
+"able",
+"incompetent",
+"adept"
+],
+"a": 1
+},
+{
+"q": "He is capable _____ doing it.",
+"o": [
+"of",
+"to",
+"for"
+],
+"a": 0
+}
+],
+"mem": "CAPABLE → CAP (মাথা) — মাথা খাটিয়ে পারে 🧢💪।"
+},
+"w-capricious": {
+"core": {
+"en": "Changing mood or behaviour suddenly and without reason; unpredictable.",
+"bn": "অর্থাৎ, খামখেয়ালি — হঠাৎ অকারণে মত বা আচরণ বদলায় এমন; অনিশ্চিত।"
+},
+"ctx": [
+{
+"ic": "👤",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"The capricious boss changed the plan daily.",
+"She is too capricious to rely on."
+],
+"bn": "খামখেয়ালি বস প্রতিদিন পরিকল্পনা বদলান।"
+},
+{
+"ic": "🌦️",
+"t": "Weather",
+"tb": "আবহাওয়া",
+"ex": [
+"The weather in April is capricious.",
+"Capricious rains damage crops."
+],
+"bn": "এপ্রিলের আবহাওয়া খামখেয়ালি।"
+},
+{
+"ic": "📈",
+"t": "Markets",
+"tb": "বাজার",
+"ex": [
+"The share market is capricious.",
+"Capricious policies scare investors."
+],
+"bn": "খামখেয়ালি নীতি বিনিয়োগকারীদের ভয় দেখায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"capricious",
+"খামখেয়ালি",
+"boss, weather"
+],
+[
+"fickle",
+"চঞ্চলমতি",
+"friend"
+],
+[
+"whimsical",
+"খেয়ালি",
+"idea"
+],
+[
+"steady / consistent / stable",
+"স্থির, ধারাবাহিক (বিপরীত)",
+"policy"
+]
+],
+"ex": [
+[
+"We need a stable policy.",
+"আমাদের স্থিতিশীল নীতি দরকার।"
+]
+],
+"note": "Noun: caprice (খেয়াল)।"
+},
+"pat": {
+"rows": [
+[
+"a capricious + ruler/weather/market",
+"a capricious market"
+]
+],
+"tip": "Noun: caprice; capriciousness।",
+"forms": [
+[
+"Adjective",
+"capricious"
+],
+[
+"Noun",
+"caprice"
+]
+]
+},
+"err": [
+[
+"His capricious and consistent decisions",
+"His consistent decisions",
+"বিরোধ।"
+],
+[
+"caprisious",
+"capricious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Capricious policy changes discourage long-term investment.",
+"খামখেয়ালি নীতি পরিবর্তন দীর্ঘমেয়াদি বিনিয়োগ নিরুৎসাহিত করে।"
+],
+[
+"Farmers suffer from increasingly capricious monsoon patterns.",
+"ক্রমেই খামখেয়ালি বর্ষার কারণে কৃষকেরা ক্ষতিগ্রস্ত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘capricious’ is —",
+"o": [
+"fickle",
+"steady",
+"stable"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘capricious’ is —",
+"o": [
+"whimsical",
+"consistent",
+"erratic"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"caprice",
+"capricity",
+"caprision"
+],
+"a": 0
+}
+],
+"mem": "CAPRI ≈ ছাগল (ল্যাটিন capra) — ছাগলের মতো লাফিয়ে এদিক-ওদিক 🐐।"
+},
+"w-castigate": {
+"core": {
+"en": "To criticise or punish someone severely.",
+"bn": "অর্থাৎ, কঠোর সমালোচনা করা বা শাস্তি দেওয়া।"
+},
+"ctx": [
+{
+"ic": "📰",
+"t": "Criticism",
+"tb": "সমালোচনা",
+"ex": [
+"The press castigated the minister.",
+"Critics castigated the film."
+],
+"bn": "গণমাধ্যম মন্ত্রীর তীব্র সমালোচনা করল।"
+},
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The court castigated the police for negligence.",
+"The judge castigated the lawyer."
+],
+"bn": "অবহেলার জন্য আদালত পুলিশকে কঠোর ভর্ৎসনা করলেন।"
+},
+{
+"ic": "👨‍🏫",
+"t": "Teachers",
+"tb": "শিক্ষক",
+"ex": [
+"The teacher castigated him for cheating.",
+"Don't castigate children harshly."
+],
+"bn": "নকলের জন্য শিক্ষক তাকে কঠোর শাস্তি দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"castigate",
+"কঠোর সমালোচনা/শাস্তি",
+"minister, student"
+],
+[
+"chastise",
+"তিরস্কার/শাসন করা",
+"child"
+],
+[
+"rebuke",
+"ভর্ৎসনা করা",
+"staff"
+],
+[
+"extol / praise / commend",
+"প্রশংসা করা (বিপরীত)",
+"hero"
+]
+],
+"ex": [
+[
+"The poem extols nature.",
+"কবিতাটি প্রকৃতির প্রশংসা করে।"
+]
+],
+"note": "castigate someone FOR something। Noun: castigation।"
+},
+"pat": {
+"rows": [
+[
+"castigate + someone + for + noun/V-ing",
+"castigated him for lying"
+]
+],
+"tip": "formal শব্দ।",
+"forms": [
+[
+"Verb",
+"castigate / castigated"
+],
+[
+"Noun",
+"castigation"
+]
+]
+},
+"err": [
+[
+"They castigated him for his heroism with praise.",
+"They praised him for his heroism.",
+"বিরোধ।"
+],
+[
+"castigate him about lying",
+"castigate him for lying",
+"for।"
+]
+],
+"acad": [
+[
+"The High Court castigated authorities for failing to protect rivers.",
+"নদী রক্ষায় ব্যর্থতার জন্য হাইকোর্ট কর্তৃপক্ষকে কঠোর ভর্ৎসনা করেন।"
+],
+[
+"Constructive feedback works better than castigating employees publicly.",
+"প্রকাশ্যে কর্মীদের কঠোর সমালোচনার চেয়ে গঠনমূলক মতামত বেশি কার্যকর।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘castigate’ is —",
+"o": [
+"chastise",
+"extol",
+"praise"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘castigate’ is —",
+"o": [
+"rebuke",
+"commend",
+"criticize"
+],
+"a": 1
+},
+{
+"q": "The court castigated the police _____ negligence.",
+"o": [
+"for",
+"about",
+"with"
+],
+"a": 0
+}
+],
+"mem": "CAST-I-GATE → গেটের (GATE) বাইরে ছুড়ে (CAST) ফেলার মতো তিরস্কার 🚪💢।"
+},
+"w-celibacy": {
+"core": {
+"en": "The state of remaining unmarried, especially as a religious vow.",
+"bn": "অর্থাৎ, কৌমার্য, অবিবাহিত থাকার ব্রত — বিশেষত ধর্মীয় কারণে আজীবন বিয়ে না করা।"
+},
+"ctx": [
+{
+"ic": "⛪",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"Catholic priests take a vow of celibacy.",
+"Buddhist monks practise celibacy."
+],
+"bn": "বৌদ্ধ ভিক্ষুরা কৌমার্যব্রত পালন করেন।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Some saints chose lifelong celibacy.",
+"Celibacy was common in monasteries."
+],
+"bn": "মঠে কৌমার্যব্রত প্রচলিত ছিল।"
+},
+{
+"ic": "📝",
+"t": "Exam pair",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"Celibacy (noun) / celibate (person or adjective).",
+"Its opposite is matrimony."
+],
+"bn": "বিপরীত শব্দ matrimony (বিবাহ)।"
+}
+],
+"cmp": {
+"rows": [
+[
+"celibacy",
+"কৌমার্যব্রত",
+"priest, monk"
+],
+[
+"bachelorhood",
+"অবিবাহিত অবস্থা (পুরুষ)",
+"young man"
+],
+[
+"abstinence",
+"বিরত থাকা",
+"food, habits"
+],
+[
+"marriage / matrimony",
+"বিবাহ (বিপরীত)",
+"couple"
+]
+],
+"ex": [
+[
+"They entered into matrimony.",
+"তারা বিবাহবন্ধনে আবদ্ধ হলেন।"
+]
+],
+"note": "Adjective/person: celibate।"
+},
+"pat": {
+"rows": [
+[
+"a vow of celibacy",
+"take a vow of celibacy"
+]
+],
+"tip": "Uncountable noun।",
+"forms": [
+[
+"Noun",
+"celibacy"
+],
+[
+"Adjective / Noun",
+"celibate"
+]
+]
+},
+"err": [
+[
+"The priest's celibacy means he is married.",
+"The priest's celibacy means he remains unmarried.",
+"অর্থ।"
+],
+[
+"celebacy",
+"celibacy",
+"বানান।"
+]
+],
+"acad": [
+[
+"Several monastic traditions require celibacy as a spiritual discipline.",
+"কয়েকটি সন্ন্যাস-ঐতিহ্যে আধ্যাত্মিক অনুশাসন হিসেবে কৌমার্য বাধ্যতামূলক।"
+],
+[
+"Historians study how celibacy shaped medieval religious institutions.",
+"ইতিহাসবিদেরা গবেষণা করেন কৌমার্য কীভাবে মধ্যযুগীয় ধর্মীয় প্রতিষ্ঠানকে প্রভাবিত করেছিল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘celibacy’ is —",
+"o": [
+"bachelorhood",
+"matrimony",
+"marriage"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘celibacy’ is —",
+"o": [
+"abstinence",
+"matrimony",
+"chastity"
+],
+"a": 1
+},
+{
+"q": "A person who remains unmarried by vow is —",
+"o": [
+"celibate",
+"celebrity",
+"celestial"
+],
+"a": 0
+}
+],
+"mem": "CELIBACY ≠ CELEBRATE — বিয়ের উৎসব নেই, শুধু ব্রত 🧘।"
+},
+"w-celibate": {
+"core": {
+"en": "(Adjective/noun) Remaining unmarried, especially for religious reasons; a person who does so.",
+"bn": "অর্থাৎ, অবিবাহিত (ব্রতধারী) — বিশেষত ধর্মীয় কারণে আজীবন অবিবাহিত; এমন ব্যক্তি।"
+},
+"ctx": [
+{
+"ic": "🧘",
+"t": "Monks",
+"tb": "সন্ন্যাসী",
+"ex": [
+"Monks remain celibate.",
+"He lived a celibate life in the monastery."
+],
+"bn": "সন্ন্যাসীরা অবিবাহিত থাকেন।"
+},
+{
+"ic": "⛪",
+"t": "Priests",
+"tb": "যাজক",
+"ex": [
+"Catholic priests are celibate.",
+"A celibate priest serves the parish."
+],
+"bn": "ক্যাথলিক যাজকেরা অবিবাহিত থাকেন।"
+},
+{
+"ic": "📝",
+"t": "Grammar",
+"tb": "ব্যাকরণ",
+"ex": [
+"‘Celibate’ is adjective or noun; ‘celibacy’ is noun.",
+"He is a celibate. / He is celibate."
+],
+"bn": "celibate বিশেষণ ও বিশেষ্য দুটোই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"celibate",
+"অবিবাহিত (ব্রতধারী)",
+"monk"
+],
+[
+"single / unmarried",
+"অবিবাহিত (সাধারণ)",
+"person"
+],
+[
+"bachelor / spinster",
+"অবিবাহিত পুরুষ / নারী",
+"person"
+],
+[
+"married / wedded",
+"বিবাহিত (বিপরীত)",
+"couple"
+]
+],
+"ex": [
+[
+"She is still single.",
+"সে এখনো অবিবাহিত।"
+]
+],
+"note": "celibate (ব্রতে) vs single (শুধু অবিবাহিত)।"
+},
+"pat": {
+"rows": [
+[
+"be/remain celibate",
+"remain celibate"
+],
+[
+"a celibate + life/priest",
+"a celibate life"
+]
+],
+"tip": "Noun: celibacy।",
+"forms": [
+[
+"Adjective / Noun",
+"celibate"
+],
+[
+"Noun",
+"celibacy"
+]
+]
+},
+"err": [
+[
+"The celibate monk has three children and a wife.",
+"The married man has three children and a wife.",
+"বিরোধ।"
+],
+[
+"celebate",
+"celibate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Celibate monastic communities preserved manuscripts during the Middle Ages.",
+"মধ্যযুগে অবিবাহিত সন্ন্যাসী সম্প্রদায় পাণ্ডুলিপি সংরক্ষণ করেছিল।"
+],
+[
+"Religious celibates often devote their lives to service and learning.",
+"ধর্মীয় ব্রতধারীরা প্রায়ই সেবা ও শিক্ষায় জীবন উৎসর্গ করেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘celibate’ is —",
+"o": [
+"unmarried",
+"married",
+"wedded"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘celibate’ is —",
+"o": [
+"single",
+"married",
+"chaste"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘celibate’ is —",
+"o": [
+"celibacy",
+"celibation",
+"celibatism"
+],
+"a": 0
+}
+],
+"mem": "CELIBATE → মন্দির-মঠে ব্রতধারী, সংসার নেই 🧘‍♂️।"
+},
+"w-censure": {
+"core": {
+"en": "(Verb) To express strong official disapproval or criticism; (noun) formal disapproval.",
+"bn": "অর্থাৎ, তিরস্কার করা, নিন্দা জানানো — আনুষ্ঠানিকভাবে কঠোর অসন্তোষ প্রকাশ; (বিশেষ্য) নিন্দা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"Parliament passed a censure motion against the minister.",
+"The member was censured for misconduct."
+],
+"bn": "সংসদ মন্ত্রীর বিরুদ্ধে নিন্দা প্রস্তাব পাস করল।"
+},
+{
+"ic": "⚖️",
+"t": "Professional bodies",
+"tb": "পেশাজীবী সংগঠন",
+"ex": [
+"The bar council censured the lawyer.",
+"The doctor faced censure from the medical council."
+],
+"bn": "বার কাউন্সিল আইনজীবীকে তিরস্কার করল।"
+},
+{
+"ic": "🌍",
+"t": "International",
+"tb": "আন্তর্জাতিক",
+"ex": [
+"The UN censured the attacks.",
+"The country faced global censure."
+],
+"bn": "দেশটি বৈশ্বিক নিন্দার মুখে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"censure",
+"আনুষ্ঠানিক নিন্দা/তিরস্কার",
+"minister, lawyer"
+],
+[
+"reprimand",
+"আনুষ্ঠানিক ভর্ৎসনা",
+"employee"
+],
+[
+"condemn",
+"তীব্র নিন্দা করা",
+"violence"
+],
+[
+"praise / approve / commend",
+"প্রশংসা/অনুমোদন (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"The government condemned the attack.",
+"সরকার হামলার তীব্র নিন্দা জানাল।"
+]
+],
+"note": "censure (নিন্দা) ≠ censor (প্রকাশ নিয়ন্ত্রণ/কাটছাঁট) — বানানের ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"censure + someone + for + noun/V-ing",
+"censured for negligence"
+],
+[
+"a motion of censure / censure motion",
+"a censure motion"
+]
+],
+"tip": "Verb ও noun একই রূপ।",
+"forms": [
+[
+"Verb / Noun",
+"censure"
+]
+]
+},
+"err": [
+[
+"The film was censured, so scenes were cut.",
+"The film was censored, so scenes were cut.",
+"কাটছাঁট = censor।"
+],
+[
+"censured him about negligence",
+"censured him for negligence",
+"for।"
+]
+],
+"acad": [
+[
+"Parliamentary committees can censure ministries for misusing funds.",
+"সংসদীয় কমিটি অর্থের অপব্যবহারের জন্য মন্ত্রণালয়কে তিরস্কার করতে পারে।"
+],
+[
+"International censure pressured the regime to allow aid.",
+"আন্তর্জাতিক নিন্দা শাসকগোষ্ঠীকে সাহায্য প্রবেশে চাপ দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘censure’ is —",
+"o": [
+"reprimand",
+"praise",
+"commend"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘censure’ is —",
+"o": [
+"condemn",
+"approve",
+"criticize"
+],
+"a": 1
+},
+{
+"q": "To cut parts of a film is to —",
+"o": [
+"censor",
+"censure",
+"sensor"
+],
+"a": 0
+}
+],
+"mem": "CEN-SURE → নিন্দা ‘SURE’ — নিশ্চিতভাবে আনুষ্ঠানিক তিরস্কার 📢।"
+},
+"w-circumvent": {
+"core": {
+"en": "To find a clever way of avoiding a rule, law or difficulty.",
+"bn": "অর্থাৎ, কৌশলে এড়ানো — নিয়ম, আইন বা বাধাকে চালাকি করে পাশ কাটানো।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Rules and law",
+"tb": "নিয়ম ও আইন",
+"ex": [
+"They tried to circumvent the tax law.",
+"Companies circumvent rules through loopholes."
+],
+"bn": "তারা কর আইন কৌশলে এড়াতে চেষ্টা করল।"
+},
+{
+"ic": "🚧",
+"t": "Obstacles",
+"tb": "বাধা",
+"ex": [
+"Engineers circumvented the problem with a new design.",
+"The road circumvents the town centre."
+],
+"bn": "প্রকৌশলীরা নতুন নকশায় সমস্যাটি এড়িয়ে গেলেন।"
+},
+{
+"ic": "💻",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"Users circumvent censorship with VPNs.",
+"Hackers circumvented the security system."
+],
+"bn": "হ্যাকাররা নিরাপত্তাব্যবস্থা পাশ কাটাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"circumvent",
+"কৌশলে এড়ানো",
+"law, rule"
+],
+[
+"evade",
+"ফাঁকি দেওয়া",
+"tax"
+],
+[
+"bypass",
+"পাশ কাটিয়ে যাওয়া",
+"road, rule"
+],
+[
+"comply with / confront",
+"মেনে চলা / মুখোমুখি হওয়া (বিপরীত)",
+"law, problem"
+]
+],
+"ex": [
+[
+"He evaded paying tax.",
+"সে কর ফাঁকি দিল।"
+]
+],
+"note": "CIRCUM (চারপাশ) + VENT (যাওয়া) — চারপাশ ঘুরে যাওয়া।"
+},
+"pat": {
+"rows": [
+[
+"circumvent + law/rule/restriction",
+"circumvent sanctions"
+]
+],
+"tip": "Noun: circumvention।",
+"forms": [
+[
+"Verb",
+"circumvent / circumvented"
+],
+[
+"Noun",
+"circumvention"
+]
+]
+},
+"err": [
+[
+"He circumvented the law by obeying it fully.",
+"He complied with the law fully.",
+"বিরোধ।"
+],
+[
+"circumvant",
+"circumvent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Strong monitoring prevents businesses from circumventing environmental laws.",
+"শক্তিশালী তদারকি প্রতিষ্ঠানকে পরিবেশ আইন কৌশলে এড়ানো থেকে বিরত রাখে।"
+],
+[
+"Shell companies are often used to circumvent tax obligations.",
+"কর দায় এড়াতে প্রায়ই ভুয়া কোম্পানি ব্যবহার করা হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘circumvent’ is —",
+"o": [
+"evade",
+"obey",
+"comply"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘circumvent’ is —",
+"o": [
+"bypass",
+"comply",
+"avoid"
+],
+"a": 1
+},
+{
+"q": "‘Circum’ means —",
+"o": [
+"around",
+"under",
+"across"
+],
+"a": 0
+}
+],
+"mem": "CIRCUM (চারপাশ — circle) → নিয়মের চারপাশ দিয়ে ঘুরে চলে যাওয়া 🔄।"
+},
+"w-clandestine": {
+"core": {
+"en": "Kept secret or done secretly, especially because it is illegal or not approved.",
+"bn": "অর্থাৎ, গোপন, লুকিয়ে করা — বিশেষত অবৈধ বা অননুমোদিত বলে।"
+},
+"ctx": [
+{
+"ic": "🕵️",
+"t": "Secret activities",
+"tb": "গোপন কার্যক্রম",
+"ex": [
+"They held clandestine meetings at night.",
+"A clandestine network smuggled gold."
+],
+"bn": "তারা রাতে গোপন বৈঠক করত।"
+},
+{
+"ic": "🎖️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Freedom fighters ran clandestine radio stations.",
+"Clandestine leaflets spread during the movement."
+],
+"bn": "আন্দোলনের সময় গোপন প্রচারপত্র ছড়াত।"
+},
+{
+"ic": "⚖️",
+"t": "Illegal trade",
+"tb": "অবৈধ ব্যবসা",
+"ex": [
+"Clandestine factories produce fake medicines.",
+"Police raided a clandestine drug lab."
+],
+"bn": "পুলিশ একটি গোপন মাদক কারখানায় অভিযান চালাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"clandestine",
+"গোপন (প্রায়ই অবৈধ)",
+"meeting, trade"
+],
+[
+"covert",
+"গুপ্ত",
+"operation"
+],
+[
+"furtive",
+"চোরাগোপ্তা",
+"glance"
+],
+[
+"open / overt / public",
+"প্রকাশ্য (বিপরীত)",
+"meeting"
+]
+],
+"ex": [
+[
+"He gave a furtive glance.",
+"সে চোরা চোখে তাকাল।"
+]
+],
+"note": "covert ↔ overt — দুটোই মনে রাখো।"
+},
+"pat": {
+"rows": [
+[
+"a clandestine + meeting/operation/network",
+"a clandestine operation"
+]
+],
+"tip": "উচ্চারণ: ‘ক্ল্যান-ডেস-টিন’।",
+"forms": [
+[
+"Adjective",
+"clandestine"
+]
+]
+},
+"err": [
+[
+"The clandestine meeting was broadcast live on TV.",
+"The public meeting was broadcast live on TV.",
+"বিরোধ।"
+],
+[
+"clandestin",
+"clandestine",
+"বানান।"
+]
+],
+"acad": [
+[
+"Clandestine human trafficking networks exploit poor migrants.",
+"গোপন মানবপাচার চক্র দরিদ্র অভিবাসীদের শোষণ করে।"
+],
+[
+"During 1971, clandestine guerrilla cells operated in occupied Dhaka.",
+"১৯৭১ সালে অবরুদ্ধ ঢাকায় গোপন গেরিলা দল সক্রিয় ছিল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘clandestine’ is —",
+"o": [
+"covert",
+"overt",
+"public"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘clandestine’ is —",
+"o": [
+"secret",
+"overt",
+"furtive"
+],
+"a": 1
+},
+{
+"q": "A secret operation is a _____ operation.",
+"o": [
+"clandestine",
+"clarified",
+"clean"
+],
+"a": 0
+}
+],
+"mem": "CLAN-DESTINE → গোত্রের (CLAN) গোপন নিয়তি — বাইরের কেউ জানে না 🤫।"
+},
+"w-climax": {
+"core": {
+"en": "The most intense, exciting or important point of something.",
+"bn": "অর্থাৎ, চরম মুহূর্ত, চূড়ান্ত পর্যায় — কোনো কিছুর সবচেয়ে উত্তেজনাপূর্ণ বা গুরুত্বপূর্ণ অংশ।"
+},
+"ctx": [
+{
+"ic": "🎬",
+"t": "Stories",
+"tb": "গল্প",
+"ex": [
+"The film reaches its climax in the final scene.",
+"The climax of the novel is surprising."
+],
+"bn": "শেষ দৃশ্যে চলচ্চিত্রটি চরম মুহূর্তে পৌঁছায়।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The Liberation War was the climax of the struggle for independence.",
+"The movement reached its climax in 1969."
+],
+"bn": "মুক্তিযুদ্ধ ছিল স্বাধীনতা সংগ্রামের চূড়ান্ত পর্যায়।"
+},
+{
+"ic": "⚽",
+"t": "Sports and events",
+"tb": "খেলা ও অনুষ্ঠান",
+"ex": [
+"The festival's climax was the fireworks.",
+"The match came to a thrilling climax."
+],
+"bn": "উৎসবের চূড়ান্ত আকর্ষণ ছিল আতশবাজি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"climax",
+"চরম মুহূর্ত",
+"film, movement"
+],
+[
+"peak",
+"শীর্ষবিন্দু",
+"career"
+],
+[
+"culmination",
+"পরিণতি, চূড়ান্ত ফল",
+"efforts"
+],
+[
+"anticlimax / nadir",
+"প্রত্যাশাভঙ্গের পরিণতি / সর্বনিম্ন বিন্দু (বিপরীত)",
+"story"
+]
+],
+"ex": [
+[
+"The ending was an anticlimax.",
+"সমাপ্তিটা ছিল হতাশাজনক।"
+]
+],
+"note": "Adjective: climactic (≠ climatic = জলবায়ু-সংক্রান্ত)।"
+},
+"pat": {
+"rows": [
+[
+"reach/come to a climax",
+"reached its climax"
+],
+[
+"the climax of + noun",
+"the climax of the story"
+]
+],
+"tip": "climactic (চূড়ান্ত) vs climatic (জলবায়ুগত) — ফাঁদ।",
+"forms": [
+[
+"Noun",
+"climax"
+],
+[
+"Adjective",
+"climactic"
+]
+]
+},
+"err": [
+[
+"The climatic scene of the film",
+"The climactic scene of the film",
+"climactic।"
+],
+[
+"The story's climax was its dull opening line.",
+"The story's climax was its most intense point.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"The mass uprising of 1969 marked a climax in the Bengali nationalist movement.",
+"১৯৬৯-এর গণঅভ্যুত্থান বাঙালি জাতীয়তাবাদী আন্দোলনের এক চূড়ান্ত পর্যায় ছিল।"
+],
+[
+"Good essays build arguments towards a strong climax.",
+"ভালো রচনা যুক্তিগুলোকে একটি জোরালো চূড়ান্ত বিন্দুর দিকে নিয়ে যায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘climax’ is —",
+"o": [
+"peak",
+"nadir",
+"bottom"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘climax’ is —",
+"o": [
+"culmination",
+"nadir",
+"height"
+],
+"a": 1
+},
+{
+"q": "The adjective is —",
+"o": [
+"climactic",
+"climatic",
+"climaxic"
+],
+"a": 0
+}
+],
+"mem": "CLIMB → পাহাড়ের চূড়ায় ওঠা = CLIMAX ⛰️।"
+},
+"w-colossal": {
+"core": {
+"en": "Extremely large in size, amount or degree.",
+"bn": "অর্থাৎ, বিশালাকার, বিরাট — আকার, পরিমাণ বা মাত্রায় অত্যন্ত বড়।"
+},
+"ctx": [
+{
+"ic": "🗿",
+"t": "Size",
+"tb": "আকার",
+"ex": [
+"The temple has colossal statues.",
+"A colossal wave hit the coast."
+],
+"bn": "মন্দিরে বিশাল মূর্তি আছে।"
+},
+{
+"ic": "💸",
+"t": "Amount",
+"tb": "পরিমাণ",
+"ex": [
+"The project wasted a colossal sum of money.",
+"They made a colossal profit."
+],
+"bn": "প্রকল্পে বিপুল অর্থের অপচয় হলো।"
+},
+{
+"ic": "❌",
+"t": "Mistakes",
+"tb": "ভুল",
+"ex": [
+"It was a colossal mistake.",
+"The plan was a colossal failure."
+],
+"bn": "এটা ছিল বিরাট ভুল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"colossal",
+"বিশাল",
+"statue, sum"
+],
+[
+"enormous",
+"বিপুল",
+"amount"
+],
+[
+"gigantic",
+"দানবাকার",
+"building"
+],
+[
+"tiny / minute / small",
+"ক্ষুদ্র (বিপরীত)",
+"insect"
+]
+],
+"ex": [
+[
+"A minute particle of dust",
+"ধুলার একটি ক্ষুদ্র কণা"
+]
+],
+"note": "Colossus of Rhodes — প্রাচীন বিশাল মূর্তি থেকে শব্দটি।"
+},
+"pat": {
+"rows": [
+[
+"a colossal + mistake/waste/sum",
+"a colossal waste"
+]
+],
+"tip": "Noun: colossus।",
+"forms": [
+[
+"Adjective",
+"colossal"
+],
+[
+"Noun",
+"colossus"
+]
+]
+},
+"err": [
+[
+"a colossal tiny insect",
+"a tiny insect",
+"বিরোধ।"
+],
+[
+"colosal",
+"colossal",
+"ss।"
+]
+],
+"acad": [
+[
+"Corruption causes colossal losses to the national economy.",
+"দুর্নীতি জাতীয় অর্থনীতির বিপুল ক্ষতি করে।"
+],
+[
+"Mega-projects require colossal investment and careful planning.",
+"মেগা প্রকল্পে বিপুল বিনিয়োগ ও সযত্ন পরিকল্পনা দরকার।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘colossal’ is —",
+"o": [
+"enormous",
+"tiny",
+"minute"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘colossal’ is —",
+"o": [
+"gigantic",
+"tiny",
+"huge"
+],
+"a": 1
+},
+{
+"q": "It was a _____ waste of money.",
+"o": [
+"colossal",
+"colonial",
+"collateral"
+],
+"a": 0
+}
+],
+"mem": "COLOSSAL ≈ COLOSSEUM — রোমের বিশাল স্টেডিয়াম 🏟️।"
+},
+"w-commence": {
+"core": {
+"en": "To begin or start (formal).",
+"bn": "অর্থাৎ, শুরু করা বা হওয়া (আনুষ্ঠানিক শব্দ)।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Exams",
+"tb": "পরীক্ষা",
+"ex": [
+"The examination will commence at 10 a.m.",
+"You may commence writing now."
+],
+"bn": "পরীক্ষা সকাল ১০টায় শুরু হবে।"
+},
+{
+"ic": "🏗️",
+"t": "Projects",
+"tb": "প্রকল্প",
+"ex": [
+"Construction commenced in 2015.",
+"Work will commence next month."
+],
+"bn": "নির্মাণকাজ ২০১৫ সালে শুরু হয়।"
+},
+{
+"ic": "⚖️",
+"t": "Legal",
+"tb": "আইনি",
+"ex": [
+"The trial commenced on Monday.",
+"The Act commenced on 1 July."
+],
+"bn": "বিচার সোমবার শুরু হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"commence",
+"শুরু করা (formal)",
+"exam, trial"
+],
+[
+"begin / start",
+"শুরু করা (সাধারণ)",
+"work"
+],
+[
+"initiate",
+"সূচনা করা",
+"talks"
+],
+[
+"end / finish / conclude",
+"শেষ করা (বিপরীত)",
+"meeting"
+]
+],
+"ex": [
+[
+"The meeting concluded at noon.",
+"দুপুরে সভা শেষ হলো।"
+]
+],
+"note": "Noun: commencement (শুরু; আমেরিকায় সমাবর্তন)।"
+},
+"pat": {
+"rows": [
+[
+"commence + noun / V-ing",
+"commence work / commence writing"
+]
+],
+"tip": "commence to do কম প্রচলিত; commence + V-ing ভালো।",
+"forms": [
+[
+"Verb",
+"commence / commenced"
+],
+[
+"Noun",
+"commencement"
+]
+]
+},
+"err": [
+[
+"comence",
+"commence",
+"mm।"
+],
+[
+"The exam commenced and finished at once before starting.",
+"The exam commenced at ten.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Operations at the new terminal will commence after safety checks.",
+"নিরাপত্তা যাচাইয়ের পর নতুন টার্মিনালের কার্যক্রম শুরু হবে।"
+],
+[
+"The fiscal year in Bangladesh commences on 1 July.",
+"বাংলাদেশে অর্থবছর ১ জুলাই শুরু হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘commence’ is —",
+"o": [
+"begin",
+"end",
+"conclude"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘commence’ is —",
+"o": [
+"start",
+"conclude",
+"initiate"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"commencement",
+"commence",
+"commencing"
+],
+"a": 0
+}
+],
+"mem": "COMMENCE → COME + IN + SEE → এসো, শুরু দেখো 🏁।"
+},
+"w-compulsory": {
+"core": {
+"en": "Required by law or rule; that must be done.",
+"bn": "অর্থাৎ, বাধ্যতামূলক — আইন বা নিয়ম অনুযায়ী অবশ্যই করতে হবে।"
+},
+"ctx": [
+{
+"ic": "🏫",
+"t": "Education",
+"tb": "শিক্ষা",
+"ex": [
+"Primary education is compulsory in Bangladesh.",
+"English is a compulsory subject."
+],
+"bn": "বাংলাদেশে প্রাথমিক শিক্ষা বাধ্যতামূলক।"
+},
+{
+"ic": "🪖",
+"t": "Service",
+"tb": "সেবা",
+"ex": [
+"Military service is compulsory in some countries.",
+"Attendance is compulsory."
+],
+"bn": "উপস্থিতি বাধ্যতামূলক।"
+},
+{
+"ic": "🧾",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Wearing helmets is compulsory for bikers.",
+"Registration is compulsory."
+],
+"bn": "বাইকারদের হেলমেট পরা বাধ্যতামূলক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"compulsory",
+"বাধ্যতামূলক",
+"subject, education"
+],
+[
+"mandatory",
+"আবশ্যিক",
+"rule"
+],
+[
+"obligatory",
+"অবশ্যপালনীয়",
+"duty"
+],
+[
+"voluntary / optional",
+"স্বেচ্ছামূলক, ঐচ্ছিক (বিপরীত)",
+"subject"
+]
+],
+"ex": [
+[
+"Fourth subject is optional.",
+"চতুর্থ বিষয় ঐচ্ছিক।"
+]
+],
+"note": "Verb: compel; noun: compulsion।"
+},
+"pat": {
+"rows": [
+[
+"be compulsory for + someone",
+"compulsory for all"
+],
+[
+"a compulsory + subject/course",
+"a compulsory course"
+]
+],
+"tip": "Verb: compel।",
+"forms": [
+[
+"Adjective",
+"compulsory"
+],
+[
+"Verb",
+"compel"
+],
+[
+"Noun",
+"compulsion"
+]
+]
+},
+"err": [
+[
+"It's compulsory, so you may skip it if you like.",
+"It's optional, so you may skip it if you like.",
+"বিপরীত।"
+],
+[
+"compulsary",
+"compulsory",
+"বানান।"
+]
+],
+"acad": [
+[
+"The Constitution directs the state to make primary education free and compulsory.",
+"সংবিধান রাষ্ট্রকে প্রাথমিক শিক্ষা অবৈতনিক ও বাধ্যতামূলক করার নির্দেশ দেয়।"
+],
+[
+"Compulsory helmet laws have reduced motorcycle deaths.",
+"বাধ্যতামূলক হেলমেট আইন মোটরসাইকেল দুর্ঘটনায় মৃত্যু কমিয়েছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘compulsory’ is —",
+"o": [
+"mandatory",
+"optional",
+"voluntary"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘compulsory’ is —",
+"o": [
+"obligatory",
+"voluntary",
+"binding"
+],
+"a": 1
+},
+{
+"q": "The verb form is —",
+"o": [
+"compel",
+"compulse",
+"compulsate"
+],
+"a": 0
+}
+],
+"mem": "COMPEL (বাধ্য করা) → COMPULSORY = করতেই হবে ✅।"
+},
+"w-conceal": {
+"core": {
+"en": "To hide something or keep it secret.",
+"bn": "অর্থাৎ, লুকানো, গোপন করা।"
+},
+"ctx": [
+{
+"ic": "🔍",
+"t": "Hiding things",
+"tb": "জিনিস লুকানো",
+"ex": [
+"He concealed the money under the bed.",
+"The thief concealed a knife."
+],
+"bn": "সে টাকা খাটের নিচে লুকাল।"
+},
+{
+"ic": "🤐",
+"t": "Information",
+"tb": "তথ্য",
+"ex": [
+"She concealed the truth from her parents.",
+"Don't conceal facts from the doctor."
+],
+"bn": "সে বাবা-মার কাছে সত্য গোপন করল।"
+},
+{
+"ic": "😐",
+"t": "Feelings",
+"tb": "অনুভূতি",
+"ex": [
+"He could not conceal his anger.",
+"She concealed her disappointment with a smile."
+],
+"bn": "সে রাগ চেপে রাখতে পারল না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"conceal",
+"লুকানো (formal)",
+"truth, money"
+],
+[
+"hide",
+"লুকানো",
+"toy"
+],
+[
+"suppress",
+"দমন/চেপে রাখা",
+"news, anger"
+],
+[
+"reveal / disclose / expose",
+"প্রকাশ করা (বিপরীত)",
+"secret"
+]
+],
+"ex": [
+[
+"The report revealed the truth.",
+"প্রতিবেদন সত্য প্রকাশ করল।"
+]
+],
+"note": "conceal something FROM someone। Noun: concealment।"
+},
+"pat": {
+"rows": [
+[
+"conceal + something + from + someone",
+"conceal the truth from her"
+]
+],
+"tip": "Noun: concealment।",
+"forms": [
+[
+"Verb",
+"conceal / concealed"
+],
+[
+"Noun",
+"concealment"
+]
+]
+},
+"err": [
+[
+"He concealed the truth to his father.",
+"He concealed the truth from his father.",
+"from।"
+],
+[
+"She concealed the secret by announcing it.",
+"She revealed the secret by announcing it.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Concealing income to avoid tax is a punishable offence.",
+"কর এড়াতে আয় গোপন করা শাস্তিযোগ্য অপরাধ।"
+],
+[
+"Right to information laws make it harder to conceal public data.",
+"তথ্য অধিকার আইন সরকারি তথ্য গোপন করা কঠিন করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘conceal’ is —",
+"o": [
+"hide",
+"reveal",
+"disclose"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘conceal’ is —",
+"o": [
+"cover",
+"reveal",
+"keep back"
+],
+"a": 1
+},
+{
+"q": "He concealed the news _____ us.",
+"o": [
+"from",
+"to",
+"with"
+],
+"a": 0
+}
+],
+"mem": "CON-CEAL → SEAL (সিল) মেরে বন্ধ — কেউ দেখতে পাবে না 🔒।"
+},
+"w-concise": {
+"core": {
+"en": "Giving a lot of information clearly in few words; brief but complete.",
+"bn": "অর্থাৎ, সংক্ষিপ্ত কিন্তু পূর্ণাঙ্গ — অল্প কথায় স্পষ্টভাবে সব বলা।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Keep your answer concise.",
+"The report is clear and concise."
+],
+"bn": "উত্তর সংক্ষিপ্ত রাখো।"
+},
+{
+"ic": "📚",
+"t": "Books",
+"tb": "বই",
+"ex": [
+"A concise dictionary is easy to carry.",
+"The book gives a concise history of Bengal."
+],
+"bn": "বইটি বাংলার সংক্ষিপ্ত ইতিহাস দেয়।"
+},
+{
+"ic": "🎤",
+"t": "Speaking",
+"tb": "বক্তব্য",
+"ex": [
+"Be concise in the viva.",
+"She gave a concise summary."
+],
+"bn": "ভাইভায় সংক্ষেপে উত্তর দাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"concise",
+"সংক্ষিপ্ত ও পূর্ণাঙ্গ",
+"answer, report"
+],
+[
+"succinct",
+"সংহত",
+"statement"
+],
+[
+"brief",
+"স্বল্প",
+"visit"
+],
+[
+"verbose / lengthy / wordy",
+"শব্দবহুল, দীর্ঘ (বিপরীত)",
+"essay"
+]
+],
+"ex": [
+[
+"His essay was verbose.",
+"তার রচনা শব্দবহুল ছিল।"
+]
+],
+"note": "concise (তথ্য সব আছে, শব্দ কম) vs brief (শুধু ছোট)। Noun: conciseness / concision।"
+},
+"pat": {
+"rows": [
+[
+"concise + answer/summary/report",
+"a concise summary"
+],
+[
+"clear and concise",
+"clear and concise"
+]
+],
+"tip": "Noun: conciseness।",
+"forms": [
+[
+"Adjective",
+"concise"
+],
+[
+"Noun",
+"conciseness"
+]
+]
+},
+"err": [
+[
+"His concise essay ran to fifty pages of repetition.",
+"His verbose essay ran to fifty pages.",
+"বিরোধ।"
+],
+[
+"consise",
+"concise",
+"বানান।"
+]
+],
+"acad": [
+[
+"Precis writing requires concise expression without losing key ideas.",
+"সারাংশ লিখনে মূল ভাব না হারিয়ে সংক্ষিপ্ত প্রকাশ প্রয়োজন।"
+],
+[
+"Concise policy briefs help busy decision-makers.",
+"সংক্ষিপ্ত নীতিপত্র ব্যস্ত নীতিনির্ধারকদের সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘concise’ is —",
+"o": [
+"succinct",
+"verbose",
+"wordy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘concise’ is —",
+"o": [
+"brief",
+"verbose",
+"compact"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"conciseness",
+"concision only",
+"concisity"
+],
+"a": 0
+}
+],
+"mem": "CON-CISE → ‘সিজার’ (scissors) দিয়ে বাড়তি কেটে ফেলা ✂️।"
+},
+"w-conjecture": {
+"core": {
+"en": "An opinion or conclusion based on incomplete information; a guess.",
+"bn": "অর্থাৎ, অনুমান — অসম্পূর্ণ তথ্যের ভিত্তিতে গড়া মত বা ধারণা।"
+},
+"ctx": [
+{
+"ic": "🤔",
+"t": "Guessing",
+"tb": "অনুমান",
+"ex": [
+"His theory is pure conjecture.",
+"The cause of the fire is still a matter of conjecture."
+],
+"bn": "আগুনের কারণ এখনো অনুমাননির্ভর।"
+},
+{
+"ic": "📰",
+"t": "Media",
+"tb": "গণমাধ্যম",
+"ex": [
+"Newspapers are full of conjecture about the election.",
+"Avoid conjecture; stick to facts."
+],
+"bn": "অনুমান বাদ দিয়ে তথ্যে থাকো।"
+},
+{
+"ic": "🔢",
+"t": "Mathematics",
+"tb": "গণিত",
+"ex": [
+"Goldbach's conjecture is still unproven.",
+"A conjecture becomes a theorem when proved."
+],
+"bn": "প্রমাণিত হলে অনুমান উপপাদ্য হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"conjecture",
+"অনুমান",
+"theory"
+],
+[
+"speculation",
+"জল্পনা",
+"market"
+],
+[
+"hypothesis",
+"প্রকল্প (বৈজ্ঞানিক)",
+"experiment"
+],
+[
+"fact / certainty / proof",
+"সত্য, প্রমাণ (বিপরীত)",
+"evidence"
+]
+],
+"ex": [
+[
+"The scientist tested her hypothesis.",
+"বিজ্ঞানী তার প্রকল্প যাচাই করলেন।"
+]
+],
+"note": "Verb হিসেবেও: conjecture that …"
+},
+"pat": {
+"rows": [
+[
+"a matter of conjecture",
+"a matter of conjecture"
+],
+[
+"pure/mere conjecture",
+"pure conjecture"
+]
+],
+"tip": "Adjective: conjectural।",
+"forms": [
+[
+"Noun / Verb",
+"conjecture"
+],
+[
+"Adjective",
+"conjectural"
+]
+]
+},
+"err": [
+[
+"His conjecture was a proven fact.",
+"His conjecture was only a guess.",
+"বিরোধ।"
+],
+[
+"conjucture",
+"conjecture",
+"বানান।"
+]
+],
+"acad": [
+[
+"Policy should rest on evidence rather than conjecture.",
+"নীতি হওয়া উচিত প্রমাণনির্ভর, অনুমাননির্ভর নয়।"
+],
+[
+"Much of what we know about the Indus script remains conjecture.",
+"সিন্ধু লিপি সম্পর্কে আমাদের জ্ঞানের অনেকটাই এখনো অনুমান।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘conjecture’ is —",
+"o": [
+"guess",
+"fact",
+"proof"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘conjecture’ is —",
+"o": [
+"speculation",
+"certainty",
+"supposition"
+],
+"a": 1
+},
+{
+"q": "The cause is still a matter of _____.",
+"o": [
+"conjecture",
+"conjunction",
+"conjugation"
+],
+"a": 0
+}
+],
+"mem": "CON-JECT → মনের ভেতর ছুড়ে (JECT) দেওয়া আন্দাজ 🎯❓।"
+},
+"w-conjugal": {
+"core": {
+"en": "Relating to marriage or the relationship between husband and wife.",
+"bn": "অর্থাৎ, দাম্পত্য, বৈবাহিক — স্বামী-স্ত্রীর সম্পর্ক সংক্রান্ত।"
+},
+"ctx": [
+{
+"ic": "💑",
+"t": "Married life",
+"tb": "বিবাহিত জীবন",
+"ex": [
+"They lived a happy conjugal life.",
+"Conjugal harmony needs mutual respect."
+],
+"bn": "তারা সুখী দাম্পত্য জীবন যাপন করলেন।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Family courts deal with conjugal rights.",
+"He filed a case for restitution of conjugal rights."
+],
+"bn": "পারিবারিক আদালত দাম্পত্য অধিকার নিয়ে কাজ করে।"
+},
+{
+"ic": "📝",
+"t": "Exam pairs",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"Conjugal = marital = matrimonial.",
+"Its opposite idea is single or unmarried."
+],
+"bn": "conjugal = marital = matrimonial।"
+}
+],
+"cmp": {
+"rows": [
+[
+"conjugal",
+"দাম্পত্য",
+"life, rights"
+],
+[
+"marital",
+"বৈবাহিক",
+"status"
+],
+[
+"matrimonial",
+"বিবাহসংক্রান্ত",
+"dispute"
+],
+[
+"single / unmarried",
+"অবিবাহিত (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"Write your marital status.",
+"বৈবাহিক অবস্থা লেখো।"
+]
+],
+"note": "CON (একসাথে) + JUGUM (জোয়াল) — একসাথে জোয়াল বহন।"
+},
+"pat": {
+"rows": [
+[
+"conjugal + life/rights/harmony",
+"conjugal life"
+]
+],
+"tip": "আইনি ও আনুষ্ঠানিক শব্দ।",
+"forms": [
+[
+"Adjective",
+"conjugal"
+]
+]
+},
+"err": [
+[
+"conjugal status of a single person",
+"marital status of a single person",
+"অর্থ।"
+],
+[
+"conjugel",
+"conjugal",
+"বানান।"
+]
+],
+"acad": [
+[
+"Family law protects the conjugal rights of both spouses.",
+"পারিবারিক আইন স্বামী-স্ত্রী উভয়ের দাম্পত্য অধিকার রক্ষা করে।"
+],
+[
+"Mutual respect is the foundation of a healthy conjugal relationship.",
+"পারস্পরিক শ্রদ্ধা সুস্থ দাম্পত্য সম্পর্কের ভিত্তি।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘conjugal’ is —",
+"o": [
+"marital",
+"single",
+"unmarried"
+],
+"a": 0
+},
+{
+"q": "The antonym (idea) of ‘conjugal’ is —",
+"o": [
+"matrimonial",
+"unmarried",
+"nuptial"
+],
+"a": 1
+},
+{
+"q": "‘Conjugal life’ means —",
+"o": [
+"married life",
+"student life",
+"village life"
+],
+"a": 0
+}
+],
+"mem": "CON-JUG → একই জগ (JUG) থেকে দুজনে পানি খায় — দাম্পত্য 💑।"
 }
 }
