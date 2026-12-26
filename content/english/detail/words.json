@@ -43616,5 +43616,4237 @@
 }
 ],
 "mem": "IN-DOLE-NT → ‘দোল’ খেয়ে শুয়ে থাকে, কাজ নেই 🛋️😴।"
+},
+"w-industrious": {
+"core": {
+"en": "Working hard and steadily; diligent.",
+"bn": "অর্থাৎ, পরিশ্রমী, কর্মঠ — নিয়মিত ও কঠোর পরিশ্রম করে এমন।"
+},
+"ctx": [
+{
+"ic": "🐜",
+"t": "Nature",
+"tb": "প্রকৃতি",
+"ex": [
+"Ants are industrious insects.",
+"Bees are famously industrious."
+],
+"bn": "পিঁপড়া পরিশ্রমী পতঙ্গ।"
+},
+{
+"ic": "👷",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"Bangladeshi workers are industrious.",
+"She is an industrious student."
+],
+"bn": "বাংলাদেশি শ্রমিকেরা পরিশ্রমী।"
+},
+{
+"ic": "🌾",
+"t": "Farmers",
+"tb": "কৃষক",
+"ex": [
+"Industrious farmers grow three crops a year.",
+"His industrious nature earned him promotion."
+],
+"bn": "পরিশ্রমী কৃষকেরা বছরে তিন ফসল ফলান।"
+}
+],
+"cmp": {
+"rows": [
+[
+"industrious",
+"পরিশ্রমী",
+"worker, ant"
+],
+[
+"industrial",
+"শিল্পসংক্রান্ত (ভিন্ন শব্দ)",
+"area, zone"
+],
+[
+"diligent",
+"অধ্যবসায়ী",
+"student"
+],
+[
+"lazy / idle / indolent",
+"অলস (বিপরীত)",
+"boy"
+]
+],
+"ex": [
+[
+"Gazipur is an industrial area.",
+"গাজীপুর একটি শিল্পাঞ্চল।"
+]
+],
+"note": "industrious (পরিশ্রমী) ≠ industrial (শিল্পসংক্রান্ত) — ফাঁদ!"
+},
+"pat": {
+"rows": [
+[
+"an industrious + worker/student",
+"an industrious people"
+]
+],
+"tip": "Noun: industriousness; industry (পরিশ্রম; শিল্প)।",
+"forms": [
+[
+"Adjective",
+"industrious"
+],
+[
+"Noun",
+"industriousness"
+]
+]
+},
+"err": [
+[
+"Tongi is an industrious area.",
+"Tongi is an industrial area.",
+"শিল্প = industrial।"
+],
+[
+"The industrious boy slept all day.",
+"The lazy boy slept all day.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"The industrious workforce is Bangladesh's greatest economic asset.",
+"পরিশ্রমী জনশক্তি বাংলাদেশের সবচেয়ে বড় অর্থনৈতিক সম্পদ।"
+],
+[
+"Industrious farmers have made the country self-sufficient in rice.",
+"পরিশ্রমী কৃষকেরা দেশকে চালে স্বয়ংসম্পূর্ণ করেছেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘industrious’ is —",
+"o": [
+"diligent",
+"lazy",
+"idle"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘industrious’ is —",
+"o": [
+"hard-working",
+"indolent",
+"busy"
+],
+"a": 1
+},
+{
+"q": "An area full of factories is —",
+"o": [
+"industrial",
+"industrious",
+"industry-like"
+],
+"a": 0
+}
+],
+"mem": "INDUSTRIOUS → পিঁপড়ার মতো খাটুনি 🐜💪; INDUSTRIAL → কারখানা 🏭।"
+},
+"w-inevitable": {
+"core": {
+"en": "Certain to happen; unavoidable.",
+"bn": "অর্থাৎ, অনিবার্য, অবশ্যম্ভাবী — ঘটবেই, এড়ানো যায় না।"
+},
+"ctx": [
+{
+"ic": "⏳",
+"t": "Life",
+"tb": "জীবন",
+"ex": [
+"Death is inevitable.",
+"Change is inevitable."
+],
+"bn": "মৃত্যু অনিবার্য।"
+},
+{
+"ic": "📉",
+"t": "Consequences",
+"tb": "পরিণতি",
+"ex": [
+"Price hikes were inevitable after the crisis.",
+"Defeat seemed inevitable."
+],
+"bn": "সংকটের পর মূল্যবৃদ্ধি অনিবার্য ছিল।"
+},
+{
+"ic": "🌊",
+"t": "Climate",
+"tb": "জলবায়ু",
+"ex": [
+"Some sea-level rise is now inevitable.",
+"Adaptation is inevitable for coastal areas."
+],
+"bn": "কিছুটা সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি এখন অনিবার্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"inevitable",
+"অনিবার্য",
+"death, change"
+],
+[
+"unavoidable",
+"এড়ানো যায় না",
+"delay"
+],
+[
+"inescapable",
+"পালানো যায় না",
+"fact"
+],
+[
+"avoidable / preventable / uncertain",
+"এড়ানো যায়, অনিশ্চিত (বিপরীত)",
+"accident"
+]
+],
+"ex": [
+[
+"Most road accidents are preventable.",
+"বেশির ভাগ সড়ক দুর্ঘটনা প্রতিরোধযোগ্য।"
+]
+],
+"note": "Noun: inevitability; adverb: inevitably।"
+},
+"pat": {
+"rows": [
+[
+"it is inevitable that + clause",
+"It is inevitable that prices rise."
+],
+[
+"the inevitable + noun",
+"the inevitable result"
+]
+],
+"tip": "Adverb: inevitably।",
+"forms": [
+[
+"Adjective",
+"inevitable"
+],
+[
+"Adverb",
+"inevitably"
+],
+[
+"Noun",
+"inevitability"
+]
+]
+},
+"err": [
+[
+"Death is inevitable, so some people never die.",
+"Death is inevitable; everyone dies.",
+"বিরোধ।"
+],
+[
+"inevitible",
+"inevitable",
+"বানান।"
+]
+],
+"acad": [
+[
+"With rising temperatures, more frequent heatwaves seem inevitable.",
+"তাপমাত্রা বাড়ায় ঘন ঘন তাপপ্রবাহ অনিবার্য মনে হচ্ছে।"
+],
+[
+"Reform is inevitable if institutions are to remain credible.",
+"প্রতিষ্ঠানকে বিশ্বাসযোগ্য রাখতে হলে সংস্কার অনিবার্য।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘inevitable’ is —",
+"o": [
+"unavoidable",
+"avoidable",
+"preventable"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘inevitable’ is —",
+"o": [
+"certain",
+"avoidable",
+"inescapable"
+],
+"a": 1
+},
+{
+"q": "The adverb is —",
+"o": [
+"inevitably",
+"inevitable",
+"inevitability"
+],
+"a": 0
+}
+],
+"mem": "IN (না) + EVITABLE (এড়ানো যায় — evade) = এড়ানো যায় না ⏳।"
+},
+"w-infringe": {
+"core": {
+"en": "To break a law, rule or agreement; to limit or undermine someone's rights.",
+"bn": "অর্থাৎ, লঙ্ঘন করা — আইন, নিয়ম বা চুক্তি ভাঙা; কারও অধিকারে হস্তক্ষেপ করা।"
+},
+"ctx": [
+{
+"ic": "©️",
+"t": "Copyright",
+"tb": "কপিরাইট",
+"ex": [
+"Copying the book infringes copyright.",
+"The company infringed a patent."
+],
+"bn": "বইটি নকল করা কপিরাইট লঙ্ঘন।"
+},
+{
+"ic": "⚖️",
+"t": "Rights",
+"tb": "অধিকার",
+"ex": [
+"The law must not infringe on citizens' rights.",
+"Surveillance can infringe on privacy."
+],
+"bn": "নজরদারি গোপনীয়তার অধিকারে হস্তক্ষেপ করতে পারে।"
+},
+{
+"ic": "📜",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Players who infringe the rules are penalised.",
+"He infringed the terms of the contract."
+],
+"bn": "নিয়ম ভঙ্গকারী খেলোয়াড়েরা শাস্তি পায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"infringe (on/upon)",
+"লঙ্ঘন করা; হস্তক্ষেপ",
+"copyright, rights"
+],
+[
+"violate",
+"লঙ্ঘন করা",
+"law"
+],
+[
+"breach",
+"ভঙ্গ করা",
+"contract"
+],
+[
+"obey / observe / comply with",
+"মেনে চলা (বিপরীত)",
+"rule"
+]
+],
+"ex": [
+[
+"Drivers must observe speed limits.",
+"চালকদের গতিসীমা মেনে চলতে হবে।"
+]
+],
+"note": "infringe + rule (সরাসরি); infringe ON/UPON + rights। Noun: infringement।"
+},
+"pat": {
+"rows": [
+[
+"infringe + law/copyright",
+"infringe copyright"
+],
+[
+"infringe on/upon + rights/privacy",
+"infringe on privacy"
+]
+],
+"tip": "Noun: infringement।",
+"forms": [
+[
+"Verb",
+"infringe / infringed"
+],
+[
+"Noun",
+"infringement"
+]
+]
+},
+"err": [
+[
+"He infringed the rules by obeying them carefully.",
+"He observed the rules carefully.",
+"বিরোধ।"
+],
+[
+"infrindge",
+"infringe",
+"বানান।"
+]
+],
+"acad": [
+[
+"Pirated software infringes intellectual property rights.",
+"পাইরেটেড সফটওয়্যার মেধাস্বত্ব লঙ্ঘন করে।"
+],
+[
+"Security laws must not infringe on fundamental freedoms.",
+"নিরাপত্তা আইন যেন মৌলিক স্বাধীনতায় হস্তক্ষেপ না করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘infringe’ is —",
+"o": [
+"violate",
+"obey",
+"observe"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘infringe’ is —",
+"o": [
+"breach",
+"comply",
+"transgress"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"infringement",
+"infringence",
+"infringation"
+],
+"a": 0
+}
+],
+"mem": "IN-FRINGE → সীমানার কিনারা (FRINGE) পেরিয়ে ঢুকে পড়া 🚧।"
+},
+"w-ingenious": {
+"core": {
+"en": "Clever, original and inventive.",
+"bn": "অর্থাৎ, উদ্ভাবনী, কুশলী — চতুর ও মৌলিক বুদ্ধিসম্পন্ন।"
+},
+"ctx": [
+{
+"ic": "💡",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"It was an ingenious solution.",
+"The engineers came up with an ingenious design."
+],
+"bn": "এটা ছিল এক উদ্ভাবনী সমাধান।"
+},
+{
+"ic": "🛠️",
+"t": "Inventions",
+"tb": "আবিষ্কার",
+"ex": [
+"Floating gardens are an ingenious farming method.",
+"An ingenious device purifies water."
+],
+"bn": "ভাসমান বাগান এক উদ্ভাবনী চাষপদ্ধতি।"
+},
+{
+"ic": "🧠",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"She is an ingenious inventor.",
+"The ingenious boy built a radio."
+],
+"bn": "বুদ্ধিমান ছেলেটি একটি রেডিও বানাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ingenious",
+"উদ্ভাবনী, চতুর",
+"solution, design"
+],
+[
+"ingenuous",
+"সরল, নিষ্কপট (ভিন্ন শব্দ)",
+"child"
+],
+[
+"inventive",
+"সৃজনশীল",
+"mind"
+],
+[
+"unimaginative / dull / clumsy",
+"কল্পনাহীন, মোটাবুদ্ধি (বিপরীত)",
+"plan"
+]
+],
+"ex": [
+[
+"The child's ingenuous smile charmed us.",
+"শিশুটির সরল হাসি আমাদের মুগ্ধ করল।"
+]
+],
+"note": "ingenious (চতুর) ≠ ingenuous (সরল) — BCS-এর ফাঁদ! Noun: ingenuity।"
+},
+"pat": {
+"rows": [
+[
+"an ingenious + solution/idea/device",
+"an ingenious idea"
+]
+],
+"tip": "Noun: ingenuity (উদ্ভাবনী বুদ্ধি)।",
+"forms": [
+[
+"Adjective",
+"ingenious"
+],
+[
+"Noun",
+"ingenuity"
+]
+]
+},
+"err": [
+[
+"The innocent child had an ingenious smile.",
+"The innocent child had an ingenuous smile.",
+"সরল = ingenuous।"
+],
+[
+"ingenius",
+"ingenious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Floating vegetable gardens are an ingenious adaptation to flooding in Bangladesh.",
+"ভাসমান সবজিবাগান বাংলাদেশে বন্যার সাথে এক উদ্ভাবনী অভিযোজন।"
+],
+[
+"Local ingenuity often produces low-cost solutions to everyday problems.",
+"স্থানীয় উদ্ভাবনী বুদ্ধি প্রায়ই দৈনন্দিন সমস্যার সাশ্রয়ী সমাধান দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘ingenious’ is —",
+"o": [
+"inventive",
+"dull",
+"clumsy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘ingenious’ is —",
+"o": [
+"clever",
+"unimaginative",
+"resourceful"
+],
+"a": 1
+},
+{
+"q": "‘Innocent and simple’ is —",
+"o": [
+"ingenuous",
+"ingenious",
+"ingenuity"
+],
+"a": 0
+}
+],
+"mem": "INGENIOUS → GENIUS 🧠💡; INGENUOUS → GENUINE (সরল)।"
+},
+"w-innate": {
+"core": {
+"en": "Existing in a person from birth; natural, not learned.",
+"bn": "অর্থাৎ, সহজাত, জন্মগত — জন্ম থেকেই আছে, শেখা নয়।"
+},
+"ctx": [
+{
+"ic": "🎵",
+"t": "Talent",
+"tb": "প্রতিভা",
+"ex": [
+"She has an innate talent for music.",
+"His innate ability amazed teachers."
+],
+"bn": "সংগীতে তার সহজাত প্রতিভা আছে।"
+},
+{
+"ic": "🤝",
+"t": "Qualities",
+"tb": "গুণ",
+"ex": [
+"Children have an innate sense of fairness.",
+"Curiosity is innate in humans."
+],
+"bn": "কৌতূহল মানুষের সহজাত।"
+},
+{
+"ic": "🔬",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"The innate immune system fights infection.",
+"Is language ability innate?"
+],
+"bn": "সহজাত রোগপ্রতিরোধ ব্যবস্থা সংক্রমণের বিরুদ্ধে লড়ে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"innate",
+"সহজাত",
+"talent, curiosity"
+],
+[
+"inborn",
+"জন্মগত",
+"quality"
+],
+[
+"inherent",
+"অন্তর্নিহিত",
+"risk"
+],
+[
+"acquired / learned",
+"অর্জিত, শেখা (বিপরীত)",
+"skill"
+]
+],
+"ex": [
+[
+"Typing is an acquired skill.",
+"টাইপিং একটি অর্জিত দক্ষতা।"
+]
+],
+"note": "IN (ভেতরে) + NATE (জন্ম — native)। innate ↔ acquired।"
+},
+"pat": {
+"rows": [
+[
+"an innate + talent/ability/sense",
+"an innate sense of rhythm"
+]
+],
+"tip": "Adverb: innately।",
+"forms": [
+[
+"Adjective",
+"innate"
+],
+[
+"Adverb",
+"innately"
+]
+]
+},
+"err": [
+[
+"Typing is an innate skill learned in class.",
+"Typing is an acquired skill learned in class.",
+"বিপরীত।"
+],
+[
+"inate",
+"innate",
+"nn।"
+]
+],
+"acad": [
+[
+"Education should nurture children's innate curiosity rather than suppress it.",
+"শিক্ষার উচিত শিশুদের সহজাত কৌতূহল দমন না করে লালন করা।"
+],
+[
+"Innate talent needs practice to become excellence.",
+"সহজাত প্রতিভাকে উৎকর্ষে রূপ দিতে অনুশীলন দরকার।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘innate’ is —",
+"o": [
+"inborn",
+"acquired",
+"learned"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘innate’ is —",
+"o": [
+"inherent",
+"acquired",
+"natural"
+],
+"a": 1
+},
+{
+"q": "‘Innate’ literally means —",
+"o": [
+"born within",
+"learned later",
+"outside"
+],
+"a": 0
+}
+],
+"mem": "IN + NATE (জন্ম — natal) = জন্ম থেকেই ভেতরে 👶✨।"
+},
+"w-insipid": {
+"core": {
+"en": "Lacking flavour; lacking interest or excitement; dull.",
+"bn": "অর্থাৎ, স্বাদহীন, নিষ্প্রাণ — স্বাদ নেই; আকর্ষণ বা প্রাণবন্ততা নেই।"
+},
+"ctx": [
+{
+"ic": "🍲",
+"t": "Food",
+"tb": "খাবার",
+"ex": [
+"The soup was insipid.",
+"Hospital food is often insipid."
+],
+"bn": "স্যুপটা স্বাদহীন ছিল।"
+},
+{
+"ic": "🎬",
+"t": "Entertainment",
+"tb": "বিনোদন",
+"ex": [
+"The film was insipid and boring.",
+"An insipid performance disappointed fans."
+],
+"bn": "চলচ্চিত্রটি ছিল নিষ্প্রাণ ও বিরক্তিকর।"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"His essay was insipid.",
+"Avoid insipid introductions."
+],
+"bn": "নিষ্প্রাণ ভূমিকা এড়িয়ে চলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"insipid",
+"স্বাদহীন, নিষ্প্রাণ",
+"food, film"
+],
+[
+"bland",
+"বিস্বাদ, সাদামাটা",
+"diet"
+],
+[
+"dull",
+"নিরস",
+"lecture"
+],
+[
+"tasty / savoury / exciting",
+"সুস্বাদু, উত্তেজনাপূর্ণ (বিপরীত)",
+"dish"
+]
+],
+"ex": [
+[
+"The biryani was very tasty.",
+"বিরিয়ানিটা খুব সুস্বাদু ছিল।"
+]
+],
+"note": "IN (না) + SIPID (স্বাদ — ল্যাটিন sapere)।"
+},
+"pat": {
+"rows": [
+[
+"insipid + food/film/performance",
+"an insipid meal"
+]
+],
+"tip": "বিশেষণ।",
+"forms": [
+[
+"Adjective",
+"insipid"
+]
+]
+},
+"err": [
+[
+"The insipid curry was full of flavour.",
+"The tasty curry was full of flavour.",
+"বিপরীত।"
+],
+[
+"insiped",
+"insipid",
+"বানান।"
+]
+],
+"acad": [
+[
+"Insipid textbooks can make learning feel like a chore.",
+"নিষ্প্রাণ পাঠ্যবই শেখাকে বোঝা মনে করাতে পারে।"
+],
+[
+"Good writing avoids insipid generalities and uses concrete examples.",
+"ভালো লেখা নিষ্প্রাণ সাধারণীকরণ এড়িয়ে সুনির্দিষ্ট উদাহরণ ব্যবহার করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘insipid’ is —",
+"o": [
+"bland",
+"tasty",
+"savoury"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘insipid’ is —",
+"o": [
+"dull",
+"tasty",
+"tasteless"
+],
+"a": 1
+},
+{
+"q": "The soup was _____ without salt.",
+"o": [
+"insipid",
+"insolent",
+"inspired"
+],
+"a": 0
+}
+],
+"mem": "IN-SIP-ID → এক চুমুক (SIP) দিয়েও স্বাদ নেই 🥣😐।"
+},
+"w-insolent": {
+"core": {
+"en": "Rude and disrespectful.",
+"bn": "অর্থাৎ, ঔদ্ধত্যপূর্ণ, বেয়াদব — অভদ্র ও অসম্মানজনক আচরণ করে এমন।"
+},
+"ctx": [
+{
+"ic": "😠",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"The insolent boy talked back to his teacher.",
+"His insolent reply shocked everyone."
+],
+"bn": "বেয়াদব ছেলেটি শিক্ষকের মুখে মুখে তর্ক করল।"
+},
+{
+"ic": "🏢",
+"t": "Workplace",
+"tb": "কর্মক্ষেত্র",
+"ex": [
+"The insolent employee was warned.",
+"Insolent behaviour won't be tolerated."
+],
+"bn": "ঔদ্ধত্যপূর্ণ আচরণ সহ্য করা হবে না।"
+},
+{
+"ic": "🗣️",
+"t": "Tone",
+"tb": "কণ্ঠস্বর",
+"ex": [
+"Don't use that insolent tone with me.",
+"She gave an insolent stare."
+],
+"bn": "আমার সাথে ওই বেয়াদবি সুরে কথা বোলো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"insolent",
+"বেয়াদব, ঔদ্ধত্যপূর্ণ",
+"boy, reply"
+],
+[
+"impudent",
+"ধৃষ্ট",
+"child"
+],
+[
+"rude",
+"অভদ্র",
+"remark"
+],
+[
+"polite / respectful / courteous",
+"ভদ্র, শ্রদ্ধাশীল (বিপরীত)",
+"student"
+]
+],
+"ex": [
+[
+"The courteous staff helped us.",
+"ভদ্র কর্মীরা আমাদের সাহায্য করলেন।"
+]
+],
+"note": "insolent ≠ insolvent (দেউলিয়া) — বানান কাছাকাছি! Noun: insolence।"
+},
+"pat": {
+"rows": [
+[
+"an insolent + reply/tone/manner",
+"an insolent manner"
+]
+],
+"tip": "Noun: insolence।",
+"forms": [
+[
+"Adjective",
+"insolent"
+],
+[
+"Noun",
+"insolence"
+]
+]
+},
+"err": [
+[
+"The company went insolent and closed.",
+"The company went insolvent and closed.",
+"দেউলিয়া = insolvent।"
+],
+[
+"The insolent student greeted everyone politely.",
+"The polite student greeted everyone politely.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Insolent behaviour towards service seekers damages institutional reputation.",
+"সেবাপ্রার্থীদের প্রতি বেয়াদব আচরণ প্রতিষ্ঠানের সুনাম নষ্ট করে।"
+],
+[
+"Respectful dialogue, not insolent remarks, resolves disputes.",
+"বেয়াদব মন্তব্য নয়, শ্রদ্ধাপূর্ণ সংলাপই বিরোধ মেটায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘insolent’ is —",
+"o": [
+"impudent",
+"polite",
+"courteous"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘insolent’ is —",
+"o": [
+"rude",
+"respectful",
+"disrespectful"
+],
+"a": 1
+},
+{
+"q": "A bankrupt company is —",
+"o": [
+"insolvent",
+"insolent",
+"insoluble"
+],
+"a": 0
+}
+],
+"mem": "IN-SOLE-NT → জুতার তলা (SOLE) দেখানো — চরম বেয়াদবি 👟😤।"
+},
+"w-jeopardy": {
+"core": {
+"en": "Danger of loss, harm or failure.",
+"bn": "অর্থাৎ, বিপদ, ঝুঁকি — ক্ষতি, বিনাশ বা ব্যর্থতার আশঙ্কা।"
+},
+"ctx": [
+{
+"ic": "⚠️",
+"t": "Risk",
+"tb": "ঝুঁকি",
+"ex": [
+"The strike put thousands of jobs in jeopardy.",
+"Lives were in jeopardy."
+],
+"bn": "ধর্মঘটে হাজারো চাকরি ঝুঁকিতে পড়ল।"
+},
+{
+"ic": "🌿",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"Pollution puts the Sundarbans in jeopardy.",
+"Wildlife is in jeopardy."
+],
+"bn": "দূষণ সুন্দরবনকে বিপদে ফেলছে।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Double jeopardy means being tried twice for the same crime.",
+"His career is in jeopardy."
+],
+"bn": "একই অপরাধে দুবার বিচার করাকে ‘ডাবল জিওপার্ডি’ বলে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"jeopardy",
+"বিপদ, ঝুঁকি",
+"jobs, lives"
+],
+[
+"peril",
+"মহাবিপদ",
+"sea"
+],
+[
+"danger",
+"বিপদ",
+"road"
+],
+[
+"safety / security",
+"নিরাপত্তা (বিপরীত)",
+"citizens"
+]
+],
+"ex": [
+[
+"Sailors face peril at sea.",
+"নাবিকেরা সমুদ্রে মহাবিপদের মুখোমুখি হন।"
+]
+],
+"note": "in jeopardy / put in jeopardy — প্রচলিত গঠন। Verb: jeopardise।"
+},
+"pat": {
+"rows": [
+[
+"be in jeopardy",
+"Jobs are in jeopardy."
+],
+[
+"put/place + something + in jeopardy",
+"put lives in jeopardy"
+]
+],
+"tip": "Verb: jeopardise (ঝুঁকিতে ফেলা)।",
+"forms": [
+[
+"Noun",
+"jeopardy"
+],
+[
+"Verb",
+"jeopardise"
+]
+]
+},
+"err": [
+[
+"in a jeopardy",
+"in jeopardy",
+"article নেই।"
+],
+[
+"jeopardi",
+"jeopardy",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rising salinity puts coastal agriculture in jeopardy.",
+"বাড়তে থাকা লবণাক্ততা উপকূলীয় কৃষিকে ঝুঁকিতে ফেলছে।"
+],
+[
+"Political instability can jeopardise foreign investment.",
+"রাজনৈতিক অস্থিরতা বিদেশি বিনিয়োগকে ঝুঁকিতে ফেলতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘jeopardy’ is —",
+"o": [
+"peril",
+"safety",
+"security"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘jeopardy’ is —",
+"o": [
+"danger",
+"safety",
+"risk"
+],
+"a": 1
+},
+{
+"q": "The verb is —",
+"o": [
+"jeopardise",
+"jeopardate",
+"jeopardify"
+],
+"a": 0
+}
+],
+"mem": "JEOPARDY → ‘জীবন পার’-এর ঝুঁকি ⚠️。"
+},
+"w-jubilant": {
+"core": {
+"en": "Feeling or expressing great happiness, especially because of success.",
+"bn": "অর্থাৎ, উল্লসিত — বিশেষত সাফল্যে অত্যন্ত আনন্দিত।"
+},
+"ctx": [
+{
+"ic": "🏆",
+"t": "Victory",
+"tb": "বিজয়",
+"ex": [
+"Jubilant fans celebrated the win.",
+"The team was jubilant after the final."
+],
+"bn": "উল্লসিত সমর্থকেরা জয় উদযাপন করল।"
+},
+{
+"ic": "🎓",
+"t": "Results",
+"tb": "ফলাফল",
+"ex": [
+"Jubilant students hugged each other.",
+"Parents were jubilant at the result."
+],
+"bn": "উল্লসিত শিক্ষার্থীরা একে অপরকে জড়িয়ে ধরল।"
+},
+{
+"ic": "🇧🇩",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Jubilant crowds filled the streets on 16 December 1971.",
+"The nation was jubilant at independence."
+],
+"bn": "১৯৭১-এর ১৬ ডিসেম্বর উল্লসিত জনতা রাস্তায় নেমে আসে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"jubilant",
+"উল্লসিত",
+"fans, crowd"
+],
+[
+"elated",
+"আনন্দে আত্মহারা",
+"winner"
+],
+[
+"triumphant",
+"বিজয়োল্লাসী",
+"army"
+],
+[
+"sad / dejected / gloomy",
+"দুঃখিত, বিষণ্ণ (বিপরীত)",
+"loser"
+]
+],
+"ex": [
+[
+"The losing team looked dejected.",
+"পরাজিত দলকে বিষণ্ণ দেখাচ্ছিল।"
+]
+],
+"note": "Noun: jubilation; jubilee (জয়ন্তী — golden jubilee)।"
+},
+"pat": {
+"rows": [
+[
+"jubilant + fans/crowd/mood",
+"a jubilant crowd"
+],
+[
+"jubilant at/over + noun",
+"jubilant at the news"
+]
+],
+"tip": "Noun: jubilation।",
+"forms": [
+[
+"Adjective",
+"jubilant"
+],
+[
+"Noun",
+"jubilation"
+]
+]
+},
+"err": [
+[
+"The jubilant losers wept bitterly.",
+"The dejected losers wept bitterly.",
+"বিপরীত।"
+],
+[
+"jubilent",
+"jubilant",
+"বানান।"
+]
+],
+"acad": [
+[
+"Jubilant crowds welcomed the opening of the Padma Bridge.",
+"উল্লসিত জনতা পদ্মা সেতুর উদ্বোধনকে স্বাগত জানায়।"
+],
+[
+"The nation was jubilant when Bangladesh achieved developing-country eligibility.",
+"বাংলাদেশ উন্নয়নশীল দেশের যোগ্যতা অর্জন করলে জাতি উল্লসিত হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘jubilant’ is —",
+"o": [
+"elated",
+"dejected",
+"gloomy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘jubilant’ is —",
+"o": [
+"joyful",
+"dejected",
+"triumphant"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"jubilation",
+"jubilance",
+"jubilency"
+],
+"a": 0
+}
+],
+"mem": "JUBILANT → ‘জুবিলি’ (জয়ন্তী) উৎসবের আনন্দ 🎉🎊।"
+},
+"w-laconic": {
+"core": {
+"en": "Using very few words; brief and to the point.",
+"bn": "অর্থাৎ, স্বল্পবাক — খুব অল্প কথায় প্রকাশ করে এমন।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Speech",
+"tb": "কথা",
+"ex": [
+"He gave a laconic reply: ‘No.’",
+"The laconic farmer rarely spoke."
+],
+"bn": "সে স্বল্প কথায় উত্তর দিল: ‘না।’"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Her laconic notes were easy to read.",
+"Telegrams were laconic by necessity."
+],
+"bn": "টেলিগ্রাম প্রয়োজনের কারণেই সংক্ষিপ্ত হতো।"
+},
+{
+"ic": "🎭",
+"t": "Character",
+"tb": "চরিত্র",
+"ex": [
+"The hero is a laconic cowboy.",
+"His laconic style hides deep feelings."
+],
+"bn": "তার স্বল্পবাক ধরন গভীর অনুভূতি লুকিয়ে রাখে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"laconic",
+"স্বল্পবাক",
+"reply, person"
+],
+[
+"terse",
+"সংক্ষিপ্ত ও রূঢ়",
+"answer"
+],
+[
+"taciturn",
+"মিতবাক (স্বভাবে)",
+"man"
+],
+[
+"verbose / garrulous / wordy",
+"শব্দবহুল, বাচাল (বিপরীত)",
+"speaker"
+]
+],
+"ex": [
+[
+"His speech was verbose.",
+"তার বক্তৃতা শব্দবহুল ছিল।"
+]
+],
+"note": "উৎস: Laconia (প্রাচীন স্পার্টা) — স্পার্টানরা অল্প কথা বলত।"
+},
+"pat": {
+"rows": [
+[
+"a laconic + reply/style/remark",
+"a laconic remark"
+]
+],
+"tip": "Adverb: laconically।",
+"forms": [
+[
+"Adjective",
+"laconic"
+],
+[
+"Adverb",
+"laconically"
+]
+]
+},
+"err": [
+[
+"His laconic speech lasted three hours.",
+"His verbose speech lasted three hours.",
+"বিপরীত।"
+],
+[
+"lakonic",
+"laconic",
+"বানান।"
+]
+],
+"acad": [
+[
+"Laconic official replies can frustrate citizens seeking information.",
+"সংক্ষিপ্ত সরকারি উত্তর তথ্যপ্রার্থী নাগরিকদের হতাশ করতে পারে।"
+],
+[
+"Precis writing rewards a laconic yet complete style.",
+"সারাংশ লিখনে স্বল্প কিন্তু পূর্ণাঙ্গ লেখার ধরন পুরস্কৃত হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘laconic’ is —",
+"o": [
+"terse",
+"verbose",
+"wordy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘laconic’ is —",
+"o": [
+"brief",
+"verbose",
+"concise"
+],
+"a": 1
+},
+{
+"q": "The word comes from —",
+"o": [
+"Laconia (Sparta)",
+"Latin ‘lacus’",
+"Bengali"
+],
+"a": 0
+}
+],
+"mem": "LACONIC → স্পার্টার সৈনিক — ‘হ্যাঁ’ বা ‘না’, ব্যস 🛡️🤐।"
+},
+"w-latent": {
+"core": {
+"en": "Existing but not yet developed, visible or active; hidden.",
+"bn": "অর্থাৎ, সুপ্ত, প্রচ্ছন্ন — আছে কিন্তু এখনো প্রকাশিত বা সক্রিয় হয়নি।"
+},
+"ctx": [
+{
+"ic": "🌱",
+"t": "Talent",
+"tb": "প্রতিভা",
+"ex": [
+"Teachers can bring out latent talent.",
+"She has latent leadership qualities."
+],
+"bn": "শিক্ষকেরা সুপ্ত প্রতিভা বের করে আনতে পারেন।"
+},
+{
+"ic": "🦠",
+"t": "Disease",
+"tb": "রোগ",
+"ex": [
+"Latent TB shows no symptoms.",
+"The virus can remain latent for years."
+],
+"bn": "সুপ্ত যক্ষ্মায় কোনো লক্ষণ থাকে না।"
+},
+{
+"ic": "⚡",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"Latent heat is absorbed without temperature change.",
+"The tension remained latent."
+],
+"bn": "সুপ্ত তাপ তাপমাত্রা না বাড়িয়েই শোষিত হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"latent",
+"সুপ্ত",
+"talent, disease"
+],
+[
+"dormant",
+"নিষ্ক্রিয়, ঘুমন্ত",
+"volcano"
+],
+[
+"hidden",
+"লুকানো",
+"meaning"
+],
+[
+"manifest / obvious / active",
+"প্রকাশিত, সক্রিয় (বিপরীত)",
+"symptom"
+]
+],
+"ex": [
+[
+"The volcano is dormant.",
+"আগ্নেয়গিরিটি সুপ্ত।"
+]
+],
+"note": "latent heat — পদার্থবিজ্ঞানের পরিভাষা।"
+},
+"pat": {
+"rows": [
+[
+"latent + talent/potential/disease",
+"latent potential"
+]
+],
+"tip": "Noun: latency।",
+"forms": [
+[
+"Adjective",
+"latent"
+],
+[
+"Noun",
+"latency"
+]
+]
+},
+"err": [
+[
+"a latent but obvious problem",
+"an obvious problem",
+"বিরোধ।"
+],
+[
+"latant",
+"latent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Quality education can unlock the latent potential of rural youth.",
+"মানসম্মত শিক্ষা গ্রামীণ তরুণদের সুপ্ত সম্ভাবনা উন্মোচন করতে পারে।"
+],
+[
+"Latent social tensions can erupt during crises.",
+"সংকটকালে সুপ্ত সামাজিক উত্তেজনা বিস্ফোরিত হতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘latent’ is —",
+"o": [
+"dormant",
+"manifest",
+"obvious"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘latent’ is —",
+"o": [
+"hidden",
+"manifest",
+"concealed"
+],
+"a": 1
+},
+{
+"q": "Heat absorbed during melting is called _____ heat.",
+"o": [
+"latent",
+"lateral",
+"late"
+],
+"a": 0
+}
+],
+"mem": "LATENT → ‘লুকিয়ে টেন্টে’ (tent) বসে আছে — এখনো বের হয়নি ⛺。"
+},
+"w-lenient": {
+"core": {
+"en": "Less strict or severe than expected, especially in punishment.",
+"bn": "অর্থাৎ, নরম, উদার — বিশেষত শাস্তি দেওয়ায় প্রত্যাশার চেয়ে কম কঠোর।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The judge was lenient with first-time offenders.",
+"He received a lenient sentence."
+],
+"bn": "বিচারক প্রথমবারের অপরাধীদের প্রতি নমনীয় ছিলেন।"
+},
+{
+"ic": "👨‍🏫",
+"t": "Teachers and parents",
+"tb": "শিক্ষক ও অভিভাবক",
+"ex": [
+"Our teacher is lenient about late homework.",
+"Parents shouldn't be too lenient."
+],
+"bn": "বাবা-মার বেশি নমনীয় হওয়া উচিত নয়।"
+},
+{
+"ic": "📜",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Lenient rules encourage violations.",
+"Enforcement has been too lenient."
+],
+"bn": "শিথিল নিয়ম লঙ্ঘনকে উৎসাহিত করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lenient",
+"নমনীয়, উদার",
+"judge, sentence"
+],
+[
+"merciful",
+"দয়ালু",
+"king"
+],
+[
+"tolerant",
+"সহনশীল",
+"society"
+],
+[
+"strict / harsh / severe / stringent",
+"কঠোর (বিপরীত)",
+"rule"
+]
+],
+"ex": [
+[
+"The new law is very strict.",
+"নতুন আইনটি খুব কঠোর।"
+]
+],
+"note": "lenient WITH/TOWARDS someone; lenient ↔ stringent।"
+},
+"pat": {
+"rows": [
+[
+"be lenient with/towards + someone",
+"lenient with children"
+],
+[
+"a lenient + sentence/rule",
+"a lenient sentence"
+]
+],
+"tip": "Noun: leniency।",
+"forms": [
+[
+"Adjective",
+"lenient"
+],
+[
+"Noun",
+"leniency"
+]
+]
+},
+"err": [
+[
+"lenient to the offender (prefer with)",
+"lenient with the offender",
+"with।"
+],
+[
+"The lenient judge gave the harshest sentence.",
+"The strict judge gave the harshest sentence.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Lenient enforcement of traffic laws contributes to road accidents.",
+"ট্রাফিক আইনের শিথিল প্রয়োগ সড়ক দুর্ঘটনায় ভূমিকা রাখে।"
+],
+[
+"Courts may be lenient with juvenile offenders to aid rehabilitation.",
+"পুনর্বাসনের স্বার্থে আদালত কিশোর অপরাধীদের প্রতি নমনীয় হতে পারেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘lenient’ is —",
+"o": [
+"merciful",
+"harsh",
+"strict"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘lenient’ is —",
+"o": [
+"tolerant",
+"stringent",
+"mild"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"leniency",
+"lenience only",
+"lenientness"
+],
+"a": 0
+}
+],
+"mem": "LENIENT → ‘লিন’ (lean = ঝোঁকা) দয়ার দিকে ঝুঁকে থাকা 🤲⚖️।"
+},
+"w-lethargic": {
+"core": {
+"en": "Lacking energy and enthusiasm; sluggish.",
+"bn": "অর্থাৎ, নিস্তেজ, ঝিমিয়ে পড়া — শক্তি ও উৎসাহের অভাব।"
+},
+"ctx": [
+{
+"ic": "😴",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"The heat made everyone lethargic.",
+"Anaemia can make you lethargic."
+],
+"bn": "গরমে সবাই নিস্তেজ হয়ে পড়ল।"
+},
+{
+"ic": "🏛️",
+"t": "Institutions",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The lethargic bureaucracy delayed the project.",
+"A lethargic response worsened the crisis."
+],
+"bn": "ঢিলেঢালা আমলাতন্ত্র প্রকল্প বিলম্বিত করল।"
+},
+{
+"ic": "📉",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"The market was lethargic this week.",
+"Lethargic demand hit sales."
+],
+"bn": "এ সপ্তাহে বাজার ছিল মন্থর।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lethargic",
+"নিস্তেজ, ঝিমানো",
+"person, response"
+],
+[
+"sluggish",
+"মন্থর",
+"economy"
+],
+[
+"listless",
+"উদ্যমহীন",
+"child"
+],
+[
+"energetic / active / lively",
+"প্রাণবন্ত, সক্রিয় (বিপরীত)",
+"youth"
+]
+],
+"ex": [
+[
+"The children were lively and energetic.",
+"শিশুরা প্রাণবন্ত ও উদ্যমী ছিল।"
+]
+],
+"note": "Noun: lethargy।"
+},
+"pat": {
+"rows": [
+[
+"feel/become lethargic",
+"feel lethargic"
+],
+[
+"a lethargic + response/economy",
+"a lethargic economy"
+]
+],
+"tip": "Noun: lethargy।",
+"forms": [
+[
+"Adjective",
+"lethargic"
+],
+[
+"Noun",
+"lethargy"
+]
+]
+},
+"err": [
+[
+"The lethargic athlete ran very fast.",
+"The energetic athlete ran very fast.",
+"বিপরীত।"
+],
+[
+"lethargik",
+"lethargic",
+"বানান।"
+]
+],
+"acad": [
+[
+"A lethargic response to dengue outbreaks costs lives.",
+"ডেঙ্গু প্রাদুর্ভাবে ঢিলেঢালা প্রতিক্রিয়া প্রাণহানি ঘটায়।"
+],
+[
+"Heatwaves leave outdoor workers lethargic and less productive.",
+"তাপপ্রবাহ খোলা জায়গার শ্রমিকদের নিস্তেজ ও কম উৎপাদনশীল করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘lethargic’ is —",
+"o": [
+"sluggish",
+"energetic",
+"lively"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘lethargic’ is —",
+"o": [
+"listless",
+"energetic",
+"inactive"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"lethargy",
+"lethargism",
+"lethargence"
+],
+"a": 0
+}
+],
+"mem": "LETHARGIC → ‘লেথ’ (Lethe = বিস্মৃতির নদী) — ঘুমঘুম, ঝিমানো 😴。"
+},
+"w-liberty": {
+"core": {
+"en": "The state of being free from control or restriction; freedom.",
+"bn": "অর্থাৎ, স্বাধীনতা — নিয়ন্ত্রণ বা বাধা থেকে মুক্ত অবস্থা।"
+},
+"ctx": [
+{
+"ic": "🗽",
+"t": "Political freedom",
+"tb": "রাজনৈতিক স্বাধীনতা",
+"ex": [
+"People fought for liberty and justice.",
+"Liberty of speech is a fundamental right."
+],
+"bn": "মানুষ স্বাধীনতা ও ন্যায়ের জন্য লড়েছে।"
+},
+{
+"ic": "⛓️",
+"t": "Prisoners",
+"tb": "বন্দি",
+"ex": [
+"The prisoners were set at liberty.",
+"He lost his liberty for ten years."
+],
+"bn": "বন্দিদের মুক্তি দেওয়া হলো।"
+},
+{
+"ic": "🙋",
+"t": "Permission",
+"tb": "অনুমতি",
+"ex": [
+"You are at liberty to leave.",
+"I took the liberty of booking a table."
+],
+"bn": "তুমি চাইলে যেতে পারো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"liberty",
+"স্বাধীনতা",
+"speech, prisoner"
+],
+[
+"freedom",
+"মুক্তি, স্বাধীনতা",
+"movement"
+],
+[
+"independence",
+"স্বাধীনতা (রাষ্ট্রীয়)",
+"nation"
+],
+[
+"bondage / slavery / captivity",
+"দাসত্ব, বন্দিত্ব (বিপরীত)",
+"prisoner"
+]
+],
+"ex": [
+[
+"Bangladesh won independence in 1971.",
+"১৯৭১ সালে বাংলাদেশ স্বাধীনতা অর্জন করে।"
+]
+],
+"note": "at liberty to = অনুমতি আছে; take the liberty of = অনুমতি ছাড়াই করা।"
+},
+"pat": {
+"rows": [
+[
+"be at liberty to + verb",
+"at liberty to speak"
+],
+[
+"take the liberty of + V-ing",
+"took the liberty of calling"
+]
+],
+"tip": "Verb: liberate; noun: liberation।",
+"forms": [
+[
+"Noun",
+"liberty"
+],
+[
+"Verb",
+"liberate"
+]
+]
+},
+"err": [
+[
+"You are at liberty of leaving.",
+"You are at liberty to leave.",
+"to।"
+],
+[
+"The prisoners lived in liberty behind bars.",
+"The prisoners lived in captivity behind bars.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Civil liberties must be protected even during emergencies.",
+"জরুরি অবস্থাতেও নাগরিক স্বাধীনতা রক্ষা করতে হবে।"
+],
+[
+"The Liberation War was fought for liberty, equality and justice.",
+"মুক্তিযুদ্ধ হয়েছিল স্বাধীনতা, সাম্য ও ন্যায়ের জন্য।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘liberty’ is —",
+"o": [
+"freedom",
+"bondage",
+"slavery"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘liberty’ is —",
+"o": [
+"independence",
+"captivity",
+"emancipation"
+],
+"a": 1
+},
+{
+"q": "You are at liberty _____ go.",
+"o": [
+"to",
+"of",
+"for"
+],
+"a": 0
+}
+],
+"mem": "LIBERTY → Statue of Liberty 🗽 — মুক্তির প্রতীক।"
+},
+"w-lucid": {
+"core": {
+"en": "Expressed clearly and easy to understand; able to think clearly.",
+"bn": "অর্থাৎ, সহজবোধ্য, স্পষ্ট — পরিষ্কারভাবে প্রকাশিত; (মানুষ) স্পষ্টভাবে চিন্তা করতে পারে এমন।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"The book is written in lucid language.",
+"She gave a lucid explanation."
+],
+"bn": "বইটি সহজবোধ্য ভাষায় লেখা।"
+},
+{
+"ic": "🧠",
+"t": "Mind",
+"tb": "মন",
+"ex": [
+"The patient was lucid after waking.",
+"In lucid moments, he recognised us."
+],
+"bn": "জেগে ওঠার পর রোগী সজ্ঞান ছিলেন।"
+},
+{
+"ic": "🎓",
+"t": "Teaching",
+"tb": "পাঠদান",
+"ex": [
+"Good teachers give lucid examples.",
+"His lecture was lucid and logical."
+],
+"bn": "তার বক্তৃতা ছিল স্পষ্ট ও যৌক্তিক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lucid",
+"সহজবোধ্য, স্পষ্ট",
+"explanation"
+],
+[
+"limpid",
+"প্রাঞ্জল, স্বচ্ছ",
+"prose"
+],
+[
+"intelligible",
+"বোধগম্য",
+"speech"
+],
+[
+"obscure / confusing / vague",
+"দুর্বোধ্য, অস্পষ্ট (বিপরীত)",
+"text"
+]
+],
+"ex": [
+[
+"The poem's meaning is obscure.",
+"কবিতার অর্থ দুর্বোধ্য।"
+]
+],
+"note": "LUC (আলো — lucent) → আলোর মতো পরিষ্কার। Noun: lucidity।"
+},
+"pat": {
+"rows": [
+[
+"a lucid + explanation/account/style",
+"a lucid account"
+]
+],
+"tip": "Noun: lucidity।",
+"forms": [
+[
+"Adjective",
+"lucid"
+],
+[
+"Noun",
+"lucidity"
+]
+]
+},
+"err": [
+[
+"The lucid text was impossible to understand.",
+"The obscure text was impossible to understand.",
+"বিপরীত।"
+],
+[
+"lusid",
+"lucid",
+"বানান।"
+]
+],
+"acad": [
+[
+"Lucid policy documents help citizens understand their rights.",
+"সহজবোধ্য নীতিপত্র নাগরিকদের অধিকার বুঝতে সাহায্য করে।"
+],
+[
+"Examiners appreciate lucid and well-organised answers.",
+"পরীক্ষকেরা স্পষ্ট ও সুসংগঠিত উত্তর পছন্দ করেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘lucid’ is —",
+"o": [
+"clear",
+"obscure",
+"vague"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘lucid’ is —",
+"o": [
+"intelligible",
+"obscure",
+"plain"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"lucidity",
+"lucidness only",
+"lucence"
+],
+"a": 0
+}
+],
+"mem": "LUCID → LIGHT (lux) — আলোয় সব স্পষ্ট 💡।"
+},
+"w-lucrative": {
+"core": {
+"en": "Producing a lot of money; profitable.",
+"bn": "অর্থাৎ, লাভজনক — প্রচুর অর্থ আয় করে এমন।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Jobs",
+"tb": "চাকরি",
+"ex": [
+"He left a lucrative job abroad.",
+"IT offers lucrative careers."
+],
+"bn": "সে বিদেশে একটি লাভজনক চাকরি ছেড়ে এল।"
+},
+{
+"ic": "🏭",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"Shrimp farming is lucrative.",
+"They signed a lucrative contract."
+],
+"bn": "চিংড়ি চাষ লাভজনক।"
+},
+{
+"ic": "🌍",
+"t": "Markets",
+"tb": "বাজার",
+"ex": [
+"Europe is a lucrative market for garments.",
+"Tourism can be lucrative."
+],
+"bn": "ইউরোপ পোশাকের জন্য লাভজনক বাজার।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lucrative",
+"লাভজনক",
+"job, business"
+],
+[
+"profitable",
+"মুনাফাজনক",
+"company"
+],
+[
+"rewarding",
+"ফলপ্রসূ (অর্থে বা মনে)",
+"work"
+],
+[
+"unprofitable / loss-making",
+"অলাভজনক (বিপরীত)",
+"firm"
+]
+],
+"ex": [
+[
+"The mill is loss-making.",
+"মিলটি লোকসানি।"
+]
+],
+"note": "LUCRE (অর্থ, প্রায়ই নেতিবাচক — filthy lucre)।"
+},
+"pat": {
+"rows": [
+[
+"a lucrative + job/business/market/contract",
+"a lucrative deal"
+]
+],
+"tip": "Adverb: lucratively।",
+"forms": [
+[
+"Adjective",
+"lucrative"
+]
+]
+},
+"err": [
+[
+"a lucrative loss-making business",
+"a loss-making business",
+"বিরোধ।"
+],
+[
+"lucretive",
+"lucrative",
+"বানান।"
+]
+],
+"acad": [
+[
+"The European Union remains Bangladesh's most lucrative export market.",
+"ইউরোপীয় ইউনিয়ন বাংলাদেশের সবচেয়ে লাভজনক রপ্তানি বাজার।"
+],
+[
+"Freelancing has become a lucrative option for skilled youth.",
+"দক্ষ তরুণদের জন্য ফ্রিল্যান্সিং লাভজনক বিকল্প হয়ে উঠেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘lucrative’ is —",
+"o": [
+"profitable",
+"unprofitable",
+"loss-making"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘lucrative’ is —",
+"o": [
+"gainful",
+"unprofitable",
+"rewarding"
+],
+"a": 1
+},
+{
+"q": "‘Lucre’ means —",
+"o": [
+"money",
+"light",
+"luck"
+],
+"a": 0
+}
+],
+"mem": "LUCRATIVE → ‘লাকি’ টাকা — পকেট ভরে 💰🍀।"
+},
+"w-malignant": {
+"core": {
+"en": "(Of a disease, especially a tumour) very dangerous and likely to spread; (of a person) wishing harm; malevolent.",
+"bn": "অর্থাৎ, মারাত্মক, ক্ষতিকর (টিউমার/রোগ) — ছড়িয়ে পড়ে প্রাণঘাতী হতে পারে; (মানুষ) অনিষ্টকামী।"
+},
+"ctx": [
+{
+"ic": "🩺",
+"t": "Medicine",
+"tb": "চিকিৎসা",
+"ex": [
+"The tumour was malignant.",
+"Malignant cells spread quickly."
+],
+"bn": "টিউমারটি মারাত্মক ছিল।"
+},
+{
+"ic": "😈",
+"t": "Intentions",
+"tb": "উদ্দেশ্য",
+"ex": [
+"He has a malignant influence.",
+"Malignant rumours damaged her reputation."
+],
+"bn": "বিদ্বেষপূর্ণ গুজব তার সুনাম নষ্ট করল।"
+},
+{
+"ic": "🏛️",
+"t": "Society",
+"tb": "সমাজ",
+"ex": [
+"Corruption is a malignant disease in society.",
+"Malignant forces oppose reform."
+],
+"bn": "দুর্নীতি সমাজের এক মারাত্মক ব্যাধি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"malignant",
+"মারাত্মক; বিদ্বেষপূর্ণ",
+"tumour, influence"
+],
+[
+"malevolent",
+"অনিষ্টকামী",
+"spirit"
+],
+[
+"deadly",
+"প্রাণঘাতী",
+"disease"
+],
+[
+"benign / harmless",
+"নিরীহ, অক্ষতিকর (বিপরীত)",
+"tumour"
+]
+],
+"ex": [
+[
+"Fortunately, the tumour was benign.",
+"সৌভাগ্যক্রমে টিউমারটি নিরীহ ছিল।"
+]
+],
+"note": "malignant ↔ benign — চিকিৎসা ও পরীক্ষায় জোড়া। Noun: malignancy।"
+},
+"pat": {
+"rows": [
+[
+"a malignant + tumour/growth",
+"a malignant tumour"
+]
+],
+"tip": "Noun: malignancy।",
+"forms": [
+[
+"Adjective",
+"malignant"
+],
+[
+"Noun",
+"malignancy"
+]
+]
+},
+"err": [
+[
+"The benign tumour was malignant and spreading.",
+"The malignant tumour was spreading.",
+"বিরোধ।"
+],
+[
+"malignent",
+"malignant",
+"বানান।"
+]
+],
+"acad": [
+[
+"Early screening helps detect malignant tumours before they spread.",
+"প্রাথমিক স্ক্রিনিং মারাত্মক টিউমার ছড়ানোর আগে শনাক্ত করতে সাহায্য করে।"
+],
+[
+"Corruption acts like a malignant growth on public institutions.",
+"দুর্নীতি সরকারি প্রতিষ্ঠানে মারাত্মক ক্যান্সারের মতো কাজ করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘malignant’ is —",
+"o": [
+"deadly",
+"benign",
+"harmless"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘malignant’ is —",
+"o": [
+"malevolent",
+"benign",
+"harmful"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"malignancy",
+"malignity only",
+"malignment"
+],
+"a": 0
+}
+],
+"mem": "MAL (খারাপ) + IGN (জন্ম) → খারাপ জন্ম নেওয়া কোষ ☠️; BEN (ভালো) → benign।"
+},
+"w-matrimony": {
+"core": {
+"en": "The state of being married; marriage.",
+"bn": "অর্থাৎ, বিবাহ, দাম্পত্য — বিবাহিত অবস্থা।"
+},
+"ctx": [
+{
+"ic": "💍",
+"t": "Marriage",
+"tb": "বিবাহ",
+"ex": [
+"They were joined in holy matrimony.",
+"Matrimony brings responsibilities."
+],
+"bn": "তারা পবিত্র বিবাহবন্ধনে আবদ্ধ হলেন।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Matrimonial disputes go to family courts.",
+"The law governs matrimonial property."
+],
+"bn": "বৈবাহিক বিরোধ পারিবারিক আদালতে যায়।"
+},
+{
+"ic": "📰",
+"t": "Advertisements",
+"tb": "বিজ্ঞাপন",
+"ex": [
+"Newspapers carry matrimonial ads.",
+"He found a match through a matrimonial site."
+],
+"bn": "পত্রিকায় পাত্র-পাত্রী চাই বিজ্ঞাপন থাকে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"matrimony",
+"বিবাহ (formal)",
+"holy, state"
+],
+[
+"wedlock",
+"বিবাহবন্ধন",
+"born in wedlock"
+],
+[
+"marriage",
+"বিয়ে",
+"couple"
+],
+[
+"divorce / celibacy",
+"বিবাহবিচ্ছেদ, কৌমার্য (বিপরীত)",
+"couple, monk"
+]
+],
+"ex": [
+[
+"They filed for divorce.",
+"তারা বিবাহবিচ্ছেদের আবেদন করলেন।"
+]
+],
+"note": "Adjective: matrimonial। MATER (মা) → matrimony।"
+},
+"pat": {
+"rows": [
+[
+"holy matrimony",
+"joined in holy matrimony"
+],
+[
+"matrimonial + dispute/ad/site",
+"a matrimonial dispute"
+]
+],
+"tip": "Adjective: matrimonial।",
+"forms": [
+[
+"Noun",
+"matrimony"
+],
+[
+"Adjective",
+"matrimonial"
+]
+]
+},
+"err": [
+[
+"matrimony of a celibate monk",
+"celibacy of a monk",
+"বিরোধ।"
+],
+[
+"matrimoney",
+"matrimony",
+"বানান।"
+]
+],
+"acad": [
+[
+"Family law protects the rights of both spouses in matrimony.",
+"পারিবারিক আইন দাম্পত্যে স্বামী-স্ত্রী উভয়ের অধিকার রক্ষা করে।"
+],
+[
+"Child marriage denies girls the right to choose when to enter matrimony.",
+"বাল্যবিবাহ মেয়েদের কখন বিয়ে করবে তা বেছে নেওয়ার অধিকার কেড়ে নেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘matrimony’ is —",
+"o": [
+"wedlock",
+"divorce",
+"celibacy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘matrimony’ is —",
+"o": [
+"marriage",
+"divorce",
+"union"
+],
+"a": 1
+},
+{
+"q": "The adjective is —",
+"o": [
+"matrimonial",
+"matrimonious",
+"matronly"
+],
+"a": 0
+}
+],
+"mem": "MATRI-MONY → মা (mater) হওয়ার পথ = বিবাহ 💍।"
+},
+"w-meagre": {
+"core": {
+"en": "Lacking in quantity or quality; too small to be enough.",
+"bn": "অর্থাৎ, সামান্য, অপর্যাপ্ত — পরিমাণ বা মানে খুব কম।"
+},
+"ctx": [
+{
+"ic": "💸",
+"t": "Income",
+"tb": "আয়",
+"ex": [
+"He lives on a meagre salary.",
+"Garment workers once earned meagre wages."
+],
+"bn": "সে সামান্য বেতনে চলে।"
+},
+{
+"ic": "🍚",
+"t": "Food",
+"tb": "খাবার",
+"ex": [
+"They had a meagre meal.",
+"Meagre rations were given to refugees."
+],
+"bn": "তারা সামান্য খাবার খেল।"
+},
+{
+"ic": "📊",
+"t": "Results",
+"tb": "ফলাফল",
+"ex": [
+"The effort produced meagre results.",
+"Meagre evidence was found."
+],
+"bn": "প্রচেষ্টায় সামান্য ফল মিলল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"meagre",
+"সামান্য, অপর্যাপ্ত",
+"salary, meal"
+],
+[
+"scanty",
+"অপ্রতুল",
+"rainfall"
+],
+[
+"paltry",
+"নগণ্য",
+"sum"
+],
+[
+"ample / abundant / generous",
+"প্রচুর, উদার (বিপরীত)",
+"supply"
+]
+],
+"ex": [
+[
+"There is ample food for everyone.",
+"সবার জন্য প্রচুর খাবার আছে।"
+]
+],
+"note": "বানান: meagre (BrE) / meager (AmE)।"
+},
+"pat": {
+"rows": [
+[
+"a meagre + income/salary/meal",
+"a meagre income"
+]
+],
+"tip": "বানানভেদ মনে রাখো।",
+"forms": [
+[
+"Adjective",
+"meagre / meager"
+]
+]
+},
+"err": [
+[
+"a meagre but huge salary",
+"a meagre salary",
+"বিরোধ।"
+],
+[
+"meegre",
+"meagre",
+"বানান।"
+]
+],
+"acad": [
+[
+"Meagre wages force many workers to take second jobs.",
+"সামান্য মজুরি অনেক শ্রমিককে দ্বিতীয় কাজ নিতে বাধ্য করে।"
+],
+[
+"Meagre budget allocation limits research in public universities.",
+"অপর্যাপ্ত বাজেট বরাদ্দ সরকারি বিশ্ববিদ্যালয়ে গবেষণা সীমিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘meagre’ is —",
+"o": [
+"scanty",
+"ample",
+"abundant"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘meagre’ is —",
+"o": [
+"paltry",
+"ample",
+"inadequate"
+],
+"a": 1
+},
+{
+"q": "He survives on a _____ income.",
+"o": [
+"meagre",
+"eager",
+"meager-ly"
+],
+"a": 0
+}
+],
+"mem": "MEAGRE → ‘মিগার’ — ‘মিনিমাম’ এর চেয়েও কম 🤏।"
+},
+"w-mediocre": {
+"core": {
+"en": "Of only average or fairly low quality; not very good.",
+"bn": "অর্থাৎ, মাঝারি মানের, সাধারণ — তেমন ভালো নয়।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Performance",
+"tb": "পারফরম্যান্স",
+"ex": [
+"His exam result was mediocre.",
+"The team gave a mediocre performance."
+],
+"bn": "তার পরীক্ষার ফল ছিল মাঝারি।"
+},
+{
+"ic": "🍽️",
+"t": "Quality",
+"tb": "মান",
+"ex": [
+"The food was mediocre.",
+"A mediocre film soon disappears."
+],
+"bn": "খাবারটা মাঝারি মানের ছিল।"
+},
+{
+"ic": "🏛️",
+"t": "Leadership",
+"tb": "নেতৃত্ব",
+"ex": [
+"Mediocre leadership holds institutions back.",
+"Don't settle for mediocre work."
+],
+"bn": "মাঝারি মানের কাজে সন্তুষ্ট থেকো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"mediocre",
+"মাঝারি মানের",
+"result, film"
+],
+[
+"average",
+"গড়পড়তা",
+"student"
+],
+[
+"ordinary",
+"সাধারণ",
+"day"
+],
+[
+"excellent / outstanding / superb",
+"অসাধারণ (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"She gave an outstanding performance.",
+"সে অসাধারণ পারফরম্যান্স দিল।"
+]
+],
+"note": "Noun: mediocrity।"
+},
+"pat": {
+"rows": [
+[
+"a mediocre + result/performance/film",
+"a mediocre player"
+]
+],
+"tip": "Noun: mediocrity।",
+"forms": [
+[
+"Adjective",
+"mediocre"
+],
+[
+"Noun",
+"mediocrity"
+]
+]
+},
+"err": [
+[
+"a mediocre, outstanding performance",
+"an outstanding performance",
+"বিরোধ।"
+],
+[
+"mediocer",
+"mediocre",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rote learning often produces mediocre critical-thinking skills.",
+"মুখস্থনির্ভর শিক্ষা প্রায়ই মাঝারি মানের সমালোচনামূলক চিন্তাশক্তি তৈরি করে।"
+],
+[
+"Institutions that reward loyalty over merit tend to stay mediocre.",
+"যোগ্যতার বদলে আনুগত্যকে পুরস্কৃত করা প্রতিষ্ঠান সাধারণত মাঝারি মানেই থেকে যায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘mediocre’ is —",
+"o": [
+"average",
+"excellent",
+"superb"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘mediocre’ is —",
+"o": [
+"ordinary",
+"outstanding",
+"indifferent"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"mediocrity",
+"mediocreness only",
+"mediocracy"
+],
+"a": 0
+}
+],
+"mem": "MEDIO (মাঝামাঝি — medium) → না ভালো, না খারাপ 😐।"
+},
+"w-menacing": {
+"core": {
+"en": "Suggesting the presence of danger; threatening.",
+"bn": "অর্থাৎ, ভয়ংকর, হুমকিপূর্ণ — বিপদের আভাস দেয় এমন।"
+},
+"ctx": [
+{
+"ic": "🌩️",
+"t": "Weather",
+"tb": "আবহাওয়া",
+"ex": [
+"Menacing clouds gathered over the sea.",
+"The sky looked menacing."
+],
+"bn": "সমুদ্রের ওপর ভয়ংকর মেঘ জমল।"
+},
+{
+"ic": "😠",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He gave me a menacing look.",
+"The gang made menacing calls."
+],
+"bn": "সে আমার দিকে হুমকির দৃষ্টিতে তাকাল।"
+},
+{
+"ic": "🐕",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"A menacing dog blocked the gate.",
+"The tiger gave a menacing growl."
+],
+"bn": "বাঘটি ভয়ংকর গর্জন করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"menacing",
+"হুমকিপূর্ণ",
+"clouds, look"
+],
+[
+"threatening",
+"ভয়-দেখানো",
+"letter"
+],
+[
+"sinister",
+"অশুভ",
+"plan"
+],
+[
+"friendly / harmless / reassuring",
+"বন্ধুত্বপূর্ণ, নিরীহ (বিপরীত)",
+"smile"
+]
+],
+"ex": [
+[
+"She gave a reassuring smile.",
+"সে আশ্বস্ত করা হাসি দিল।"
+]
+],
+"note": "Noun/verb: menace (হুমকি; বিপজ্জনক কিছু — a public menace)।"
+},
+"pat": {
+"rows": [
+[
+"a menacing + look/tone/cloud",
+"a menacing tone"
+]
+],
+"tip": "Noun: menace।",
+"forms": [
+[
+"Adjective",
+"menacing"
+],
+[
+"Noun / Verb",
+"menace"
+]
+]
+},
+"err": [
+[
+"a menacing, friendly smile",
+"a friendly smile",
+"বিরোধ।"
+],
+[
+"menasing",
+"menacing",
+"বানান।"
+]
+],
+"acad": [
+[
+"Menacing cyclone clouds prompted early evacuation along the coast.",
+"ঘূর্ণিঝড়ের ভয়ংকর মেঘ দেখে উপকূলে আগাম সরিয়ে নেওয়া শুরু হয়।"
+],
+[
+"Reckless drivers are a menace to public safety.",
+"বেপরোয়া চালকেরা জননিরাপত্তার জন্য হুমকি।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘menacing’ is —",
+"o": [
+"threatening",
+"friendly",
+"harmless"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘menacing’ is —",
+"o": [
+"sinister",
+"reassuring",
+"alarming"
+],
+"a": 1
+},
+{
+"q": "Reckless drivers are a public _____.",
+"o": [
+"menace",
+"menacing",
+"mention"
+],
+"a": 0
+}
+],
+"mem": "MENACE → ‘ডেনিস দ্য মেনেস’ — দুষ্টুমির হুমকি 😈。"
+},
+"w-meticulous": {
+"core": {
+"en": "Showing great attention to detail; very careful and precise.",
+"bn": "অর্থাৎ, অতি সতর্ক ও খুঁটিনাটিতে যত্নশীল — প্রতিটি খুঁটিনাটি নির্ভুলভাবে করে।"
+},
+"ctx": [
+{
+"ic": "🔍",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"She is meticulous in her research.",
+"The plan was prepared with meticulous care."
+],
+"bn": "গবেষণায় সে অত্যন্ত সতর্ক।"
+},
+{
+"ic": "📝",
+"t": "Records",
+"tb": "রেকর্ড",
+"ex": [
+"He keeps meticulous accounts.",
+"Meticulous records prevent fraud."
+],
+"bn": "সে নিখুঁত হিসাব রাখে।"
+},
+{
+"ic": "🎨",
+"t": "Crafts",
+"tb": "কারুশিল্প",
+"ex": [
+"Nakshi kantha requires meticulous stitching.",
+"Meticulous artisans make jamdani."
+],
+"bn": "নকশিকাঁথায় নিখুঁত সেলাই লাগে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"meticulous",
+"খুঁটিনাটিতে নিখুঁত",
+"research, records"
+],
+[
+"scrupulous",
+"নীতিনিষ্ঠ ও সতর্ক",
+"honesty"
+],
+[
+"thorough",
+"পুঙ্খানুপুঙ্খ",
+"check"
+],
+[
+"careless / sloppy / perfunctory",
+"অসতর্ক, দায়সারা (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"His work is sloppy.",
+"তার কাজ অগোছালো।"
+]
+],
+"note": "Adverb: meticulously।"
+},
+"pat": {
+"rows": [
+[
+"meticulous in/about + noun/V-ing",
+"meticulous about details"
+],
+[
+"with meticulous care",
+"with meticulous care"
+]
+],
+"tip": "Adverb: meticulously।",
+"forms": [
+[
+"Adjective",
+"meticulous"
+],
+[
+"Adverb",
+"meticulously"
+]
+]
+},
+"err": [
+[
+"Her meticulous work was full of careless errors.",
+"Her sloppy work was full of careless errors.",
+"বিপরীত।"
+],
+[
+"meticulus",
+"meticulous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Meticulous planning is essential for large infrastructure projects.",
+"বড় অবকাঠামো প্রকল্পে নিখুঁত পরিকল্পনা অপরিহার্য।"
+],
+[
+"Nakshi kantha reflects the meticulous skill of rural women.",
+"নকশিকাঁথা গ্রামীণ নারীর নিখুঁত দক্ষতার প্রতিফলন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘meticulous’ is —",
+"o": [
+"thorough",
+"careless",
+"sloppy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘meticulous’ is —",
+"o": [
+"scrupulous",
+"perfunctory",
+"careful"
+],
+"a": 1
+},
+{
+"q": "She is meticulous _____ details.",
+"o": [
+"about",
+"on",
+"for"
+],
+"a": 0
+}
+],
+"mem": "METICULOUS → প্রতিটি ‘মিটি’ (মিহি) বিন্দু খেয়াল করে 🔍🪡।"
+},
+"w-misappropriate": {
+"core": {
+"en": "To dishonestly take money or property belonging to someone else, especially that one is trusted with.",
+"bn": "অর্থাৎ, আত্মসাৎ করা — বিশ্বাস করে রাখা অন্যের অর্থ বা সম্পদ অসৎভাবে নিজের কাজে লাগানো।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Public funds",
+"tb": "সরকারি অর্থ",
+"ex": [
+"The official misappropriated relief funds.",
+"Funds were misappropriated from the project."
+],
+"bn": "কর্মকর্তা ত্রাণের অর্থ আত্মসাৎ করলেন।"
+},
+{
+"ic": "🏦",
+"t": "Banks",
+"tb": "ব্যাংক",
+"ex": [
+"The cashier misappropriated customers' deposits.",
+"Bank funds were misappropriated through fake loans."
+],
+"bn": "ভুয়া ঋণের মাধ্যমে ব্যাংকের অর্থ আত্মসাৎ হলো।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"He was charged with misappropriation.",
+"Misappropriating trust property is a crime."
+],
+"bn": "তার বিরুদ্ধে আত্মসাতের অভিযোগ আনা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"misappropriate",
+"আত্মসাৎ করা",
+"funds"
+],
+[
+"embezzle",
+"তহবিল তছরুপ",
+"bank money"
+],
+[
+"steal",
+"চুরি করা",
+"bag"
+],
+[
+"return / restore",
+"ফেরত দেওয়া (বিপরীত)",
+"money"
+]
+],
+"ex": [
+[
+"He restored the money to the fund.",
+"সে টাকা তহবিলে ফেরত দিল।"
+]
+],
+"note": "MIS (ভুলভাবে) + APPROPRIATE (দখল করা)। Noun: misappropriation।"
+},
+"pat": {
+"rows": [
+[
+"misappropriate + funds/money/property",
+"misappropriate funds"
+]
+],
+"tip": "Noun: misappropriation।",
+"forms": [
+[
+"Verb",
+"misappropriate / misappropriated"
+],
+[
+"Noun",
+"misappropriation"
+]
+]
+},
+"err": [
+[
+"He misappropriated the funds by returning them.",
+"He returned the funds.",
+"বিরোধ।"
+],
+[
+"missappropriate",
+"misappropriate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Digital payment systems reduce opportunities to misappropriate social safety-net funds.",
+"ডিজিটাল পেমেন্ট সামাজিক সুরক্ষা তহবিল আত্মসাতের সুযোগ কমায়।"
+],
+[
+"Officials who misappropriate public money must face prosecution.",
+"সরকারি অর্থ আত্মসাৎকারী কর্মকর্তাদের বিচারের মুখোমুখি হতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘misappropriate’ is —",
+"o": [
+"embezzle",
+"restore",
+"return"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘misappropriate’ is —",
+"o": [
+"steal",
+"restore",
+"defalcate"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"misappropriation",
+"misappropriance",
+"misappropriacy"
+],
+"a": 0
+}
+],
+"mem": "MIS (ভুল) + APPROPRIATE (নেওয়া) = ভুলভাবে নিজের করে নেওয়া 💰🕳️।"
+},
+"w-mitigate": {
+"core": {
+"en": "To make something bad less severe, serious or painful.",
+"bn": "অর্থাৎ, প্রশমিত করা, তীব্রতা কমানো — খারাপ কিছুর মাত্রা বা ক্ষতি কমানো।"
+},
+"ctx": [
+{
+"ic": "🌊",
+"t": "Disasters",
+"tb": "দুর্যোগ",
+"ex": [
+"Embankments mitigate flood damage.",
+"Mangroves mitigate cyclone impact."
+],
+"bn": "বাঁধ বন্যার ক্ষয়ক্ষতি প্রশমিত করে।"
+},
+{
+"ic": "🌍",
+"t": "Climate",
+"tb": "জলবায়ু",
+"ex": [
+"Planting trees helps mitigate climate change.",
+"Measures to mitigate emissions are needed."
+],
+"bn": "গাছ লাগানো জলবায়ু পরিবর্তন প্রশমনে সাহায্য করে।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"His youth was a mitigating factor.",
+"Mitigating circumstances reduced his sentence."
+],
+"bn": "লঘুকারী পরিস্থিতি তার দণ্ড কমাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"mitigate",
+"প্রশমিত করা",
+"damage, risk"
+],
+[
+"alleviate",
+"লাঘব করা",
+"pain, poverty"
+],
+[
+"lessen",
+"কমানো",
+"impact"
+],
+[
+"aggravate / worsen / intensify",
+"আরও খারাপ করা (বিপরীত)",
+"crisis"
+]
+],
+"ex": [
+[
+"Delays aggravated the crisis.",
+"বিলম্ব সংকটকে আরও খারাপ করল।"
+]
+],
+"note": "climate mitigation (নিঃসরণ কমানো) vs adaptation (মানিয়ে নেওয়া)। Noun: mitigation।"
+},
+"pat": {
+"rows": [
+[
+"mitigate + damage/risk/effects",
+"mitigate risks"
+],
+[
+"mitigating + factor/circumstances",
+"mitigating circumstances"
+]
+],
+"tip": "Noun: mitigation।",
+"forms": [
+[
+"Verb",
+"mitigate / mitigated"
+],
+[
+"Noun",
+"mitigation"
+]
+]
+},
+"err": [
+[
+"mitigate (meaning militate)",
+"militate against = বিরুদ্ধে কাজ করা",
+"ভিন্ন শব্দ।"
+],
+[
+"The embankment mitigated the flood and made it worse.",
+"The embankment mitigated the flood damage.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"The Sundarbans mangroves mitigate the impact of cyclones on coastal areas.",
+"সুন্দরবনের ম্যানগ্রোভ উপকূলীয় এলাকায় ঘূর্ণিঝড়ের প্রভাব প্রশমিত করে।"
+],
+[
+"Bangladesh focuses on both climate mitigation and adaptation.",
+"বাংলাদেশ জলবায়ু প্রশমন ও অভিযোজন — দুটোতেই জোর দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘mitigate’ is —",
+"o": [
+"alleviate",
+"aggravate",
+"intensify"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘mitigate’ is —",
+"o": [
+"ease",
+"aggravate",
+"lessen"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"mitigation",
+"mitigance",
+"mitigacy"
+],
+"a": 0
+}
+],
+"mem": "MITIGATE → ‘মিটিয়ে’ দেওয়া কষ্ট, কমিয়ে আনা 🩹。"
+},
+"w-monotonous": {
+"core": {
+"en": "Dull and boring because it never changes; in one unchanging tone.",
+"bn": "অর্থাৎ, একঘেয়ে — কোনো পরিবর্তন নেই বলে বিরক্তিকর; একই সুরে।"
+},
+"ctx": [
+{
+"ic": "🏭",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Factory work can be monotonous.",
+"He found the job monotonous."
+],
+"bn": "কারখানার কাজ একঘেয়ে হতে পারে।"
+},
+{
+"ic": "🎤",
+"t": "Voice",
+"tb": "কণ্ঠ",
+"ex": [
+"The speaker had a monotonous voice.",
+"His monotonous lecture put us to sleep."
+],
+"bn": "বক্তার কণ্ঠ ছিল একঘেয়ে।"
+},
+{
+"ic": "🛣️",
+"t": "Routine",
+"tb": "রুটিন",
+"ex": [
+"Life in the city can feel monotonous.",
+"A monotonous diet lacks nutrients."
+],
+"bn": "একঘেয়ে খাদ্যাভ্যাসে পুষ্টির ঘাটতি হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"monotonous",
+"একঘেয়ে",
+"work, voice"
+],
+[
+"tedious",
+"ক্লান্তিকর",
+"task"
+],
+[
+"repetitive",
+"পুনরাবৃত্তিমূলক",
+"job"
+],
+[
+"interesting / varied / exciting",
+"আকর্ষণীয়, বৈচিত্র্যময় (বিপরীত)",
+"life"
+]
+],
+"ex": [
+[
+"We need a varied diet.",
+"আমাদের বৈচিত্র্যময় খাবার দরকার।"
+]
+],
+"note": "MONO (এক) + TONE (সুর)। Noun: monotony।"
+},
+"pat": {
+"rows": [
+[
+"monotonous + work/voice/routine",
+"monotonous routine"
+]
+],
+"tip": "Noun: monotony।",
+"forms": [
+[
+"Adjective",
+"monotonous"
+],
+[
+"Noun",
+"monotony"
+]
+]
+},
+"err": [
+[
+"a monotonous, exciting adventure",
+"an exciting adventure",
+"বিরোধ।"
+],
+[
+"monotonus",
+"monotonous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Automation can free workers from monotonous assembly-line tasks.",
+"স্বয়ংক্রিয়তা শ্রমিকদের একঘেয়ে অ্যাসেম্বলি-লাইনের কাজ থেকে মুক্তি দিতে পারে।"
+],
+[
+"Interactive teaching breaks the monotony of lectures.",
+"ইন্টারঅ্যাকটিভ পাঠদান বক্তৃতার একঘেয়েমি ভাঙে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘monotonous’ is —",
+"o": [
+"tedious",
+"varied",
+"exciting"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘monotonous’ is —",
+"o": [
+"boring",
+"varied",
+"dull"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"monotony",
+"monotonousness only",
+"monotone only"
+],
+"a": 0
+}
+],
+"mem": "MONO (এক) + TONE (সুর) — একই সুরে ঘ্যানঘ্যান 🎵😴।"
+},
+"w-morose": {
+"core": {
+"en": "Sullen, gloomy and bad-tempered; unwilling to talk.",
+"bn": "অর্থাৎ, বিষণ্ণ, গোমড়ামুখো — মনমরা ও বিরক্ত; কথা বলতে অনিচ্ছুক।"
+},
+"ctx": [
+{
+"ic": "😒",
+"t": "Mood",
+"tb": "মেজাজ",
+"ex": [
+"He was morose after losing the match.",
+"She sat in morose silence."
+],
+"bn": "ম্যাচ হেরে সে গোমড়ামুখো হয়ে রইল।"
+},
+{
+"ic": "👤",
+"t": "Character",
+"tb": "চরিত্র",
+"ex": [
+"The morose old man rarely smiled.",
+"A morose clerk handled our file."
+],
+"bn": "গোমড়ামুখো বৃদ্ধ কদাচিৎ হাসতেন।"
+},
+{
+"ic": "🌧️",
+"t": "Atmosphere",
+"tb": "পরিবেশ",
+"ex": [
+"The rainy day made everyone morose.",
+"A morose mood filled the office."
+],
+"bn": "বৃষ্টির দিনে সবাই মনমরা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"morose",
+"গোমড়ামুখো, বিষণ্ণ",
+"man, silence"
+],
+[
+"sullen",
+"অভিমানী, মুখভার",
+"teenager"
+],
+[
+"gloomy",
+"মনমরা",
+"mood"
+],
+[
+"cheerful / jovial / happy",
+"হাসিখুশি (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"Our jovial uncle makes everyone laugh.",
+"আমাদের হাসিখুশি মামা সবাইকে হাসান।"
+]
+],
+"note": "মেজাজ বোঝায়, রোগ নয়।"
+},
+"pat": {
+"rows": [
+[
+"a morose + expression/silence/man",
+"a morose expression"
+]
+],
+"tip": "Adverb: morosely।",
+"forms": [
+[
+"Adjective",
+"morose"
+],
+[
+"Adverb",
+"morosely"
+]
+]
+},
+"err": [
+[
+"The morose boy laughed and joked all day.",
+"The cheerful boy laughed and joked all day.",
+"বিপরীত।"
+],
+[
+"morrose",
+"morose",
+"বানান।"
+]
+],
+"acad": [
+[
+"A morose atmosphere in the workplace lowers productivity.",
+"কর্মক্ষেত্রে বিষণ্ণ পরিবেশ উৎপাদনশীলতা কমায়।"
+],
+[
+"Literature often contrasts morose and jovial characters for effect.",
+"সাহিত্যে প্রায়ই প্রভাব তৈরিতে গোমড়ামুখো ও হাসিখুশি চরিত্রের বৈপরীত্য দেখানো হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘morose’ is —",
+"o": [
+"sullen",
+"cheerful",
+"jovial"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘morose’ is —",
+"o": [
+"gloomy",
+"jovial",
+"depressed"
+],
+"a": 1
+},
+{
+"q": "He sat in _____ silence.",
+"o": [
+"morose",
+"moral",
+"morsel"
+],
+"a": 0
+}
+],
+"mem": "MOROSE → ‘মোর’ (more) রোজ মুখ গোমড়া ☁️😒।"
+},
+"w-mundane": {
+"core": {
+"en": "Ordinary and not interesting; relating to the material world rather than the spiritual.",
+"bn": "অর্থাৎ, সাধারণ, একঘেয়ে; জাগতিক — আধ্যাত্মিক নয়, দুনিয়াবি।"
+},
+"ctx": [
+{
+"ic": "🧺",
+"t": "Daily life",
+"tb": "দৈনন্দিন জীবন",
+"ex": [
+"Washing clothes is a mundane task.",
+"He was tired of mundane routines."
+],
+"bn": "কাপড় ধোয়া একঘেয়ে কাজ।"
+},
+{
+"ic": "🙏",
+"t": "Worldly",
+"tb": "জাগতিক",
+"ex": [
+"Monks give up mundane pleasures.",
+"Mundane concerns distracted him from prayer."
+],
+"bn": "সন্ন্যাসীরা জাগতিক সুখ ত্যাগ করেন।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"AI can handle mundane office tasks.",
+"Mundane paperwork takes hours."
+],
+"bn": "কৃত্রিম বুদ্ধিমত্তা অফিসের একঘেয়ে কাজ সামলাতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"mundane",
+"সাধারণ; জাগতিক",
+"task, pleasures"
+],
+[
+"routine",
+"নিয়মমাফিক",
+"check"
+],
+[
+"worldly",
+"পার্থিব",
+"affairs"
+],
+[
+"extraordinary / exciting / spiritual",
+"অসাধারণ, আধ্যাত্মিক (বিপরীত)",
+"life"
+]
+],
+"ex": [
+[
+"She had an extraordinary experience.",
+"তার এক অসাধারণ অভিজ্ঞতা হলো।"
+]
+],
+"note": "MUNDUS (পৃথিবী — ল্যাটিন)।"
+},
+"pat": {
+"rows": [
+[
+"mundane + tasks/details/life",
+"mundane details"
+]
+],
+"tip": "বিশেষণ।",
+"forms": [
+[
+"Adjective",
+"mundane"
+]
+]
+},
+"err": [
+[
+"a mundane, extraordinary adventure",
+"an extraordinary adventure",
+"বিরোধ।"
+],
+[
+"mundain",
+"mundane",
+"বানান।"
+]
+],
+"acad": [
+[
+"Digital tools can automate mundane administrative tasks.",
+"ডিজিটাল টুল একঘেয়ে প্রশাসনিক কাজ স্বয়ংক্রিয় করতে পারে।"
+],
+[
+"Sufi poets urged people to rise above mundane desires.",
+"সুফি কবিরা মানুষকে জাগতিক বাসনার ঊর্ধ্বে উঠতে আহ্বান জানিয়েছেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘mundane’ is —",
+"o": [
+"routine",
+"extraordinary",
+"exciting"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘mundane’ is —",
+"o": [
+"ordinary",
+"extraordinary",
+"worldly"
+],
+"a": 1
+},
+{
+"q": "‘Mundus’ means —",
+"o": [
+"world",
+"moon",
+"money"
+],
+"a": 0
+}
+],
+"mem": "MUNDANE → MONDAY-এর মতো একঘেয়ে রুটিন 📅😐।"
+},
+"w-nadir": {
+"core": {
+"en": "The lowest or worst point of something.",
+"bn": "অর্থাৎ, সর্বনিম্ন বিন্দু — কোনো কিছুর সবচেয়ে খারাপ বা নিচু অবস্থা।"
+},
+"ctx": [
+{
+"ic": "📉",
+"t": "Fortune",
+"tb": "ভাগ্য",
+"ex": [
+"His career reached its nadir.",
+"The economy hit its nadir in 2020."
+],
+"bn": "তার ক্যারিয়ার সর্বনিম্ন পর্যায়ে পৌঁছাল।"
+},
+{
+"ic": "🤝",
+"t": "Relations",
+"tb": "সম্পর্ক",
+"ex": [
+"Relations between the two countries hit a nadir.",
+"Morale was at its nadir."
+],
+"bn": "দুই দেশের সম্পর্ক তলানিতে ঠেকল।"
+},
+{
+"ic": "🔭",
+"t": "Astronomy",
+"tb": "জ্যোতির্বিদ্যা",
+"ex": [
+"The nadir is directly below the observer.",
+"Zenith is above; nadir is below."
+],
+"bn": "নাদির হলো দর্শকের ঠিক নিচের বিন্দু।"
+}
+],
+"cmp": {
+"rows": [
+[
+"nadir",
+"সর্বনিম্ন বিন্দু",
+"career, morale"
+],
+[
+"rock bottom",
+"একদম তলানি",
+"prices"
+],
+[
+"low point",
+"নিচু অবস্থা",
+"season"
+],
+[
+"zenith / pinnacle / peak",
+"শীর্ষবিন্দু (বিপরীত)",
+"career"
+]
+],
+"ex": [
+[
+"She is at the zenith of her career.",
+"সে ক্যারিয়ারের শীর্ষে।"
+]
+],
+"note": "nadir ↔ zenith — পরীক্ষার ক্লাসিক জোড়া (আরবি থেকে আসা)।"
+},
+"pat": {
+"rows": [
+[
+"reach/hit a nadir",
+"hit a nadir"
+],
+[
+"at its nadir",
+"morale at its nadir"
+]
+],
+"tip": "Noun।",
+"forms": [
+[
+"Noun",
+"nadir"
+]
+]
+},
+"err": [
+[
+"He reached the nadir of success as champion.",
+"He reached the zenith of success as champion.",
+"বিপরীত।"
+],
+[
+"nadeer",
+"nadir",
+"বানান।"
+]
+],
+"acad": [
+[
+"Investor confidence reached its nadir during the political crisis.",
+"রাজনৈতিক সংকটে বিনিয়োগকারীদের আস্থা তলানিতে পৌঁছায়।"
+],
+[
+"From the nadir of 1971, Bangladesh rebuilt its economy.",
+"১৯৭১-এর ধ্বংসস্তূপ থেকে বাংলাদেশ অর্থনীতি পুনর্গঠন করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘nadir’ is —",
+"o": [
+"lowest point",
+"zenith",
+"pinnacle"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘nadir’ is —",
+"o": [
+"bottom",
+"zenith",
+"rock bottom"
+],
+"a": 1
+},
+{
+"q": "‘Nadir’ comes from —",
+"o": [
+"Arabic",
+"Latin",
+"Greek"
+],
+"a": 0
+}
+],
+"mem": "NADIR → ‘নিচে-দির’ — একদম নিচে ⬇️; ZENITH → মাথার ওপরে ⬆️।"
+},
+"w-naive": {
+"core": {
+"en": "Showing a lack of experience, wisdom or judgement; innocent and too trusting.",
+"bn": "অর্থাৎ, সরল, অনভিজ্ঞ — অভিজ্ঞতা বা বিচারবুদ্ধির অভাবে সহজে বিশ্বাস করে।"
+},
+"ctx": [
+{
+"ic": "🙂",
+"t": "Inexperience",
+"tb": "অনভিজ্ঞতা",
+"ex": [
+"It was naive of me to trust him.",
+"Naive investors lost money."
+],
+"bn": "তাকে বিশ্বাস করা আমার বোকামি ছিল।"
+},
+{
+"ic": "💭",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"The plan is naive and unrealistic.",
+"Don't be naive about politics."
+],
+"bn": "পরিকল্পনাটি সরল ও অবাস্তব।"
+},
+{
+"ic": "🎨",
+"t": "Art (neutral)",
+"tb": "শিল্প (নিরপেক্ষ)",
+"ex": [
+"Naive art uses simple, childlike styles.",
+"Her naive charm won hearts."
+],
+"bn": "তার সরল আকর্ষণ সবার মন জয় করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"naive",
+"সরল, অনভিজ্ঞ",
+"investor, plan"
+],
+[
+"gullible",
+"সহজে প্রতারিত",
+"customer"
+],
+[
+"innocent",
+"নিষ্পাপ",
+"child"
+],
+[
+"shrewd / experienced / sophisticated",
+"চতুর, অভিজ্ঞ (বিপরীত)",
+"businessman"
+]
+],
+"ex": [
+[
+"A shrewd trader knows the market.",
+"চতুর ব্যবসায়ী বাজার বোঝেন।"
+]
+],
+"note": "It was naive OF someone to …। Noun: naivety। উচ্চারণ: ‘নাইইভ’।"
+},
+"pat": {
+"rows": [
+[
+"it is naive (of + someone) to + verb",
+"naive of him to believe it"
+],
+[
+"be naive about + noun",
+"naive about money"
+]
+],
+"tip": "Noun: naivety / naïveté।",
+"forms": [
+[
+"Adjective",
+"naive / naïve"
+],
+[
+"Noun",
+"naivety"
+]
+]
+},
+"err": [
+[
+"It was naive for me to trust him.",
+"It was naive of me to trust him.",
+"of।"
+],
+[
+"The naive old businessman knew every trick.",
+"The shrewd old businessman knew every trick.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Naive borrowers are easy targets for loan sharks.",
+"সরল ঋণগ্রহীতারা উচ্চসুদী মহাজনদের সহজ শিকার।"
+],
+[
+"It would be naive to expect quick results from deep reforms.",
+"গভীর সংস্কার থেকে দ্রুত ফল আশা করা সরলতা হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘naive’ is —",
+"o": [
+"gullible",
+"shrewd",
+"sophisticated"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘naive’ is —",
+"o": [
+"innocent",
+"shrewd",
+"simple"
+],
+"a": 1
+},
+{
+"q": "It was naive _____ him to agree.",
+"o": [
+"of",
+"for",
+"to"
+],
+"a": 0
+}
+],
+"mem": "NAIVE ≈ NATIVE (জন্মগত) → জন্মের মতো সরল, কিছু বোঝে না 👶।"
+},
+"w-notion": {
+"core": {
+"en": "An idea, belief or opinion about something, often a vague one.",
+"bn": "অর্থাৎ, ধারণা — কোনো বিষয়ে বিশ্বাস বা মত, প্রায়ই অস্পষ্ট।"
+},
+"ctx": [
+{
+"ic": "💭",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"I have no notion of what he means.",
+"She had a notion to travel."
+],
+"bn": "সে কী বোঝাতে চায় আমার কোনো ধারণা নেই।"
+},
+{
+"ic": "🧠",
+"t": "Beliefs",
+"tb": "বিশ্বাস",
+"ex": [
+"The notion that girls are weak is wrong.",
+"Old notions of success are changing."
+],
+"bn": "মেয়েরা দুর্বল — এ ধারণা ভুল।"
+},
+{
+"ic": "📚",
+"t": "Academic",
+"tb": "একাডেমিক",
+"ex": [
+"The notion of democracy began in Athens.",
+"Explain the notion of sovereignty."
+],
+"bn": "সার্বভৌমত্বের ধারণাটি ব্যাখ্যা করো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"notion",
+"ধারণা (প্রায়ই অস্পষ্ট)",
+"idea, belief"
+],
+[
+"concept",
+"ধারণা (তাত্ত্বিক)",
+"democracy"
+],
+[
+"impression",
+"মনে হওয়া ধারণা",
+"first impression"
+],
+[
+"fact / reality",
+"বাস্তবতা, সত্য (বিপরীত)",
+"truth"
+]
+],
+"ex": [
+[
+"Gravity is a scientific concept.",
+"মাধ্যাকর্ষণ একটি বৈজ্ঞানিক ধারণা।"
+]
+],
+"note": "notion THAT + clause; notion OF + noun।"
+},
+"pat": {
+"rows": [
+[
+"the notion that + clause",
+"the notion that money is everything"
+],
+[
+"the notion of + noun",
+"the notion of justice"
+]
+],
+"tip": "have no notion = কোনো ধারণা নেই।",
+"forms": [
+[
+"Noun",
+"notion"
+]
+]
+},
+"err": [
+[
+"notion about that girls are weak",
+"the notion that girls are weak",
+"গঠন।"
+],
+[
+"notation (meaning idea)",
+"notion",
+"notation = প্রতীকী লিপি।"
+]
+],
+"acad": [
+[
+"The notion that development and environment conflict is increasingly challenged.",
+"উন্নয়ন ও পরিবেশ পরস্পরবিরোধী — এ ধারণা ক্রমেই চ্যালেঞ্জের মুখে।"
+],
+[
+"Women's achievements have overturned old notions about their roles.",
+"নারীর অর্জন তাদের ভূমিকা নিয়ে পুরোনো ধারণা পাল্টে দিয়েছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘notion’ is —",
+"o": [
+"idea",
+"fact",
+"reality"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘notion’ is —",
+"o": [
+"concept",
+"reality",
+"impression"
+],
+"a": 1
+},
+{
+"q": "The notion _____ money brings happiness is false.",
+"o": [
+"that",
+"of",
+"which"
+],
+"a": 0
+}
+],
+"mem": "NOTION → NOTE করে রাখা মনের ধারণা 📝💭।"
 }
 }
