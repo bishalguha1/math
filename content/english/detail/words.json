@@ -1,0 +1,23 @@
+{
+"w-abandon":{
+ "core":{"en":"To leave someone or something completely and for good — usually because you have no choice, or because you have stopped caring about it.","bn":"অর্থাৎ, কোনো মানুষ, জিনিস, জায়গা বা পরিকল্পনাকে চিরতরে ছেড়ে দেওয়া — আর ফিরে না আসার মনোভাব নিয়ে। এতে প্রায়ই দুটো ভাব থাকে: (১) বাধ্য হয়ে ছাড়া, অথবা (২) দায়িত্ব ফেলে রেখে চলে যাওয়া।"},
+ "ctx":[
+  {"ic":"🚢","t":"Places and things","tb":"জায়গা ও জিনিস ছেড়ে যাওয়া","ex":["The crew abandoned the sinking ship.","Hundreds of villagers abandoned their homes during the flood."],"bn":"বন্যার সময় শত শত গ্রামবাসী ঘরবাড়ি ছেড়ে চলে যায়।"},
+  {"ic":"👶","t":"People and responsibilities","tb":"মানুষ ও দায়িত্ব ফেলে যাওয়া","ex":["He abandoned his family and moved abroad.","A good leader never abandons his team in a crisis."],"bn":"একজন ভালো নেতা সংকটে কখনো দলকে ফেলে যান না।"},
+  {"ic":"📋","t":"Plans, projects and attempts","tb":"পরিকল্পনা বা চেষ্টা বাদ দেওয়া","ex":["The government abandoned the project due to lack of funds.","The match was abandoned because of heavy rain."],"bn":"অর্থের অভাবে সরকার প্রকল্পটি বাতিল করে দেয়।"},
+  {"ic":"💭","t":"Ideas, beliefs and hopes","tb":"বিশ্বাস, নীতি বা আশা ত্যাগ করা","ex":["She never abandoned hope of finding her lost son.","The party abandoned its old policy of nationalisation."],"bn":"হারানো ছেলেকে খুঁজে পাওয়ার আশা তিনি কখনো ছাড়েননি।"},
+  {"ic":"🎭","t":"Feelings — abandon oneself to","tb":"কোনো আবেগে নিজেকে পুরোপুরি ছেড়ে দেওয়া (সাহিত্যিক)","ex":["She abandoned herself to grief.","For one night, they abandoned themselves to joy."],"bn":"তিনি শোকে নিজেকে সম্পূর্ণ সঁপে দিলেন।"}
+ ],
+ "cmp":{"rows":[["Abandon","চিরতরে ছেড়ে দেওয়া (প্রায়ই দায়িত্ব ফেলে)","home, ship, family, plan, hope"],["Desert","যার প্রতি দায়িত্ব আছে তাকে ফেলে পালানো","family, army post, friends"],["Forsake","ভালোবাসা/বিশ্বাসের জিনিস ত্যাগ (সাহিত্যিক)","faith, friends, principles"],["Quit","কাজ/অভ্যাস ছেড়ে দেওয়া (সাধারণ, অনানুষ্ঠানিক)","job, smoking, school"],["Give up","চেষ্টা বা অভ্যাস বন্ধ করা (কথ্য)","hope, trying, sugar"]],
+  "ex":[["He abandoned his car in the snow.","সে বরফের মধ্যে গাড়িটি ফেলে চলে গেল।"],["The soldier deserted his post.","সৈনিকটি নিজের দায়িত্বের জায়গা ফেলে পালাল।"],["He quit his job last month.","সে গত মাসে চাকরি ছেড়ে দিয়েছে।"]],
+  "note":"Quit বা give up শুধু ‘বন্ধ করা’; abandon-এ থাকে ‘চিরতরে, প্রায়ই অসহায় অবস্থায় ফেলে রেখে’ যাওয়ার ভারী ভাব।"},
+ "pat":{"rows":[["abandon + place/thing","They abandoned the village."],["abandon + person","He abandoned his wife and children."],["abandon + plan/attempt","We abandoned the idea."],["abandon + hope / attempt + to do","They abandoned their attempt to climb the peak."],["abandon oneself to + feeling","He abandoned himself to despair."],["be abandoned (passive)","The building was abandoned years ago."]],
+  "tip":"Abandon একটি transitive verb — সবসময় একটি object লাগে। ✗ He abandoned. ✓ He abandoned the plan.",
+  "forms":[["Present","abandon / abandons"],["Past","abandoned"],["Past participle","abandoned"],["-ing form","abandoning"]]},
+ "fam":[["abandonment","noun","পরিত্যাগ, ফেলে যাওয়া","The abandonment of the project cost millions."],["abandoned","adjective","পরিত্যক্ত","Police found an abandoned car near the river."],["abandon","noun (with)","বেপরোয়া উচ্ছ্বাস, লাগামছাড়া ভাব","They danced with wild abandon."]],
+ "err":[["He abandoned from the house.","He abandoned the house.","abandon-এর পরে from বসে না; সরাসরি object।"],["The plan was abandon.","The plan was abandoned.","passive-এ past participle (abandoned) লাগে।"]],
+ "acad":[["Rapid urbanisation has forced many farmers to abandon agriculture.","দ্রুত নগরায়ণ বহু কৃষককে কৃষিকাজ ছেড়ে দিতে বাধ্য করেছে।"],["A state must never abandon its citizens in times of crisis.","সংকটের সময় রাষ্ট্র কখনোই তার নাগরিকদের ফেলে যেতে পারে না।"],["The policy was abandoned after it failed to reduce unemployment.","বেকারত্ব কমাতে ব্যর্থ হওয়ায় নীতিটি বাতিল করা হয়।"]],
+ "test":[{"q":"The residents had to _____ their homes as the river rose.","o":["abandon","adopt","retain"],"a":0},{"q":"The old factory has been _____ for twenty years.","o":["abandon","abandoning","abandoned"],"a":2},{"q":"Which sentence uses ‘abandon’ correctly?","o":["He abandoned from his village.","He abandoned his village.","He abandoned to his village."],"a":1}],
+ "mem":"Abandon দেখলেই ভাবুন: একটা ডুবন্ত জাহাজ, পেছনে ফিরে না তাকিয়ে সবাই চলে যাচ্ছে — চিরতরে ছেড়ে যাওয়া, আর ফেরা নেই।"
+}
+}

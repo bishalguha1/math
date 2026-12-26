@@ -122,7 +122,7 @@ function cardH(it,d){
    relH(it.syn,'s','≈ Synonym')+relH(it.ant,'a','≠ Antonym')+
    (it.tip?'<div class="tip"><b>🧠 মনে রাখার কৌশল</b> '+esc(it.tip)+'</div>':'')+
    (it.or?'<div class="or">💡 '+esc(it.or)+'</div>':'')+
-   (it.note?'<div class="nt">⚠ '+esc(it.note)+'</div>':'')+tagsH(it)+'</article>';
+   (it.note?'<div class="nt">⚠ '+esc(it.note)+'</div>':'')+tagsH(it)+dtBox(it,d)+'</article>';
 }
 const rw=x=>Array.isArray(x)?x[0]:x;
 function relH(a,c,lbl){
@@ -307,6 +307,53 @@ function answer(k){
   if(q.o[k]===q.a)QZ.ok++;
   else if(!S.c[q.it.id]){S.c[q.it.id]={i:0,e:2.5,r:0,l:0,d:today()};save()}   // wrong → straight into review
   drawQuiz();
+}
+
+/* ---------- বিস্তারিত (A to Z detail for one word) ---------- */
+let DIDX={};const DT={},DOPEN=new Set();
+const hasDt=it=>!!(DIDX[it.id]);
+function dtBox(it,d){
+  if(!hasDt(it))return '';
+  const det=DT[d]&&DT[d][it.id],open=DOPEN.has(it.id)&&det;
+  return '<div class="dtl'+(open?' open':'')+'" id="dt-'+esc(it.id)+'">'+(open?dtH(it,det):'<button class="dbtn" data-dt="'+esc(it.id)+'" data-dk="'+d+'">📖 শব্দটি সম্পর্কে বিস্তারিত দেখুন <span>▾</span></button>')+'</div>';
+}
+function sp2(en){return TTS?'<button class="spk sm" data-say="'+esc(en)+'" title="বাক্যটি শুনুন">'+SPK+'</button>':''}
+function bw(s,w){ // bold the headword (and its forms) inside an example
+  const e=esc(s),k=String(w).split(/\s+/)[0].replace(/[^A-Za-z]/g,'').slice(0,5);
+  if(k.length<3)return e;
+  return e.replace(new RegExp('\\b('+k+'[A-Za-z\'’]*)','i'),'<b>$1</b>');
+}
+function dtH(it,x){
+  const N=['১','২','৩','৪','৫','৬','৭','৮','৯'];let n=0;
+  const H=(t,en)=>'<h4><i>'+N[n++]+'</i>'+t+(en?' <small lang="en">'+en+'</small>':'')+'</h4>';
+  const tbl=(head,rows)=>'<div class="dscroll"><table class="dtb"><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr>'+r.map((c,j)=>'<td'+(j===0?' lang="en" class="k"':'')+'>'+(j===0&&i===0&&head[0]==='Word'?'<b>'+esc(c)+'</b>':esc(c))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  let h='<div class="dhead"><b lang="en">'+esc(it.w)+'</b>'+(it.p?' <span class="pos">'+esc(it.p)+'</span>':'')+' — বিস্তারিত</div>';
+  if(x.core)h+='<section>'+H('মূল ধারণা','Core idea')+'<p class="dcore" lang="en">'+esc(x.core.en)+'</p><p class="dbn">'+esc(x.core.bn)+'</p></section>';
+  if(x.ctx)h+='<section>'+H('কোথায় ব্যবহার করবেন','Where to use it')+x.ctx.map((c,i)=>'<div class="dctx"><div class="dct"><span class="dic">'+(c.ic||'•')+'</span><b>'+'ABCDEFGH'[i]+'. <span lang="en">'+esc(c.t)+'</span></b> <small>('+esc(c.tb)+')</small></div><ul>'+c.ex.map(e=>'<li lang="en">'+bw(e,it.w)+sp2(e)+'</li>').join('')+'</ul>'+(c.bn?'<div class="dtr">অর্থ: '+esc(c.bn)+'</div>':'')+'</div>').join('')+'</section>';
+  if(x.cmp)h+='<section>'+H('কাছাকাছি শব্দের সাথে পার্থক্য','Similar words compared')+tbl(['Word','মূল ভাব','কোথায় বসে'],x.cmp.rows)+
+    (x.cmp.ex?'<ul class="dcmp">'+x.cmp.ex.map(e=>'<li><span lang="en">'+esc(e[0])+'</span> → '+esc(e[1])+'</li>').join('')+'</ul>':'')+(x.cmp.note?'<div class="dnote">👉 '+esc(x.cmp.note)+'</div>':'')+'</section>';
+  if(x.pat)h+='<section>'+H('বাক্য গঠন ও ব্যাকরণ','Sentence patterns')+tbl(['Structure','Example'],x.pat.rows)+(x.pat.tip?'<div class="dnote">✍️ '+esc(x.pat.tip)+'</div>':'')+
+    (x.pat.forms?'<div class="dforms">'+x.pat.forms.map(f=>'<span><small>'+esc(f[0])+'</small><b lang="en">'+esc(f[1])+'</b></span>').join('')+'</div>':'')+'</section>';
+  if(x.fam)h+='<section>'+H('শব্দ পরিবার — অন্য রূপে ব্যবহার','Word family')+x.fam.map(f=>'<div class="dfam"><b lang="en">'+esc(f[0])+'</b> <span class="pos">'+esc(f[1])+'</span> — '+esc(f[2])+'<div lang="en" class="dex">'+bw(f[3],f[0])+sp2(f[3])+'</div></div>').join('')+'</section>';
+  if(x.err)h+='<section>'+H('সাধারণ ভুল','Common mistakes')+x.err.map(e=>'<div class="derr"><div><span class="x">✗</span> <s lang="en">'+esc(e[0])+'</s></div><div><span class="o">✓</span> <span lang="en">'+esc(e[1])+'</span></div><small>'+esc(e[2])+'</small></div>').join('')+'</section>';
+  if(x.acad)h+='<section>'+H('একাডেমিক ও BCS/IELTS মানের বাক্য','Sentences worth learning')+'<ol class="dac">'+x.acad.map(a=>'<li><div lang="en">'+bw(a[0],it.w)+sp2(a[0])+'</div><div class="dtr">'+esc(a[1])+'</div></li>').join('')+'</ol></section>';
+  if(x.test)h+='<section>'+H('নিজেকে যাচাই করুন','Test yourself')+x.test.map((q,qi)=>'<div class="dq" data-qi="'+qi+'"><p>'+bn(qi+1)+'. <span lang="en">'+esc(q.q)+'</span></p><div class="dqo">'+q.o.map((o,oi)=>'<button data-dq="'+esc(it.id)+'|'+qi+'|'+oi+'" lang="en">'+esc(o)+'</button>').join('')+'</div></div>').join('')+'</section>';
+  if(x.mem)h+='<div class="dmem"><b>🧠 মনে রাখুন</b>'+esc(x.mem)+'</div>';
+  h+='<button class="dbtn up" data-dtc="'+esc(it.id)+'">▴ বিস্তারিত বন্ধ করুন</button>';
+  return h;
+}
+async function openDt(id,d){
+  const box=document.getElementById('dt-'+id);if(!box)return;
+  if(!DT[d]){box.querySelector('.dbtn').innerHTML='লোড হচ্ছে…';try{DT[d]=await load(B+'detail/'+d+'.json')}catch(e){box.querySelector('.dbtn').textContent='লোড করা যায়নি — আবার চাপুন';return}}
+  const it=ALL[id]?ALL[id].it:(D[d]||[]).find(o=>o.id===id);
+  DOPEN.add(id);box.classList.add('open');box.innerHTML=dtH(it,DT[d][id]);
+}
+function closeDt(id){
+  DOPEN.delete(id);const box=document.getElementById('dt-'+id);if(!box)return;
+  const d=(ALL[id]||{}).deck||DIDX[id];
+  box.classList.remove('open');box.innerHTML='<button class="dbtn" data-dt="'+esc(id)+'" data-dk="'+d+'">📖 শব্দটি সম্পর্কে বিস্তারিত দেখুন <span>▾</span></button>';
+  const card=box.closest('.wc,.fc,.rvb')||box;const r=card.getBoundingClientRect();
+  if(r.top<0)window.scrollTo({top:window.scrollY+r.top-110,behavior:'smooth'});
 }
 
 /* ---------- my quiz list: only the words I picked ---------- */
@@ -539,6 +586,9 @@ main.addEventListener('click',e=>{
   const jp=e.target.closest('[data-jump]');if(jp){e.preventDefault();const t=document.getElementById(jp.dataset.jump);t&&t.scrollIntoView({behavior:'smooth'});return}
   const b=e.target.closest('button,[data-flip],[data-rflip]');if(!b)return;
   const ds=b.dataset;
+  if(ds.dt){e.stopPropagation();openDt(ds.dt,ds.dk);return}
+  if(ds.dtc){e.stopPropagation();closeDt(ds.dtc);return}
+  if(ds.dq){e.stopPropagation();const [id,qi,oi]=ds.dq.split('|'),d=DIDX[id],q=DT[d][id].test[+qi],box=b.closest('.dq');if(box.classList.contains('done'))return;box.classList.add('done');box.querySelectorAll('button').forEach((x,k)=>{x.disabled=true;if(k===q.a)x.classList.add('ok');else if(k===+oi)x.classList.add('no')});box.insertAdjacentHTML('beforeend','<div class="dqr '+(+oi===q.a?'ok':'no')+'">'+(+oi===q.a?'✓ সঠিক!':'✕ সঠিক উত্তর: <b lang="en">'+esc(q.o[q.a])+'</b>')+'</div>');return}
   if(ds.my){e.stopPropagation();const id=ds.my;if(S.my[id])delete S.my[id];else S.my[id]=Date.now();save();
     const h=location.hash.slice(1);
     if(h==='my'){myPage();return}
@@ -586,5 +636,5 @@ document.addEventListener('keydown',e=>{
 document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();const q=qin.value.trim();if(q)search(q)});
 let tq;qin.addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>{const q=qin.value.trim();if(location.hash.startsWith('#d-')&&view.mode==='list')deck(view.deck);else if(q.length>1)search(q);else go()},250)});
 window.addEventListener('hashchange',()=>{qin.value='';go()});
-load(B+'index.json').then(x=>{IDX=x;go()}).catch(e=>{main.innerHTML='<p class="empty">লোড করা যায়নি: '+esc(e.message)+'</p>'});
+Promise.all([load(B+'index.json'),load(B+'detail/index.json').catch(()=>({}))]).then(([x,di])=>{IDX=x;for(const k in di)di[k].forEach(id=>DIDX[id]=k);go()}).catch(e=>{main.innerHTML='<p class="empty">লোড করা যায়নি: '+esc(e.message)+'</p>'});
 }

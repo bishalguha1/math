@@ -1,0 +1,21 @@
+{
+"i-achilles-heel":{
+ "core":{"en":"A single weak point in someone or something that is otherwise strong — the one place where they can be defeated.","bn":"অর্থাৎ, যে মানুষ বা জিনিস সব দিক থেকেই শক্তিশালী, তার একমাত্র দুর্বল জায়গা — যেখানে আঘাত লাগলে সে হেরে যেতে পারে। ‘সাধারণ দুর্বলতা’ নয়; ‘শক্তির মাঝখানে একটিমাত্র দুর্বলতা’ — এটাই মূল ভাব।"},
+ "ctx":[
+  {"ic":"🎓","t":"A person's skills","tb":"ব্যক্তির দক্ষতা","ex":["Mathematics is my Achilles' heel.","His temper is his Achilles' heel."],"bn":"গণিতই আমার একমাত্র দুর্বলতা।"},
+  {"ic":"⚽","t":"Sport and competition","tb":"খেলাধুলা ও প্রতিযোগিতা","ex":["Defence has been the team's Achilles' heel all season.","Their slow start proved to be their Achilles' heel."],"bn":"পুরো মৌসুম জুড়ে রক্ষণভাগই দলটির দুর্বল জায়গা।"},
+  {"ic":"🏛️","t":"Economy and government","tb":"অর্থনীতি ও প্রশাসন","ex":["Corruption is the Achilles' heel of our development.","Dependence on a single export is the Achilles' heel of the economy."],"bn":"দুর্নীতিই আমাদের উন্নয়নের একমাত্র বড় দুর্বলতা।"},
+  {"ic":"💻","t":"Systems and technology","tb":"ব্যবস্থা ও প্রযুক্তি","ex":["Weak passwords are the Achilles' heel of online security.","The battery remains the Achilles' heel of electric cars."],"bn":"দুর্বল পাসওয়ার্ডই অনলাইন নিরাপত্তার সবচেয়ে বড় দুর্বলতা।"}
+ ],
+ "cmp":{"rows":[["Achilles' heel","শক্তিশালী কিছুর একমাত্র দুর্বল জায়গা","person, team, system, economy"],["weak point","যেকোনো দুর্বলতা (সাধারণ)","anything"],["soft spot (for)","কারও প্রতি দুর্বলতা = স্নেহ, ভালো লাগা","a person, animals, sweets"],["the weakest link","একটি দলের সবচেয়ে দুর্বল সদস্য বা অংশ","team, chain, process"]],
+  "ex":[["Spelling is his Achilles' heel.","বানানই তার একমাত্র দুর্বলতা।"],["She has a soft spot for her youngest son.","ছোট ছেলের প্রতি তাঁর বিশেষ দুর্বলতা (স্নেহ) আছে।"]],
+  "note":"ফাঁদ: ‘soft spot’ মানে স্নেহ/ভালো লাগা — Achilles' heel-এর সমার্থক নয়।"},
+ "pat":{"rows":[["X is someone's Achilles' heel","English is his Achilles' heel."],["the Achilles' heel of + noun","Poor roads are the Achilles' heel of tourism."],["prove (to be) one's Achilles' heel","Overconfidence proved to be her Achilles' heel."],["an Achilles' heel (indefinite)","Every strong system has an Achilles' heel."]],
+  "tip":"এটি noun phrase — বাক্যে noun-এর মতো বসে। আপস্ট্রফির অবস্থান খেয়াল করুন: Achilles' heel (s-এর পরে ')। বহুবচন হয় না বললেই চলে।",
+  "forms":[["বানান","Achilles' heel (বড় হাতের A)"],["বিকল্প বানান","Achilles heel (আপস্ট্রফি ছাড়াও চলে)"],["উচ্চারণ","আ-কি-লিজ হিল"]]},
+ "err":[["He has Achilles' heel in maths.","Maths is his Achilles' heel.","সাধারণ গঠন: [বিষয়] is someone's Achilles' heel।"],["Her Achilles' heel is that she loves cats.","She has a soft spot for cats.","ভালো লাগা বোঝাতে soft spot; Achilles' heel শুধু দুর্বলতা।"]],
+ "acad":[["Lack of skilled manpower remains the Achilles' heel of Bangladesh's industrial growth.","দক্ষ জনশক্তির অভাব এখনও বাংলাদেশের শিল্পায়নের প্রধান দুর্বলতা।"],["Overdependence on imported fuel is the Achilles' heel of the energy sector.","আমদানি করা জ্বালানির ওপর অতিনির্ভরতাই জ্বালানি খাতের মূল দুর্বলতা।"],["For many brilliant candidates, the viva board is their Achilles' heel.","অনেক মেধাবী প্রার্থীর জন্য ভাইভা বোর্ডই একমাত্র দুর্বল জায়গা।"]],
+ "test":[{"q":"‘Achilles' heel’ means —","o":["a weak point","a great strength","a painful injury"],"a":0},{"q":"Poor time management proved to be his _____.","o":["soft spot","Achilles' heel","heel of fortune"],"a":1},{"q":"Which sentence is correct?","o":["She has a soft spot for kittens.","She has an Achilles' heel for kittens.","Kittens are her Achilles' heel of love."],"a":0}],
+ "mem":"অজেয় বীর অ্যাকিলিস — সারা শরীর অভেদ্য, শুধু গোড়ালিতে তীর লাগল। Achilles' heel শুনলেই ভাবুন: ‘সব শক্ত, শুধু এক জায়গা নরম’।"
+}
+}

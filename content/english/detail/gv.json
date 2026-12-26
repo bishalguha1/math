@@ -1,0 +1,21 @@
+{
+"g-bear-out":{
+ "core":{"en":"To show that something someone said or believed is true — usually with facts, evidence or later events.","bn":"অর্থাৎ, কারও বক্তব্য, দাবি, ধারণা বা আশঙ্কা যে সত্য ছিল — প্রমাণ, তথ্য বা পরের ঘটনা দিয়ে সেটি নিশ্চিত করা। কর্তা সাধারণত মানুষ নয়; facts, evidence, results, history — এরাই কিছু ‘bear out’ করে।"},
+ "ctx":[
+  {"ic":"🔍","t":"Evidence and investigation","tb":"প্রমাণ ও তদন্ত","ex":["The CCTV footage bore out the guard's statement.","The forensic report bears out the police theory."],"bn":"ফরেনসিক রিপোর্ট পুলিশের ধারণাকে সমর্থন করে।"},
+  {"ic":"📊","t":"Research and data","tb":"গবেষণা ও তথ্য-উপাত্ত","ex":["Recent data bear out the claim that literacy is rising.","These results are borne out by earlier studies."],"bn":"সাম্প্রতিক তথ্য প্রমাণ করে যে সাক্ষরতা বাড়ছে।"},
+  {"ic":"⏳","t":"Predictions and fears","tb":"ভবিষ্যদ্বাণী ও আশঙ্কা","ex":["Unfortunately, events bore out our worst fears.","His prediction was borne out by the election result."],"bn":"দুর্ভাগ্যবশত, ঘটনাপ্রবাহ আমাদের সবচেয়ে বড় আশঙ্কাকেই সত্য প্রমাণ করল।"},
+  {"ic":"🙋","t":"Supporting a person","tb":"কারও কথার পক্ষে দাঁড়ানো","ex":["My colleague will bear me out on this.","Ask anyone in the office — they'll bear me out."],"bn":"আমার সহকর্মী এ ব্যাপারে আমার কথার সত্যতা নিশ্চিত করবেন।"}
+ ],
+ "cmp":{"rows":[["bear out","প্রমাণ দিয়ে সত্য বলে নিশ্চিত করা","claim, statement, theory, fears"],["confirm","নিশ্চিত করা (সাধারণ, আনুষ্ঠানিক)","news, booking, report"],["support","সমর্থন করা / পক্ষে থাকা","idea, person, team"],["bear with","ধৈর্য ধরা (সম্পূর্ণ আলাদা অর্থ!)","someone, a delay"],["bear up","কষ্টে ভেঙে না পড়া","under pressure, grief"]],
+  "ex":[["Please bear with me for a moment.","অনুগ্রহ করে এক মুহূর্ত ধৈর্য ধরুন।"],["She is bearing up well after the loss.","শোকের পরও তিনি ভালোভাবে নিজেকে সামলে নিচ্ছেন।"]],
+  "note":"পরীক্ষার ফাঁদ: bear out (প্রমাণ করা), bear with (ধৈর্য ধরা), bear up (সহ্য করে টিকে থাকা), bear down on (চাপ দেওয়া/দ্রুত এগিয়ে আসা) — preposition বদলালেই অর্থ বদলায়।"},
+ "pat":{"rows":[["bear out + something","The results bear out his theory."],["bear + something + out","The results bear his theory out."],["bear + pronoun + out","The evidence bears it out. (✗ bears out it)"],["bear + person + out","She will bear me out."],["be borne out (by)","The claim was borne out by the facts."]],
+  "tip":"Separable phrasal verb: object মাঝখানে বা শেষে বসতে পারে। কিন্তু object যদি pronoun (it, them, me) হয়, তা অবশ্যই মাঝখানে বসবে — bear it out।",
+  "forms":[["Present","bear out / bears out"],["Past","bore out"],["Past participle","borne out"],["-ing form","bearing out"]]},
+ "err":[["The facts bear out it.","The facts bear it out.","pronoun object মাঝখানে বসে।"],["His claim was born out by the evidence.","His claim was borne out by the evidence.","born = জন্মগ্রহণ; এখানে borne (bear-এর past participle)।"]],
+ "acad":[["Official statistics bear out the view that child marriage is declining.","সরকারি পরিসংখ্যান এই মতকে সমর্থন করে যে বাল্যবিবাহ কমছে।"],["The economist's warnings were borne out by the subsequent recession.","পরবর্তী মন্দা অর্থনীতিবিদের সতর্কবাণীকে সত্য প্রমাণ করে।"],["No scientific evidence bears out such superstitions.","কোনো বৈজ্ঞানিক প্রমাণ এমন কুসংস্কারকে সমর্থন করে না।"]],
+ "test":[{"q":"The test results bore _____ the doctor's diagnosis.","o":["out","with","up"],"a":0},{"q":"His fears were _____ out by later events.","o":["born","borne","bore"],"a":1},{"q":"Which is correct?","o":["The data bear out it.","The data bear it out.","The data bear it with."],"a":1}],
+ "mem":"Bear out = সত্যকে ‘বের করে’ (out) সামনে নিয়ে আসা। কেউ কিছু বলল, পরে প্রমাণ বেরিয়ে এল — ‘ঠিকই বলেছিল!’"
+}
+}
