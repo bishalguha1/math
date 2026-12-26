@@ -8865,5 +8865,3036 @@
 }
 ],
 "mem": "সরকারি অফিসে লাল ফিতায় বাঁধা ফাইলের পাহাড় — বছরের পর বছর নড়ে না!"
+},
+"i-run-riot": {
+"core": {
+"en": "To behave in a wild, noisy or violent way without control; (of plants or imagination) to grow or spread without control.",
+"bn": "অর্থাৎ, উচ্ছৃঙ্খল, বেপরোয়া বা সহিংস আচরণ করা — নিয়ন্ত্রণ না মানা। রূপকভাবে গাছপালা বা কল্পনা লাগামছাড়া বেড়ে ওঠা।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Crowds and violence",
+"tb": "জনতা ও সহিংসতা",
+"ex": [
+"The angry mob ran riot in the market.",
+"Hooligans ran riot after the match."
+],
+"bn": "ক্ষুব্ধ জনতা বাজারে তাণ্ডব চালাল।"
+},
+{
+"ic": "🧒",
+"t": "Children",
+"tb": "শিশু",
+"ex": [
+"The children ran riot when the teacher left.",
+"Don't let the kids run riot in the shop."
+],
+"bn": "শিক্ষক বেরিয়ে যেতেই শিশুরা হুলুস্থুল শুরু করল।"
+},
+{
+"ic": "🌿",
+"t": "Plants and imagination",
+"tb": "গাছপালা ও কল্পনা",
+"ex": [
+"Weeds ran riot in the neglected garden.",
+"Let your imagination run riot."
+],
+"bn": "অবহেলিত বাগানে আগাছা লাগামছাড়া বেড়ে উঠল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"run riot",
+"উচ্ছৃঙ্খল আচরণ; লাগামছাড়া বাড়া",
+"mob, weeds"
+],
+[
+"run amok",
+"উন্মত্ত হয়ে আক্রমণ",
+"gunman"
+],
+[
+"keep in check",
+"নিয়ন্ত্রণে রাখা (বিপরীত)",
+"prices, crowd"
+]
+],
+"ex": [
+[
+"Prices must be kept in check.",
+"দাম নিয়ন্ত্রণে রাখতে হবে।"
+]
+],
+"note": "run-এর past ran: The mob ran riot।"
+},
+"pat": {
+"rows": [
+[
+"subject + run riot",
+"Rioters ran riot."
+],
+[
+"let + something + run riot",
+"let your imagination run riot"
+]
+],
+"tip": "Irregular: run–ran–run।",
+"forms": [
+[
+"Present",
+"run(s) riot"
+],
+[
+"Past",
+"ran riot"
+]
+]
+},
+"err": [
+[
+"The mob runned riot.",
+"The mob ran riot.",
+"past ran।"
+],
+[
+"The calm crowd ran riot quietly.",
+"The calm crowd stayed peaceful.",
+"বিরোধী অর্থ।"
+]
+],
+"acad": [
+[
+"When law enforcement is weak, criminals run riot.",
+"আইন প্রয়োগ দুর্বল হলে অপরাধীরা বেপরোয়া হয়ে ওঠে।"
+],
+[
+"Inflation will run riot unless monetary policy is tightened.",
+"মুদ্রানীতি কঠোর না হলে মূল্যস্ফীতি লাগামছাড়া হবে।"
+]
+],
+"test": [
+{
+"q": "‘Run riot’ means —",
+"o": [
+"behave in a lawless way",
+"run a race",
+"organise a meeting"
+],
+"a": 0
+},
+{
+"q": "The opposite idea is —",
+"o": [
+"keep in check",
+"run amok",
+"run riot"
+],
+"a": 0
+},
+{
+"q": "The crowd _____ riot after the result.",
+"o": [
+"ran",
+"run",
+"runned"
+],
+"a": 0
+}
+],
+"mem": "রাস্তায় দাঙ্গা (RIOT) — সবাই দিগ্‌বিদিক ছুটছে (RUN), নিয়ন্ত্রণ নেই।"
+},
+"i-a-baker-s-dozen": {
+"core": {
+"en": "Thirteen (from the old custom of bakers giving one extra loaf with every dozen).",
+"bn": "অর্থাৎ, তেরো। পুরোনো দিনে রুটিওয়ালারা ওজনে কম দেওয়ার শাস্তি এড়াতে প্রতি ডজনে একটি বাড়তি রুটি দিত — তাই baker's dozen = ১৩।"
+},
+"ctx": [
+{
+"ic": "🍞",
+"t": "Counting",
+"tb": "গণনা",
+"ex": [
+"He bought a baker's dozen of eggs.",
+"There were a baker's dozen of guests."
+],
+"bn": "সে তেরোটা ডিম কিনল।"
+},
+{
+"ic": "🎁",
+"t": "Extra generosity",
+"tb": "বাড়তি দান",
+"ex": [
+"The shopkeeper gave us a baker's dozen.",
+"We got a baker's dozen instead of twelve."
+],
+"bn": "দোকানি আমাদের বারোটার বদলে তেরোটা দিল।"
+},
+{
+"ic": "📋",
+"t": "Lists",
+"tb": "তালিকা",
+"ex": [
+"The book lists a baker's dozen of tips.",
+"A baker's dozen of problems remain."
+],
+"bn": "বইটিতে তেরোটি পরামর্শ আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"a baker's dozen",
+"১৩",
+"eggs, loaves"
+],
+[
+"a round dozen",
+"পুরো ১২",
+"exactly twelve"
+],
+[
+"a score",
+"২০",
+"years"
+],
+[
+"a gross",
+"১৪৪ (১২ ডজন)",
+"pencils"
+]
+],
+"ex": [
+[
+"Four score years means eighty years.",
+"চার কুড়ি বছর মানে আশি বছর।"
+]
+],
+"note": "সংখ্যার idiom: baker's dozen = 13, round dozen = 12, score = 20, gross = 144।"
+},
+"pat": {
+"rows": [
+[
+"a baker's dozen (of + noun)",
+"a baker's dozen of rolls"
+]
+],
+"tip": "আপস্ট্রফি: baker's।",
+"forms": [
+[
+"Form",
+"a baker's dozen"
+]
+]
+},
+"err": [
+[
+"A baker's dozen means twelve.",
+"A baker's dozen means thirteen.",
+"১৩।"
+],
+[
+"a bakers dozen",
+"a baker's dozen",
+"আপস্ট্রফি লাগবে।"
+]
+],
+"acad": [
+[
+"The report identifies a baker's dozen of barriers to rural development.",
+"প্রতিবেদনটি গ্রামীণ উন্নয়নের তেরোটি বাধা চিহ্নিত করে।"
+],
+[
+"Idioms like ‘a baker's dozen’ preserve old trading customs in language.",
+"‘a baker's dozen’-এর মতো বাগধারা ভাষায় পুরোনো বাণিজ্য-রীতি সংরক্ষণ করে।"
+]
+],
+"test": [
+{
+"q": "‘A baker's dozen’ means —",
+"o": [
+"thirteen",
+"twelve",
+"twenty"
+],
+"a": 0
+},
+{
+"q": "‘A score’ means —",
+"o": [
+"twenty",
+"twelve",
+"a hundred"
+],
+"a": 0
+},
+{
+"q": "‘A round dozen’ means —",
+"o": [
+"exactly twelve",
+"thirteen",
+"eleven"
+],
+"a": 0
+}
+],
+"mem": "রুটিওয়ালা ১২টা গুনে দিয়ে হেসে বলল, ‘আর একটা ফাউ!’ — ১৩।"
+},
+"i-a-round-dozen": {
+"core": {
+"en": "A full dozen; exactly twelve.",
+"bn": "অর্থাৎ, পুরো এক ডজন — ঠিক বারোটি, একটিও কম-বেশি নয়।"
+},
+"ctx": [
+{
+"ic": "🥚",
+"t": "Counting items",
+"tb": "গণনা",
+"ex": [
+"She bought a round dozen of bananas.",
+"There were a round dozen eggs in the box."
+],
+"bn": "সে পুরো এক ডজন কলা কিনল।"
+},
+{
+"ic": "🏆",
+"t": "Totals",
+"tb": "মোট সংখ্যা",
+"ex": [
+"He has won a round dozen medals.",
+"A round dozen students passed."
+],
+"bn": "সে পুরো বারোটা পদক জিতেছে।"
+},
+{
+"ic": "📊",
+"t": "Lists",
+"tb": "তালিকা",
+"ex": [
+"We visited a round dozen countries.",
+"The committee has a round dozen members."
+],
+"bn": "কমিটিতে ঠিক বারোজন সদস্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"a round dozen",
+"ঠিক ১২",
+"eggs"
+],
+[
+"a baker's dozen",
+"১৩",
+"loaves"
+],
+[
+"dozens of",
+"অনেক",
+"people"
+]
+],
+"ex": [
+[
+"Dozens of people attended.",
+"অনেক মানুষ উপস্থিত ছিল।"
+]
+],
+"note": "round = পূর্ণ (round figure = পূর্ণসংখ্যা)।"
+},
+"pat": {
+"rows": [
+[
+"a round dozen (of) + noun",
+"a round dozen pens"
+]
+],
+"tip": "dozen-এর আগে সংখ্যা থাকলে s হয় না: two dozen eggs।",
+"forms": [
+[
+"Form",
+"a round dozen"
+]
+]
+},
+"err": [
+[
+"A round dozen means thirteen.",
+"A round dozen means exactly twelve.",
+"১২।"
+],
+[
+"He bought two dozens eggs.",
+"He bought two dozen eggs.",
+"সংখ্যার পরে dozen।"
+]
+],
+"acad": [
+[
+"A round dozen projects were completed within the fiscal year.",
+"অর্থবছরের মধ্যে পুরো বারোটি প্রকল্প সম্পন্ন হয়।"
+],
+[
+"The athlete has collected a round dozen international titles.",
+"ক্রীড়াবিদটি পুরো এক ডজন আন্তর্জাতিক শিরোপা জিতেছেন।"
+]
+],
+"test": [
+{
+"q": "‘A round dozen’ means —",
+"o": [
+"exactly twelve",
+"thirteen",
+"about ten"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"three dozen eggs",
+"three dozens eggs",
+"three dozen of eggs only"
+],
+"a": 0
+},
+{
+"q": "‘A baker's dozen’ is —",
+"o": [
+"thirteen",
+"twelve",
+"fourteen"
+],
+"a": 0
+}
+],
+"mem": "ROUND = গোল, সম্পূর্ণ — পুরো এক ডজন, এক টুকরোও কম নয়।"
+},
+"i-swan-song": {
+"core": {
+"en": "The last work, performance or achievement of someone before they retire or die.",
+"bn": "অর্থাৎ, কারও শেষ কাজ বা শেষ পরিবেশনা — অবসর বা মৃত্যুর আগের সর্বশেষ কীর্তি। প্রাচীন বিশ্বাস: রাজহাঁস মরার আগে একবার অপূর্ব গান গায়।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Artists",
+"tb": "শিল্পী",
+"ex": [
+"The concert was the singer's swan song.",
+"This novel proved to be his swan song."
+],
+"bn": "উপন্যাসটিই তাঁর শেষ রচনা হয়ে রইল।"
+},
+{
+"ic": "🏏",
+"t": "Sports careers",
+"tb": "খেলোয়াড়ি জীবন",
+"ex": [
+"The final was the captain's swan song.",
+"He scored a century in his swan song."
+],
+"bn": "শেষ ম্যাচে তিনি সেঞ্চুরি করলেন।"
+},
+{
+"ic": "🏛️",
+"t": "Public life",
+"tb": "জনজীবন",
+"ex": [
+"The budget speech was the minister's swan song.",
+"Her farewell speech was her swan song."
+],
+"bn": "বাজেট বক্তৃতাই ছিল মন্ত্রীর শেষ বক্তৃতা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"swan song",
+"শেষ কাজ",
+"career end"
+],
+[
+"maiden speech",
+"প্রথম বক্তৃতা (বিপরীত)",
+"new member"
+],
+[
+"farewell",
+"বিদায়",
+"ceremony"
+]
+],
+"ex": [
+[
+"The new MP delivered his maiden speech.",
+"নতুন সংসদ সদস্য প্রথম বক্তৃতা দিলেন।"
+]
+],
+"note": "Swan song (শেষ) ↔ maiden (প্রথম)।"
+},
+"pat": {
+"rows": [
+[
+"one's swan song",
+"her swan song"
+],
+[
+"prove to be one's swan song",
+"proved to be his swan song"
+]
+],
+"tip": "Noun phrase।",
+"forms": [
+[
+"Singular",
+"swan song"
+],
+[
+"Plural",
+"swan songs"
+]
+]
+},
+"err": [
+[
+"His first film was his swan song.",
+"His last film was his swan song.",
+"শেষ কাজ।"
+],
+[
+"The new player's swan song was his debut.",
+"The new player's debut was his first match.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"The retiring judge's final verdict was widely seen as his swan song.",
+"অবসরে যাওয়া বিচারপতির শেষ রায়কে তাঁর শেষ কীর্তি হিসেবে দেখা হয়।"
+],
+[
+"Tagore's later works are sometimes described as his swan song.",
+"রবীন্দ্রনাথের শেষ দিকের রচনাকে কখনো তাঁর শেষ সৃষ্টি বলা হয়।"
+]
+],
+"test": [
+{
+"q": "‘Swan song’ means —",
+"o": [
+"the last work or performance",
+"a sweet song",
+"a first performance"
+],
+"a": 0
+},
+{
+"q": "The opposite idea is —",
+"o": [
+"maiden speech",
+"swan song",
+"farewell"
+],
+"a": 0
+},
+{
+"q": "The match turned out to be the captain's _____.",
+"o": [
+"swan song",
+"maiden speech",
+"red-letter day"
+],
+"a": 0
+}
+],
+"mem": "রাজহাঁস (SWAN) মরার আগে শেষবার গান (SONG) গায় — শেষ পরিবেশনা।"
+},
+"i-speed-money": {
+"core": {
+"en": "A bribe paid to an official to get work done faster.",
+"bn": "অর্থাৎ, কাজ দ্রুত করাতে দেওয়া ঘুষ — ফাইল নড়াতে বা সেবা দ্রুত পেতে কর্মকর্তাকে দেওয়া অবৈধ অর্থ।"
+},
+"ctx": [
+{
+"ic": "📁",
+"t": "Government offices",
+"tb": "সরকারি অফিস",
+"ex": [
+"He had to pay speed money to get his licence.",
+"Speed money is common where red tape exists."
+],
+"bn": "লাইসেন্স পেতে তাকে ঘুষ দিতে হলো।"
+},
+{
+"ic": "🏭",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"Investors complain about speed money.",
+"The firm refused to pay speed money."
+],
+"bn": "বিনিয়োগকারীরা ঘুষ নিয়ে অভিযোগ করেন।"
+},
+{
+"ic": "⚖️",
+"t": "Anti-corruption",
+"tb": "দুর্নীতিবিরোধী",
+"ex": [
+"Online services reduce the need for speed money.",
+"Paying speed money is a crime."
+],
+"bn": "অনলাইন সেবা ঘুষের প্রয়োজন কমায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"speed money",
+"কাজ দ্রুত করার ঘুষ",
+"office"
+],
+[
+"kickback",
+"কাজ পাইয়ে দেওয়ার বিনিময়ে কমিশন",
+"contract"
+],
+[
+"hush money",
+"মুখ বন্ধ রাখার ঘুষ",
+"scandal"
+],
+[
+"pin money",
+"হাতখরচের টাকা",
+"personal use"
+]
+],
+"ex": [
+[
+"He received a kickback from the contractor.",
+"সে ঠিকাদারের কাছ থেকে কমিশন নিল।"
+],
+[
+"She earns some pin money by sewing.",
+"সেলাই করে সে কিছু হাতখরচের টাকা আয় করে।"
+]
+],
+"note": "টাকাসংক্রান্ত idiom: speed money, hush money, pin money, blood money — পরীক্ষায় আসে।"
+},
+"pat": {
+"rows": [
+[
+"pay / demand speed money",
+"demanded speed money"
+]
+],
+"tip": "Uncountable noun।",
+"forms": [
+[
+"Form",
+"speed money (uncountable)"
+]
+]
+},
+"err": [
+[
+"She saved speed money for shopping.",
+"She saved pin money for shopping.",
+"হাতখরচ = pin money।"
+],
+[
+"He paid a speed money.",
+"He paid speed money.",
+"uncountable।"
+]
+],
+"acad": [
+[
+"Speed money flourishes where public services are slow and opaque.",
+"সরকারি সেবা ধীর ও অস্বচ্ছ হলে ঘুষের প্রচলন বাড়ে।"
+],
+[
+"Digital service delivery can eliminate the culture of speed money.",
+"ডিজিটাল সেবা প্রদান ঘুষের সংস্কৃতি দূর করতে পারে।"
+]
+],
+"test": [
+{
+"q": "‘Speed money’ means —",
+"o": [
+"a bribe to get work done quickly",
+"money for fast cars",
+"a salary bonus"
+],
+"a": 0
+},
+{
+"q": "Money paid to keep a secret is —",
+"o": [
+"hush money",
+"speed money",
+"pin money"
+],
+"a": 0
+},
+{
+"q": "Small money for personal spending is —",
+"o": [
+"pin money",
+"speed money",
+"blood money"
+],
+"a": 0
+}
+],
+"mem": "ফাইলের নিচে খাম — ফাইল দৌড়াতে (SPEED) শুরু করল!"
+},
+"i-tooth-and-nail": {
+"core": {
+"en": "With all one's strength and determination; fiercely (usually ‘fight tooth and nail’).",
+"bn": "অর্থাৎ, প্রাণপণে, সর্বশক্তি দিয়ে — দাঁত ও নখ দিয়ে লড়ার মতো তীব্রভাবে। প্রায় সবসময় fight-এর সাথে।"
+},
+"ctx": [
+{
+"ic": "✊",
+"t": "Fighting for rights",
+"tb": "অধিকারের লড়াই",
+"ex": [
+"The workers fought tooth and nail for their rights.",
+"They fought tooth and nail against the decision."
+],
+"bn": "শ্রমিকেরা অধিকারের জন্য প্রাণপণে লড়লেন।"
+},
+{
+"ic": "🏆",
+"t": "Competition",
+"tb": "প্রতিযোগিতা",
+"ex": [
+"Both teams fought tooth and nail for the trophy.",
+"She fought tooth and nail to keep her job."
+],
+"bn": "দুই দলই শিরোপার জন্য প্রাণপণে লড়ল।"
+},
+{
+"ic": "🏛️",
+"t": "Opposition",
+"tb": "বিরোধিতা",
+"ex": [
+"The villagers opposed the factory tooth and nail.",
+"He resisted the change tooth and nail."
+],
+"bn": "গ্রামবাসী কারখানার তীব্র বিরোধিতা করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"tooth and nail",
+"প্রাণপণে",
+"fight"
+],
+[
+"heart and soul",
+"মনপ্রাণ দিয়ে",
+"work"
+],
+[
+"throw in the towel",
+"হার মানা (বিপরীত)",
+"contest"
+]
+],
+"ex": [
+[
+"He worked heart and soul for the school.",
+"তিনি স্কুলের জন্য মনপ্রাণ দিয়ে কাজ করলেন।"
+]
+],
+"note": "Tooth and nail = লড়াইয়ে; heart and soul = নিষ্ঠায়।"
+},
+"pat": {
+"rows": [
+[
+"fight tooth and nail (for/against)",
+"fight tooth and nail for justice"
+]
+],
+"tip": "tooth ও nail দুটোই একবচন।",
+"forms": [
+[
+"Form",
+"tooth and nail (fixed)"
+]
+]
+},
+"err": [
+[
+"They fought teeth and nails.",
+"They fought tooth and nail.",
+"একবচন।"
+],
+[
+"They fought tooth and nail and gave up easily.",
+"They fought tooth and nail and never gave up.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Environmental groups fought tooth and nail to save the wetlands.",
+"পরিবেশবাদী সংগঠনগুলো জলাভূমি রক্ষায় প্রাণপণে লড়েছে।"
+],
+[
+"The people of Bengal fought tooth and nail for their mother tongue in 1952.",
+"১৯৫২ সালে বাংলার মানুষ মাতৃভাষার জন্য প্রাণপণে লড়েছিল।"
+]
+],
+"test": [
+{
+"q": "‘Tooth and nail’ means —",
+"o": [
+"with all one's strength",
+"with dental care",
+"very weakly"
+],
+"a": 0
+},
+{
+"q": "They fought _____ for freedom.",
+"o": [
+"tooth and nail",
+"teeth and nails",
+"nail and tooth"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"throw in the towel",
+"fight tooth and nail",
+"heart and soul"
+],
+"a": 0
+}
+],
+"mem": "অস্ত্র নেই, তবু দাঁত (TOOTH) আর নখ (NAIL) দিয়ে লড়ছে — প্রাণপণ লড়াই।"
+},
+"i-through-thick-and-thin": {
+"core": {
+"en": "In all circumstances, good or bad; loyally, despite difficulties.",
+"bn": "অর্থাৎ, সুখে-দুঃখে, সব অবস্থায় — ভালো-মন্দ যা-ই আসুক, পাশে থেকে বিশ্বস্ত থাকা।"
+},
+"ctx": [
+{
+"ic": "🤝",
+"t": "Friendship",
+"tb": "বন্ধুত্ব",
+"ex": [
+"A true friend stands by you through thick and thin.",
+"They remained friends through thick and thin."
+],
+"bn": "প্রকৃত বন্ধু সুখে-দুঃখে পাশে থাকে।"
+},
+{
+"ic": "💑",
+"t": "Family",
+"tb": "পরিবার",
+"ex": [
+"My parents supported me through thick and thin.",
+"The couple stayed together through thick and thin."
+],
+"bn": "মা-বাবা সব অবস্থায় আমাকে সমর্থন দিয়েছেন।"
+},
+{
+"ic": "⚽",
+"t": "Loyal supporters",
+"tb": "বিশ্বস্ত সমর্থক",
+"ex": [
+"The fans supported the club through thick and thin.",
+"Loyal voters stood by the party through thick and thin."
+],
+"bn": "সমর্থকেরা সব অবস্থায় ক্লাবের পাশে ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"through thick and thin",
+"সুখে-দুঃখে",
+"friend, family"
+],
+[
+"fair-weather friend",
+"সুসময়ের বন্ধু (বিপরীত)",
+"false friend"
+],
+[
+"stand by",
+"পাশে থাকা",
+"friend"
+]
+],
+"ex": [
+[
+"He was only a fair-weather friend.",
+"সে ছিল কেবল সুসময়ের বন্ধু।"
+]
+],
+"note": "Through thick and thin ↔ fair-weather friend।"
+},
+"pat": {
+"rows": [
+[
+"verb + through thick and thin",
+"stay loyal through thick and thin"
+]
+],
+"tip": "শব্দক্রম নির্দিষ্ট।",
+"forms": [
+[
+"Form",
+"through thick and thin"
+]
+]
+},
+"err": [
+[
+"He supported me through thin and thick.",
+"He supported me through thick and thin.",
+"শব্দক্রম।"
+],
+[
+"He left me through thick and thin.",
+"He stood by me through thick and thin.",
+"অর্থ বিশ্বস্ততা।"
+]
+],
+"acad": [
+[
+"Migrant workers have supported the economy through thick and thin.",
+"প্রবাসী শ্রমিকেরা সুসময়-দুঃসময়ে অর্থনীতিকে সমর্থন দিয়েছেন।"
+],
+[
+"True allies stand by each other through thick and thin.",
+"প্রকৃত মিত্রেরা সব অবস্থায় পরস্পরের পাশে থাকে।"
+]
+],
+"test": [
+{
+"q": "‘Through thick and thin’ means —",
+"o": [
+"in all circumstances",
+"through a forest",
+"only in good times"
+],
+"a": 0
+},
+{
+"q": "A friend only in good times is a —",
+"o": [
+"fair-weather friend",
+"bosom friend",
+"true friend"
+],
+"a": 0
+},
+{
+"q": "She stood by him _____.",
+"o": [
+"through thick and thin",
+"off and on",
+"by and large"
+],
+"a": 0
+}
+],
+"mem": "ঘন (THICK) জঙ্গল হোক বা পাতলা (THIN) পথ — বন্ধু সাথে আছে।"
+},
+"i-worth-one-s-salt": {
+"core": {
+"en": "Good at one's job; competent and deserving one's pay.",
+"bn": "অর্থাৎ, যোগ্য, দক্ষ — যে বেতন পায় তার উপযুক্ত। প্রাচীন রোমে সৈন্যদের বেতনের অংশ লবণে দেওয়া হতো (salary শব্দের উৎস)।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Professionals",
+"tb": "পেশাজীবী",
+"ex": [
+"Any teacher worth his salt knows his students.",
+"No doctor worth her salt would ignore these symptoms."
+],
+"bn": "যেকোনো যোগ্য শিক্ষক তাঁর ছাত্রদের চেনেন।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"An officer worth his salt acts quickly in a crisis.",
+"Any journalist worth their salt checks facts."
+],
+"bn": "যোগ্য কর্মকর্তা সংকটে দ্রুত পদক্ষেপ নেন।"
+},
+{
+"ic": "⚽",
+"t": "Players",
+"tb": "খেলোয়াড়",
+"ex": [
+"A striker worth his salt takes his chances.",
+"He proved himself worth his salt."
+],
+"bn": "সে নিজের যোগ্যতা প্রমাণ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"worth one's salt",
+"যোগ্য, দক্ষ",
+"teacher, officer"
+],
+[
+"the salt of the earth",
+"সৎ ও মহৎ মানুষ",
+"good people"
+],
+[
+"not up to the mark",
+"অযোগ্য (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"Farmers are the salt of the earth.",
+"কৃষকেরা সমাজের শ্রেষ্ঠ মানুষ।"
+]
+],
+"note": "worth one's salt (দক্ষ) ≠ salt of the earth (সৎ মানুষ)।"
+},
+"pat": {
+"rows": [
+[
+"any + noun + worth his/her/their salt",
+"any lawyer worth his salt"
+],
+[
+"prove oneself worth one's salt",
+"prove herself worth her salt"
+]
+],
+"tip": "প্রায়ই ‘any … worth his salt’ বা negative-এ।",
+"forms": [
+[
+"Form",
+"worth one's salt"
+]
+]
+},
+"err": [
+[
+"He is worth of his salt.",
+"He is worth his salt.",
+"worth-এর পরে of নয়।"
+],
+[
+"Any lazy worker worth his salt avoids work.",
+"Any worker worth his salt works hard.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Any policymaker worth their salt must consult those affected by a policy.",
+"যেকোনো যোগ্য নীতিনির্ধারককে নীতিতে প্রভাবিত মানুষের সাথে পরামর্শ করতে হবে।"
+],
+[
+"A researcher worth her salt acknowledges the limitations of her study.",
+"যোগ্য গবেষক নিজের গবেষণার সীমাবদ্ধতা স্বীকার করেন।"
+]
+],
+"test": [
+{
+"q": "‘Worth one's salt’ means —",
+"o": [
+"competent",
+"rich",
+"salty"
+],
+"a": 0
+},
+{
+"q": "‘Salt of the earth’ means —",
+"o": [
+"a good, honest person",
+"a skilled worker",
+"a farmer's crop"
+],
+"a": 0
+},
+{
+"q": "Any doctor worth _____ salt would refer him to a specialist.",
+"o": [
+"his",
+"the",
+"a"
+],
+"a": 0
+}
+],
+"mem": "রোমান সৈন্য বেতনে লবণ (SALT) পেত — যে সেই লবণের যোগ্য (WORTH), সে-ই দক্ষ।"
+},
+"i-wear-and-tear": {
+"core": {
+"en": "Damage or loss of quality caused by normal, everyday use over time.",
+"bn": "অর্থাৎ, স্বাভাবিক ব্যবহারে সময়ের সাথে হওয়া ক্ষয়ক্ষতি — দুর্ঘটনা নয়, নিত্য ব্যবহারে জিনিস পুরোনো ও জীর্ণ হওয়া।"
+},
+"ctx": [
+{
+"ic": "🚗",
+"t": "Machines and vehicles",
+"tb": "যন্ত্র ও যানবাহন",
+"ex": [
+"The tyres show signs of wear and tear.",
+"Regular servicing reduces wear and tear."
+],
+"bn": "নিয়মিত সার্ভিসিং ক্ষয়ক্ষতি কমায়।"
+},
+{
+"ic": "🏠",
+"t": "Buildings and furniture",
+"tb": "ভবন ও আসবাব",
+"ex": [
+"The sofa suffered years of wear and tear.",
+"The landlord must repair normal wear and tear."
+],
+"bn": "বছরের পর বছর ব্যবহারে সোফাটা জীর্ণ হয়ে গেছে।"
+},
+{
+"ic": "💪",
+"t": "Body and mind",
+"tb": "শরীর ও মন",
+"ex": [
+"Age brings wear and tear on the joints.",
+"The job causes a lot of wear and tear on the nerves."
+],
+"bn": "বয়সের সাথে অস্থিসন্ধি ক্ষয় হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"wear and tear",
+"ব্যবহারজনিত ক্ষয়",
+"car, furniture"
+],
+[
+"damage",
+"ক্ষতি (যেকোনো কারণে)",
+"accident, flood"
+],
+[
+"depreciation",
+"মূল্য হ্রাস (হিসাবশাস্ত্র)",
+"assets"
+]
+],
+"ex": [
+[
+"Machines lose value through depreciation.",
+"অবচয়ে যন্ত্রের মূল্য কমে।"
+]
+],
+"note": "Insurance প্রায়ই ‘normal wear and tear’ কভার করে না।"
+},
+"pat": {
+"rows": [
+[
+"wear and tear on + noun",
+"wear and tear on the roads"
+],
+[
+"normal / general wear and tear",
+"normal wear and tear"
+]
+],
+"tip": "Uncountable noun phrase।",
+"forms": [
+[
+"Form",
+"wear and tear (uncountable)"
+]
+]
+},
+"err": [
+[
+"The new car has a lot of wear and tear.",
+"The old car has a lot of wear and tear.",
+"নতুন জিনিসে ক্ষয় কম।"
+],
+[
+"tear and wear",
+"wear and tear",
+"শব্দক্রম।"
+]
+],
+"acad": [
+[
+"Overloaded trucks accelerate the wear and tear of highways.",
+"অতিরিক্ত বোঝাই ট্রাক মহাসড়কের ক্ষয় ত্বরান্বিত করে।"
+],
+[
+"Budgets must include funds for the wear and tear of public infrastructure.",
+"বাজেটে সরকারি অবকাঠামোর ক্ষয়ক্ষতি মেরামতের অর্থ রাখতে হবে।"
+]
+],
+"test": [
+{
+"q": "‘Wear and tear’ means —",
+"o": [
+"damage from normal use",
+"clothes and tears",
+"a fashion trend"
+],
+"a": 0
+},
+{
+"q": "Old buses suffer from heavy wear _____ tear.",
+"o": [
+"and",
+"or",
+"with"
+],
+"a": 0
+},
+{
+"q": "The accounting term for loss of value over time is —",
+"o": [
+"depreciation",
+"appreciation",
+"inflation"
+],
+"a": 0
+}
+],
+"mem": "প্রতিদিন পরতে পরতে (WEAR) প্যান্টের হাঁটু ছিঁড়ে (TEAR) গেল — ব্যবহারজনিত ক্ষয়।"
+},
+"i-wild-goose-chase": {
+"core": {
+"en": "A long, useless search or pursuit for something that cannot be found or achieved.",
+"bn": "অর্থাৎ, বৃথা চেষ্টা, পণ্ডশ্রম — যা খুঁজে পাওয়া বা অর্জন করা অসম্ভব, তার পেছনে অনর্থক ছোটাছুটি।"
+},
+"ctx": [
+{
+"ic": "🔎",
+"t": "Useless searches",
+"tb": "বৃথা খোঁজ",
+"ex": [
+"The wrong address sent us on a wild goose chase.",
+"Searching for the file was a wild goose chase."
+],
+"bn": "ভুল ঠিকানায় আমাদের অনর্থক ঘুরতে হলো।"
+},
+{
+"ic": "🕵️",
+"t": "Investigations",
+"tb": "তদন্ত",
+"ex": [
+"False clues led the police on a wild goose chase.",
+"The rumour started a wild goose chase."
+],
+"bn": "ভুল সূত্র পুলিশকে বৃথা ছোটাল।"
+},
+{
+"ic": "💭",
+"t": "Impossible goals",
+"tb": "অসম্ভব লক্ষ্য",
+"ex": [
+"Looking for a perfect job is a wild goose chase.",
+"Don't waste time on a wild goose chase."
+],
+"bn": "নিখুঁত চাকরি খোঁজা বৃথা চেষ্টা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"wild goose chase",
+"পণ্ডশ্রম",
+"search, pursuit"
+],
+[
+"a fool's errand",
+"বৃথা কাজ",
+"task"
+],
+[
+"a red herring",
+"বিভ্রান্তিকর সূত্র",
+"clue"
+]
+],
+"ex": [
+[
+"That clue was a red herring.",
+"সূত্রটা ছিল বিভ্রান্তিকর।"
+]
+],
+"note": "send someone on a wild goose chase = কাউকে অনর্থক ছোটানো।"
+},
+"pat": {
+"rows": [
+[
+"go on a wild goose chase",
+"went on a wild goose chase"
+],
+[
+"send / lead someone on a wild goose chase",
+"led us on a wild goose chase"
+]
+],
+"tip": "Countable: a wild goose chase।",
+"forms": [
+[
+"Singular",
+"a wild goose chase"
+]
+]
+},
+"err": [
+[
+"The search was a wild goose chase and found the thief.",
+"The search was a wild goose chase and found nothing.",
+"অর্থ বৃথা।"
+],
+[
+"It was wild goose chase.",
+"It was a wild goose chase.",
+"a বসে।"
+]
+],
+"acad": [
+[
+"Without reliable data, policymakers may end up on a wild goose chase.",
+"নির্ভরযোগ্য তথ্য ছাড়া নীতিনির্ধারকেরা বৃথা পেছনে ছুটতে পারেন।"
+],
+[
+"Fake tips sent investigators on a wild goose chase for weeks.",
+"ভুয়া তথ্য তদন্তকারীদের সপ্তাহের পর সপ্তাহ অনর্থক ঘোরায়।"
+]
+],
+"test": [
+{
+"q": "‘Wild goose chase’ means —",
+"o": [
+"a useless pursuit",
+"hunting birds",
+"an exciting game"
+],
+"a": 0
+},
+{
+"q": "A misleading clue is a —",
+"o": [
+"red herring",
+"red tape",
+"red-letter day"
+],
+"a": 0
+},
+{
+"q": "The wrong map sent us on a _____.",
+"o": [
+"wild goose chase",
+"bed of roses",
+"swan song"
+],
+"a": 0
+}
+],
+"mem": "বুনো হাঁসের (WILD GOOSE) পেছনে দৌড় — ধরা যায় না, শুধু হাঁপানো!"
+},
+"i-be-all-ears": {
+"core": {
+"en": "To listen eagerly and with full attention.",
+"bn": "অর্থাৎ, গভীর মনোযোগে, আগ্রহ নিয়ে শোনা — যেন পুরো শরীরটাই কান।"
+},
+"ctx": [
+{
+"ic": "👂",
+"t": "Eager listening",
+"tb": "আগ্রহ নিয়ে শোনা",
+"ex": [
+"Tell me your story — I'm all ears.",
+"The children were all ears as Grandpa spoke."
+],
+"bn": "তোমার গল্প বলো — আমি মন দিয়ে শুনছি।"
+},
+{
+"ic": "🏫",
+"t": "Class and lectures",
+"tb": "ক্লাস ও বক্তৃতা",
+"ex": [
+"The students were all ears during the lecture.",
+"When the teacher mentioned the exam, everyone was all ears."
+],
+"bn": "পরীক্ষার কথা উঠতেই সবাই কান খাড়া করল।"
+},
+{
+"ic": "💼",
+"t": "Meetings",
+"tb": "সভা",
+"ex": [
+"The board was all ears when she presented the plan.",
+"If you have a better idea, I'm all ears."
+],
+"bn": "তোমার ভালো কোনো ধারণা থাকলে বলো, আমি শুনছি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"be all ears",
+"মন দিয়ে শোনা",
+"story, idea"
+],
+[
+"lend an ear",
+"শোনা, মনোযোগ দেওয়া",
+"problem"
+],
+[
+"turn a deaf ear",
+"শুনেও না শোনা (বিপরীত)",
+"request"
+]
+],
+"ex": [
+[
+"The officer turned a deaf ear to our complaint.",
+"কর্মকর্তা আমাদের অভিযোগে কর্ণপাত করলেন না।"
+]
+],
+"note": "All ears ↔ turn a deaf ear।"
+},
+"pat": {
+"rows": [
+[
+"I'm all ears",
+"Go on, I'm all ears."
+],
+[
+"be all ears (when …)",
+"They were all ears."
+]
+],
+"tip": "ears বহুবচন।",
+"forms": [
+[
+"Form",
+"be all ears"
+]
+]
+},
+"err": [
+[
+"I am all ear.",
+"I am all ears.",
+"বহুবচন।"
+],
+[
+"He was all ears and ignored the speaker.",
+"He was all ears and listened carefully.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Good leaders are all ears when citizens express their grievances.",
+"ভালো নেতারা নাগরিকদের অভিযোগ মন দিয়ে শোনেন।"
+],
+[
+"Investors were all ears as the minister outlined the new incentives.",
+"মন্ত্রী নতুন প্রণোদনা তুলে ধরার সময় বিনিয়োগকারীরা মনোযোগ দিয়ে শুনছিলেন।"
+]
+],
+"test": [
+{
+"q": "‘Be all ears’ means —",
+"o": [
+"listen eagerly",
+"have big ears",
+"refuse to listen"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"turn a deaf ear",
+"lend an ear",
+"be all ears"
+],
+"a": 0
+},
+{
+"q": "Tell me the news; I'm all _____.",
+"o": [
+"ears",
+"ear",
+"eared"
+],
+"a": 0
+}
+],
+"mem": "পুরো শরীরটাই যেন কান (EARS) হয়ে গেছে — একটা শব্দও বাদ যাবে না।"
+},
+"i-a-man-of-letters": {
+"core": {
+"en": "A scholar, writer or person who is very learned in literature.",
+"bn": "অর্থাৎ, বিদ্বান ব্যক্তি বা সাহিত্যিক — সাহিত্য ও জ্ঞানচর্চায় পারদর্শী মানুষ। letters = সাহিত্য, বিদ্যা।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Writers and scholars",
+"tb": "লেখক ও পণ্ডিত",
+"ex": [
+"Pramatha Chaudhuri was a man of letters.",
+"He was respected as a man of letters."
+],
+"bn": "প্রমথ চৌধুরী ছিলেন একজন সাহিত্যিক ও বিদ্বান।"
+},
+{
+"ic": "🏛️",
+"t": "Public life",
+"tb": "জনজীবন",
+"ex": [
+"The president of the academy is a man of letters.",
+"Many men of letters joined the Language Movement."
+],
+"bn": "অনেক সাহিত্যিক ভাষা আন্দোলনে যোগ দেন।"
+},
+{
+"ic": "✍️",
+"t": "Description",
+"tb": "বর্ণনা",
+"ex": [
+"She is a woman of letters.",
+"Men of letters shaped the Bengal Renaissance."
+],
+"bn": "বাংলার নবজাগরণ গড়ে তুলেছিলেন সাহিত্যিকেরা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"a man of letters",
+"বিদ্বান/সাহিত্যিক",
+"writer, scholar"
+],
+[
+"a man of words",
+"কথার মানুষ",
+"speaker"
+],
+[
+"a man of his word",
+"কথা রাখে এমন মানুষ",
+"promise"
+],
+[
+"a man of means",
+"ধনী মানুষ",
+"wealthy person"
+]
+],
+"ex": [
+[
+"He is a man of his word.",
+"তিনি কথা রাখার মানুষ।"
+],
+[
+"Only a man of means can afford it.",
+"শুধু ধনী মানুষই এটা কিনতে পারে।"
+]
+],
+"note": "man of letters (বিদ্বান) ≠ postman (চিঠি বিলি করে)!"
+},
+"pat": {
+"rows": [
+[
+"a man / woman of letters",
+"a distinguished man of letters"
+],
+[
+"men of letters (plural)",
+"famous men of letters"
+]
+],
+"tip": "letters বহুবচন = সাহিত্য।",
+"forms": [
+[
+"Singular",
+"a man of letters"
+],
+[
+"Plural",
+"men of letters"
+]
+]
+},
+"err": [
+[
+"The postman is a man of letters because he carries letters.",
+"A writer is a man of letters.",
+"অর্থ সাহিত্যিক।"
+],
+[
+"a man of letter",
+"a man of letters",
+"বহুবচন।"
+]
+],
+"acad": [
+[
+"Men of letters played a vital role in awakening national consciousness in Bengal.",
+"বাংলায় জাতীয় চেতনা জাগাতে সাহিত্যিকেরা গুরুত্বপূর্ণ ভূমিকা রাখেন।"
+],
+[
+"Dr. Muhammad Shahidullah was a celebrated man of letters and linguist.",
+"ড. মুহম্মদ শহীদুল্লাহ ছিলেন খ্যাতিমান বিদ্বান ও ভাষাবিদ।"
+]
+],
+"test": [
+{
+"q": "‘A man of letters’ means —",
+"o": [
+"a scholar or writer",
+"a postman",
+"a letter-writer only"
+],
+"a": 0
+},
+{
+"q": "A person who keeps promises is —",
+"o": [
+"a man of his word",
+"a man of letters",
+"a man of means"
+],
+"a": 0
+},
+{
+"q": "A rich person is a man of —",
+"o": [
+"means",
+"letters",
+"words"
+],
+"a": 0
+}
+],
+"mem": "LETTERS = বর্ণমালা-সাহিত্য → বইয়ের পাহাড়ে ডুবে থাকা পণ্ডিত।"
+},
+"i-salt-of-the-earth": {
+"core": {
+"en": "A very good, honest, kind and reliable person, usually ordinary and unpretentious.",
+"bn": "অর্থাৎ, সৎ, সরল ও মহৎ মানুষ — দেখনদারি নেই, কিন্তু নির্ভরযোগ্য ও সমাজের জন্য অমূল্য।"
+},
+"ctx": [
+{
+"ic": "🌾",
+"t": "Ordinary good people",
+"tb": "সাধারণ ভালো মানুষ",
+"ex": [
+"Farmers are the salt of the earth.",
+"Our neighbours are the salt of the earth."
+],
+"bn": "কৃষকেরা সমাজের সবচেয়ে খাঁটি মানুষ।"
+},
+{
+"ic": "🤲",
+"t": "Praising someone",
+"tb": "প্রশংসা",
+"ex": [
+"My grandmother was the salt of the earth.",
+"He is the salt of the earth — always ready to help."
+],
+"bn": "আমার দাদি ছিলেন একজন খাঁটি মানুষ।"
+},
+{
+"ic": "🏘️",
+"t": "Communities",
+"tb": "জনগোষ্ঠী",
+"ex": [
+"The villagers are the salt of the earth.",
+"Such people are the salt of the earth."
+],
+"bn": "গ্রামবাসীরা সরল ও সৎ মানুষ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"salt of the earth",
+"সৎ ও মহৎ মানুষ",
+"farmers, neighbours"
+],
+[
+"worth one's salt",
+"যোগ্য, দক্ষ",
+"professional"
+],
+[
+"black sheep",
+"কুলাঙ্গার (বিপরীত)",
+"family member"
+]
+],
+"ex": [
+[
+"Any engineer worth his salt can solve this.",
+"যেকোনো যোগ্য প্রকৌশলী এটা সমাধান করতে পারেন।"
+]
+],
+"note": "উৎস বাইবেল: ‘You are the salt of the earth.’"
+},
+"pat": {
+"rows": [
+[
+"be the salt of the earth",
+"They are the salt of the earth."
+]
+],
+"tip": "সাধারণত the salt of the earth।",
+"forms": [
+[
+"Form",
+"the salt of the earth"
+]
+]
+},
+"err": [
+[
+"He is the salt of the earth; he cheats everyone.",
+"He is the salt of the earth; he helps everyone.",
+"অর্থ সৎ মানুষ।"
+],
+[
+"They are salts of the earth.",
+"They are the salt of the earth.",
+"salt অপরিবর্তিত।"
+]
+],
+"acad": [
+[
+"The hardworking farmers who feed the nation are truly the salt of the earth.",
+"জাতির মুখে অন্ন তুলে দেওয়া পরিশ্রমী কৃষকেরাই প্রকৃত খাঁটি মানুষ।"
+],
+[
+"Volunteers who serve without reward are the salt of the earth.",
+"বিনা পারিশ্রমিকে সেবাদানকারী স্বেচ্ছাসেবকেরাই সমাজের শ্রেষ্ঠ মানুষ।"
+]
+],
+"test": [
+{
+"q": "‘Salt of the earth’ means —",
+"o": [
+"a good, honest person",
+"a mineral",
+"a rich person"
+],
+"a": 0
+},
+{
+"q": "The opposite idea is —",
+"o": [
+"black sheep",
+"salt of the earth",
+"man of letters"
+],
+"a": 0
+},
+{
+"q": "Farmers are _____ salt of the earth.",
+"o": [
+"the",
+"a",
+"an"
+],
+"a": 0
+}
+],
+"mem": "লবণ ছাড়া খাবার বিস্বাদ — এমন মানুষ ছাড়া সমাজও অচল।"
+},
+"i-at-loggerheads": {
+"core": {
+"en": "In strong disagreement or dispute with someone.",
+"bn": "অর্থাৎ, তীব্র মতবিরোধে বা বিবাদে লিপ্ত — কোনো বিষয়ে দুই পক্ষ মুখোমুখি।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The government and the opposition are at loggerheads.",
+"The two ministers are at loggerheads over the budget."
+],
+"bn": "বাজেট নিয়ে দুই মন্ত্রীর মধ্যে তীব্র বিরোধ।"
+},
+{
+"ic": "🏢",
+"t": "Workplace",
+"tb": "কর্মক্ষেত্র",
+"ex": [
+"Management and workers are at loggerheads over wages.",
+"The partners have been at loggerheads for months."
+],
+"bn": "মজুরি নিয়ে মালিক ও শ্রমিক মুখোমুখি।"
+},
+{
+"ic": "🏠",
+"t": "Family and neighbours",
+"tb": "পরিবার ও প্রতিবেশী",
+"ex": [
+"The brothers are at loggerheads over the land.",
+"Neighbours were at loggerheads about the drain."
+],
+"bn": "জমি নিয়ে ভাইদের মধ্যে বিবাদ চলছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"at loggerheads",
+"তীব্র বিবাদে",
+"parties"
+],
+[
+"at daggers drawn",
+"চরম শত্রুভাবাপন্ন",
+"rivals"
+],
+[
+"see eye to eye",
+"একমত হওয়া (বিপরীত)",
+"partners"
+]
+],
+"ex": [
+[
+"We don't always see eye to eye.",
+"আমরা সবসময় একমত হই না।"
+]
+],
+"note": "At loggerheads ↔ see eye to eye।"
+},
+"pat": {
+"rows": [
+[
+"A and B are at loggerheads",
+"They are at loggerheads."
+],
+[
+"be at loggerheads with + someone (over + issue)",
+"at loggerheads with the union over pay"
+]
+],
+"tip": "loggerheads বহুবচন।",
+"forms": [
+[
+"Form",
+"be at loggerheads"
+]
+]
+},
+"err": [
+[
+"They are at loggerhead.",
+"They are at loggerheads.",
+"বহুবচন।"
+],
+[
+"They are at loggerheads, so they agree on everything.",
+"They see eye to eye, so they agree on everything.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"When ministries are at loggerheads, policy implementation suffers.",
+"মন্ত্রণালয়গুলো বিবাদে লিপ্ত থাকলে নীতি বাস্তবায়ন ক্ষতিগ্রস্ত হয়।"
+],
+[
+"Upstream and downstream countries have long been at loggerheads over water sharing.",
+"উজান ও ভাটির দেশগুলো দীর্ঘদিন পানি বণ্টন নিয়ে বিরোধে লিপ্ত।"
+]
+],
+"test": [
+{
+"q": "‘At loggerheads’ means —",
+"o": [
+"in strong disagreement",
+"very friendly",
+"logging trees"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"see eye to eye",
+"at daggers drawn",
+"bad blood"
+],
+"a": 0
+},
+{
+"q": "The two leaders are _____ over the issue.",
+"o": [
+"at loggerheads",
+"in high spirits",
+"in vogue"
+],
+"a": 0
+}
+],
+"mem": "দুই কাঠের গুঁড়ি (LOG) মাথা (HEAD) ঠুকে লড়ছে — বিবাদ!"
+},
+"i-face-the-music": {
+"core": {
+"en": "To accept criticism or punishment for something you have done.",
+"bn": "অর্থাৎ, নিজের কাজের ফল ভোগ করা — ভুলের জন্য সমালোচনা বা শাস্তির মুখোমুখি হওয়া।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Punishment",
+"tb": "শাস্তি",
+"ex": [
+"The corrupt officer had to face the music.",
+"Sooner or later, criminals must face the music."
+],
+"bn": "দুর্নীতিবাজ কর্মকর্তাকে কৃতকর্মের ফল ভোগ করতে হলো।"
+},
+{
+"ic": "🏫",
+"t": "School and home",
+"tb": "স্কুল ও বাড়ি",
+"ex": [
+"He broke the window and had to face the music.",
+"Go home and face the music."
+],
+"bn": "জানালা ভেঙে তাকে বকা শুনতে হলো।"
+},
+{
+"ic": "🏛️",
+"t": "Public life",
+"tb": "জনজীবন",
+"ex": [
+"The minister had to face the music for the failure.",
+"Companies that pollute must face the music."
+],
+"bn": "দূষণকারী কোম্পানিগুলোকে দায় নিতে হবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"face the music",
+"কাজের ফল ভোগ করা",
+"punishment, criticism"
+],
+[
+"pay the price",
+"মাশুল দেওয়া",
+"mistake"
+],
+[
+"get away with",
+"শাস্তি এড়িয়ে যাওয়া (বিপরীত)",
+"crime"
+]
+],
+"ex": [
+[
+"He got away with cheating.",
+"প্রতারণা করেও সে পার পেয়ে গেল।"
+]
+],
+"note": "Face the music ↔ get away with it।"
+},
+"pat": {
+"rows": [
+[
+"(have to) face the music",
+"You'll have to face the music."
+]
+],
+"tip": "Idiom অপরিবর্তিত; face রূপ বদলায়।",
+"forms": [
+[
+"Present",
+"face(s) the music"
+],
+[
+"Past",
+"faced the music"
+]
+]
+},
+"err": [
+[
+"He faced the song.",
+"He faced the music.",
+"শব্দ নির্দিষ্ট।"
+],
+[
+"He faced the music and escaped punishment.",
+"He got away with it and escaped punishment.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Rule of law means that even the powerful must face the music for their crimes.",
+"আইনের শাসন মানে ক্ষমতাবানদেরও অপরাধের ফল ভোগ করতে হবে।"
+],
+[
+"Loan defaulters rarely face the music in a weak judicial system.",
+"দুর্বল বিচারব্যবস্থায় ঋণখেলাপিরা খুব কমই দায় নেন।"
+]
+],
+"test": [
+{
+"q": "‘Face the music’ means —",
+"o": [
+"accept the consequences",
+"enjoy a concert",
+"sing loudly"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"get away with it",
+"pay the price",
+"face the music"
+],
+"a": 0
+},
+{
+"q": "He cheated and now must _____ the music.",
+"o": [
+"face",
+"hear",
+"play"
+],
+"a": 0
+}
+],
+"mem": "সাজা শোনানোর ঢোল বাজছে — মাথা নিচু করে মুখোমুখি দাঁড়াতেই হবে।"
+},
+"i-pros-and-cons": {
+"core": {
+"en": "The advantages and disadvantages of something.",
+"bn": "অর্থাৎ, সুবিধা-অসুবিধা, পক্ষে-বিপক্ষে যুক্তি — কোনো সিদ্ধান্তের আগে দুদিক বিবেচনা।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"Consider the pros and cons before you decide.",
+"We weighed the pros and cons of moving."
+],
+"bn": "সিদ্ধান্ত নেওয়ার আগে সুবিধা-অসুবিধা বিবেচনা করো।"
+},
+{
+"ic": "📱",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"The pros and cons of social media",
+"Online classes have both pros and cons."
+],
+"bn": "অনলাইন ক্লাসের সুবিধা-অসুবিধা দুটোই আছে।"
+},
+{
+"ic": "📝",
+"t": "Essays",
+"tb": "রচনা",
+"ex": [
+"Write an essay on the pros and cons of city life.",
+"Discuss the pros and cons of nuclear power."
+],
+"bn": "শহরজীবনের সুবিধা-অসুবিধা নিয়ে রচনা লেখো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pros and cons",
+"সুবিধা-অসুবিধা",
+"decision, technology"
+],
+[
+"merits and demerits",
+"গুণ ও দোষ (সমার্থক)",
+"system, policy"
+],
+[
+"ups and downs",
+"উত্থান-পতন",
+"life, career"
+]
+],
+"ex": [
+[
+"Life has its ups and downs.",
+"জীবনে উত্থান-পতন থাকে।"
+]
+],
+"note": "pro = পক্ষে (Latin), con = বিপক্ষে (contra)।"
+},
+"pat": {
+"rows": [
+[
+"the pros and cons of + noun/V-ing",
+"the pros and cons of studying abroad"
+],
+[
+"weigh (up) the pros and cons",
+"weigh up the pros and cons"
+]
+],
+"tip": "বহুবচন; সাধারণত the pros and cons।",
+"forms": [
+[
+"Form",
+"pros and cons"
+],
+[
+"Singular",
+"a pro / a con"
+]
+]
+},
+"err": [
+[
+"the pro and con of",
+"the pros and cons of",
+"বহুবচন।"
+],
+[
+"cons and pros",
+"pros and cons",
+"শব্দক্রম।"
+]
+],
+"acad": [
+[
+"Policymakers must weigh the pros and cons of large infrastructure projects.",
+"নীতিনির্ধারকদের বড় অবকাঠামো প্রকল্পের সুবিধা-অসুবিধা বিবেচনা করতে হবে।"
+],
+[
+"The pros and cons of globalisation remain hotly debated.",
+"বিশ্বায়নের সুবিধা-অসুবিধা নিয়ে এখনও তুমুল বিতর্ক চলছে।"
+]
+],
+"test": [
+{
+"q": "‘Pros and cons’ means —",
+"o": [
+"advantages and disadvantages",
+"professionals and criminals",
+"beginnings and ends"
+],
+"a": 0
+},
+{
+"q": "Which is closest?",
+"o": [
+"merits and demerits",
+"ups and downs",
+"odds and ends"
+],
+"a": 0
+},
+{
+"q": "Weigh the pros and cons _____ the plan.",
+"o": [
+"of",
+"for",
+"on"
+],
+"a": 0
+}
+],
+"mem": "PRO = পক্ষে (প্রো-ঢাকা সমর্থক), CON = বিপক্ষে — দুই পাল্লায় মাপা।"
+},
+"i-at-one-s-wits-end": {
+"core": {
+"en": "So worried, confused or upset that you do not know what to do next.",
+"bn": "অর্থাৎ, দিশেহারা — এতটাই চিন্তিত বা বিভ্রান্ত যে আর কী করবে বুঝতে পারছে না; বুদ্ধির শেষ সীমায়।"
+},
+"ctx": [
+{
+"ic": "😫",
+"t": "Personal problems",
+"tb": "ব্যক্তিগত সমস্যা",
+"ex": [
+"I'm at my wit's end with this problem.",
+"She was at her wits' end when her son went missing."
+],
+"bn": "ছেলে নিখোঁজ হলে মা দিশেহারা হয়ে পড়লেন।"
+},
+{
+"ic": "💸",
+"t": "Money worries",
+"tb": "অর্থকষ্ট",
+"ex": [
+"He was at his wits' end trying to pay the debts.",
+"Rising prices put families at their wits' end."
+],
+"bn": "ঋণ শোধ করতে গিয়ে সে দিশেহারা।"
+},
+{
+"ic": "🏫",
+"t": "Teachers and parents",
+"tb": "শিক্ষক ও অভিভাবক",
+"ex": [
+"The teacher was at her wits' end with the noisy class.",
+"Parents are at their wits' end about screen addiction."
+],
+"bn": "হইচইপূর্ণ ক্লাস নিয়ে শিক্ষিকা দিশেহারা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"at one's wit's/wits' end",
+"দিশেহারা",
+"worried person"
+],
+[
+"at sea",
+"বিভ্রান্ত",
+"confused"
+],
+[
+"in a fix",
+"বিপাকে",
+"trouble"
+],
+[
+"cool as a cucumber",
+"অত্যন্ত শান্ত (বিপরীত)",
+"calm person"
+]
+],
+"ex": [
+[
+"I'm completely at sea with these figures.",
+"এই হিসাবগুলো নিয়ে আমি পুরো বিভ্রান্ত।"
+],
+[
+"He's in a fix now.",
+"সে এখন বিপাকে।"
+]
+],
+"note": "wit's end / wits' end — দুই বানানই চলে।"
+},
+"pat": {
+"rows": [
+[
+"be at one's wits' end",
+"I am at my wits' end."
+],
+[
+"at one's wits' end with/about + noun",
+"at her wits' end about money"
+]
+],
+"tip": "possessive বদলায়: my/his/her/their।",
+"forms": [
+[
+"Form",
+"at one's wits' end"
+]
+]
+},
+"err": [
+[
+"She was at her wit end.",
+"She was at her wits' end.",
+"possessive লাগবে।"
+],
+[
+"He was at his wits' end and perfectly relaxed.",
+"He was at his wits' end and terribly worried.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Flood-hit farmers were at their wits' end after losing their entire crops.",
+"পুরো ফসল হারিয়ে বন্যাকবলিত কৃষকেরা দিশেহারা হয়ে পড়েন।"
+],
+[
+"Small traders are at their wits' end due to soaring rents.",
+"লাগামছাড়া ভাড়ায় ক্ষুদ্র ব্যবসায়ীরা দিশেহারা।"
+]
+],
+"test": [
+{
+"q": "‘At one's wits' end’ means —",
+"o": [
+"not knowing what to do",
+"very clever",
+"at the end of a joke"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"cool as a cucumber",
+"at sea",
+"in a fix"
+],
+"a": 0
+},
+{
+"q": "She was at _____ wits' end.",
+"o": [
+"her",
+"the",
+"a"
+],
+"a": 0
+}
+],
+"mem": "বুদ্ধির (WITS) রাস্তা যেখানে শেষ (END) — সামনে আর কোনো পথ দেখি না।"
+},
+"i-go-to-the-dogs": {
+"core": {
+"en": "To become ruined; to deteriorate badly in quality or condition.",
+"bn": "অর্থাৎ, অধঃপাতে যাওয়া — নৈতিক, আর্থিক বা মানগতভাবে চরম অবনতি হওয়া।"
+},
+"ctx": [
+{
+"ic": "🏚️",
+"t": "Places and institutions",
+"tb": "স্থান ও প্রতিষ্ঠান",
+"ex": [
+"The old club has gone to the dogs.",
+"Our neighbourhood is going to the dogs."
+],
+"bn": "পুরোনো ক্লাবটি অধঃপাতে গেছে।"
+},
+{
+"ic": "🧑",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He went to the dogs after falling into bad company.",
+"Drugs made him go to the dogs."
+],
+"bn": "কুসঙ্গে পড়ে সে অধঃপাতে গেল।"
+},
+{
+"ic": "📉",
+"t": "Business and economy",
+"tb": "ব্যবসা ও অর্থনীতি",
+"ex": [
+"The company went to the dogs under poor management.",
+"The economy is going to the dogs."
+],
+"bn": "দুর্বল ব্যবস্থাপনায় কোম্পানিটি ধ্বংস হয়ে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"go to the dogs",
+"অধঃপাতে যাওয়া",
+"person, company"
+],
+[
+"go downhill",
+"ক্রমশ খারাপ হওয়া",
+"health, business"
+],
+[
+"go to rack and ruin",
+"ধ্বংস হয়ে যাওয়া",
+"building"
+],
+[
+"turn over a new leaf",
+"নতুন করে ভালো হওয়া (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"He turned over a new leaf after prison.",
+"কারাগার থেকে বেরিয়ে সে নতুন জীবন শুরু করল।"
+]
+],
+"note": "Go to the dogs ↔ turn over a new leaf।"
+},
+"pat": {
+"rows": [
+[
+"go / be going to the dogs",
+"The country is going to the dogs."
+]
+],
+"tip": "Irregular: go–went–gone।",
+"forms": [
+[
+"Present",
+"go(es) to the dogs"
+],
+[
+"Past",
+"went to the dogs"
+],
+[
+"Perfect",
+"has gone to the dogs"
+]
+]
+},
+"err": [
+[
+"He goed to the dogs.",
+"He went to the dogs.",
+"past went।"
+],
+[
+"The firm went to the dogs and made record profits.",
+"The firm went to the dogs and collapsed.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Institutions go to the dogs when merit is replaced by favouritism.",
+"মেধার বদলে স্বজনপ্রীতি চললে প্রতিষ্ঠান অধঃপাতে যায়।"
+],
+[
+"Without maintenance, public assets quickly go to the dogs.",
+"রক্ষণাবেক্ষণ ছাড়া সরকারি সম্পদ দ্রুত নষ্ট হয়ে যায়।"
+]
+],
+"test": [
+{
+"q": "‘Go to the dogs’ means —",
+"o": [
+"be ruined",
+"feed dogs",
+"go hunting"
+],
+"a": 0
+},
+{
+"q": "The opposite idea is —",
+"o": [
+"turn over a new leaf",
+"go downhill",
+"go to rack and ruin"
+],
+"a": 0
+},
+{
+"q": "The mill has _____ to the dogs.",
+"o": [
+"gone",
+"went",
+"goes"
+],
+"a": 0
+}
+],
+"mem": "নষ্ট খাবার কুকুরের সামনে ফেলা হয় — জিনিসটা একেবারে বরবাদ!"
+},
+"i-eat-humble-pie": {
+"core": {
+"en": "To admit humbly that you were wrong and apologise.",
+"bn": "অর্থাৎ, নত হয়ে দোষ স্বীকার করা — ভুল প্রমাণিত হওয়ার পর লজ্জিত হয়ে ক্ষমা চাওয়া।"
+},
+"ctx": [
+{
+"ic": "🙇",
+"t": "Admitting mistakes",
+"tb": "ভুল স্বীকার",
+"ex": [
+"He had to eat humble pie when his prediction failed.",
+"After the loss, the coach ate humble pie."
+],
+"bn": "ভবিষ্যদ্বাণী ভুল হওয়ায় তাকে নত হয়ে দোষ স্বীকার করতে হলো।"
+},
+{
+"ic": "🏛️",
+"t": "Public figures",
+"tb": "জনব্যক্তিত্ব",
+"ex": [
+"The minister ate humble pie and withdrew his remarks.",
+"The company ate humble pie and apologised to customers."
+],
+"bn": "মন্ত্রী মন্তব্য প্রত্যাহার করে দুঃখ প্রকাশ করলেন।"
+},
+{
+"ic": "👥",
+"t": "Everyday",
+"tb": "দৈনন্দিন",
+"ex": [
+"I laughed at her idea, but I had to eat humble pie.",
+"Be ready to eat humble pie if you're wrong."
+],
+"bn": "ভুল হলে নত হয়ে দোষ স্বীকারের জন্য প্রস্তুত থাকো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"eat humble pie",
+"নত হয়ে দোষ স্বীকার",
+"mistake"
+],
+[
+"eat one's words",
+"নিজের কথা ফিরিয়ে নেওয়া",
+"prediction"
+],
+[
+"swallow one's pride",
+"অহং বিসর্জন দেওয়া",
+"apology"
+],
+[
+"stand one's ground",
+"নিজের অবস্থানে অটল (বিপরীত)",
+"argument"
+]
+],
+"ex": [
+[
+"He had to eat his words.",
+"তাকে নিজের কথা ফিরিয়ে নিতে হলো।"
+],
+[
+"She swallowed her pride and asked for help.",
+"সে অহং বিসর্জন দিয়ে সাহায্য চাইল।"
+]
+],
+"note": "eat humble pie ≈ eat one's words।"
+},
+"pat": {
+"rows": [
+[
+"(have to) eat humble pie",
+"He had to eat humble pie."
+]
+],
+"tip": "Irregular: eat–ate–eaten।",
+"forms": [
+[
+"Present",
+"eat(s) humble pie"
+],
+[
+"Past",
+"ate humble pie"
+]
+]
+},
+"err": [
+[
+"He eated humble pie.",
+"He ate humble pie.",
+"past ate।"
+],
+[
+"He ate humble pie and insisted he was right.",
+"He ate humble pie and admitted he was wrong.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Experts who dismissed the warning had to eat humble pie after the crisis.",
+"যে বিশেষজ্ঞরা সতর্কবার্তা উড়িয়ে দিয়েছিলেন, সংকটের পর তাঁদের ভুল স্বীকার করতে হয়।"
+],
+[
+"Leaders who can eat humble pie earn greater public respect.",
+"যে নেতারা নত হয়ে ভুল স্বীকার করতে পারেন, তাঁরা বেশি জনশ্রদ্ধা পান।"
+]
+],
+"test": [
+{
+"q": "‘Eat humble pie’ means —",
+"o": [
+"admit one's mistake humbly",
+"eat cheap food",
+"be very proud"
+],
+"a": 0
+},
+{
+"q": "Which is closest?",
+"o": [
+"eat one's words",
+"stand one's ground",
+"carry the day"
+],
+"a": 0
+},
+{
+"q": "He _____ humble pie after losing the bet.",
+"o": [
+"ate",
+"eated",
+"eat"
+],
+"a": 0
+}
+],
+"mem": "অহংকারী লোকটা মাথা নিচু করে ‘নম্রতার’ (HUMBLE) পিঠা খাচ্ছে — ভুল মেনে নিল।"
+},
+"i-show-the-white-feather": {
+"core": {
+"en": "To show cowardice; to be afraid to fight or face danger.",
+"bn": "অর্থাৎ, ভীরুতা দেখানো, কাপুরুষের মতো আচরণ করা — বিপদ বা লড়াই এড়িয়ে পালানো।"
+},
+"ctx": [
+{
+"ic": "🏃",
+"t": "Danger",
+"tb": "বিপদ",
+"ex": [
+"He showed the white feather and ran away.",
+"A true soldier never shows the white feather."
+],
+"bn": "সে ভীরুতা দেখিয়ে পালিয়ে গেল।"
+},
+{
+"ic": "🗣️",
+"t": "Challenges",
+"tb": "চ্যালেঞ্জ",
+"ex": [
+"Don't show the white feather in the debate.",
+"She refused to show the white feather."
+],
+"bn": "বিতর্কে ভয় পেয়ো না।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"In WWI, white feathers were given to men who did not enlist.",
+"The freedom fighters never showed the white feather."
+],
+"bn": "মুক্তিযোদ্ধারা কখনো ভীরুতা দেখাননি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"show the white feather",
+"ভীরুতা দেখানো",
+"danger"
+],
+[
+"chicken out",
+"ভয়ে পিছিয়ে যাওয়া (informal)",
+"challenge"
+],
+[
+"throw in the towel",
+"হার মানা",
+"contest"
+],
+[
+"stand one's ground",
+"অটল থাকা (বিপরীত)",
+"threat"
+]
+],
+"ex": [
+[
+"He chickened out of the bungee jump.",
+"ভয়ে সে বাঞ্জি জাম্প থেকে পিছিয়ে গেল।"
+],
+[
+"The villagers stood their ground.",
+"গ্রামবাসী অটল রইল।"
+]
+],
+"note": "white feather = ভীরুতা; white flag = আত্মসমর্পণ।"
+},
+"pat": {
+"rows": [
+[
+"show the white feather",
+"He showed the white feather."
+]
+],
+"tip": "Idiom অপরিবর্তিত।",
+"forms": [
+[
+"Present",
+"show(s) the white feather"
+],
+[
+"Past",
+"showed the white feather"
+]
+]
+},
+"err": [
+[
+"He showed the white feather and fought bravely.",
+"He showed the white feather and ran away.",
+"অর্থ ভীরুতা।"
+],
+[
+"show a white feathers",
+"show the white feather",
+"একবচন।"
+]
+],
+"acad": [
+[
+"The freedom fighters of 1971 never showed the white feather despite overwhelming odds.",
+"বিপুল প্রতিকূলতা সত্ত্বেও ১৯৭১-এর মুক্তিযোদ্ধারা কখনো ভীরুতা দেখাননি।"
+],
+[
+"Leaders who show the white feather in a crisis lose public trust.",
+"সংকটে ভীরুতা দেখানো নেতারা জনআস্থা হারান।"
+]
+],
+"test": [
+{
+"q": "‘Show the white feather’ means —",
+"o": [
+"show cowardice",
+"surrender formally",
+"show peace"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"stand one's ground",
+"chicken out",
+"throw in the towel"
+],
+"a": 0
+},
+{
+"q": "A true patriot never shows the _____ feather.",
+"o": [
+"white",
+"black",
+"red"
+],
+"a": 0
+}
+],
+"mem": "মোরগলড়াইয়ে যে মোরগের লেজে সাদা পালক, সে ভীতু — লড়াই না করেই পালায়!"
+},
+"i-cool-as-a-cucumber": {
+"core": {
+"en": "Very calm and relaxed, especially in a difficult or stressful situation.",
+"bn": "অর্থাৎ, অত্যন্ত শান্ত ও স্থির — কঠিন বা চাপের মুহূর্তেও মাথা ঠান্ডা।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Exams and interviews",
+"tb": "পরীক্ষা ও সাক্ষাৎকার",
+"ex": [
+"She was as cool as a cucumber in the viva.",
+"Stay cool as a cucumber during the exam."
+],
+"bn": "ভাইভায় সে একেবারে শান্ত ছিল।"
+},
+{
+"ic": "🏏",
+"t": "Sport",
+"tb": "খেলা",
+"ex": [
+"The batsman was cool as a cucumber in the last over.",
+"The goalkeeper stayed cool as a cucumber."
+],
+"bn": "শেষ ওভারেও ব্যাটসম্যান মাথা ঠান্ডা রাখলেন।"
+},
+{
+"ic": "🚨",
+"t": "Emergencies",
+"tb": "জরুরি অবস্থা",
+"ex": [
+"The pilot remained cool as a cucumber.",
+"Even during the fire, he was cool as a cucumber."
+],
+"bn": "আগুনের মধ্যেও সে স্থির ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cool as a cucumber",
+"অত্যন্ত শান্ত",
+"person under pressure"
+],
+[
+"keep one's cool",
+"মাথা ঠান্ডা রাখা",
+"argument"
+],
+[
+"lose one's cool",
+"মেজাজ হারানো (বিপরীত)",
+"angry person"
+],
+[
+"at one's wits' end",
+"দিশেহারা (বিপরীত)",
+"worried"
+]
+],
+"ex": [
+[
+"He lost his cool and shouted.",
+"সে মেজাজ হারিয়ে চিৎকার করল।"
+],
+[
+"Keep your cool in the interview.",
+"সাক্ষাৎকারে মাথা ঠান্ডা রাখো।"
+]
+],
+"note": "Simile: as cool as a cucumber (প্রথম as ঐচ্ছিক)।"
+},
+"pat": {
+"rows": [
+[
+"(as) cool as a cucumber",
+"stay (as) cool as a cucumber"
+]
+],
+"tip": "be/stay/remain-এর পরে বসে।",
+"forms": [
+[
+"Form",
+"(as) cool as a cucumber"
+]
+]
+},
+"err": [
+[
+"He was cool as cucumber.",
+"He was cool as a cucumber.",
+"a বসে।"
+],
+[
+"She was cool as a cucumber and panicked.",
+"She was cool as a cucumber and stayed calm.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Crisis managers must stay cool as a cucumber to make sound decisions.",
+"সঠিক সিদ্ধান্তের জন্য সংকট ব্যবস্থাপকদের অত্যন্ত শান্ত থাকতে হয়।"
+],
+[
+"Candidates who remain cool as a cucumber impress the viva board.",
+"যে প্রার্থীরা শান্ত থাকেন, তাঁরা ভাইভা বোর্ডকে মুগ্ধ করেন।"
+]
+],
+"test": [
+{
+"q": "‘Cool as a cucumber’ means —",
+"o": [
+"very calm",
+"very cold",
+"green in colour"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"lose one's cool",
+"keep one's cool",
+"cool as a cucumber"
+],
+"a": 0
+},
+{
+"q": "He remained as cool as _____ cucumber.",
+"o": [
+"a",
+"the",
+"an"
+],
+"a": 0
+}
+],
+"mem": "শসা (CUCUMBER) কেটে চোখে দিলে ঠান্ডা লাগে — তেমনি ঠান্ডা মাথার মানুষ।"
+},
+"i-once-in-a-blue-moon": {
+"core": {
+"en": "Very rarely; almost never.",
+"bn": "অর্থাৎ, কালেভদ্রে, খুবই কদাচিৎ — প্রায় কখনোই না। (blue moon = এক মাসে দ্বিতীয় পূর্ণিমা, যা কয়েক বছরে একবার ঘটে।)"
+},
+"ctx": [
+{
+"ic": "🌕",
+"t": "Rare actions",
+"tb": "বিরল কাজ",
+"ex": [
+"He visits his village once in a blue moon.",
+"I eat fast food once in a blue moon."
+],
+"bn": "সে কালেভদ্রে গ্রামে যায়।"
+},
+{
+"ic": "📞",
+"t": "Contact",
+"tb": "যোগাযোগ",
+"ex": [
+"My cousin calls me once in a blue moon.",
+"We meet once in a blue moon now."
+],
+"bn": "আমার চাচাতো ভাই কালেভদ্রে ফোন করে।"
+},
+{
+"ic": "🎟️",
+"t": "Rare chances",
+"tb": "বিরল সুযোগ",
+"ex": [
+"Such opportunities come once in a blue moon.",
+"A chance like this comes once in a blue moon."
+],
+"bn": "এমন সুযোগ কালেভদ্রে আসে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"once in a blue moon",
+"কালেভদ্রে",
+"visits"
+],
+[
+"few and far between",
+"খুবই দুর্লভ",
+"jobs"
+],
+[
+"now and then",
+"মাঝে মাঝে",
+"meetings"
+],
+[
+"every so often / regularly",
+"নিয়মিত (বিপরীত)",
+"exercise"
+]
+],
+"ex": [
+[
+"We go to the cinema now and then.",
+"আমরা মাঝে মাঝে সিনেমায় যাই।"
+],
+[
+"He exercises regularly.",
+"সে নিয়মিত ব্যায়াম করে।"
+]
+],
+"note": "once in a blue moon বেশি বিরল; now and then কম বিরল।"
+},
+"pat": {
+"rows": [
+[
+"verb + once in a blue moon",
+"visit once in a blue moon"
+]
+],
+"tip": "Adverb phrase।",
+"forms": [
+[
+"Form",
+"once in a blue moon"
+]
+]
+},
+"err": [
+[
+"He comes here once in a blue moon, every day.",
+"He comes here every day.",
+"বিরোধ।"
+],
+[
+"once in blue moon",
+"once in a blue moon",
+"a বসে।"
+]
+],
+"acad": [
+[
+"Such political consensus occurs only once in a blue moon.",
+"এমন রাজনৈতিক ঐকমত্য কালেভদ্রে দেখা যায়।"
+],
+[
+"Rural patients see a specialist only once in a blue moon.",
+"গ্রামের রোগীরা কালেভদ্রে বিশেষজ্ঞ চিকিৎসকের দেখা পান।"
+]
+],
+"test": [
+{
+"q": "‘Once in a blue moon’ means —",
+"o": [
+"very rarely",
+"every month",
+"at night"
+],
+"a": 0
+},
+{
+"q": "Which is closest?",
+"o": [
+"few and far between",
+"every day",
+"round the clock"
+],
+"a": 0
+},
+{
+"q": "The opposite is —",
+"o": [
+"regularly",
+"now and then",
+"rarely"
+],
+"a": 0
+}
+],
+"mem": "নীল চাঁদ (BLUE MOON) — কয়েক বছরে একবার! তেমনি বিরল ঘটনা।"
 }
 }
