@@ -4683,5 +4683,8145 @@
 }
 ],
 "mem": "DUSK ≈ ‘ঢাকা’ পড়ছে আলো — সূর্য ডুবে আকাশ ধূসর (dusky)।"
+},
+"o-misogamist": {
+"core": {
+"en": "One who hates marriage.",
+"bn": "অর্থাৎ, বিবাহবিদ্বেষী — যে বিয়েকে ঘৃণা বা অপছন্দ করে।"
+},
+"ctx": [
+{
+"ic": "💍",
+"t": "Personal life",
+"tb": "ব্যক্তিজীবন",
+"ex": [
+"He remained single because he was a misogamist.",
+"The old misogamist laughed at weddings."
+],
+"bn": "বিবাহবিদ্বেষী হওয়ায় সে অবিবাহিত রইল।"
+},
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"The novel's hero is a confirmed misogamist.",
+"Misogamist characters appear in comedies."
+],
+"bn": "উপন্যাসের নায়ক এক কট্টর বিবাহবিদ্বেষী।"
+},
+{
+"ic": "📝",
+"t": "Exam pairs",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"A misogamist hates marriage; a misogynist hates women.",
+"Don't confuse misogamist with misanthrope."
+],
+"bn": "misogamist বিয়েকে, misogynist নারীকে ঘৃণা করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"misogamist",
+"বিয়ে ঘৃণাকারী",
+"marriage"
+],
+[
+"misogynist",
+"নারীবিদ্বেষী",
+"women"
+],
+[
+"misanthrope",
+"মানববিদ্বেষী",
+"mankind"
+],
+[
+"philanthropist",
+"মানবহিতৈষী (বিপরীত ভাব)",
+"charity"
+]
+],
+"ex": [
+[
+"A misanthrope avoids people.",
+"মানববিদ্বেষী মানুষ এড়িয়ে চলে।"
+]
+],
+"note": "MIS/MISO = ঘৃণা; GAMY = বিবাহ (monogamy, polygamy)।"
+},
+"pat": {
+"rows": [
+[
+"a misogamist",
+"He is a misogamist."
+]
+],
+"tip": "Noun: misogamy।",
+"forms": [
+[
+"Noun (person)",
+"misogamist"
+],
+[
+"Noun",
+"misogamy"
+]
+]
+},
+"err": [
+[
+"A misogamist hates women.",
+"A misogynist hates women.",
+"ভিন্ন শব্দ।"
+],
+[
+"misogamist loves weddings",
+"misogamist hates marriage",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"Some literary characters are portrayed as misogamists to create comedy.",
+"হাস্যরস তৈরিতে কিছু সাহিত্যিক চরিত্রকে বিবাহবিদ্বেষী হিসেবে দেখানো হয়।"
+],
+[
+"Word roots like ‘miso’ and ‘gamy’ help learners decode one-word substitutes.",
+"‘মিসো’ ও ‘গ্যামি’র মতো শব্দমূল এক কথায় প্রকাশ বুঝতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "One who hates marriage —",
+"o": [
+"misogamist",
+"misogynist",
+"misanthrope"
+],
+"a": 0
+},
+{
+"q": "One who hates women —",
+"o": [
+"misogynist",
+"misogamist",
+"bigamist"
+],
+"a": 0
+},
+{
+"q": "One who hates mankind —",
+"o": [
+"misanthrope",
+"philanthropist",
+"misogamist"
+],
+"a": 0
+}
+],
+"mem": "MISO (ঘৃণা) + GAMY (বিয়ে — monogamy) = বিয়েতে ঘৃণা 💍🚫।"
+},
+"o-atheist": {
+"core": {
+"en": "One who does not believe in the existence of God.",
+"bn": "অর্থাৎ, নাস্তিক — যে ঈশ্বরের অস্তিত্বে বিশ্বাস করে না।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Philosophy",
+"tb": "দর্শন",
+"ex": [
+"Some philosophers were atheists.",
+"An atheist relies on reason alone."
+],
+"bn": "কিছু দার্শনিক নাস্তিক ছিলেন।"
+},
+{
+"ic": "🗳️",
+"t": "Surveys",
+"tb": "জরিপ",
+"ex": [
+"The survey counted believers and atheists.",
+"Atheists are a minority in most countries."
+],
+"bn": "জরিপে বিশ্বাসী ও নাস্তিক উভয়কে গণনা করা হলো।"
+},
+{
+"ic": "📝",
+"t": "Exam pairs",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"Atheist, theist and agnostic are often asked together.",
+"A theist believes in God."
+],
+"bn": "আস্তিক ঈশ্বরে বিশ্বাস করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"atheist",
+"নাস্তিক",
+"God"
+],
+[
+"theist",
+"আস্তিক",
+"believer"
+],
+[
+"agnostic",
+"অজ্ঞেয়বাদী (জানা সম্ভব নয় মনে করে)",
+"God"
+],
+[
+"monotheist / polytheist",
+"একেশ্বরবাদী / বহুঈশ্বরবাদী",
+"faith"
+]
+],
+"ex": [
+[
+"An agnostic says we cannot know whether God exists.",
+"অজ্ঞেয়বাদী বলেন ঈশ্বর আছেন কি না জানা সম্ভব নয়।"
+]
+],
+"note": "A (না) + THEOS (ঈশ্বর)। Noun: atheism।"
+},
+"pat": {
+"rows": [
+[
+"an atheist",
+"He is an atheist."
+]
+],
+"tip": "an atheist — article an।",
+"forms": [
+[
+"Noun (person)",
+"atheist"
+],
+[
+"Noun",
+"atheism"
+]
+]
+},
+"err": [
+[
+"An atheist believes in many gods.",
+"A polytheist believes in many gods.",
+"ভিন্ন শব্দ।"
+],
+[
+"a atheist",
+"an atheist",
+"an।"
+]
+],
+"acad": [
+[
+"Freedom of conscience protects believers and atheists alike.",
+"বিবেকের স্বাধীনতা বিশ্বাসী ও নাস্তিক উভয়কে সুরক্ষা দেয়।"
+],
+[
+"Philosophy courses examine the arguments of both theists and atheists.",
+"দর্শনের পাঠ্যক্রমে আস্তিক ও নাস্তিক উভয়ের যুক্তি বিশ্লেষণ করা হয়।"
+]
+],
+"test": [
+{
+"q": "One who does not believe in God —",
+"o": [
+"atheist",
+"theist",
+"monotheist"
+],
+"a": 0
+},
+{
+"q": "One who believes in God —",
+"o": [
+"theist",
+"atheist",
+"agnostic"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"atheism",
+"atheistry",
+"atheity"
+],
+"a": 0
+}
+],
+"mem": "A (না) + THEO (ঈশ্বর — theology) = ঈশ্বরে বিশ্বাস নেই।"
+},
+"o-monotheist": {
+"core": {
+"en": "One who believes in only one God.",
+"bn": "অর্থাৎ, একেশ্বরবাদী — যে একমাত্র এক স্রষ্টায় বিশ্বাস করে।"
+},
+"ctx": [
+{
+"ic": "🕌",
+"t": "Religions",
+"tb": "ধর্ম",
+"ex": [
+"Muslims, Christians and Jews are monotheists.",
+"Islam is a monotheistic religion."
+],
+"bn": "মুসলিম, খ্রিস্টান ও ইহুদিরা একেশ্বরবাদী।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Akhenaten tried to make Egypt monotheist.",
+"Monotheism spread across the Middle East."
+],
+"bn": "একেশ্বরবাদ মধ্যপ্রাচ্যে ছড়িয়ে পড়ে।"
+},
+{
+"ic": "📝",
+"t": "Exam pairs",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"A polytheist believes in many gods.",
+"A pantheist sees God in everything."
+],
+"bn": "সর্বেশ্বরবাদী সবকিছুতে ঈশ্বর দেখেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"monotheist",
+"একেশ্বরবাদী",
+"one God"
+],
+[
+"polytheist",
+"বহুঈশ্বরবাদী",
+"many gods"
+],
+[
+"pantheist",
+"সর্বেশ্বরবাদী",
+"God in nature"
+],
+[
+"atheist",
+"নাস্তিক",
+"no God"
+]
+],
+"ex": [
+[
+"Ancient Greeks were polytheists.",
+"প্রাচীন গ্রিকরা বহুঈশ্বরবাদী ছিল।"
+]
+],
+"note": "MONO (এক) / POLY (বহু) / PAN (সব) / A (না) + THEIST।"
+},
+"pat": {
+"rows": [
+[
+"a monotheist",
+"He is a monotheist."
+],
+[
+"monotheistic + religion",
+"a monotheistic faith"
+]
+],
+"tip": "Adjective: monotheistic; noun: monotheism।",
+"forms": [
+[
+"Noun (person)",
+"monotheist"
+],
+[
+"Adjective",
+"monotheistic"
+],
+[
+"Noun",
+"monotheism"
+]
+]
+},
+"err": [
+[
+"A monotheist believes in many gods.",
+"A polytheist believes in many gods.",
+"অর্থ।"
+],
+[
+"monoteist",
+"monotheist",
+"বানান।"
+]
+],
+"acad": [
+[
+"The major Abrahamic religions are monotheistic.",
+"প্রধান আব্রাহামীয় ধর্মগুলো একেশ্বরবাদী।"
+],
+[
+"Studying monotheism and polytheism helps us understand world history.",
+"একেশ্বরবাদ ও বহুঈশ্বরবাদ অধ্যয়ন বিশ্ব-ইতিহাস বুঝতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "One who believes in one God —",
+"o": [
+"monotheist",
+"polytheist",
+"pantheist"
+],
+"a": 0
+},
+{
+"q": "One who believes in many gods —",
+"o": [
+"polytheist",
+"monotheist",
+"atheist"
+],
+"a": 0
+},
+{
+"q": "‘Mono’ means —",
+"o": [
+"one",
+"many",
+"all"
+],
+"a": 0
+}
+],
+"mem": "MONO (এক — monorail) + THEIST = এক স্রষ্টায় বিশ্বাস ☝️।"
+},
+"o-agnostic": {
+"core": {
+"en": "One who believes that nothing can be known about the existence of God.",
+"bn": "অর্থাৎ, অজ্ঞেয়বাদী — যে মনে করে ঈশ্বর আছেন কি নেই তা জানা সম্ভব নয়।"
+},
+"ctx": [
+{
+"ic": "🤔",
+"t": "Belief",
+"tb": "বিশ্বাস",
+"ex": [
+"He calls himself an agnostic.",
+"Agnostics neither believe nor deny."
+],
+"bn": "অজ্ঞেয়বাদীরা বিশ্বাসও করেন না, অস্বীকারও করেন না।"
+},
+{
+"ic": "💻",
+"t": "Technology (modern use)",
+"tb": "প্রযুক্তি (আধুনিক অর্থ)",
+"ex": [
+"The app is platform-agnostic.",
+"This software is device-agnostic."
+],
+"bn": "অ্যাপটি যেকোনো প্ল্যাটফর্মে চলে।"
+},
+{
+"ic": "📚",
+"t": "Philosophy",
+"tb": "দর্শন",
+"ex": [
+"T. H. Huxley coined the word ‘agnostic’.",
+"Agnosticism is a position on knowledge."
+],
+"bn": "টি. এইচ. হাক্সলি ‘অ্যাগনস্টিক’ শব্দটি তৈরি করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"agnostic",
+"অজ্ঞেয়বাদী",
+"God"
+],
+[
+"atheist",
+"নাস্তিক",
+"God"
+],
+[
+"sceptic",
+"সংশয়বাদী",
+"claims"
+],
+[
+"theist / believer",
+"আস্তিক (বিপরীত)",
+"God"
+]
+],
+"ex": [
+[
+"A sceptic doubts every claim.",
+"সংশয়বাদী প্রতিটি দাবিতে সন্দেহ করেন।"
+]
+],
+"note": "A (না) + GNOSIS (জ্ঞান) = জানা যায় না। Noun: agnosticism।"
+},
+"pat": {
+"rows": [
+[
+"an agnostic",
+"She is an agnostic."
+],
+[
+"X-agnostic (tech)",
+"platform-agnostic"
+]
+],
+"tip": "প্রযুক্তিতে ‘নির্দিষ্ট কিছুর ওপর নির্ভরশীল নয়’ অর্থে।",
+"forms": [
+[
+"Noun / Adjective",
+"agnostic"
+],
+[
+"Noun",
+"agnosticism"
+]
+]
+},
+"err": [
+[
+"An agnostic firmly denies God's existence.",
+"An atheist firmly denies God's existence.",
+"অর্থ।"
+],
+[
+"agnostik",
+"agnostic",
+"বানান।"
+]
+],
+"acad": [
+[
+"The agnostic position holds that some questions lie beyond human knowledge.",
+"অজ্ঞেয়বাদী অবস্থান মনে করে কিছু প্রশ্ন মানবজ্ঞানের বাইরে।"
+],
+[
+"Good public software should be platform-agnostic to serve all citizens.",
+"সব নাগরিকের সেবায় সরকারি সফটওয়্যার প্ল্যাটফর্ম-নিরপেক্ষ হওয়া উচিত।"
+]
+],
+"test": [
+{
+"q": "One who thinks God's existence cannot be known —",
+"o": [
+"agnostic",
+"atheist",
+"theist"
+],
+"a": 0
+},
+{
+"q": "‘Gnosis’ means —",
+"o": [
+"knowledge",
+"God",
+"belief"
+],
+"a": 0
+},
+{
+"q": "Who coined ‘agnostic’?",
+"o": [
+"T. H. Huxley",
+"Darwin",
+"Plato"
+],
+"a": 0
+}
+],
+"mem": "A (না) + GNOS (জানা — diagnosis) = জানা সম্ভব না 🤷।"
+},
+"o-pedestrian": {
+"core": {
+"en": "One who travels on foot; (adjective) dull and ordinary.",
+"bn": "অর্থাৎ, পথচারী — যে হেঁটে চলে; বিশেষণে নিরস, সাধারণ মানের।"
+},
+"ctx": [
+{
+"ic": "🚶",
+"t": "Roads",
+"tb": "রাস্তা",
+"ex": [
+"Pedestrians should use the footbridge.",
+"A pedestrian was hit by a bus."
+],
+"bn": "পথচারীদের ফুটওভারব্রিজ ব্যবহার করা উচিত।"
+},
+{
+"ic": "🛣️",
+"t": "City planning",
+"tb": "নগর পরিকল্পনা",
+"ex": [
+"Footpaths are for pedestrians, not vendors.",
+"Dhaka needs more pedestrian crossings."
+],
+"bn": "ফুটপাত পথচারীদের জন্য, হকারদের জন্য নয়।"
+},
+{
+"ic": "😐",
+"t": "Dull (adjective)",
+"tb": "নিরস (বিশেষণ)",
+"ex": [
+"The film's plot was pedestrian.",
+"He writes in a pedestrian style."
+],
+"bn": "চলচ্চিত্রটির কাহিনি ছিল সাদামাটা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pedestrian",
+"পথচারী",
+"road"
+],
+[
+"passer-by",
+"পাশ দিয়ে যাওয়া লোক",
+"street"
+],
+[
+"motorist",
+"গাড়িচালক",
+"car"
+],
+[
+"pedestal",
+"স্তম্ভের বেদি (ভিন্ন শব্দ)",
+"statue"
+]
+],
+"ex": [
+[
+"A passer-by called the police.",
+"এক পথচারী পুলিশ ডাকল।"
+]
+],
+"note": "PED (পা — pedal) থেকে।"
+},
+"pat": {
+"rows": [
+[
+"a pedestrian",
+"pedestrians crossing"
+],
+[
+"pedestrian + crossing/bridge/zone",
+"a pedestrian bridge"
+]
+],
+"tip": "বিশেষণে = নিরস।",
+"forms": [
+[
+"Noun / Adjective",
+"pedestrian"
+]
+]
+},
+"err": [
+[
+"A pedestrian drives a car.",
+"A motorist drives a car.",
+"অর্থ।"
+],
+[
+"pedastrian",
+"pedestrian",
+"বানান।"
+]
+],
+"acad": [
+[
+"Pedestrians account for a large share of road deaths in Bangladesh.",
+"বাংলাদেশে সড়ক দুর্ঘটনায় মৃতদের বড় অংশ পথচারী।"
+],
+[
+"Footpaths blocked by vendors force pedestrians onto busy roads.",
+"হকারে দখল ফুটপাত পথচারীদের ব্যস্ত রাস্তায় নামতে বাধ্য করে।"
+]
+],
+"test": [
+{
+"q": "One who travels on foot —",
+"o": [
+"pedestrian",
+"pedant",
+"pedlar"
+],
+"a": 0
+},
+{
+"q": "‘A pedestrian style’ means —",
+"o": [
+"dull",
+"fast",
+"walking"
+],
+"a": 0
+},
+{
+"q": "Root ‘ped’ means —",
+"o": [
+"foot",
+"child",
+"road"
+],
+"a": 0
+}
+],
+"mem": "PED (পা — pedal) → পায়ে হেঁটে চলে 🚶।"
+},
+"o-cobbler": {
+"core": {
+"en": "One who mends shoes.",
+"bn": "অর্থাৎ, মুচি — যে জুতা মেরামত করে।"
+},
+"ctx": [
+{
+"ic": "👞",
+"t": "Trades",
+"tb": "পেশা",
+"ex": [
+"The cobbler mended my sandals.",
+"A cobbler sits at the street corner."
+],
+"bn": "মুচি আমার স্যান্ডেল সেলাই করে দিল।"
+},
+{
+"ic": "💰",
+"t": "Livelihood",
+"tb": "জীবিকা",
+"ex": [
+"Cobblers earn little but work hard.",
+"Many cobblers lost work during the lockdown."
+],
+"bn": "মুচিরা কম আয় করেন কিন্তু কঠোর পরিশ্রম করেন।"
+},
+{
+"ic": "📜",
+"t": "Proverb",
+"tb": "প্রবাদ",
+"ex": [
+"Let the cobbler stick to his last.",
+"The cobbler's children go barefoot."
+],
+"bn": "যার কাজ তারই সাজে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cobbler",
+"জুতা মেরামতকারী",
+"shoes"
+],
+[
+"shoemaker",
+"জুতা প্রস্তুতকারক",
+"new shoes"
+],
+[
+"tanner",
+"চামড়া পাকা করে যে",
+"hide"
+],
+[
+"tailor",
+"দর্জি",
+"clothes"
+]
+],
+"ex": [
+[
+"The tailor stitched my shirt.",
+"দর্জি আমার জামা সেলাই করল।"
+]
+],
+"note": "cobbler (মেরামত) vs shoemaker (নতুন জুতা তৈরি)।"
+},
+"pat": {
+"rows": [
+[
+"a cobbler",
+"the local cobbler"
+]
+],
+"tip": "verb: cobble (জোড়াতালি দেওয়া)।",
+"forms": [
+[
+"Noun",
+"cobbler"
+],
+[
+"Verb",
+"cobble"
+]
+]
+},
+"err": [
+[
+"The cobbler stitched my trousers.",
+"The tailor stitched my trousers.",
+"অর্থ।"
+],
+[
+"cobler",
+"cobbler",
+"বানান।"
+]
+],
+"acad": [
+[
+"Informal workers like cobblers need access to social protection.",
+"মুচির মতো অনানুষ্ঠানিক শ্রমিকদের সামাজিক সুরক্ষার আওতায় আনা দরকার।"
+],
+[
+"Traditional trades such as cobbling are declining with cheap mass-produced shoes.",
+"সস্তা কারখানাজাত জুতার কারণে মুচির মতো ঐতিহ্যবাহী পেশা কমে যাচ্ছে।"
+]
+],
+"test": [
+{
+"q": "One who mends shoes —",
+"o": [
+"cobbler",
+"tanner",
+"tailor"
+],
+"a": 0
+},
+{
+"q": "One who converts hide into leather —",
+"o": [
+"tanner",
+"cobbler",
+"cooper"
+],
+"a": 0
+},
+{
+"q": "Proverb: ‘Let the cobbler stick to his _____.’",
+"o": [
+"last",
+"shoe",
+"needle"
+],
+"a": 0
+}
+],
+"mem": "COBBLE = জোড়াতালি → জুতায় জোড়াতালি দেয় যে 👞🧵।"
+},
+"o-tanner": {
+"core": {
+"en": "One who converts animal hide into leather.",
+"bn": "অর্থাৎ, চামড়া পাকা করে যে — কাঁচা চামড়া প্রক্রিয়াজাত করে চামড়ায় রূপান্তরকারী।"
+},
+"ctx": [
+{
+"ic": "🏭",
+"t": "Industry",
+"tb": "শিল্প",
+"ex": [
+"The tanner works in Hazaribagh.",
+"Tanneries moved to Savar."
+],
+"bn": "চামড়া কারিগরটি হাজারীবাগে কাজ করে।"
+},
+{
+"ic": "🐄",
+"t": "Eid-ul-Azha",
+"tb": "কোরবানির ঈদ",
+"ex": [
+"Tanners buy rawhide after Eid-ul-Azha.",
+"Hide prices affect tanners."
+],
+"bn": "কোরবানির পর চামড়া ব্যবসায়ীরা কাঁচা চামড়া কেনেন।"
+},
+{
+"ic": "♻️",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"Tanneries polluted the Buriganga.",
+"Tanners must treat waste water."
+],
+"bn": "ট্যানারিগুলো বুড়িগঙ্গা দূষণ করেছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"tanner",
+"চামড়া পাকা করে যে",
+"hide"
+],
+[
+"tannery",
+"চামড়া কারখানা",
+"Savar"
+],
+[
+"cobbler",
+"মুচি",
+"shoes"
+],
+[
+"currier",
+"চামড়া মসৃণকারী",
+"leather"
+]
+],
+"ex": [
+[
+"Hazaribagh tanneries relocated to Savar.",
+"হাজারীবাগের ট্যানারি সাভারে স্থানান্তরিত হয়।"
+]
+],
+"note": "tan = চামড়া পাকা করা; tannin = এই কাজে ব্যবহৃত রাসায়নিক।"
+},
+"pat": {
+"rows": [
+[
+"a tanner",
+"a skilled tanner"
+]
+],
+"tip": "place: tannery।",
+"forms": [
+[
+"Noun (person)",
+"tanner"
+],
+[
+"Noun (place)",
+"tannery"
+]
+]
+},
+"err": [
+[
+"The tanner mends shoes.",
+"The cobbler mends shoes.",
+"অর্থ।"
+],
+[
+"taner",
+"tanner",
+"বানান।"
+]
+],
+"acad": [
+[
+"Relocating tanneries from Hazaribagh aimed to save the Buriganga from pollution.",
+"হাজারীবাগ থেকে ট্যানারি সরানোর লক্ষ্য ছিল বুড়িগঙ্গাকে দূষণমুক্ত করা।"
+],
+[
+"Leather exports depend on tanners meeting environmental standards.",
+"চামড়া রপ্তানি নির্ভর করে ট্যানারিগুলোর পরিবেশমান পূরণের ওপর।"
+]
+],
+"test": [
+{
+"q": "One who converts hide into leather —",
+"o": [
+"tanner",
+"cobbler",
+"butcher"
+],
+"a": 0
+},
+{
+"q": "A place where leather is made —",
+"o": [
+"tannery",
+"bakery",
+"granary"
+],
+"a": 0
+},
+{
+"q": "Bangladesh's tannery estate is at —",
+"o": [
+"Savar",
+"Tongi",
+"Narsingdi"
+],
+"a": 0
+}
+],
+"mem": "TAN = রোদে পোড়া বাদামি রং → চামড়াকে বাদামি করে পাকায় যে।"
+},
+"o-colleague": {
+"core": {
+"en": "One who works in the same office or profession as another.",
+"bn": "অর্থাৎ, সহকর্মী — একই প্রতিষ্ঠান বা পেশায় কাজ করে এমন ব্যক্তি।"
+},
+"ctx": [
+{
+"ic": "🏢",
+"t": "Office",
+"tb": "অফিস",
+"ex": [
+"My colleagues helped me finish the report.",
+"She is popular among her colleagues."
+],
+"bn": "সহকর্মীরা আমাকে প্রতিবেদন শেষ করতে সাহায্য করলেন।"
+},
+{
+"ic": "👨‍⚕️",
+"t": "Profession",
+"tb": "পেশা",
+"ex": [
+"Doctors consulted their colleagues abroad.",
+"He is respected by his colleagues in law."
+],
+"bn": "ডাক্তাররা বিদেশি সহকর্মীদের পরামর্শ নিলেন।"
+},
+{
+"ic": "✉️",
+"t": "Formal writing",
+"tb": "আনুষ্ঠানিক লেখা",
+"ex": [
+"Dear colleagues, the meeting is at ten.",
+"I thank my colleagues for their support."
+],
+"bn": "প্রিয় সহকর্মীবৃন্দ, সভা দশটায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"colleague",
+"সহকর্মী",
+"office"
+],
+[
+"classmate",
+"সহপাঠী",
+"school"
+],
+[
+"contemporary",
+"সমসাময়িক",
+"writer"
+],
+[
+"compatriot",
+"স্বদেশি",
+"country"
+]
+],
+"ex": [
+[
+"Nazrul and Jasimuddin were contemporaries.",
+"নজরুল ও জসীমউদ্‌দীন সমসাময়িক ছিলেন।"
+]
+],
+"note": "একই সময়ের = contemporary; একই দেশের = compatriot।"
+},
+"pat": {
+"rows": [
+[
+"a colleague of + someone",
+"a colleague of mine"
+]
+],
+"tip": "বানানে দুই l, শেষে -ue।",
+"forms": [
+[
+"Noun",
+"colleague"
+]
+]
+},
+"err": [
+[
+"colleage",
+"colleague",
+"বানান।"
+],
+[
+"He is my colleague in Class Nine.",
+"He is my classmate in Class Nine.",
+"স্কুলে = classmate।"
+]
+],
+"acad": [
+[
+"Supportive colleagues improve productivity and job satisfaction.",
+"সহায়ক সহকর্মী উৎপাদনশীলতা ও কাজের সন্তুষ্টি বাড়ায়।"
+],
+[
+"Civil servants should treat colleagues with professionalism and respect.",
+"সরকারি কর্মকর্তাদের সহকর্মীদের প্রতি পেশাদারি ও শ্রদ্ধাশীল আচরণ করা উচিত।"
+]
+],
+"test": [
+{
+"q": "One who works with another —",
+"o": [
+"colleague",
+"compatriot",
+"contemporary"
+],
+"a": 0
+},
+{
+"q": "One who lives at the same time —",
+"o": [
+"contemporary",
+"colleague",
+"classmate"
+],
+"a": 0
+},
+{
+"q": "Correct spelling:",
+"o": [
+"colleague",
+"colleage",
+"collegue"
+],
+"a": 0
+}
+],
+"mem": "COLLEAGUE ≈ COLLEGE — একই জায়গায় কাজ করা সঙ্গী।"
+},
+"o-predecessor": {
+"core": {
+"en": "One who held a job or position before someone else.",
+"bn": "অর্থাৎ, পূর্বসূরি — কারও আগে একই পদে যিনি ছিলেন।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Office",
+"tb": "পদ",
+"ex": [
+"The new chairman praised his predecessor.",
+"She continued her predecessor's policies."
+],
+"bn": "নতুন চেয়ারম্যান তার পূর্বসূরির প্রশংসা করলেন।"
+},
+{
+"ic": "📱",
+"t": "Products",
+"tb": "পণ্য",
+"ex": [
+"The new phone is faster than its predecessor.",
+"This model is lighter than its predecessor."
+],
+"bn": "নতুন ফোনটি আগের মডেলের চেয়ে দ্রুত।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The Mughals' predecessors in Delhi were the Lodis.",
+"Each king blamed his predecessor."
+],
+"bn": "দিল্লিতে মুঘলদের পূর্বসূরি ছিল লোদিরা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"predecessor",
+"পূর্বসূরি",
+"chairman, model"
+],
+[
+"successor",
+"উত্তরসূরি (বিপরীত)",
+"heir"
+],
+[
+"forerunner",
+"অগ্রদূত",
+"movement"
+],
+[
+"ancestor",
+"পূর্বপুরুষ",
+"family"
+]
+],
+"ex": [
+[
+"He named his successor.",
+"তিনি তার উত্তরসূরির নাম ঘোষণা করলেন।"
+]
+],
+"note": "PRE (আগে) + DECESSOR (চলে যাওয়া) ↔ SUCCESSOR।"
+},
+"pat": {
+"rows": [
+[
+"someone's predecessor",
+"his predecessor"
+]
+],
+"tip": "possessive দিয়ে।",
+"forms": [
+[
+"Noun",
+"predecessor"
+]
+]
+},
+"err": [
+[
+"The predecessor will take over next year.",
+"The successor will take over next year.",
+"বিপরীত।"
+],
+[
+"predecesor",
+"predecessor",
+"বানান।"
+]
+],
+"acad": [
+[
+"New governments often abandon projects started by their predecessors.",
+"নতুন সরকার প্রায়ই পূর্বসূরিদের শুরু করা প্রকল্প পরিত্যাগ করে।"
+],
+[
+"Policy continuity across predecessors and successors ensures stability.",
+"পূর্বসূরি ও উত্তরসূরির মধ্যে নীতির ধারাবাহিকতা স্থিতিশীলতা নিশ্চিত করে।"
+]
+],
+"test": [
+{
+"q": "One who held a post before another —",
+"o": [
+"predecessor",
+"successor",
+"ancestor"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"successor",
+"forerunner",
+"ancestor"
+],
+"a": 0
+},
+{
+"q": "‘Pre’ means —",
+"o": [
+"before",
+"after",
+"against"
+],
+"a": 0
+}
+],
+"mem": "PRE (আগে) → আগে চেয়ারে ছিলেন = PREDECESSOR।"
+},
+"o-successor": {
+"core": {
+"en": "One who comes after another in a job, position or title.",
+"bn": "অর্থাৎ, উত্তরসূরি — কারও পরে একই পদ বা অধিকার যিনি লাভ করেন।"
+},
+"ctx": [
+{
+"ic": "👑",
+"t": "Throne",
+"tb": "সিংহাসন",
+"ex": [
+"Aurangzeb was Shah Jahan's successor.",
+"The king had no successor."
+],
+"bn": "আওরঙ্গজেব ছিলেন শাহজাহানের উত্তরসূরি।"
+},
+{
+"ic": "🏢",
+"t": "Office",
+"tb": "অফিস",
+"ex": [
+"The CEO trained his successor.",
+"Her successor will join next month."
+],
+"bn": "তার উত্তরসূরি আগামী মাসে যোগ দেবেন।"
+},
+{
+"ic": "📱",
+"t": "Products",
+"tb": "পণ্য",
+"ex": [
+"The successor to this model has a better camera.",
+"Windows 11 is the successor to Windows 10."
+],
+"bn": "এই মডেলের পরবর্তী সংস্করণে ভালো ক্যামেরা আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"successor",
+"উত্তরসূরি",
+"king, CEO"
+],
+[
+"predecessor",
+"পূর্বসূরি (বিপরীত)",
+"officer"
+],
+[
+"heir",
+"উত্তরাধিকারী",
+"property"
+],
+[
+"descendant",
+"বংশধর",
+"family"
+]
+],
+"ex": [
+[
+"He is the heir to the estate.",
+"তিনি সম্পত্তির উত্তরাধিকারী।"
+]
+],
+"note": "successor TO a post / OF a person।"
+},
+"pat": {
+"rows": [
+[
+"successor to + post / of + person",
+"successor to the throne"
+]
+],
+"tip": "Verb: succeed (উত্তরাধিকারী হওয়া)।",
+"forms": [
+[
+"Noun",
+"successor"
+],
+[
+"Verb",
+"succeed"
+],
+[
+"Noun",
+"succession"
+]
+]
+},
+"err": [
+[
+"His successor held the post before him.",
+"His predecessor held the post before him.",
+"বিপরীত।"
+],
+[
+"sucessor",
+"successor",
+"বানান (cc, ss)।"
+]
+],
+"acad": [
+[
+"Clear succession plans prevent leadership crises in organisations.",
+"স্পষ্ট উত্তরাধিকার পরিকল্পনা প্রতিষ্ঠানে নেতৃত্ব-সংকট ঠেকায়।"
+],
+[
+"Wars of succession weakened the Mughal Empire.",
+"উত্তরাধিকারের যুদ্ধ মুঘল সাম্রাজ্যকে দুর্বল করেছিল।"
+]
+],
+"test": [
+{
+"q": "One who comes after another in a post —",
+"o": [
+"successor",
+"predecessor",
+"ancestor"
+],
+"a": 0
+},
+{
+"q": "Shah Jahan's successor was —",
+"o": [
+"Aurangzeb",
+"Akbar",
+"Jahangir"
+],
+"a": 0
+},
+{
+"q": "The verb form is —",
+"o": [
+"succeed",
+"success",
+"successive"
+],
+"a": 0
+}
+],
+"mem": "SUC-CEED → পরে এসে পদটা পাওয়া = SUCCESSOR।"
+},
+"o-teetotaller": {
+"core": {
+"en": "One who never drinks alcohol.",
+"bn": "অর্থাৎ, মদ্যপানবিরত — যে কখনো মদ পান করে না।"
+},
+"ctx": [
+{
+"ic": "🥤",
+"t": "Habits",
+"tb": "অভ্যাস",
+"ex": [
+"He is a strict teetotaller.",
+"Teetotallers ordered soft drinks."
+],
+"bn": "সে কঠোরভাবে মদ্যপানবিরত।"
+},
+{
+"ic": "🏥",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"The doctor advised him to become a teetotaller.",
+"Teetotallers have lower liver risk."
+],
+"bn": "ডাক্তার তাকে মদ ছাড়তে বললেন।"
+},
+{
+"ic": "📝",
+"t": "Exam pairs",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"A teetotaller abstains from alcohol; a vegetarian from meat.",
+"A drunkard is the opposite of a teetotaller."
+],
+"bn": "মাতাল ব্যক্তি মদ্যপানবিরতের বিপরীত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"teetotaller",
+"মদ্যপানবিরত",
+"alcohol"
+],
+[
+"abstainer",
+"বিরত থাকা ব্যক্তি",
+"general"
+],
+[
+"vegetarian",
+"নিরামিষভোজী",
+"meat"
+],
+[
+"drunkard / alcoholic",
+"মাতাল (বিপরীত)",
+"alcohol"
+]
+],
+"ex": [
+[
+"A vegetarian does not eat meat.",
+"নিরামিষভোজী মাংস খায় না।"
+]
+],
+"note": "বানান: teetotaller (BrE) / teetotaler (AmE)।"
+},
+"pat": {
+"rows": [
+[
+"a teetotaller",
+"He is a teetotaller."
+]
+],
+"tip": "Adjective: teetotal।",
+"forms": [
+[
+"Noun",
+"teetotaller"
+],
+[
+"Adjective",
+"teetotal"
+]
+]
+},
+"err": [
+[
+"A teetotaller drinks heavily.",
+"A teetotaller never drinks alcohol.",
+"অর্থ।"
+],
+[
+"teatotaler",
+"teetotaller",
+"বানান।"
+]
+],
+"acad": [
+[
+"Public health campaigns encourage young people to stay teetotal.",
+"জনস্বাস্থ্য প্রচারণা তরুণদের মদ্যপানবিরত থাকতে উৎসাহিত করে।"
+],
+[
+"Many cultures value being teetotal for religious or health reasons.",
+"অনেক সংস্কৃতিতে ধর্মীয় বা স্বাস্থ্যগত কারণে মদ্যপানবিরত থাকাকে মূল্য দেওয়া হয়।"
+]
+],
+"test": [
+{
+"q": "One who never drinks alcohol —",
+"o": [
+"teetotaller",
+"drunkard",
+"vegetarian"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"drunkard",
+"abstainer",
+"teetotaller"
+],
+"a": 0
+},
+{
+"q": "Adjective form:",
+"o": [
+"teetotal",
+"teetotallish",
+"teetotalled"
+],
+"a": 0
+}
+],
+"mem": "T-TOTAL → TOTAL ‘না’ মদকে — শুধু চা (TEA) 🍵!"
+},
+"o-lexicographer": {
+"core": {
+"en": "One who compiles a dictionary.",
+"bn": "অর্থাৎ, অভিধান প্রণেতা — যিনি অভিধান সংকলন করেন।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Dictionaries",
+"tb": "অভিধান",
+"ex": [
+"Samuel Johnson was a famous lexicographer.",
+"Lexicographers record how words are used."
+],
+"bn": "স্যামুয়েল জনসন ছিলেন বিখ্যাত অভিধান প্রণেতা।"
+},
+{
+"ic": "🇧🇩",
+"t": "Bengali",
+"tb": "বাংলা",
+"ex": [
+"Jnanendramohan Das was a noted Bengali lexicographer.",
+"Bangla Academy employs lexicographers."
+],
+"bn": "জ্ঞানেন্দ্রমোহন দাস ছিলেন খ্যাতিমান বাংলা অভিধান প্রণেতা।"
+},
+{
+"ic": "💻",
+"t": "Modern work",
+"tb": "আধুনিক কাজ",
+"ex": [
+"Lexicographers now use large text databases.",
+"Online dictionaries need lexicographers too."
+],
+"bn": "অভিধান প্রণেতারা এখন বড় টেক্সট ডেটাবেস ব্যবহার করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lexicographer",
+"অভিধান প্রণেতা",
+"dictionary"
+],
+[
+"lexicon",
+"শব্দভান্ডার",
+"language"
+],
+[
+"etymologist",
+"শব্দের উৎপত্তিবিদ",
+"word origins"
+],
+[
+"bibliographer",
+"গ্রন্থপঞ্জিকার",
+"book lists"
+]
+],
+"ex": [
+[
+"An etymologist studies word origins.",
+"শব্দের উৎস নিয়ে গবেষণা করেন শব্দতত্ত্ববিদ।"
+]
+],
+"note": "LEXIS (শব্দ) + GRAPHER (লেখক)।"
+},
+"pat": {
+"rows": [
+[
+"a lexicographer",
+"a famous lexicographer"
+]
+],
+"tip": "Noun: lexicography।",
+"forms": [
+[
+"Noun (person)",
+"lexicographer"
+],
+[
+"Noun (field)",
+"lexicography"
+]
+]
+},
+"err": [
+[
+"A lexicographer writes biographies.",
+"A biographer writes biographies.",
+"অর্থ।"
+],
+[
+"lexiographer",
+"lexicographer",
+"বানান।"
+]
+],
+"acad": [
+[
+"Lexicographers play a key role in standardising a language.",
+"ভাষার প্রমিতকরণে অভিধান প্রণেতারা গুরুত্বপূর্ণ ভূমিকা রাখেন।"
+],
+[
+"Bangla Academy's lexicographers regularly update spelling rules.",
+"বাংলা একাডেমির অভিধানবিদেরা নিয়মিত বানানরীতি হালনাগাদ করেন।"
+]
+],
+"test": [
+{
+"q": "One who compiles a dictionary —",
+"o": [
+"lexicographer",
+"bibliographer",
+"calligrapher"
+],
+"a": 0
+},
+{
+"q": "‘Lexis’ means —",
+"o": [
+"word",
+"law",
+"book"
+],
+"a": 0
+},
+{
+"q": "A famous English lexicographer —",
+"o": [
+"Samuel Johnson",
+"Charles Dickens",
+"John Keats"
+],
+"a": 0
+}
+],
+"mem": "LEXI (শব্দ) + GRAPHER (লেখক) = শব্দের বই লেখেন।"
+},
+"o-accomplice": {
+"core": {
+"en": "One who helps another in committing a crime.",
+"bn": "অর্থাৎ, দুষ্কর্মের সহযোগী — অপরাধ সংঘটনে যে সাহায্য করে।"
+},
+"ctx": [
+{
+"ic": "🚔",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"Police arrested the thief and his accomplice.",
+"She was an accomplice in the robbery."
+],
+"bn": "পুলিশ চোর ও তার সহযোগীকে গ্রেপ্তার করল।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"An accomplice can be punished like the main offender.",
+"He turned witness against his accomplices."
+],
+"bn": "সহযোগীও মূল অপরাধীর মতো শাস্তি পেতে পারে।"
+},
+{
+"ic": "💸",
+"t": "Corruption",
+"tb": "দুর্নীতি",
+"ex": [
+"Clerks acted as accomplices in the fraud.",
+"Silence can make you an accomplice."
+],
+"bn": "নীরবতাও তোমাকে সহযোগী বানাতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"accomplice",
+"অপরাধের সহযোগী",
+"robbery"
+],
+[
+"accessory",
+"অপরাধে সাহায্যকারী (আইনি)",
+"murder"
+],
+[
+"colleague",
+"সহকর্মী (ভালো অর্থে)",
+"office"
+],
+[
+"accomplish",
+"সম্পন্ন করা (ভিন্ন শব্দ)",
+"task"
+]
+],
+"ex": [
+[
+"She accomplished the task.",
+"সে কাজটি সম্পন্ন করল।"
+]
+],
+"note": "accomplice (অপরাধ) ≠ accomplish (সম্পন্ন করা) — বানানের ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"an accomplice in/to + crime",
+"an accomplice in the murder"
+]
+],
+"tip": "in/to দুটোই চলে।",
+"forms": [
+[
+"Noun",
+"accomplice"
+]
+]
+},
+"err": [
+[
+"He was an accomplish in the theft.",
+"He was an accomplice in the theft.",
+"বানান।"
+],
+[
+"My accomplice and I finished the office project.",
+"My colleague and I finished the office project.",
+"ইতিবাচক কাজে colleague।"
+]
+],
+"acad": [
+[
+"Officials who ignore illegal sand mining become accomplices in environmental destruction.",
+"অবৈধ বালু উত্তোলন উপেক্ষাকারী কর্মকর্তারা পরিবেশ ধ্বংসের সহযোগী হয়ে যান।"
+],
+[
+"Accomplices who confess may receive reduced sentences.",
+"স্বীকারোক্তি দেওয়া সহযোগীরা লঘু দণ্ড পেতে পারে।"
+]
+],
+"test": [
+{
+"q": "One who helps in a crime —",
+"o": [
+"accomplice",
+"colleague",
+"compatriot"
+],
+"a": 0
+},
+{
+"q": "Correct sentence:",
+"o": [
+"He was an accomplice in the theft.",
+"He was an accomplish in the theft.",
+"He accomplice the theft."
+],
+"a": 0
+},
+{
+"q": "Synonym (legal):",
+"o": [
+"accessory",
+"witness",
+"victim"
+],
+"a": 0
+}
+],
+"mem": "AC-COMPLICE ≈ COMPLICIT (জড়িত) — অপরাধে জড়িত সঙ্গী।"
+},
+"o-spokesman": {
+"core": {
+"en": "One who speaks officially on behalf of a group or organisation.",
+"bn": "অর্থাৎ, মুখপাত্র — কোনো দল বা প্রতিষ্ঠানের পক্ষে আনুষ্ঠানিকভাবে কথা বলেন যিনি।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Government",
+"tb": "সরকার",
+"ex": [
+"A ministry spokesman confirmed the news.",
+"The army spokesman briefed reporters."
+],
+"bn": "মন্ত্রণালয়ের মুখপাত্র খবরটি নিশ্চিত করলেন।"
+},
+{
+"ic": "🏢",
+"t": "Companies",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The company spokesman denied the claim.",
+"A police spokesman gave details."
+],
+"bn": "পুলিশের মুখপাত্র বিস্তারিত জানালেন।"
+},
+{
+"ic": "⚧",
+"t": "Gender-neutral",
+"tb": "লিঙ্গনিরপেক্ষ",
+"ex": [
+"She is the party's spokesperson.",
+"Many offices now say ‘spokesperson’."
+],
+"bn": "অনেক প্রতিষ্ঠান এখন ‘স্পোকসপারসন’ বলে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"spokesman / spokesperson",
+"মুখপাত্র",
+"ministry, party"
+],
+[
+"representative",
+"প্রতিনিধি",
+"area"
+],
+[
+"mouthpiece",
+"মুখপাত্র (প্রায়ই নেতিবাচক)",
+"propaganda"
+],
+[
+"listener / audience",
+"শ্রোতা (বিপরীত ভূমিকা)",
+"briefing"
+]
+],
+"ex": [
+[
+"The paper is the party's mouthpiece.",
+"পত্রিকাটি দলের মুখপত্র।"
+]
+],
+"note": "লিঙ্গনিরপেক্ষ রূপ spokesperson — আধুনিক লেখায় ভালো।"
+},
+"pat": {
+"rows": [
+[
+"a spokesman for + organisation",
+"a spokesman for the ministry"
+]
+],
+"tip": "বহুবচন: spokesmen / spokespeople।",
+"forms": [
+[
+"Noun",
+"spokesman / spokesperson"
+]
+]
+},
+"err": [
+[
+"spokeman",
+"spokesman",
+"বানান (s)।"
+],
+[
+"a spokesman of listening",
+"a spokesman for the ministry",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"Government spokespersons should provide accurate and timely information.",
+"সরকারি মুখপাত্রদের সঠিক ও সময়মতো তথ্য দেওয়া উচিত।"
+],
+[
+"A credible spokesperson can reduce rumours during a crisis.",
+"বিশ্বাসযোগ্য মুখপাত্র সংকটের সময় গুজব কমাতে পারেন।"
+]
+],
+"test": [
+{
+"q": "One who speaks on behalf of others —",
+"o": [
+"spokesman",
+"orator",
+"listener"
+],
+"a": 0
+},
+{
+"q": "Gender-neutral form:",
+"o": [
+"spokesperson",
+"spokeswoman only",
+"spokeman"
+],
+"a": 0
+},
+{
+"q": "Plural of spokesman:",
+"o": [
+"spokesmen",
+"spokesmans",
+"spokesman"
+],
+"a": 0
+}
+],
+"mem": "SPOKE (বলল) + MAN = যিনি সবার হয়ে বলেন 🎙️।"
+},
+"o-malingerer": {
+"core": {
+"en": "One who pretends to be ill in order to avoid work or duty.",
+"bn": "অর্থাৎ, কাজ এড়াতে অসুস্থতার ভানকারী।"
+},
+"ctx": [
+{
+"ic": "🤒",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"The manager suspected him of being a malingerer.",
+"Malingerers take sick leave every Monday."
+],
+"bn": "ম্যানেজার সন্দেহ করলেন সে অসুস্থতার ভান করছে।"
+},
+{
+"ic": "🏫",
+"t": "School",
+"tb": "স্কুল",
+"ex": [
+"The boy was a malingerer on exam days.",
+"Teachers can spot malingerers."
+],
+"bn": "পরীক্ষার দিন ছেলেটি অসুস্থতার ভান করত।"
+},
+{
+"ic": "🪖",
+"t": "Military",
+"tb": "সামরিক",
+"ex": [
+"Malingerers were punished in the army.",
+"The doctor exposed the malingerer."
+],
+"bn": "ডাক্তার ভানকারীকে ধরে ফেললেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"malingerer",
+"অসুস্থতার ভানকারী",
+"work"
+],
+[
+"shirker",
+"ফাঁকিবাজ",
+"duty"
+],
+[
+"truant",
+"স্কুল-পালানো",
+"school"
+],
+[
+"hard worker",
+"পরিশ্রমী (বিপরীত)",
+"office"
+]
+],
+"ex": [
+[
+"He is a shirker who avoids duty.",
+"সে দায়িত্ব এড়ানো ফাঁকিবাজ।"
+]
+],
+"note": "Verb: malinger।"
+},
+"pat": {
+"rows": [
+[
+"a malingerer",
+"a known malingerer"
+]
+],
+"tip": "Verb: malinger (ভান করা)।",
+"forms": [
+[
+"Noun",
+"malingerer"
+],
+[
+"Verb",
+"malinger"
+]
+]
+},
+"err": [
+[
+"A malingerer is truly very ill.",
+"A malingerer only pretends to be ill.",
+"অর্থ।"
+],
+[
+"malingerar",
+"malingerer",
+"বানান।"
+]
+],
+"acad": [
+[
+"Fair leave policies distinguish genuinely ill workers from malingerers.",
+"ন্যায্য ছুটির নীতি প্রকৃত অসুস্থ ও ভানকারী কর্মীর মধ্যে পার্থক্য করে।"
+],
+[
+"Absenteeism by malingerers reduces public service quality.",
+"ভানকারীদের অনুপস্থিতি সরকারি সেবার মান কমায়।"
+]
+],
+"test": [
+{
+"q": "One who pretends illness to avoid work —",
+"o": [
+"malingerer",
+"hypochondriac",
+"convalescent"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"shirker",
+"workaholic",
+"volunteer"
+],
+"a": 0
+},
+{
+"q": "Verb form:",
+"o": [
+"malinger",
+"maling",
+"malingering only"
+],
+"a": 0
+}
+],
+"mem": "MAL (খারাপ) + LINGER (গড়িমসি) → অসুখের ভানে বিছানায় পড়ে থাকা 🤒।"
+},
+"o-stoic": {
+"core": {
+"en": "One who remains calm and does not show feelings in pain or pleasure.",
+"bn": "অর্থাৎ, সুখ-দুঃখে নির্বিকার ব্যক্তি — কষ্ট বা আনন্দে আবেগ প্রকাশ করে না।"
+},
+"ctx": [
+{
+"ic": "😐",
+"t": "Character",
+"tb": "চরিত্র",
+"ex": [
+"He bore the loss like a stoic.",
+"Her stoic face hid her grief."
+],
+"bn": "সে নির্বিকারভাবে ক্ষতি সহ্য করল।"
+},
+{
+"ic": "🏛️",
+"t": "Philosophy",
+"tb": "দর্শন",
+"ex": [
+"Stoicism began in ancient Greece.",
+"Marcus Aurelius was a Stoic philosopher."
+],
+"bn": "স্টোয়িক দর্শন প্রাচীন গ্রিসে শুরু হয়।"
+},
+{
+"ic": "🌊",
+"t": "Hardship",
+"tb": "কষ্ট",
+"ex": [
+"Flood victims showed stoic endurance.",
+"Farmers face drought with stoic patience."
+],
+"bn": "বন্যাদুর্গতরা নীরব সহনশীলতা দেখালেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"stoic",
+"নির্বিকার, সহনশীল",
+"person, face"
+],
+[
+"impassive",
+"অনুভূতিহীন দেখতে",
+"expression"
+],
+[
+"phlegmatic",
+"ধীরস্থির",
+"temperament"
+],
+[
+"emotional / sentimental",
+"আবেগপ্রবণ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"She is very emotional.",
+"সে খুব আবেগপ্রবণ।"
+]
+],
+"note": "Noun: stoicism; adjective: stoic / stoical।"
+},
+"pat": {
+"rows": [
+[
+"a stoic",
+"He is a stoic."
+],
+[
+"stoic + acceptance/endurance",
+"stoic endurance"
+]
+],
+"tip": "বিশেষ্য ও বিশেষণ দুটোই।",
+"forms": [
+[
+"Noun / Adjective",
+"stoic"
+],
+[
+"Noun",
+"stoicism"
+]
+]
+},
+"err": [
+[
+"The stoic man wept loudly at every small problem.",
+"The emotional man wept loudly at every small problem.",
+"বিপরীত।"
+],
+[
+"stoik",
+"stoic",
+"বানান।"
+]
+],
+"acad": [
+[
+"The stoic resilience of coastal communities is admired worldwide.",
+"উপকূলীয় জনগোষ্ঠীর নীরব সহনশীলতা বিশ্বজুড়ে প্রশংসিত।"
+],
+[
+"Stoic acceptance should not replace demands for better disaster protection.",
+"নির্বিকার মেনে নেওয়া যেন উন্নত দুর্যোগ সুরক্ষার দাবিকে প্রতিস্থাপন না করে।"
+]
+],
+"test": [
+{
+"q": "One indifferent to pain and pleasure —",
+"o": [
+"stoic",
+"hedonist",
+"optimist"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"emotional",
+"impassive",
+"calm"
+],
+"a": 0
+},
+{
+"q": "Noun form:",
+"o": [
+"stoicism",
+"stoicity",
+"stoicness"
+],
+"a": 0
+}
+],
+"mem": "STOIC → পাথরের মূর্তির মতো মুখ — সুখেও না, দুঃখেও না 🗿।"
+},
+"o-cosmopolitan": {
+"core": {
+"en": "One who regards the whole world as his or her country; (adjective) including people from many countries.",
+"bn": "অর্থাৎ, বিশ্বনাগরিক — যে সমগ্র বিশ্বকে নিজের দেশ মনে করে; বিশেষণে বহু দেশের মানুষ ও সংস্কৃতিসমৃদ্ধ।"
+},
+"ctx": [
+{
+"ic": "🌍",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is a true cosmopolitan.",
+"Travel made her a cosmopolitan."
+],
+"bn": "সে একজন প্রকৃত বিশ্বনাগরিক।"
+},
+{
+"ic": "🏙️",
+"t": "Cities",
+"tb": "শহর",
+"ex": [
+"London is a cosmopolitan city.",
+"Dhaka is becoming more cosmopolitan."
+],
+"bn": "লন্ডন একটি বহুজাতিক শহর।"
+},
+{
+"ic": "💭",
+"t": "Outlook",
+"tb": "দৃষ্টিভঙ্গি",
+"ex": [
+"He has a cosmopolitan outlook.",
+"Cosmopolitan values respect all cultures."
+],
+"bn": "তার দৃষ্টিভঙ্গি বিশ্বজনীন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cosmopolitan",
+"বিশ্বনাগরিক; বহুজাতিক",
+"person, city"
+],
+[
+"global",
+"বৈশ্বিক",
+"issue"
+],
+[
+"metropolitan",
+"মহানগরীয়",
+"area"
+],
+[
+"provincial / parochial / insular",
+"সংকীর্ণমনা, আঞ্চলিক (বিপরীত)",
+"outlook"
+]
+],
+"ex": [
+[
+"His views are rather parochial.",
+"তার দৃষ্টিভঙ্গি বেশ সংকীর্ণ।"
+]
+],
+"note": "COSMOS (বিশ্ব) + POLITES (নাগরিক)।"
+},
+"pat": {
+"rows": [
+[
+"a cosmopolitan",
+"He is a cosmopolitan."
+],
+[
+"a cosmopolitan + city/outlook",
+"a cosmopolitan city"
+]
+],
+"tip": "বিশেষ্য ও বিশেষণ।",
+"forms": [
+[
+"Noun / Adjective",
+"cosmopolitan"
+]
+]
+},
+"err": [
+[
+"A cosmopolitan never leaves his village and dislikes outsiders.",
+"A parochial person never leaves his village.",
+"বিপরীত।"
+],
+[
+"cosmopoliton",
+"cosmopolitan",
+"বানান।"
+]
+],
+"acad": [
+[
+"A cosmopolitan outlook helps graduates succeed in the global job market.",
+"বিশ্বজনীন দৃষ্টিভঙ্গি স্নাতকদের বৈশ্বিক চাকরির বাজারে সফল হতে সাহায্য করে।"
+],
+[
+"Cosmopolitan cities attract talent and investment.",
+"বহুজাতিক শহর মেধা ও বিনিয়োগ আকর্ষণ করে।"
+]
+],
+"test": [
+{
+"q": "One who regards the whole world as his country —",
+"o": [
+"cosmopolitan",
+"patriot",
+"nationalist"
+],
+"a": 0
+},
+{
+"q": "Opposite outlook:",
+"o": [
+"parochial",
+"global",
+"broad"
+],
+"a": 0
+},
+{
+"q": "‘Cosmos’ means —",
+"o": [
+"world/universe",
+"city",
+"citizen"
+],
+"a": 0
+}
+],
+"mem": "COSMOS (বিশ্ব) + POLITAN (নাগরিক) = বিশ্বনাগরিক 🌍।"
+},
+"o-blasphemy": {
+"core": {
+"en": "Speech or action that shows disrespect towards God or sacred things.",
+"bn": "অর্থাৎ, ধর্মনিন্দা — ঈশ্বর বা পবিত্র বিষয়ের প্রতি অশ্রদ্ধাসূচক কথা বা আচরণ।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Some countries have blasphemy laws.",
+"He was accused of blasphemy."
+],
+"bn": "কিছু দেশে ধর্মনিন্দা আইন আছে।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Galileo faced charges close to blasphemy.",
+"Blasphemy was severely punished in medieval Europe."
+],
+"bn": "মধ্যযুগীয় ইউরোপে ধর্মনিন্দার কঠোর শাস্তি ছিল।"
+},
+{
+"ic": "💬",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"To him, criticising the coach was blasphemy.",
+"Putting ketchup on biryani is blasphemy to some!"
+],
+"bn": "কারও কাছে বিরিয়ানিতে কেচাপ দেওয়া ‘মহাপাপ’!"
+}
+],
+"cmp": {
+"rows": [
+[
+"blasphemy",
+"ধর্মনিন্দা",
+"God, sacred"
+],
+[
+"sacrilege",
+"পবিত্র বস্তুর অবমাননা",
+"temple"
+],
+[
+"heresy",
+"ধর্মমতবিরোধী মত",
+"doctrine"
+],
+[
+"reverence / piety",
+"শ্রদ্ধা, ধর্মনিষ্ঠা (বিপরীত)",
+"faith"
+]
+],
+"ex": [
+[
+"He was charged with heresy.",
+"তার বিরুদ্ধে ধর্মমতবিরোধিতার অভিযোগ আনা হলো।"
+]
+],
+"note": "Adjective: blasphemous; verb: blaspheme।"
+},
+"pat": {
+"rows": [
+[
+"commit blasphemy",
+"accused of blasphemy"
+]
+],
+"tip": "Uncountable (সাধারণত)।",
+"forms": [
+[
+"Noun",
+"blasphemy"
+],
+[
+"Adjective",
+"blasphemous"
+],
+[
+"Verb",
+"blaspheme"
+]
+]
+},
+"err": [
+[
+"His prayer was full of blasphemy and deep reverence.",
+"His prayer was full of deep reverence.",
+"বিরোধ।"
+],
+[
+"blasfemy",
+"blasphemy",
+"বানান।"
+]
+],
+"acad": [
+[
+"Debates on blasphemy laws involve balancing faith and free expression.",
+"ধর্মনিন্দা আইন নিয়ে বিতর্কে বিশ্বাস ও মতপ্রকাশের স্বাধীনতার ভারসাম্যের প্রশ্ন জড়িত।"
+],
+[
+"Historians study how blasphemy trials shaped medieval societies.",
+"ইতিহাসবিদেরা অধ্যয়ন করেন কীভাবে ধর্মনিন্দার বিচার মধ্যযুগীয় সমাজকে প্রভাবিত করেছিল।"
+]
+],
+"test": [
+{
+"q": "Disrespect towards God or sacred things —",
+"o": [
+"blasphemy",
+"piety",
+"heresy only"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"reverence",
+"sacrilege",
+"heresy"
+],
+"a": 0
+},
+{
+"q": "Adjective form:",
+"o": [
+"blasphemous",
+"blasphemic",
+"blasphemed"
+],
+"a": 0
+}
+],
+"mem": "BLAS(T) + PHEME (কথা) → পবিত্রতার ওপর কথার বিস্ফোরণ।"
+},
+"o-omniscient": {
+"core": {
+"en": "One who knows everything; all-knowing.",
+"bn": "অর্থাৎ, সর্বজ্ঞ — যিনি সবকিছু জানেন।"
+},
+"ctx": [
+{
+"ic": "✨",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"God is omniscient.",
+"Believers describe God as omniscient and merciful."
+],
+"bn": "ঈশ্বর সর্বজ্ঞ।"
+},
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"The novel has an omniscient narrator.",
+"An omniscient narrator knows all characters' thoughts."
+],
+"bn": "উপন্যাসটিতে সর্বজ্ঞ কথক আছেন।"
+},
+{
+"ic": "😏",
+"t": "Ironic use",
+"tb": "ব্যঙ্গাত্মক",
+"ex": [
+"He acts as if he were omniscient.",
+"No leader is omniscient."
+],
+"bn": "কোনো নেতাই সর্বজ্ঞ নন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"omniscient",
+"সর্বজ্ঞ",
+"God, narrator"
+],
+[
+"omnipotent",
+"সর্বশক্তিমান",
+"God"
+],
+[
+"omnipresent",
+"সর্বব্যাপী",
+"God, phones"
+],
+[
+"ignorant",
+"অজ্ঞ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"God is omnipotent.",
+"ঈশ্বর সর্বশক্তিমান।"
+]
+],
+"note": "OMNI (সব) + SCIENT (জানা — science)। Omni-পরিবার পরীক্ষার প্রিয়।"
+},
+"pat": {
+"rows": [
+[
+"be omniscient",
+"God is omniscient."
+],
+[
+"an omniscient + narrator",
+"an omniscient narrator"
+]
+],
+"tip": "Noun: omniscience।",
+"forms": [
+[
+"Adjective",
+"omniscient"
+],
+[
+"Noun",
+"omniscience"
+]
+]
+},
+"err": [
+[
+"Omniscient means all-powerful.",
+"Omnipotent means all-powerful.",
+"ভিন্ন শব্দ।"
+],
+[
+"omniscent",
+"omniscient",
+"বানান।"
+]
+],
+"acad": [
+[
+"No government is omniscient, so policy must rely on evidence and feedback.",
+"কোনো সরকারই সর্বজ্ঞ নয়, তাই নীতিকে তথ্য ও মতামতের ওপর নির্ভর করতে হয়।"
+],
+[
+"The omniscient narrator gives readers access to every character's mind.",
+"সর্বজ্ঞ কথক পাঠককে প্রতিটি চরিত্রের মনের ভেতর দেখান।"
+]
+],
+"test": [
+{
+"q": "One who knows everything —",
+"o": [
+"omniscient",
+"omnipotent",
+"omnipresent"
+],
+"a": 0
+},
+{
+"q": "All-powerful —",
+"o": [
+"omnipotent",
+"omniscient",
+"omnivorous"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"ignorant",
+"wise",
+"learned"
+],
+"a": 0
+}
+],
+"mem": "OMNI (সব) + SCIENCE (জ্ঞান) = সব জানেন 🧠।"
+},
+"o-omnipresent": {
+"core": {
+"en": "Present everywhere at the same time.",
+"bn": "অর্থাৎ, সর্বব্যাপী — একই সময়ে সর্বত্র বিরাজমান।"
+},
+"ctx": [
+{
+"ic": "✨",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"God is believed to be omnipresent.",
+"The omnipresent Creator sees all."
+],
+"bn": "বিশ্বাস করা হয় ঈশ্বর সর্বব্যাপী।"
+},
+{
+"ic": "📱",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"Mobile phones are omnipresent today.",
+"Advertising is omnipresent in cities."
+],
+"bn": "আজ মোবাইল ফোন সর্বত্র।"
+},
+{
+"ic": "🌫️",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"Dust is omnipresent in Dhaka in winter.",
+"Plastic waste is omnipresent."
+],
+"bn": "শীতে ঢাকায় ধুলা সর্বত্র।"
+}
+],
+"cmp": {
+"rows": [
+[
+"omnipresent",
+"সর্বব্যাপী",
+"God, phones"
+],
+[
+"ubiquitous",
+"সর্বত্র দেখা যায় এমন",
+"plastic"
+],
+[
+"pervasive",
+"ছড়িয়ে থাকা",
+"influence"
+],
+[
+"rare / scarce",
+"বিরল (বিপরীত)",
+"species"
+]
+],
+"ex": [
+[
+"Smartphones are ubiquitous.",
+"স্মার্টফোন সর্বত্র।"
+]
+],
+"note": "omnipresent ≈ ubiquitous — synonym প্রশ্নে।"
+},
+"pat": {
+"rows": [
+[
+"be omnipresent",
+"Plastic is omnipresent."
+]
+],
+"tip": "Noun: omnipresence।",
+"forms": [
+[
+"Adjective",
+"omnipresent"
+],
+[
+"Noun",
+"omnipresence"
+]
+]
+},
+"err": [
+[
+"Omnipresent means knowing everything.",
+"Omniscient means knowing everything.",
+"ভিন্ন শব্দ।"
+],
+[
+"omnipresant",
+"omnipresent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Plastic pollution has become omnipresent, even in remote rivers.",
+"প্লাস্টিক দূষণ এখন সর্বব্যাপী, এমনকি প্রত্যন্ত নদীতেও।"
+],
+[
+"Omnipresent social media shapes public opinion rapidly.",
+"সর্বব্যাপী সামাজিক মাধ্যম দ্রুত জনমত গঠন করে।"
+]
+],
+"test": [
+{
+"q": "Present everywhere —",
+"o": [
+"omnipresent",
+"omniscient",
+"omnipotent"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"ubiquitous",
+"rare",
+"absent"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"rare",
+"pervasive",
+"universal"
+],
+"a": 0
+}
+],
+"mem": "OMNI (সব) + PRESENT (উপস্থিত) = সবখানে উপস্থিত 🌐।"
+},
+"o-carnivorous": {
+"core": {
+"en": "(Of an animal) feeding on flesh; meat-eating.",
+"bn": "অর্থাৎ, মাংসাশী — যে প্রাণী মাংস খেয়ে বাঁচে।"
+},
+"ctx": [
+{
+"ic": "🐅",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Tigers are carnivorous animals.",
+"Crocodiles are carnivorous reptiles."
+],
+"bn": "বাঘ মাংসাশী প্রাণী।"
+},
+{
+"ic": "🌿",
+"t": "Plants",
+"tb": "উদ্ভিদ",
+"ex": [
+"The pitcher plant is carnivorous.",
+"Some carnivorous plants trap insects."
+],
+"bn": "কলসপত্রী উদ্ভিদ পতঙ্গভুক।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Cows are herbivorous; humans are omnivorous.",
+"Insectivorous birds eat insects."
+],
+"bn": "গরু তৃণভোজী; মানুষ সর্বভুক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"carnivorous",
+"মাংসাশী",
+"tiger"
+],
+[
+"herbivorous",
+"তৃণভোজী",
+"cow"
+],
+[
+"omnivorous",
+"সর্বভুক",
+"human, bear"
+],
+[
+"insectivorous",
+"পতঙ্গভুক",
+"frog, bat"
+]
+],
+"ex": [
+[
+"Bears are omnivorous.",
+"ভালুক সর্বভুক।"
+]
+],
+"note": "CARNI (মাংস) / HERBI (ঘাস) / OMNI (সব) / INSECTI (পতঙ্গ) + VOROUS (খাওয়া)।"
+},
+"pat": {
+"rows": [
+[
+"carnivorous + animals/plants",
+"carnivorous mammals"
+]
+],
+"tip": "Noun (animal): carnivore।",
+"forms": [
+[
+"Adjective",
+"carnivorous"
+],
+[
+"Noun",
+"carnivore"
+]
+]
+},
+"err": [
+[
+"Cows are carnivorous.",
+"Cows are herbivorous.",
+"অর্থ।"
+],
+[
+"carnivorus",
+"carnivorous",
+"বানান।"
+]
+],
+"acad": [
+[
+"The Royal Bengal Tiger is the top carnivore of the Sundarbans food chain.",
+"রয়েল বেঙ্গল টাইগার সুন্দরবনের খাদ্যশৃঙ্খলের শীর্ষ মাংসাশী।"
+],
+[
+"Loss of prey threatens carnivorous species in shrinking forests.",
+"শিকার কমে যাওয়া সংকুচিত বনের মাংসাশী প্রজাতিকে হুমকিতে ফেলে।"
+]
+],
+"test": [
+{
+"q": "Feeding on flesh —",
+"o": [
+"carnivorous",
+"herbivorous",
+"omnivorous"
+],
+"a": 0
+},
+{
+"q": "Eating both plants and meat —",
+"o": [
+"omnivorous",
+"carnivorous",
+"herbivorous"
+],
+"a": 0
+},
+{
+"q": "Eating grass/plants —",
+"o": [
+"herbivorous",
+"insectivorous",
+"carnivorous"
+],
+"a": 0
+}
+],
+"mem": "CARNI ≈ ‘কার্নিভাল’-এর কাবাব 🍖 — মাংস খায়!"
+},
+"o-amphibian": {
+"core": {
+"en": "An animal that can live both on land and in water.",
+"bn": "অর্থাৎ, উভচর — যে প্রাণী জলে ও স্থলে দুই জায়গাতেই বাস করতে পারে।"
+},
+"ctx": [
+{
+"ic": "🐸",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Frogs are amphibians.",
+"Toads and salamanders are amphibians."
+],
+"bn": "ব্যাঙ উভচর প্রাণী।"
+},
+{
+"ic": "🚙",
+"t": "Vehicles",
+"tb": "যানবাহন",
+"ex": [
+"The army used amphibious vehicles.",
+"Amphibious planes land on water."
+],
+"bn": "সেনাবাহিনী উভচর যান ব্যবহার করল।"
+},
+{
+"ic": "🌍",
+"t": "Ecology",
+"tb": "পরিবেশ",
+"ex": [
+"Amphibians are sensitive to pollution.",
+"Wetland loss threatens amphibians."
+],
+"bn": "জলাভূমি কমে যাওয়ায় উভচর প্রাণী হুমকিতে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"amphibian",
+"উভচর প্রাণী",
+"frog"
+],
+[
+"reptile",
+"সরীসৃপ",
+"snake, lizard"
+],
+[
+"aquatic",
+"জলজ",
+"fish"
+],
+[
+"terrestrial",
+"স্থলচর",
+"tiger"
+]
+],
+"ex": [
+[
+"Snakes are reptiles.",
+"সাপ সরীসৃপ।"
+]
+],
+"note": "AMPHI (দুই) + BIOS (জীবন)। Adjective: amphibious।"
+},
+"pat": {
+"rows": [
+[
+"an amphibian",
+"Frogs are amphibians."
+],
+[
+"amphibious + vehicle/operation",
+"amphibious landing"
+]
+],
+"tip": "Adjective: amphibious।",
+"forms": [
+[
+"Noun",
+"amphibian"
+],
+[
+"Adjective",
+"amphibious"
+]
+]
+},
+"err": [
+[
+"Snakes are amphibians.",
+"Snakes are reptiles.",
+"অর্থ।"
+],
+[
+"amphebian",
+"amphibian",
+"বানান।"
+]
+],
+"acad": [
+[
+"Amphibians serve as indicators of wetland health.",
+"উভচর প্রাণী জলাভূমির স্বাস্থ্যের সূচক হিসেবে কাজ করে।"
+],
+[
+"Pesticide use has reduced amphibian populations in rice fields.",
+"কীটনাশকের ব্যবহার ধানক্ষেতে উভচর প্রাণীর সংখ্যা কমিয়েছে।"
+]
+],
+"test": [
+{
+"q": "An animal living both on land and in water —",
+"o": [
+"amphibian",
+"reptile",
+"mammal"
+],
+"a": 0
+},
+{
+"q": "‘Amphi’ means —",
+"o": [
+"both/two",
+"water",
+"life"
+],
+"a": 0
+},
+{
+"q": "Which is an amphibian?",
+"o": [
+"frog",
+"snake",
+"turtle"
+],
+"a": 0
+}
+],
+"mem": "AMPHI (দুই) + BIO (জীবন) = দুই জীবন — জলে ও ডাঙায় 🐸।"
+},
+"o-biography": {
+"core": {
+"en": "The story of a person's life written by someone else.",
+"bn": "অর্থাৎ, জীবনী — অন্য কারও লেখা একজন মানুষের জীবনকাহিনি।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Books",
+"tb": "বই",
+"ex": [
+"I am reading a biography of Begum Rokeya.",
+"He wrote a biography of Nazrul."
+],
+"bn": "আমি বেগম রোকেয়ার একটি জীবনী পড়ছি।"
+},
+{
+"ic": "🎬",
+"t": "Films",
+"tb": "চলচ্চিত্র",
+"ex": [
+"The film is a biography of a freedom fighter.",
+"Biographical films are called biopics."
+],
+"bn": "জীবনীভিত্তিক চলচ্চিত্রকে বায়োপিক বলে।"
+},
+{
+"ic": "📝",
+"t": "Exams",
+"tb": "পরীক্ষা",
+"ex": [
+"A biography is written by another person.",
+"An autobiography is written by oneself."
+],
+"bn": "আত্মজীবনী নিজে লেখা হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"biography",
+"জীবনী (অন্যের লেখা)",
+"leader"
+],
+[
+"autobiography",
+"আত্মজীবনী (নিজের লেখা)",
+"memoir"
+],
+[
+"memoir",
+"স্মৃতিকথা",
+"politician"
+],
+[
+"biopic",
+"জীবনীভিত্তিক চলচ্চিত্র",
+"film"
+]
+],
+"ex": [
+[
+"‘The Unfinished Memoirs’ is an autobiography.",
+"‘অসমাপ্ত আত্মজীবনী’ একটি আত্মজীবনী।"
+]
+],
+"note": "BIO (জীবন) + GRAPHY (লেখা)। লেখক = biographer।"
+},
+"pat": {
+"rows": [
+[
+"a biography of + person",
+"a biography of Tagore"
+]
+],
+"tip": "of + যার জীবনী।",
+"forms": [
+[
+"Noun",
+"biography"
+],
+[
+"Person",
+"biographer"
+],
+[
+"Adjective",
+"biographical"
+]
+]
+},
+"err": [
+[
+"He wrote his own biography.",
+"He wrote his autobiography.",
+"নিজের = autobiography।"
+],
+[
+"biograpy",
+"biography",
+"বানান।"
+]
+],
+"acad": [
+[
+"Biographies of national heroes help young people understand history.",
+"জাতীয় বীরদের জীবনী তরুণদের ইতিহাস বুঝতে সাহায্য করে।"
+],
+[
+"A good biography balances admiration with critical analysis.",
+"ভালো জীবনী প্রশংসা ও সমালোচনামূলক বিশ্লেষণের ভারসাম্য রাখে।"
+]
+],
+"test": [
+{
+"q": "Life story written by someone else —",
+"o": [
+"biography",
+"autobiography",
+"memoir only"
+],
+"a": 0
+},
+{
+"q": "Writer of a biography —",
+"o": [
+"biographer",
+"biologist",
+"bibliographer"
+],
+"a": 0
+},
+{
+"q": "A biographical film is called a —",
+"o": [
+"biopic",
+"documentary only",
+"drama"
+],
+"a": 0
+}
+],
+"mem": "BIO (জীবন) + GRAPHY (লেখা) — অন্যের কলমে জীবন ✍️।"
+},
+"o-autobiography": {
+"core": {
+"en": "The story of a person's life written by that person.",
+"bn": "অর্থাৎ, আত্মজীবনী — নিজের লেখা নিজের জীবনকাহিনি।"
+},
+"ctx": [
+{
+"ic": "📕",
+"t": "Famous books",
+"tb": "বিখ্যাত বই",
+"ex": [
+"‘The Unfinished Memoirs’ is Bangabandhu's autobiography.",
+"Gandhi's autobiography is ‘The Story of My Experiments with Truth’."
+],
+"bn": "‘অসমাপ্ত আত্মজীবনী’ বঙ্গবন্ধুর আত্মজীবনী।"
+},
+{
+"ic": "📝",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"She is writing her autobiography.",
+"An autobiography is written in the first person."
+],
+"bn": "আত্মজীবনী উত্তম পুরুষে লেখা হয়।"
+},
+{
+"ic": "🎓",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"‘Jiboner Jharapata’ is Tagore's reminiscence.",
+"Autobiographies reveal personal history."
+],
+"bn": "আত্মজীবনী ব্যক্তিগত ইতিহাস তুলে ধরে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"autobiography",
+"আত্মজীবনী",
+"leader, writer"
+],
+[
+"biography",
+"জীবনী (অন্যের লেখা)",
+"hero"
+],
+[
+"memoir",
+"স্মৃতিকথা (জীবনের অংশবিশেষ)",
+"years in office"
+],
+[
+"diary",
+"দিনলিপি",
+"daily"
+]
+],
+"ex": [
+[
+"Anne Frank's diary is world-famous.",
+"আনা ফ্রাঙ্কের দিনলিপি বিশ্বখ্যাত।"
+]
+],
+"note": "AUTO (নিজ) + BIO (জীবন) + GRAPHY (লেখা)।"
+},
+"pat": {
+"rows": [
+[
+"someone's autobiography",
+"his autobiography"
+]
+],
+"tip": "Adjective: autobiographical।",
+"forms": [
+[
+"Noun",
+"autobiography"
+],
+[
+"Adjective",
+"autobiographical"
+]
+]
+},
+"err": [
+[
+"Her autobiography was written by her son.",
+"Her biography was written by her son.",
+"অর্থ।"
+],
+[
+"autobiograpy",
+"autobiography",
+"বানান।"
+]
+],
+"acad": [
+[
+"Autobiographies of political leaders are valuable primary sources for historians.",
+"রাজনৈতিক নেতাদের আত্মজীবনী ইতিহাসবিদদের জন্য মূল্যবান প্রাথমিক উৎস।"
+],
+[
+"Readers should compare autobiographies with independent accounts.",
+"পাঠকদের উচিত আত্মজীবনীকে স্বাধীন বিবরণের সাথে মিলিয়ে দেখা।"
+]
+],
+"test": [
+{
+"q": "Life story written by oneself —",
+"o": [
+"autobiography",
+"biography",
+"bibliography"
+],
+"a": 0
+},
+{
+"q": "‘Auto’ means —",
+"o": [
+"self",
+"life",
+"writing"
+],
+"a": 0
+},
+{
+"q": "‘The Unfinished Memoirs’ is an —",
+"o": [
+"autobiography",
+"biography",
+"novel"
+],
+"a": 0
+}
+],
+"mem": "AUTO (নিজে — automatic) → নিজের হাতে নিজের জীবন লেখা।"
+},
+"o-agenda": {
+"core": {
+"en": "A list of matters to be discussed at a meeting.",
+"bn": "অর্থাৎ, আলোচ্যসূচি — সভায় আলোচনার বিষয়ের তালিকা।"
+},
+"ctx": [
+{
+"ic": "🗂️",
+"t": "Meetings",
+"tb": "সভা",
+"ex": [
+"The first item on the agenda is the budget.",
+"The agenda was sent before the meeting."
+],
+"bn": "আলোচ্যসূচির প্রথম বিষয় বাজেট।"
+},
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"Climate change is high on the agenda.",
+"The party has a reform agenda."
+],
+"bn": "জলবায়ু পরিবর্তন আলোচ্যসূচির শীর্ষে।"
+},
+{
+"ic": "🕵️",
+"t": "Hidden aims",
+"tb": "গোপন উদ্দেশ্য",
+"ex": [
+"He has a hidden agenda.",
+"Be careful of people with secret agendas."
+],
+"bn": "তার গোপন উদ্দেশ্য আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"agenda",
+"আলোচ্যসূচি",
+"meeting"
+],
+[
+"itinerary",
+"ভ্রমণসূচি",
+"tour"
+],
+[
+"minutes",
+"সভার কার্যবিবরণী",
+"meeting record"
+],
+[
+"schedule / timetable",
+"সময়সূচি",
+"class"
+]
+],
+"ex": [
+[
+"The secretary wrote the minutes.",
+"সচিব সভার কার্যবিবরণী লিখলেন।"
+]
+],
+"note": "agenda (আগে — কী আলোচনা হবে) vs minutes (পরে — কী আলোচনা হলো)।"
+},
+"pat": {
+"rows": [
+[
+"on the agenda",
+"high on the agenda"
+],
+[
+"a hidden agenda",
+"have a hidden agenda"
+]
+],
+"tip": "বহুবচন: agendas।",
+"forms": [
+[
+"Noun",
+"agenda"
+]
+]
+},
+"err": [
+[
+"The agenda was written after the meeting to record decisions.",
+"The minutes were written after the meeting.",
+"অর্থ।"
+],
+[
+"in the agenda",
+"on the agenda",
+"on।"
+]
+],
+"acad": [
+[
+"Education reform should remain high on the national agenda.",
+"শিক্ষা সংস্কার জাতীয় আলোচ্যসূচির শীর্ষে থাকা উচিত।"
+],
+[
+"The 2030 Agenda sets out 17 Sustainable Development Goals.",
+"২০৩০ এজেন্ডা ১৭টি টেকসই উন্নয়ন লক্ষ্য নির্ধারণ করে।"
+]
+],
+"test": [
+{
+"q": "A list of items for a meeting —",
+"o": [
+"agenda",
+"itinerary",
+"minutes"
+],
+"a": 0
+},
+{
+"q": "Record of a meeting —",
+"o": [
+"minutes",
+"agenda",
+"quorum"
+],
+"a": 0
+},
+{
+"q": "Climate change is high _____ the agenda.",
+"o": [
+"on",
+"in",
+"at"
+],
+"a": 0
+}
+],
+"mem": "AGENDA ≈ ‘এজেন্ট’-এর কাজের তালিকা — সভায় কী কী হবে 📋।"
+},
+"o-itinerary": {
+"core": {
+"en": "A detailed plan or route of a journey.",
+"bn": "অর্থাৎ, ভ্রমণসূচি — যাত্রার বিস্তারিত পরিকল্পনা বা পথক্রম।"
+},
+"ctx": [
+{
+"ic": "✈️",
+"t": "Travel",
+"tb": "ভ্রমণ",
+"ex": [
+"The travel agent sent our itinerary.",
+"Our itinerary includes Sylhet and Srimangal."
+],
+"bn": "আমাদের ভ্রমণসূচিতে সিলেট ও শ্রীমঙ্গল আছে।"
+},
+{
+"ic": "🏛️",
+"t": "Official visits",
+"tb": "সরকারি সফর",
+"ex": [
+"The Prime Minister's itinerary was announced.",
+"The minister changed his itinerary."
+],
+"bn": "প্রধানমন্ত্রীর সফরসূচি ঘোষণা করা হলো।"
+},
+{
+"ic": "🗺️",
+"t": "Planning",
+"tb": "পরিকল্পনা",
+"ex": [
+"Plan your itinerary carefully.",
+"A flexible itinerary helps in bad weather."
+],
+"bn": "ভ্রমণসূচি যত্নের সাথে পরিকল্পনা করো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"itinerary",
+"ভ্রমণসূচি",
+"tour"
+],
+[
+"agenda",
+"আলোচ্যসূচি",
+"meeting"
+],
+[
+"route",
+"পথ",
+"bus"
+],
+[
+"schedule",
+"সময়সূচি",
+"flights"
+]
+],
+"ex": [
+[
+"The bus route was changed.",
+"বাসের রুট বদলানো হলো।"
+]
+],
+"note": "ITINER (যাত্রা — ল্যাটিন iter)।"
+},
+"pat": {
+"rows": [
+[
+"someone's itinerary",
+"the President's itinerary"
+],
+[
+"plan/draw up an itinerary",
+"plan an itinerary"
+]
+],
+"tip": "বানান: itinerary (৪টি অক্ষর-জোড়া)।",
+"forms": [
+[
+"Noun",
+"itinerary"
+]
+]
+},
+"err": [
+[
+"itenary",
+"itinerary",
+"বানান।"
+],
+[
+"The meeting itinerary lists topics to discuss.",
+"The meeting agenda lists topics to discuss.",
+"সভায় agenda।"
+]
+],
+"acad": [
+[
+"Tourism promoters design itineraries linking heritage sites across Bangladesh.",
+"পর্যটন উদ্যোক্তারা দেশজুড়ে ঐতিহ্যবাহী স্থান যুক্ত করে ভ্রমণসূচি তৈরি করেন।"
+],
+[
+"A well-planned itinerary saves time and money.",
+"ভালোভাবে পরিকল্পিত ভ্রমণসূচি সময় ও অর্থ বাঁচায়।"
+]
+],
+"test": [
+{
+"q": "Plan of a journey —",
+"o": [
+"itinerary",
+"agenda",
+"inventory"
+],
+"a": 0
+},
+{
+"q": "Correct spelling:",
+"o": [
+"itinerary",
+"itenary",
+"itinery"
+],
+"a": 0
+},
+{
+"q": "List of topics for a meeting —",
+"o": [
+"agenda",
+"itinerary",
+"menu"
+],
+"a": 0
+}
+],
+"mem": "IT-IN-ERARY → যাত্রার (iter) প্রতিটি থামার জায়গার তালিকা 🗺️।"
+},
+"o-encyclopaedia": {
+"core": {
+"en": "A book or set of books giving information on all branches of knowledge, usually arranged alphabetically.",
+"bn": "অর্থাৎ, বিশ্বকোষ — জ্ঞানের সব শাখার তথ্যসংবলিত গ্রন্থ, সাধারণত বর্ণানুক্রমে সাজানো।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Reference books",
+"tb": "রেফারেন্স বই",
+"ex": [
+"Look it up in an encyclopaedia.",
+"Banglapedia is the national encyclopaedia of Bangladesh."
+],
+"bn": "বাংলাপিডিয়া বাংলাদেশের জাতীয় বিশ্বকোষ।"
+},
+{
+"ic": "💻",
+"t": "Online",
+"tb": "অনলাইন",
+"ex": [
+"Wikipedia is a free online encyclopaedia.",
+"Online encyclopaedias are updated quickly."
+],
+"bn": "উইকিপিডিয়া একটি বিনামূল্যের অনলাইন বিশ্বকোষ।"
+},
+{
+"ic": "🧠",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"My grandfather is a walking encyclopaedia.",
+"She has encyclopaedic knowledge of history."
+],
+"bn": "আমার দাদা যেন চলন্ত বিশ্বকোষ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"encyclopaedia",
+"বিশ্বকোষ",
+"all knowledge"
+],
+[
+"dictionary",
+"অভিধান",
+"words"
+],
+[
+"thesaurus",
+"সমার্থক শব্দকোষ",
+"synonyms"
+],
+[
+"almanac",
+"পঞ্জিকা, বর্ষপঞ্জি",
+"yearly facts"
+]
+],
+"ex": [
+[
+"Use a thesaurus to find synonyms.",
+"সমার্থক শব্দের জন্য থিসরাস ব্যবহার করো।"
+]
+],
+"note": "বানান: encyclopaedia (BrE) / encyclopedia (AmE)। Adjective: encyclopaedic।"
+},
+"pat": {
+"rows": [
+[
+"an encyclopaedia of + subject",
+"an encyclopaedia of science"
+],
+[
+"a walking encyclopaedia",
+"a walking encyclopaedia"
+]
+],
+"tip": "an + encyclopaedia।",
+"forms": [
+[
+"Noun",
+"encyclopaedia / encyclopedia"
+],
+[
+"Adjective",
+"encyclopaedic"
+]
+]
+},
+"err": [
+[
+"A dictionary gives information on all branches of knowledge.",
+"An encyclopaedia gives information on all branches of knowledge.",
+"অর্থ।"
+],
+[
+"encyclopidia",
+"encyclopaedia",
+"বানান।"
+]
+],
+"acad": [
+[
+"Banglapedia preserves knowledge about the history and culture of Bangladesh.",
+"বাংলাপিডিয়া বাংলাদেশের ইতিহাস ও সংস্কৃতির জ্ঞান সংরক্ষণ করে।"
+],
+[
+"Online encyclopaedias have made reference knowledge widely accessible.",
+"অনলাইন বিশ্বকোষ রেফারেন্স-জ্ঞানকে ব্যাপকভাবে সহজলভ্য করেছে।"
+]
+],
+"test": [
+{
+"q": "A book with information on all subjects —",
+"o": [
+"encyclopaedia",
+"dictionary",
+"thesaurus"
+],
+"a": 0
+},
+{
+"q": "Book of synonyms —",
+"o": [
+"thesaurus",
+"encyclopaedia",
+"atlas"
+],
+"a": 0
+},
+{
+"q": "National encyclopaedia of Bangladesh —",
+"o": [
+"Banglapedia",
+"Bangla Kosh",
+"Shabdakosh"
+],
+"a": 0
+}
+],
+"mem": "EN-CYCLO (বৃত্ত) + PAEDIA (শিক্ষা) = পুরো জ্ঞানবৃত্ত এক বইয়ে 📚।"
+},
+"o-bibliography": {
+"core": {
+"en": "A list of books and sources on a subject or used in writing a work.",
+"bn": "অর্থাৎ, গ্রন্থপঞ্জি — কোনো বিষয়ের বা কোনো লেখায় ব্যবহৃত বই ও সূত্রের তালিকা।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"Add a bibliography at the end of your thesis.",
+"The bibliography lists 200 sources."
+],
+"bn": "থিসিসের শেষে গ্রন্থপঞ্জি যোগ করো।"
+},
+{
+"ic": "📚",
+"t": "Reading lists",
+"tb": "পাঠতালিকা",
+"ex": [
+"The professor gave us a bibliography on the Liberation War.",
+"Check the bibliography for further reading."
+],
+"bn": "অধ্যাপক মুক্তিযুদ্ধ বিষয়ক গ্রন্থপঞ্জি দিলেন।"
+},
+{
+"ic": "✍️",
+"t": "Writers",
+"tb": "লেখক",
+"ex": [
+"A bibliography of Tagore's works was published.",
+"Her bibliography includes ten novels."
+],
+"bn": "রবীন্দ্ররচনার একটি গ্রন্থপঞ্জি প্রকাশিত হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bibliography",
+"গ্রন্থপঞ্জি",
+"thesis, author"
+],
+[
+"biography",
+"জীবনী",
+"leader"
+],
+[
+"references",
+"তথ্যসূত্র",
+"article"
+],
+[
+"catalogue",
+"তালিকা/ক্যাটালগ",
+"library"
+]
+],
+"ex": [
+[
+"List your references in APA style.",
+"APA স্টাইলে তথ্যসূত্র লেখো।"
+]
+],
+"note": "BIBLIO (বই — Bible) + GRAPHY (লেখা) ≠ BIOGRAPHY (জীবন)।"
+},
+"pat": {
+"rows": [
+[
+"a bibliography of/on + subject",
+"a bibliography on climate"
+]
+],
+"tip": "Person: bibliographer।",
+"forms": [
+[
+"Noun",
+"bibliography"
+],
+[
+"Person",
+"bibliographer"
+]
+]
+},
+"err": [
+[
+"A bibliography is the story of someone's life.",
+"A biography is the story of someone's life.",
+"অর্থ।"
+],
+[
+"bibliograpy",
+"bibliography",
+"বানান।"
+]
+],
+"acad": [
+[
+"A complete bibliography shows the depth of a researcher's reading.",
+"পূর্ণাঙ্গ গ্রন্থপঞ্জি গবেষকের পাঠের গভীরতা দেখায়।"
+],
+[
+"Proper bibliographies help prevent plagiarism in academic work.",
+"যথাযথ গ্রন্থপঞ্জি একাডেমিক কাজে চৌর্যবৃত্তি রোধে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "A list of books on a subject —",
+"o": [
+"bibliography",
+"biography",
+"autobiography"
+],
+"a": 0
+},
+{
+"q": "‘Biblio’ means —",
+"o": [
+"book",
+"life",
+"self"
+],
+"a": 0
+},
+{
+"q": "The story of a person's life —",
+"o": [
+"biography",
+"bibliography",
+"glossary"
+],
+"a": 0
+}
+],
+"mem": "BIBLE = বই → BIBLIO-GRAPHY = বইয়ের তালিকা 📖📋।"
+},
+"o-regicide": {
+"core": {
+"en": "The killing of a king; also the person who kills a king.",
+"bn": "অর্থাৎ, রাজহত্যা — রাজাকে হত্যা; আবার রাজহন্তাকেও বোঝায়।"
+},
+"ctx": [
+{
+"ic": "👑",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The execution of Charles I in 1649 was a regicide.",
+"Regicide shocked the royal courts of Europe."
+],
+"bn": "১৬৪৯ সালে প্রথম চার্লসের মৃত্যুদণ্ড ছিল রাজহত্যা।"
+},
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Macbeth commits regicide.",
+"Shakespeare's tragedies often involve regicide."
+],
+"bn": "ম্যাকবেথ রাজহত্যা করে।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Regicide, patricide and matricide end in -cide.",
+"‘-cide’ means killing."
+],
+"bn": "‘-cide’ মানে হত্যা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"regicide",
+"রাজহত্যা",
+"king"
+],
+[
+"patricide",
+"পিতৃহত্যা",
+"father"
+],
+[
+"matricide",
+"মাতৃহত্যা",
+"mother"
+],
+[
+"fratricide / homicide",
+"ভ্রাতৃহত্যা / নরহত্যা",
+"brother / person"
+]
+],
+"ex": [
+[
+"Homicide means killing a human being.",
+"হোমিসাইড মানে মানুষ হত্যা।"
+]
+],
+"note": "REGI (রাজা — regal) + CIDE (হত্যা)।"
+},
+"pat": {
+"rows": [
+[
+"commit regicide",
+"Macbeth committed regicide."
+]
+],
+"tip": "-cide পরিবার: suicide, genocide, pesticide।",
+"forms": [
+[
+"Noun",
+"regicide"
+]
+]
+},
+"err": [
+[
+"Regicide means killing one's mother.",
+"Matricide means killing one's mother.",
+"অর্থ।"
+],
+[
+"regiside",
+"regicide",
+"বানান।"
+]
+],
+"acad": [
+[
+"Regicide marked a turning point in English constitutional history.",
+"রাজহত্যা ইংল্যান্ডের সাংবিধানিক ইতিহাসে এক মোড় পরিবর্তনকারী ঘটনা ছিল।"
+],
+[
+"Shakespeare uses regicide to explore ambition and guilt.",
+"শেক্সপিয়র রাজহত্যার মাধ্যমে উচ্চাকাঙ্ক্ষা ও অপরাধবোধ অনুসন্ধান করেছেন।"
+]
+],
+"test": [
+{
+"q": "Killing of a king —",
+"o": [
+"regicide",
+"fratricide",
+"genocide"
+],
+"a": 0
+},
+{
+"q": "‘-cide’ means —",
+"o": [
+"killing",
+"king",
+"family"
+],
+"a": 0
+},
+{
+"q": "Killing of a human being —",
+"o": [
+"homicide",
+"regicide",
+"infanticide"
+],
+"a": 0
+}
+],
+"mem": "REGAL (রাজকীয়) + CIDE (হত্যা) = রাজহত্যা 👑⚔️।"
+},
+"o-fratricide": {
+"core": {
+"en": "The killing of one's brother (or sister); also fighting within the same group or nation.",
+"bn": "অর্থাৎ, ভ্রাতৃহত্যা — ভাই বা বোনকে হত্যা; রূপকভাবে একই দল বা জাতির মধ্যে হানাহানি।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The Mughal war of succession involved fratricide.",
+"Aurangzeb's rise involved the death of his brother Dara."
+],
+"bn": "মুঘল উত্তরাধিকার যুদ্ধে ভ্রাতৃহত্যা ঘটেছিল।"
+},
+{
+"ic": "⚔️",
+"t": "Civil conflict",
+"tb": "গৃহযুদ্ধ",
+"ex": [
+"Civil war is a fratricidal conflict.",
+"Fratricidal clashes weakened the party."
+],
+"bn": "গৃহযুদ্ধ হলো ভ্রাতৃঘাতী সংঘাত।"
+},
+{
+"ic": "🪖",
+"t": "Military",
+"tb": "সামরিক",
+"ex": [
+"‘Fratricide’ also means killing one's own troops by mistake.",
+"Fratricide incidents are investigated carefully."
+],
+"bn": "সামরিক ভাষায় ভুল করে নিজের সৈন্যকে আঘাত করাকেও ফ্র্যাট্রিসাইড বলে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fratricide",
+"ভ্রাতৃহত্যা",
+"brother"
+],
+[
+"sororicide",
+"ভগ্নীহত্যা",
+"sister"
+],
+[
+"patricide",
+"পিতৃহত্যা",
+"father"
+],
+[
+"regicide",
+"রাজহত্যা",
+"king"
+]
+],
+"ex": [
+[
+"Sororicide is a rare word.",
+"সরোরিসাইড একটি বিরল শব্দ।"
+]
+],
+"note": "FRATER (ভাই — fraternity) + CIDE। Adjective: fratricidal।"
+},
+"pat": {
+"rows": [
+[
+"a fratricidal + war/conflict",
+"a fratricidal war"
+]
+],
+"tip": "রূপক অর্থে বেশি ব্যবহৃত: fratricidal politics।",
+"forms": [
+[
+"Noun",
+"fratricide"
+],
+[
+"Adjective",
+"fratricidal"
+]
+]
+},
+"err": [
+[
+"Fratricide means killing a king.",
+"Regicide means killing a king.",
+"অর্থ।"
+],
+[
+"fraticide",
+"fratricide",
+"বানান।"
+]
+],
+"acad": [
+[
+"Fratricidal conflicts within political parties weaken democracy.",
+"রাজনৈতিক দলের অভ্যন্তরীণ হানাহানি গণতন্ত্রকে দুর্বল করে।"
+],
+[
+"Wars of succession, often involving fratricide, drained the Mughal treasury.",
+"প্রায়ই ভ্রাতৃহত্যাসহ উত্তরাধিকারের যুদ্ধ মুঘল কোষাগার নিঃশেষ করেছিল।"
+]
+],
+"test": [
+{
+"q": "Killing of one's brother —",
+"o": [
+"fratricide",
+"patricide",
+"regicide"
+],
+"a": 0
+},
+{
+"q": "‘Frater’ means —",
+"o": [
+"brother",
+"father",
+"mother"
+],
+"a": 0
+},
+{
+"q": "Adjective form:",
+"o": [
+"fratricidal",
+"fratricidic",
+"fratricided"
+],
+"a": 0
+}
+],
+"mem": "FRATERNITY (ভ্রাতৃত্ব) → FRATRI-CIDE = ভাইকে হত্যা।"
+},
+"o-matricide": {
+"core": {
+"en": "The killing of one's mother; also the person who does this.",
+"bn": "অর্থাৎ, মাতৃহত্যা — নিজের মাকে হত্যা; আবার মাতৃহন্তাকেও বোঝায়।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Ancient history",
+"tb": "প্রাচীন ইতিহাস",
+"ex": [
+"The Roman emperor Nero was accused of matricide.",
+"Matricide was considered the gravest crime."
+],
+"bn": "রোমান সম্রাট নিরোর বিরুদ্ধে মাতৃহত্যার অভিযোগ ছিল।"
+},
+{
+"ic": "📖",
+"t": "Greek myth",
+"tb": "গ্রিক পুরাণ",
+"ex": [
+"Orestes committed matricide in Greek tragedy.",
+"The play deals with matricide and guilt."
+],
+"bn": "গ্রিক ট্র্যাজেডিতে অরেস্টিস মাতৃহত্যা করে।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Matricide (mother), patricide (father), infanticide (infant).",
+"Remember: MATER = mother."
+],
+"bn": "মনে রাখো: MATER = মা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"matricide",
+"মাতৃহত্যা",
+"mother"
+],
+[
+"patricide",
+"পিতৃহত্যা",
+"father"
+],
+[
+"parricide",
+"পিতা-মাতা বা নিকটাত্মীয় হত্যা",
+"parent"
+],
+[
+"infanticide",
+"শিশুহত্যা",
+"infant"
+]
+],
+"ex": [
+[
+"Parricide covers killing either parent.",
+"প্যারিসাইড বাবা বা মা যেকোনো একজনকে হত্যা বোঝায়।"
+]
+],
+"note": "MATER (মা — maternal) + CIDE।"
+},
+"pat": {
+"rows": [
+[
+"commit matricide",
+"accused of matricide"
+]
+],
+"tip": "Adjective: matricidal।",
+"forms": [
+[
+"Noun",
+"matricide"
+]
+]
+},
+"err": [
+[
+"Matricide means killing one's father.",
+"Patricide means killing one's father.",
+"অর্থ।"
+],
+[
+"matriside",
+"matricide",
+"বানান।"
+]
+],
+"acad": [
+[
+"Classical tragedies use matricide to explore justice and revenge.",
+"ধ্রুপদি ট্র্যাজেডি মাতৃহত্যার মাধ্যমে ন্যায় ও প্রতিশোধের প্রশ্ন অনুসন্ধান করে।"
+],
+[
+"Learning Latin roots like ‘mater’ helps decode many English words.",
+"‘মাতের’-এর মতো লাতিন মূল শেখা অনেক ইংরেজি শব্দ বুঝতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "Killing of one's mother —",
+"o": [
+"matricide",
+"patricide",
+"fratricide"
+],
+"a": 0
+},
+{
+"q": "‘Mater’ means —",
+"o": [
+"mother",
+"father",
+"brother"
+],
+"a": 0
+},
+{
+"q": "Killing of an infant —",
+"o": [
+"infanticide",
+"matricide",
+"genocide"
+],
+"a": 0
+}
+],
+"mem": "MATERNAL (মাতৃসুলভ) → MATRI-CIDE = মাতৃহত্যা।"
+},
+"o-patricide": {
+"core": {
+"en": "The killing of one's father; also the person who does this.",
+"bn": "অর্থাৎ, পিতৃহত্যা — নিজের বাবাকে হত্যা; আবার পিতৃহন্তাকেও বোঝায়।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Indian history",
+"tb": "ভারতীয় ইতিহাস",
+"ex": [
+"Ajatashatru is said to have committed patricide.",
+"Patricide appears in the history of ancient Magadha."
+],
+"bn": "অজাতশত্রু পিতৃহত্যা করেছিলেন বলে কথিত আছে।"
+},
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Oedipus unknowingly committed patricide.",
+"The novel's theme is patricide and guilt."
+],
+"bn": "ইডিপাস না জেনে পিতৃহত্যা করেছিলেন।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"PATER = father, as in paternal.",
+"Patricide pairs with matricide in exams."
+],
+"bn": "PATER = বাবা, যেমন paternal।"
+}
+],
+"cmp": {
+"rows": [
+[
+"patricide",
+"পিতৃহত্যা",
+"father"
+],
+[
+"matricide",
+"মাতৃহত্যা",
+"mother"
+],
+[
+"parricide",
+"পিতামাতা হত্যা",
+"parent"
+],
+[
+"uxoricide",
+"স্ত্রীহত্যা",
+"wife"
+]
+],
+"ex": [
+[
+"Uxoricide is a legal term.",
+"‘উক্সোরিসাইড’ একটি আইনি পরিভাষা।"
+]
+],
+"note": "PATER (বাবা — paternal, patriot) + CIDE।"
+},
+"pat": {
+"rows": [
+[
+"commit patricide",
+"He committed patricide."
+]
+],
+"tip": "Adjective: patricidal।",
+"forms": [
+[
+"Noun",
+"patricide"
+]
+]
+},
+"err": [
+[
+"Patricide means killing one's country.",
+"Patricide means killing one's father.",
+"অর্থ।"
+],
+[
+"patriside",
+"patricide",
+"বানান।"
+]
+],
+"acad": [
+[
+"Greek tragedy, especially the story of Oedipus, treats patricide as a symbol of fate.",
+"গ্রিক ট্র্যাজেডি, বিশেষত ইডিপাসের কাহিনি, পিতৃহত্যাকে নিয়তির প্রতীক হিসেবে দেখায়।"
+],
+[
+"Root-based learning makes word families like ‘-cide’ easier to remember.",
+"মূলভিত্তিক শিক্ষা ‘-cide’-এর মতো শব্দপরিবার মনে রাখা সহজ করে।"
+]
+],
+"test": [
+{
+"q": "Killing of one's father —",
+"o": [
+"patricide",
+"matricide",
+"regicide"
+],
+"a": 0
+},
+{
+"q": "‘Pater’ means —",
+"o": [
+"father",
+"brother",
+"king"
+],
+"a": 0
+},
+{
+"q": "Oedipus unknowingly committed —",
+"o": [
+"patricide",
+"regicide only",
+"fratricide"
+],
+"a": 0
+}
+],
+"mem": "PATERNAL (পিতৃসুলভ) → PATRI-CIDE = পিতৃহত্যা।"
+},
+"o-hutch": {
+"core": {
+"en": "A box or cage for keeping rabbits or other small animals.",
+"bn": "অর্থাৎ, খরগোশের খাঁচা — খরগোশ বা ছোট প্রাণী রাখার বাক্স/খাঁচা।"
+},
+"ctx": [
+{
+"ic": "🐇",
+"t": "Pets",
+"tb": "পোষা প্রাণী",
+"ex": [
+"The children cleaned the rabbit hutch.",
+"Put fresh grass in the hutch."
+],
+"bn": "শিশুরা খরগোশের খাঁচা পরিষ্কার করল।"
+},
+{
+"ic": "🏡",
+"t": "Farms",
+"tb": "খামার",
+"ex": [
+"The farmer built hutches for his rabbits.",
+"Hutches should be kept dry."
+],
+"bn": "খাঁচা শুকনো রাখতে হয়।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Rabbit — hutch; horse — stable; dog — kennel.",
+"Bird — cage; bee — hive; pig — sty."
+],
+"bn": "খরগোশ—হাচ; ঘোড়া—আস্তাবল; কুকুর—কেনেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hutch",
+"খরগোশের খাঁচা",
+"rabbit"
+],
+[
+"kennel",
+"কুকুরের ঘর",
+"dog"
+],
+[
+"stable",
+"আস্তাবল",
+"horse"
+],
+[
+"sty / hive / coop",
+"শূকরের খোঁয়াড় / মৌচাক / মুরগির খাঁচা",
+"pig / bee / hen"
+]
+],
+"ex": [
+[
+"The dog sleeps in its kennel.",
+"কুকুরটি তার ঘরে ঘুমায়।"
+]
+],
+"note": "প্রাণী–আবাস জোড়া (hutch, kennel, stable, sty, hive, den, burrow) BCS-এর নিয়মিত প্রশ্ন।"
+},
+"pat": {
+"rows": [
+[
+"a rabbit hutch",
+"clean the rabbit hutch"
+]
+],
+"tip": "বহুবচন: hutches।",
+"forms": [
+[
+"Noun",
+"hutch"
+]
+]
+},
+"err": [
+[
+"A horse lives in a hutch.",
+"A horse lives in a stable.",
+"অর্থ।"
+],
+[
+"hutchs",
+"hutches",
+"বহুবচন।"
+]
+],
+"acad": [
+[
+"Small-scale rabbit farming using simple hutches can supplement rural income.",
+"সাধারণ খাঁচায় ছোট পরিসরে খরগোশ পালন গ্রামীণ আয় বাড়াতে পারে।"
+],
+[
+"Animal welfare requires clean and spacious hutches.",
+"প্রাণিকল্যাণের জন্য পরিষ্কার ও প্রশস্ত খাঁচা প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "A place for keeping rabbits —",
+"o": [
+"hutch",
+"kennel",
+"stable"
+],
+"a": 0
+},
+{
+"q": "A place for dogs —",
+"o": [
+"kennel",
+"hutch",
+"sty"
+],
+"a": 0
+},
+{
+"q": "A place for horses —",
+"o": [
+"stable",
+"hive",
+"coop"
+],
+"a": 0
+}
+],
+"mem": "HUTCH ≈ HUT (কুটির) — খরগোশের ছোট্ট কুঁড়েঘর 🐇🏠।"
+},
+"o-granary": {
+"core": {
+"en": "A storehouse for grain.",
+"bn": "অর্থাৎ, শস্যভান্ডার — শস্য মজুত রাখার গুদাম।"
+},
+"ctx": [
+{
+"ic": "🌾",
+"t": "Storage",
+"tb": "মজুত",
+"ex": [
+"The rice was stored in the granary.",
+"Government granaries hold emergency stocks."
+],
+"bn": "ধান শস্যভান্ডারে রাখা হলো।"
+},
+{
+"ic": "🗺️",
+"t": "Regions",
+"tb": "অঞ্চল",
+"ex": [
+"Dinajpur is called the granary of Bangladesh.",
+"Punjab is known as the granary of India."
+],
+"bn": "দিনাজপুরকে বাংলাদেশের শস্যভান্ডার বলা হয়।"
+},
+{
+"ic": "🏺",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Ancient cities had large granaries.",
+"The Great Granary of Harappa is famous."
+],
+"bn": "হরপ্পার বিশাল শস্যাগার বিখ্যাত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"granary",
+"শস্যভান্ডার",
+"grain"
+],
+[
+"warehouse",
+"গুদাম",
+"goods"
+],
+[
+"silo",
+"শস্যাধার (মিনার আকৃতি)",
+"grain"
+],
+[
+"arsenal",
+"অস্ত্রাগার",
+"weapons"
+]
+],
+"ex": [
+[
+"Weapons were kept in the arsenal.",
+"অস্ত্র অস্ত্রাগারে রাখা হতো।"
+]
+],
+"note": "GRAIN → GRANARY। স্থান–বস্তু জোড়া: library (বই), arsenal (অস্ত্র), aviary (পাখি)।"
+},
+"pat": {
+"rows": [
+[
+"the granary of + region",
+"the granary of the north"
+]
+],
+"tip": "বহুবচন: granaries।",
+"forms": [
+[
+"Noun",
+"granary"
+]
+]
+},
+"err": [
+[
+"A granary is a place for weapons.",
+"An arsenal is a place for weapons.",
+"অর্থ।"
+],
+[
+"grainary",
+"granary",
+"বানান।"
+]
+],
+"acad": [
+[
+"Modern silos and granaries reduce post-harvest losses.",
+"আধুনিক সাইলো ও শস্যাগার ফসলোত্তর ক্ষতি কমায়।"
+],
+[
+"The northern districts serve as the granary of Bangladesh.",
+"উত্তরাঞ্চলের জেলাগুলো বাংলাদেশের শস্যভান্ডার।"
+]
+],
+"test": [
+{
+"q": "A storehouse for grain —",
+"o": [
+"granary",
+"arsenal",
+"aviary"
+],
+"a": 0
+},
+{
+"q": "A place for weapons —",
+"o": [
+"arsenal",
+"granary",
+"apiary"
+],
+"a": 0
+},
+{
+"q": "Called the granary of Bangladesh —",
+"o": [
+"Dinajpur",
+"Sylhet",
+"Khulna"
+],
+"a": 0
+}
+],
+"mem": "GRAIN (শস্য) + ARY (স্থান) = শস্যের ঘর 🌾🏚️।"
+},
+"o-panacea": {
+"core": {
+"en": "A remedy for all diseases or a solution for all problems.",
+"bn": "অর্থাৎ, সর্বরোগহর ওষুধ — সব রোগ বা সব সমস্যার সমাধান (প্রায়ই বিদ্রূপে: সবকিছুর সমাধান বলে কিছু নেই)।"
+},
+"ctx": [
+{
+"ic": "💊",
+"t": "Medicine",
+"tb": "ওষুধ",
+"ex": [
+"There is no panacea for all diseases.",
+"Herbal sellers claim to sell a panacea."
+],
+"bn": "সব রোগের এক ওষুধ বলে কিছু নেই।"
+},
+{
+"ic": "🏛️",
+"t": "Policy",
+"tb": "নীতি",
+"ex": [
+"Privatisation is not a panacea.",
+"Technology alone is no panacea for education."
+],
+"bn": "বেসরকারীকরণ সব সমস্যার সমাধান নয়।"
+},
+{
+"ic": "💰",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"Foreign aid is not a panacea for poverty.",
+"Some see microcredit as a panacea."
+],
+"bn": "বিদেশি সাহায্য দারিদ্র্যের সর্বরোগহর ওষুধ নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"panacea",
+"সর্বরোগহর ওষুধ/সমাধান",
+"disease, problem"
+],
+[
+"cure-all",
+"সব রোগের ওষুধ",
+"remedy"
+],
+[
+"elixir",
+"অমৃত, মহৌষধ",
+"life"
+],
+[
+"placebo",
+"মনোভেষজ (ভান ওষুধ)",
+"trial"
+]
+],
+"ex": [
+[
+"The doctor gave a placebo in the trial.",
+"পরীক্ষায় ডাক্তার ভান ওষুধ দিলেন।"
+]
+],
+"note": "PAN (সব) + AKOS (ওষুধ)। প্রায়ই negative-এ: not a panacea।"
+},
+"pat": {
+"rows": [
+[
+"a panacea for + problem",
+"a panacea for poverty"
+],
+[
+"no panacea",
+"There is no panacea."
+]
+],
+"tip": "for + সমস্যা।",
+"forms": [
+[
+"Noun",
+"panacea"
+]
+]
+},
+"err": [
+[
+"panacia",
+"panacea",
+"বানান।"
+],
+[
+"A panacea for the disease only treats one symptom.",
+"A panacea supposedly cures everything.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"Economic growth alone is not a panacea for inequality.",
+"শুধু অর্থনৈতিক প্রবৃদ্ধি বৈষম্যের সর্বরোগহর ওষুধ নয়।"
+],
+[
+"Digitalisation is useful but no panacea for weak governance.",
+"ডিজিটালাইজেশন উপকারী, কিন্তু দুর্বল শাসনের সর্বরোগহর সমাধান নয়।"
+]
+],
+"test": [
+{
+"q": "A remedy for all diseases —",
+"o": [
+"panacea",
+"placebo",
+"antidote"
+],
+"a": 0
+},
+{
+"q": "‘Pan’ means —",
+"o": [
+"all",
+"bread",
+"pain"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"cure-all",
+"poison",
+"symptom"
+],
+"a": 0
+}
+],
+"mem": "PAN (সব — panorama) + ACEA (ওষুধ) = সব রোগের এক ওষুধ 💊।"
+},
+"o-irrevocable": {
+"core": {
+"en": "That cannot be changed, reversed or taken back.",
+"bn": "অর্থাৎ, অপরিবর্তনীয় — যা আর বাতিল বা ফিরিয়ে নেওয়া যায় না।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"The decision is irrevocable.",
+"He made an irrevocable choice."
+],
+"bn": "সিদ্ধান্তটি অপরিবর্তনীয়।"
+},
+{
+"ic": "🏦",
+"t": "Banking",
+"tb": "ব্যাংকিং",
+"ex": [
+"Exporters prefer an irrevocable letter of credit.",
+"The payment order is irrevocable."
+],
+"bn": "রপ্তানিকারকেরা অপ্রত্যাহারযোগ্য এলসি পছন্দ করেন।"
+},
+{
+"ic": "🌍",
+"t": "Damage",
+"tb": "ক্ষতি",
+"ex": [
+"Pollution caused irrevocable damage.",
+"Some losses are irrevocable."
+],
+"bn": "দূষণ অপূরণীয় ক্ষতি করেছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"irrevocable",
+"অপরিবর্তনীয়",
+"decision, LC"
+],
+[
+"irreversible",
+"যা উল্টানো যায় না",
+"damage"
+],
+[
+"final",
+"চূড়ান্ত",
+"verdict"
+],
+[
+"revocable / reversible",
+"প্রত্যাহারযোগ্য (বিপরীত)",
+"licence"
+]
+],
+"ex": [
+[
+"The licence is revocable.",
+"লাইসেন্সটি প্রত্যাহারযোগ্য।"
+]
+],
+"note": "IR (না) + REVOKE (প্রত্যাহার) + ABLE।"
+},
+"pat": {
+"rows": [
+[
+"an irrevocable + decision/letter of credit",
+"an irrevocable decision"
+]
+],
+"tip": "উচ্চারণে জোর: ‘ই-রেভ-আ-কাবল’।",
+"forms": [
+[
+"Adjective",
+"irrevocable"
+],
+[
+"Adverb",
+"irrevocably"
+]
+]
+},
+"err": [
+[
+"The irrevocable decision can be cancelled easily.",
+"The revocable decision can be cancelled easily.",
+"বিপরীত।"
+],
+[
+"irrevokable",
+"irrevocable",
+"বানান।"
+]
+],
+"acad": [
+[
+"Deforestation can cause irrevocable loss of biodiversity.",
+"বন উজাড় জীববৈচিত্র্যের অপূরণীয় ক্ষতি করতে পারে।"
+],
+[
+"Irrevocable letters of credit give exporters payment security.",
+"অপ্রত্যাহারযোগ্য এলসি রপ্তানিকারকদের অর্থ পাওয়ার নিশ্চয়তা দেয়।"
+]
+],
+"test": [
+{
+"q": "That which cannot be changed —",
+"o": [
+"irrevocable",
+"irrelevant",
+"irrational"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"revocable",
+"final",
+"permanent"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"irreversible",
+"temporary",
+"flexible"
+],
+"a": 0
+}
+],
+"mem": "IR (না) + REVOKE (ফিরিয়ে নেওয়া) = ফেরানো যায় না ⛔।"
+},
+"o-opaque": {
+"core": {
+"en": "Not allowing light to pass through; not transparent; (of language) hard to understand.",
+"bn": "অর্থাৎ, অস্বচ্ছ — আলো ভেদ করতে পারে না এমন; (ভাষা/প্রক্রিয়া) দুর্বোধ্য বা অস্পষ্ট।"
+},
+"ctx": [
+{
+"ic": "🪟",
+"t": "Materials",
+"tb": "উপাদান",
+"ex": [
+"Wood is opaque.",
+"The bathroom window has opaque glass."
+],
+"bn": "কাঠ অস্বচ্ছ।"
+},
+{
+"ic": "🏛️",
+"t": "Processes",
+"tb": "প্রক্রিয়া",
+"ex": [
+"The tender process was opaque.",
+"Opaque decision-making breeds corruption."
+],
+"bn": "দরপত্র প্রক্রিয়া ছিল অস্বচ্ছ।"
+},
+{
+"ic": "📄",
+"t": "Language",
+"tb": "ভাষা",
+"ex": [
+"The legal text is opaque to ordinary readers.",
+"His style is deliberately opaque."
+],
+"bn": "আইনি লেখাটি সাধারণ পাঠকের কাছে দুর্বোধ্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"opaque",
+"অস্বচ্ছ",
+"wood, process"
+],
+[
+"translucent",
+"আংশিক স্বচ্ছ (আলো যায়, স্পষ্ট দেখা যায় না)",
+"frosted glass"
+],
+[
+"transparent",
+"স্বচ্ছ",
+"glass, process"
+],
+[
+"obscure",
+"অস্পষ্ট",
+"meaning"
+]
+],
+"ex": [
+[
+"Clear glass is transparent.",
+"স্বচ্ছ কাচ ট্রান্সপারেন্ট।"
+]
+],
+"note": "opaque / translucent / transparent — বিজ্ঞানের ত্রয়ী।"
+},
+"pat": {
+"rows": [
+[
+"be opaque (to + someone)",
+"opaque to the public"
+]
+],
+"tip": "উচ্চারণ: ‘ওপেইক’।",
+"forms": [
+[
+"Adjective",
+"opaque"
+],
+[
+"Noun",
+"opacity"
+]
+]
+},
+"err": [
+[
+"Clear glass is opaque.",
+"Clear glass is transparent.",
+"বিপরীত।"
+],
+[
+"opake",
+"opaque",
+"বানান।"
+]
+],
+"acad": [
+[
+"Opaque public procurement processes create room for corruption.",
+"অস্বচ্ছ সরকারি ক্রয়প্রক্রিয়া দুর্নীতির সুযোগ তৈরি করে।"
+],
+[
+"E-tendering aims to replace opaque systems with transparent ones.",
+"ই-টেন্ডারিংয়ের লক্ষ্য অস্বচ্ছ ব্যবস্থার বদলে স্বচ্ছ ব্যবস্থা চালু করা।"
+]
+],
+"test": [
+{
+"q": "Not allowing light through —",
+"o": [
+"opaque",
+"transparent",
+"translucent"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"transparent",
+"obscure",
+"murky"
+],
+"a": 0
+},
+{
+"q": "Noun form:",
+"o": [
+"opacity",
+"opaqueness only",
+"opaquity"
+],
+"a": 0
+}
+],
+"mem": "OPAQUE → ‘ও-পেক’ — কাঠের দেয়াল, ভেতরে কিছু দেখা যায় না 🧱।"
+},
+"o-incorrigible": {
+"core": {
+"en": "That cannot be corrected or reformed (of a person or habit).",
+"bn": "অর্থাৎ, অসংশোধনীয় — যে ব্যক্তি বা অভ্যাস আর শোধরানো যায় না।"
+},
+"ctx": [
+{
+"ic": "🙅",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is an incorrigible liar.",
+"The boy is incorrigible; he never listens."
+],
+"bn": "সে এক অসংশোধনীয় মিথ্যাবাদী।"
+},
+{
+"ic": "🔄",
+"t": "Habits",
+"tb": "অভ্যাস",
+"ex": [
+"His lateness seems incorrigible.",
+"She is an incorrigible optimist."
+],
+"bn": "সে এক অদম্য আশাবাদী।"
+},
+{
+"ic": "⚖️",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"Incorrigible offenders get longer sentences.",
+"Few criminals are truly incorrigible."
+],
+"bn": "সত্যিকারের অসংশোধনীয় অপরাধী কম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"incorrigible",
+"অসংশোধনীয়",
+"liar, habit"
+],
+[
+"incurable",
+"অনিরাময়যোগ্য",
+"disease"
+],
+[
+"hardened",
+"পোড় খাওয়া, কট্টর",
+"criminal"
+],
+[
+"reformable / corrigible",
+"সংশোধনযোগ্য (বিপরীত)",
+"offender"
+]
+],
+"ex": [
+[
+"Cancer was once considered incurable.",
+"একসময় ক্যান্সারকে অনিরাময়যোগ্য মনে করা হতো।"
+]
+],
+"note": "incorrigible (স্বভাব শোধরায় না) vs incurable (রোগ সারে না)।"
+},
+"pat": {
+"rows": [
+[
+"an incorrigible + liar/optimist",
+"an incorrigible romantic"
+]
+],
+"tip": "মজা করেও বলা হয়: an incorrigible optimist।",
+"forms": [
+[
+"Adjective",
+"incorrigible"
+]
+]
+},
+"err": [
+[
+"an incorrigible disease",
+"an incurable disease",
+"রোগে incurable।"
+],
+[
+"incorrigable",
+"incorrigible",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rehabilitation programmes show that few offenders are truly incorrigible.",
+"পুনর্বাসন কর্মসূচি দেখায়, খুব কম অপরাধীই সত্যিকারের অসংশোধনীয়।"
+],
+[
+"An incorrigible habit of procrastination can ruin careers.",
+"দীর্ঘসূত্রতার অসংশোধনীয় অভ্যাস ক্যারিয়ার নষ্ট করতে পারে।"
+]
+],
+"test": [
+{
+"q": "That cannot be corrected —",
+"o": [
+"incorrigible",
+"incurable",
+"inevitable"
+],
+"a": 0
+},
+{
+"q": "A disease that cannot be cured —",
+"o": [
+"incurable",
+"incorrigible",
+"indelible"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"reformable",
+"hardened",
+"hopeless"
+],
+"a": 0
+}
+],
+"mem": "IN (না) + CORRIG (correct) + IBLE = শোধরানো যায় না 🔒।"
+},
+"o-ineligible": {
+"core": {
+"en": "Not qualified or not allowed to be chosen for something (post, election, benefit).",
+"bn": "অর্থাৎ, অযোগ্য — কোনো পদ, নির্বাচন বা সুবিধার জন্য নির্বাচিত হওয়ার যোগ্যতা নেই।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Jobs and exams",
+"tb": "চাকরি ও পরীক্ষা",
+"ex": [
+"He is ineligible for the BCS as he is over 30.",
+"Students without 75% attendance are ineligible."
+],
+"bn": "বয়স ৩০ পেরোনোয় সে বিসিএসের জন্য অযোগ্য।"
+},
+{
+"ic": "🗳️",
+"t": "Elections",
+"tb": "নির্বাচন",
+"ex": [
+"Loan defaulters are ineligible to contest elections.",
+"He was declared ineligible."
+],
+"bn": "ঋণখেলাপিরা নির্বাচনে প্রার্থী হওয়ার অযোগ্য।"
+},
+{
+"ic": "🎓",
+"t": "Benefits",
+"tb": "সুবিধা",
+"ex": [
+"Rich families are ineligible for the stipend.",
+"She was ineligible for the loan."
+],
+"bn": "ধনী পরিবার উপবৃত্তির জন্য অযোগ্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ineligible",
+"অযোগ্য (নিয়ম অনুযায়ী)",
+"candidate"
+],
+[
+"illegible",
+"অস্পষ্ট, পড়া যায় না",
+"handwriting"
+],
+[
+"unqualified",
+"যোগ্যতাহীন",
+"teacher"
+],
+[
+"eligible",
+"যোগ্য (বিপরীত)",
+"voter"
+]
+],
+"ex": [
+[
+"His handwriting is illegible.",
+"তার হাতের লেখা পড়া যায় না।"
+]
+],
+"note": "ineligible (অযোগ্য) ≠ illegible (পাঠযোগ্য নয়) — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"ineligible for + noun",
+"ineligible for the post"
+],
+[
+"ineligible to + verb",
+"ineligible to vote"
+]
+],
+"tip": "Noun: ineligibility।",
+"forms": [
+[
+"Adjective",
+"ineligible"
+],
+[
+"Noun",
+"ineligibility"
+]
+]
+},
+"err": [
+[
+"His handwriting is ineligible.",
+"His handwriting is illegible.",
+"পড়া যায় না = illegible।"
+],
+[
+"ineligible of the job",
+"ineligible for the job",
+"for।"
+]
+],
+"acad": [
+[
+"Strict criteria make loan defaulters ineligible for public office.",
+"কঠোর মানদণ্ড ঋণখেলাপিদের সরকারি পদের অযোগ্য করে।"
+],
+[
+"Many deserving poor families remain ineligible due to missing documents.",
+"কাগজপত্রের অভাবে অনেক যোগ্য দরিদ্র পরিবার সুবিধার বাইরে থেকে যায়।"
+]
+],
+"test": [
+{
+"q": "Not qualified to be chosen —",
+"o": [
+"ineligible",
+"illegible",
+"illiterate"
+],
+"a": 0
+},
+{
+"q": "Writing that cannot be read is —",
+"o": [
+"illegible",
+"ineligible",
+"invisible"
+],
+"a": 0
+},
+{
+"q": "He is ineligible _____ the post.",
+"o": [
+"for",
+"of",
+"to"
+],
+"a": 0
+}
+],
+"mem": "IN-ELIGIBLE → ‘ইলেকশনে’ দাঁড়ানোর যোগ্য নয়; ILLEGIBLE → ‘লেখা’ (legible) পড়া যায় না।"
+},
+"o-ornithology": {
+"core": {
+"en": "The scientific study of birds.",
+"bn": "অর্থাৎ, পক্ষিবিদ্যা — পাখি সম্পর্কে বৈজ্ঞানিক অধ্যয়ন।"
+},
+"ctx": [
+{
+"ic": "🐦",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"She studies ornithology at university.",
+"Ornithology explains bird migration."
+],
+"bn": "পক্ষিবিদ্যা পাখির পরিযান ব্যাখ্যা করে।"
+},
+{
+"ic": "🦆",
+"t": "Migratory birds",
+"tb": "অতিথি পাখি",
+"ex": [
+"Ornithologists count migratory birds at Tanguar Haor.",
+"Winter brings ornithologists to Baikka Beel."
+],
+"bn": "পক্ষিবিদেরা টাঙ্গুয়ার হাওরে অতিথি পাখি গণনা করেন।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Ornithology (birds), entomology (insects), ichthyology (fish).",
+"Herpetology studies reptiles."
+],
+"bn": "ইকথিওলজি = মৎস্যবিদ্যা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ornithology",
+"পক্ষিবিদ্যা",
+"birds"
+],
+[
+"entomology",
+"কীটতত্ত্ব",
+"insects"
+],
+[
+"ichthyology",
+"মৎস্যবিজ্ঞান",
+"fish"
+],
+[
+"zoology",
+"প্রাণিবিদ্যা",
+"animals"
+]
+],
+"ex": [
+[
+"Ichthyology is the study of fish.",
+"ইকথিওলজি মাছ বিষয়ক বিদ্যা।"
+]
+],
+"note": "ORNITHO (পাখি) + LOGY (বিদ্যা)। Person: ornithologist।"
+},
+"pat": {
+"rows": [
+[
+"study/research in ornithology",
+"research in ornithology"
+]
+],
+"tip": "Person: ornithologist।",
+"forms": [
+[
+"Noun (field)",
+"ornithology"
+],
+[
+"Person",
+"ornithologist"
+]
+]
+},
+"err": [
+[
+"Ornithology is the study of insects.",
+"Entomology is the study of insects.",
+"অর্থ।"
+],
+[
+"ornitology",
+"ornithology",
+"বানান (th)।"
+]
+],
+"acad": [
+[
+"Ornithologists warn that wetland loss threatens migratory birds in Bangladesh.",
+"পক্ষিবিদেরা সতর্ক করেন, জলাভূমি হ্রাস বাংলাদেশে অতিথি পাখিকে হুমকিতে ফেলছে।"
+],
+[
+"Citizen science projects contribute data to ornithology.",
+"নাগরিক-বিজ্ঞান প্রকল্প পক্ষিবিদ্যায় তথ্য যোগ করে।"
+]
+],
+"test": [
+{
+"q": "Study of birds —",
+"o": [
+"ornithology",
+"entomology",
+"ichthyology"
+],
+"a": 0
+},
+{
+"q": "Study of fish —",
+"o": [
+"ichthyology",
+"ornithology",
+"herpetology"
+],
+"a": 0
+},
+{
+"q": "Person who studies birds —",
+"o": [
+"ornithologist",
+"entomologist",
+"zoologist"
+],
+"a": 0
+}
+],
+"mem": "ORNITHO ≈ ‘অর্ণব-থো’ — আকাশ-সাগরে পাখি 🐦।"
+},
+"o-entomology": {
+"core": {
+"en": "The scientific study of insects.",
+"bn": "অর্থাৎ, কীটতত্ত্ব — পোকামাকড় সম্পর্কে বৈজ্ঞানিক অধ্যয়ন।"
+},
+"ctx": [
+{
+"ic": "🐛",
+"t": "Agriculture",
+"tb": "কৃষি",
+"ex": [
+"Entomology helps control crop pests.",
+"Agricultural entomologists study rice pests."
+],
+"bn": "কীটতত্ত্ব ফসলের পোকা দমনে সাহায্য করে।"
+},
+{
+"ic": "🦟",
+"t": "Public health",
+"tb": "জনস্বাস্থ্য",
+"ex": [
+"Medical entomology studies mosquitoes.",
+"Entomologists track the Aedes mosquito."
+],
+"bn": "কীটতত্ত্ববিদেরা এডিস মশা পর্যবেক্ষণ করেন।"
+},
+{
+"ic": "📝",
+"t": "Exam trap",
+"tb": "পরীক্ষার ফাঁদ",
+"ex": [
+"Entomology (insects) ≠ etymology (word origins).",
+"Many students confuse the two."
+],
+"bn": "entomology আর etymology গুলিয়ে ফেলো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"entomology",
+"কীটতত্ত্ব",
+"insects"
+],
+[
+"etymology",
+"শব্দের উৎপত্তিতত্ত্ব",
+"words"
+],
+[
+"ornithology",
+"পক্ষিবিদ্যা",
+"birds"
+],
+[
+"apiculture",
+"মৌমাছি পালন",
+"bees"
+]
+],
+"ex": [
+[
+"Apiculture produces honey.",
+"মৌমাছি পালন থেকে মধু হয়।"
+]
+],
+"note": "ENTOMO (পোকা) + LOGY। ENtomology — ‘EN’ = insect; ETymology — ‘ET’ = word।"
+},
+"pat": {
+"rows": [
+[
+"agricultural/medical entomology",
+"medical entomology"
+]
+],
+"tip": "Person: entomologist।",
+"forms": [
+[
+"Noun (field)",
+"entomology"
+],
+[
+"Person",
+"entomologist"
+]
+]
+},
+"err": [
+[
+"Entomology is the study of word origins.",
+"Etymology is the study of word origins.",
+"ফাঁদ।"
+],
+[
+"entomolgy",
+"entomology",
+"বানান।"
+]
+],
+"acad": [
+[
+"Medical entomologists play a vital role in controlling dengue outbreaks.",
+"ডেঙ্গু প্রাদুর্ভাব নিয়ন্ত্রণে চিকিৎসা কীটতত্ত্ববিদদের গুরুত্বপূর্ণ ভূমিকা রয়েছে।"
+],
+[
+"Integrated pest management relies on entomology to reduce pesticide use.",
+"সমন্বিত বালাই ব্যবস্থাপনা কীটনাশক কমাতে কীটতত্ত্বের ওপর নির্ভর করে।"
+]
+],
+"test": [
+{
+"q": "Study of insects —",
+"o": [
+"entomology",
+"etymology",
+"ornithology"
+],
+"a": 0
+},
+{
+"q": "Study of word origins —",
+"o": [
+"etymology",
+"entomology",
+"ecology"
+],
+"a": 0
+},
+{
+"q": "Who tracks the Aedes mosquito?",
+"o": [
+"entomologists",
+"etymologists",
+"geologists"
+],
+"a": 0
+}
+],
+"mem": "ENTOMOLOGY = ‘ANT’-এর মতো শোনায় → পিঁপড়া, পোকা 🐜।"
+},
+"o-genetics": {
+"core": {
+"en": "The science of heredity — how characteristics are passed from parents to offspring.",
+"bn": "অর্থাৎ, বংশগতিবিদ্যা — পিতামাতা থেকে সন্তানে বৈশিষ্ট্য কীভাবে সঞ্চারিত হয়, তার বিজ্ঞান।"
+},
+"ctx": [
+{
+"ic": "🧬",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"Gregor Mendel is called the father of genetics.",
+"Genetics explains why children resemble parents."
+],
+"bn": "গ্রেগর মেন্ডেলকে বংশগতিবিদ্যার জনক বলা হয়।"
+},
+{
+"ic": "🌾",
+"t": "Agriculture",
+"tb": "কৃষি",
+"ex": [
+"Genetics helped develop salt-tolerant rice.",
+"Scientists decoded the jute genome."
+],
+"bn": "বিজ্ঞানীরা পাটের জিনোম উন্মোচন করেন।"
+},
+{
+"ic": "🏥",
+"t": "Medicine",
+"tb": "চিকিৎসা",
+"ex": [
+"Some diseases have a genetic cause.",
+"Thalassaemia is a genetic disorder."
+],
+"bn": "থ্যালাসেমিয়া একটি বংশগত রোগ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"genetics",
+"বংশগতিবিদ্যা",
+"heredity"
+],
+[
+"genealogy",
+"বংশতালিকা-চর্চা",
+"family tree"
+],
+[
+"genomics",
+"জিনোম বিজ্ঞান",
+"DNA"
+],
+[
+"eugenics",
+"সুপ্রজননবিদ্যা (বিতর্কিত)",
+"history"
+]
+],
+"ex": [
+[
+"Genealogy traces family history.",
+"বংশতালিকা-চর্চা পারিবারিক ইতিহাস খুঁজে বের করে।"
+]
+],
+"note": "GENE (জিন) → genetics; adjective genetic।"
+},
+"pat": {
+"rows": [
+[
+"genetics (uncountable, singular verb)",
+"Genetics is a vast subject."
+]
+],
+"tip": "-ics বিষয়গুলো একবচন ক্রিয়া নেয়: Genetics is…",
+"forms": [
+[
+"Noun",
+"genetics"
+],
+[
+"Adjective",
+"genetic"
+],
+[
+"Person",
+"geneticist"
+]
+]
+},
+"err": [
+[
+"Genetics are a difficult subject.",
+"Genetics is a difficult subject.",
+"একবচন।"
+],
+[
+"Genetics is the study of family trees.",
+"Genealogy is the study of family trees.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"Bangladeshi scientists used genetics to decode the jute genome.",
+"বাংলাদেশি বিজ্ঞানীরা বংশগতিবিদ্যা ব্যবহার করে পাটের জিনোম উন্মোচন করেছেন।"
+],
+[
+"Advances in genetics are improving disease diagnosis.",
+"বংশগতিবিদ্যার অগ্রগতি রোগনির্ণয় উন্নত করছে।"
+]
+],
+"test": [
+{
+"q": "The science of heredity —",
+"o": [
+"genetics",
+"genealogy",
+"geology"
+],
+"a": 0
+},
+{
+"q": "Father of genetics —",
+"o": [
+"Gregor Mendel",
+"Charles Darwin",
+"Louis Pasteur"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"Genetics is interesting.",
+"Genetics are interesting.",
+"Genetic is interesting."
+],
+"a": 0
+}
+],
+"mem": "GENE (জিন) → বাবা-মায়ের জিন সন্তানে = GENETICS 🧬।"
+},
+"o-etymology": {
+"core": {
+"en": "The study of the origin and history of words.",
+"bn": "অর্থাৎ, শব্দের উৎপত্তিতত্ত্ব — শব্দের উৎস ও ইতিহাস বিষয়ক বিদ্যা।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Words",
+"tb": "শব্দ",
+"ex": [
+"The etymology of ‘bungalow’ is Bengali.",
+"Dictionaries give the etymology of words."
+],
+"bn": "‘বাংলো’ শব্দের উৎস বাংলা।"
+},
+{
+"ic": "🌏",
+"t": "Borrowing",
+"tb": "ঋণশব্দ",
+"ex": [
+"‘Jungle’ and ‘shampoo’ have Indian etymologies.",
+"Etymology shows how languages borrow."
+],
+"bn": "ব্যুৎপত্তি দেখায় ভাষা কীভাবে শব্দ ধার নেয়।"
+},
+{
+"ic": "📝",
+"t": "Exam trap",
+"tb": "পরীক্ষার ফাঁদ",
+"ex": [
+"Etymology (words) ≠ entomology (insects).",
+"Learning etymology helps with vocabulary."
+],
+"bn": "ব্যুৎপত্তি জানা শব্দভান্ডার বাড়াতে সাহায্য করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"etymology",
+"শব্দের উৎপত্তিতত্ত্ব",
+"words"
+],
+[
+"entomology",
+"কীটতত্ত্ব",
+"insects"
+],
+[
+"philology",
+"ভাষাতত্ত্ব (ঐতিহাসিক)",
+"languages"
+],
+[
+"phonetics",
+"ধ্বনিবিজ্ঞান",
+"sounds"
+]
+],
+"ex": [
+[
+"Phonetics studies speech sounds.",
+"ধ্বনিবিজ্ঞান উচ্চারিত ধ্বনি নিয়ে আলোচনা করে।"
+]
+],
+"note": "ETYMON (প্রকৃত অর্থ) + LOGY। বাংলায় ‘ব্যুৎপত্তি’।"
+},
+"pat": {
+"rows": [
+[
+"the etymology of + word",
+"the etymology of ‘loot’"
+]
+],
+"tip": "Person: etymologist।",
+"forms": [
+[
+"Noun",
+"etymology"
+],
+[
+"Adjective",
+"etymological"
+],
+[
+"Person",
+"etymologist"
+]
+]
+},
+"err": [
+[
+"Etymology is the study of insects.",
+"Entomology is the study of insects.",
+"ফাঁদ।"
+],
+[
+"etimology",
+"etymology",
+"বানান।"
+]
+],
+"acad": [
+[
+"Etymology shows that English has borrowed words like ‘loot’ and ‘bungalow’ from South Asia.",
+"ব্যুৎপত্তি দেখায়, ইংরেজি দক্ষিণ এশিয়া থেকে ‘লুট’ ও ‘বাংলো’র মতো শব্দ ধার নিয়েছে।"
+],
+[
+"Knowing etymology helps students guess the meaning of new words.",
+"ব্যুৎপত্তি জানা শিক্ষার্থীদের নতুন শব্দের অর্থ অনুমানে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "Study of the origin of words —",
+"o": [
+"etymology",
+"entomology",
+"ecology"
+],
+"a": 0
+},
+{
+"q": "Study of insects —",
+"o": [
+"entomology",
+"etymology",
+"embryology"
+],
+"a": 0
+},
+{
+"q": "Bengali term for etymology —",
+"o": [
+"ব্যুৎপত্তি",
+"বানান",
+"ব্যাকরণ"
+],
+"a": 0
+}
+],
+"mem": "ETYMOLOGY — ‘ET’ এলিয়েন জানতে চায় শব্দ কোথা থেকে এল 👽📖।"
+},
+"o-meteorology": {
+"core": {
+"en": "The scientific study of the atmosphere and weather.",
+"bn": "অর্থাৎ, আবহাওয়াবিদ্যা — বায়ুমণ্ডল ও আবহাওয়ার বৈজ্ঞানিক অধ্যয়ন।"
+},
+"ctx": [
+{
+"ic": "🌀",
+"t": "Forecasting",
+"tb": "পূর্বাভাস",
+"ex": [
+"The Bangladesh Meteorological Department issues cyclone warnings.",
+"Meteorology helps predict storms."
+],
+"bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর ঘূর্ণিঝড় সতর্কবার্তা দেয়।"
+},
+{
+"ic": "✈️",
+"t": "Aviation",
+"tb": "বিমান চলাচল",
+"ex": [
+"Pilots rely on meteorology.",
+"Fog reports come from meteorologists."
+],
+"bn": "পাইলটেরা আবহাওয়াবিদ্যার ওপর নির্ভর করেন।"
+},
+{
+"ic": "📝",
+"t": "Exam trap",
+"tb": "পরীক্ষার ফাঁদ",
+"ex": [
+"Meteorology is about weather, not meteors.",
+"Astronomy studies meteors and stars."
+],
+"bn": "নামের মিল থাকলেও আবহাওয়াবিদ্যা উল্কা নিয়ে নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"meteorology",
+"আবহাওয়াবিদ্যা",
+"weather"
+],
+[
+"climatology",
+"জলবায়ুবিদ্যা",
+"long-term climate"
+],
+[
+"astronomy",
+"জ্যোতির্বিদ্যা",
+"stars, meteors"
+],
+[
+"seismology",
+"ভূকম্পবিদ্যা",
+"earthquakes"
+]
+],
+"ex": [
+[
+"Seismology studies earthquakes.",
+"ভূকম্পবিদ্যা ভূমিকম্প নিয়ে কাজ করে।"
+]
+],
+"note": "weather (স্বল্পমেয়াদি) = meteorology; climate (দীর্ঘমেয়াদি) = climatology।"
+},
+"pat": {
+"rows": [
+[
+"meteorology (uncountable)",
+"a degree in meteorology"
+]
+],
+"tip": "Person: meteorologist; adjective: meteorological।",
+"forms": [
+[
+"Noun",
+"meteorology"
+],
+[
+"Adjective",
+"meteorological"
+],
+[
+"Person",
+"meteorologist"
+]
+]
+},
+"err": [
+[
+"Meteorology is the study of meteors and stars.",
+"Astronomy is the study of meteors and stars.",
+"অর্থ।"
+],
+[
+"meterology",
+"meteorology",
+"বানান।"
+]
+],
+"acad": [
+[
+"Advances in meteorology have greatly reduced cyclone deaths in Bangladesh.",
+"আবহাওয়াবিদ্যার অগ্রগতি বাংলাদেশে ঘূর্ণিঝড়ে মৃত্যু উল্লেখযোগ্যভাবে কমিয়েছে।"
+],
+[
+"Farmers benefit from accurate meteorological forecasts.",
+"নির্ভুল আবহাওয়া পূর্বাভাস কৃষকদের উপকারে আসে।"
+]
+],
+"test": [
+{
+"q": "Study of weather —",
+"o": [
+"meteorology",
+"astronomy",
+"geology"
+],
+"a": 0
+},
+{
+"q": "Study of earthquakes —",
+"o": [
+"seismology",
+"meteorology",
+"ecology"
+],
+"a": 0
+},
+{
+"q": "Study of long-term climate —",
+"o": [
+"climatology",
+"meteorology",
+"cosmology"
+],
+"a": 0
+}
+],
+"mem": "METEOR (আকাশে ঘটা কিছু) → আকাশের আবহাওয়া নিয়ে বিদ্যা ☁️।"
+},
+"o-archaeology": {
+"core": {
+"en": "The study of ancient history through the excavation of sites and objects.",
+"bn": "অর্থাৎ, প্রত্নতত্ত্ব — খননকৃত স্থান ও বস্তুর মাধ্যমে প্রাচীন ইতিহাস অধ্যয়ন।"
+},
+"ctx": [
+{
+"ic": "🏺",
+"t": "Excavation",
+"tb": "খনন",
+"ex": [
+"Archaeology revealed the ruins of Mahasthangarh.",
+"Wari-Bateshwar is an important archaeological site."
+],
+"bn": "প্রত্নতত্ত্ব মহাস্থানগড়ের ধ্বংসাবশেষ উন্মোচন করেছে।"
+},
+{
+"ic": "🏛️",
+"t": "Heritage",
+"tb": "ঐতিহ্য",
+"ex": [
+"Paharpur is a World Heritage archaeological site.",
+"The Department of Archaeology protects ruins."
+],
+"bn": "পাহাড়পুর একটি বিশ্ব ঐতিহ্য প্রত্নস্থান।"
+},
+{
+"ic": "🔍",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"Archaeologists date objects using carbon dating.",
+"Archaeology connects us with our past."
+],
+"bn": "প্রত্নতাত্ত্বিকেরা কার্বন ডেটিংয়ে বস্তুর বয়স নির্ণয় করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"archaeology",
+"প্রত্নতত্ত্ব",
+"ruins"
+],
+[
+"anthropology",
+"নৃবিজ্ঞান",
+"human societies"
+],
+[
+"palaeontology",
+"জীবাশ্মবিদ্যা",
+"fossils"
+],
+[
+"history",
+"ইতিহাস",
+"written records"
+]
+],
+"ex": [
+[
+"Palaeontology studies fossils.",
+"জীবাশ্মবিদ্যা ফসিল নিয়ে গবেষণা করে।"
+]
+],
+"note": "ARCHAEO (প্রাচীন) + LOGY। AmE: archeology।"
+},
+"pat": {
+"rows": [
+[
+"archaeological + site/evidence",
+"an archaeological site"
+]
+],
+"tip": "Person: archaeologist।",
+"forms": [
+[
+"Noun",
+"archaeology"
+],
+[
+"Adjective",
+"archaeological"
+],
+[
+"Person",
+"archaeologist"
+]
+]
+},
+"err": [
+[
+"Archaeology is the study of fossils of dinosaurs.",
+"Palaeontology is the study of fossils.",
+"অর্থ।"
+],
+[
+"archeaology",
+"archaeology",
+"বানান।"
+]
+],
+"acad": [
+[
+"Archaeology at Wari-Bateshwar suggests an urban settlement over 2,000 years old.",
+"উয়ারী-বটেশ্বরের প্রত্নতত্ত্ব ২,০০০ বছরেরও পুরোনো নগর বসতির ইঙ্গিত দেয়।"
+],
+[
+"Protecting archaeological sites boosts heritage tourism.",
+"প্রত্নস্থান সংরক্ষণ ঐতিহ্য পর্যটন বাড়ায়।"
+]
+],
+"test": [
+{
+"q": "Study of ancient remains —",
+"o": [
+"archaeology",
+"anthropology",
+"astrology"
+],
+"a": 0
+},
+{
+"q": "A World Heritage archaeological site in Bangladesh —",
+"o": [
+"Paharpur",
+"Cox's Bazar",
+"Ratargul"
+],
+"a": 0
+},
+{
+"q": "Study of fossils —",
+"o": [
+"palaeontology",
+"archaeology",
+"geography"
+],
+"a": 0
+}
+],
+"mem": "ARCHAIC (প্রাচীন) → মাটির নিচের প্রাচীন জিনিস খোঁজা 🏺⛏️।"
+},
+"o-asylum": {
+"core": {
+"en": "Protection given by a country to someone who has left their own country as a refugee; a place of safety.",
+"bn": "অর্থাৎ, আশ্রয়স্থল — নিজ দেশ ছেড়ে আসা শরণার্থীকে অন্য দেশের দেওয়া সুরক্ষা; নিরাপদ আশ্রয়।"
+},
+"ctx": [
+{
+"ic": "🌍",
+"t": "Refugees",
+"tb": "শরণার্থী",
+"ex": [
+"He sought political asylum in Canada.",
+"Many refugees apply for asylum."
+],
+"bn": "সে কানাডায় রাজনৈতিক আশ্রয় চাইল।"
+},
+{
+"ic": "🏛️",
+"t": "Embassies",
+"tb": "দূতাবাস",
+"ex": [
+"He took asylum in the embassy.",
+"The country granted him asylum."
+],
+"bn": "দেশটি তাকে আশ্রয় দিল।"
+},
+{
+"ic": "🏥",
+"t": "Old use",
+"tb": "পুরোনো ব্যবহার",
+"ex": [
+"‘Lunatic asylum’ is an outdated term.",
+"Today we say ‘psychiatric hospital’."
+],
+"bn": "‘লুনাটিক অ্যাসাইলাম’ এখন সেকেলে ও অসম্মানজনক শব্দ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"asylum",
+"আশ্রয়",
+"refugee"
+],
+[
+"refuge",
+"আশ্রয়স্থল",
+"storm"
+],
+[
+"sanctuary",
+"অভয়ারণ্য; নিরাপদ আশ্রয়",
+"birds"
+],
+[
+"deportation / expulsion",
+"বিতাড়ন (বিপরীত)",
+"migrant"
+]
+],
+"ex": [
+[
+"The island is a bird sanctuary.",
+"দ্বীপটি পাখির অভয়ারণ্য।"
+]
+],
+"note": "asylum seeker = আশ্রয়প্রার্থী।"
+},
+"pat": {
+"rows": [
+[
+"seek/grant/give asylum",
+"grant asylum"
+],
+[
+"political asylum",
+"political asylum"
+]
+],
+"tip": "Uncountable (সাধারণত)।",
+"forms": [
+[
+"Noun",
+"asylum"
+]
+]
+},
+"err": [
+[
+"He was granted an asylum.",
+"He was granted asylum.",
+"article ছাড়া।"
+],
+[
+"asilum",
+"asylum",
+"বানান।"
+]
+],
+"acad": [
+[
+"Bangladesh has provided humanitarian refuge to over a million Rohingya people.",
+"বাংলাদেশ দশ লাখের বেশি রোহিঙ্গাকে মানবিক আশ্রয় দিয়েছে।"
+],
+[
+"International law protects the right to seek asylum from persecution.",
+"আন্তর্জাতিক আইন নিপীড়ন থেকে বাঁচতে আশ্রয় চাওয়ার অধিকার রক্ষা করে।"
+]
+],
+"test": [
+{
+"q": "Protection given to a refugee —",
+"o": [
+"asylum",
+"exile",
+"asylum only for criminals"
+],
+"a": 0
+},
+{
+"q": "He sought political _____.",
+"o": [
+"asylum",
+"asylums",
+"an asylum"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"deportation",
+"refuge",
+"sanctuary"
+],
+"a": 0
+}
+],
+"mem": "A (না) + SYLUM (ধরে নেওয়া) → যেখানে কেউ তোমাকে ধরতে পারবে না = আশ্রয় 🛡️।"
+},
+"o-hedonist": {
+"core": {
+"en": "One who believes that pleasure is the most important thing in life.",
+"bn": "অর্থাৎ, সুখবাদী — যে মনে করে আনন্দ বা ভোগই জীবনের প্রধান লক্ষ্য।"
+},
+"ctx": [
+{
+"ic": "🍷",
+"t": "Lifestyle",
+"tb": "জীবনধারা",
+"ex": [
+"He is a hedonist who lives for pleasure.",
+"Hedonists spend money freely."
+],
+"bn": "সে ভোগবাদী — শুধু আনন্দের জন্য বাঁচে।"
+},
+{
+"ic": "📚",
+"t": "Philosophy",
+"tb": "দর্শন",
+"ex": [
+"Epicurus is linked with hedonism.",
+"Charvaka philosophy has hedonist ideas."
+],
+"bn": "চার্বাক দর্শনে সুখবাদী চিন্তা আছে।"
+},
+{
+"ic": "⚖️",
+"t": "Contrast",
+"tb": "তুলনা",
+"ex": [
+"A hedonist seeks pleasure; an ascetic avoids it.",
+"A stoic is indifferent; a hedonist indulges."
+],
+"bn": "সুখবাদী ভোগ খোঁজে; সন্ন্যাসী তা এড়ায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hedonist",
+"সুখবাদী",
+"pleasure"
+],
+[
+"epicure",
+"ভোজনরসিক",
+"fine food"
+],
+[
+"sybarite",
+"বিলাসী",
+"luxury"
+],
+[
+"ascetic / stoic",
+"সংযমী সন্ন্যাসী / নির্বিকার (বিপরীত)",
+"monk"
+]
+],
+"ex": [
+[
+"The monk lived as an ascetic.",
+"সন্ন্যাসী কৃচ্ছ্রসাধনায় জীবন কাটালেন।"
+]
+],
+"note": "HEDONE (আনন্দ — গ্রিক)। Noun: hedonism।"
+},
+"pat": {
+"rows": [
+[
+"a hedonist",
+"He is a hedonist."
+]
+],
+"tip": "Adjective: hedonistic।",
+"forms": [
+[
+"Noun (person)",
+"hedonist"
+],
+[
+"Noun",
+"hedonism"
+],
+[
+"Adjective",
+"hedonistic"
+]
+]
+},
+"err": [
+[
+"The hedonist monk avoided every pleasure.",
+"The ascetic monk avoided every pleasure.",
+"বিপরীত।"
+],
+[
+"hedonest",
+"hedonist",
+"বানান।"
+]
+],
+"acad": [
+[
+"Consumer culture is sometimes criticised as hedonistic.",
+"ভোগবাদী সংস্কৃতিকে কখনো কখনো সুখবাদী বলে সমালোচনা করা হয়।"
+],
+[
+"Philosophers debate whether a hedonist life leads to true happiness.",
+"সুখবাদী জীবন প্রকৃত সুখ আনে কি না, তা নিয়ে দার্শনিকেরা বিতর্ক করেন।"
+]
+],
+"test": [
+{
+"q": "One who lives for pleasure —",
+"o": [
+"hedonist",
+"ascetic",
+"stoic"
+],
+"a": 0
+},
+{
+"q": "One who avoids pleasures for spiritual reasons —",
+"o": [
+"ascetic",
+"hedonist",
+"epicure"
+],
+"a": 0
+},
+{
+"q": "Noun form:",
+"o": [
+"hedonism",
+"hedonity",
+"hedonistry"
+],
+"a": 0
+}
+],
+"mem": "HEDONIST ≈ ‘হে, ডান!’ — আনন্দ করো, যা ইচ্ছা করো 🎉।"
+},
+"o-platitude": {
+"core": {
+"en": "A remark that has been used too often to be interesting or meaningful.",
+"bn": "অর্থাৎ, গতানুগতিক মন্তব্য — বহুবার বলায় নতুনত্ব বা অর্থ হারানো কথা।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speeches",
+"tb": "বক্তৃতা",
+"ex": [
+"His speech was full of platitudes.",
+"Politicians often speak in platitudes."
+],
+"bn": "তার বক্তৃতা ছিল গতানুগতিক কথায় ভরা।"
+},
+{
+"ic": "💬",
+"t": "Comfort",
+"tb": "সান্ত্বনা",
+"ex": [
+"‘Time heals all wounds’ is a platitude.",
+"She was tired of hearing platitudes."
+],
+"bn": "‘সময় সব ক্ষত সারায়’ — এটা গতানুগতিক কথা।"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Avoid platitudes in your essay.",
+"Examiners dislike essays full of platitudes."
+],
+"bn": "রচনায় গতানুগতিক বাক্য এড়িয়ে চলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"platitude",
+"গতানুগতিক মন্তব্য",
+"speech"
+],
+[
+"cliché",
+"বহুব্যবহৃত বুলি",
+"phrase"
+],
+[
+"truism",
+"স্বতঃসিদ্ধ সত্য",
+"statement"
+],
+[
+"original insight",
+"মৌলিক অন্তর্দৃষ্টি (বিপরীত)",
+"idea"
+]
+],
+"ex": [
+[
+"‘Last but not least’ is a cliché.",
+"‘সবশেষে কিন্তু কম নয়’ একটি গৎবাঁধা বুলি।"
+]
+],
+"note": "Adjective: platitudinous।"
+},
+"pat": {
+"rows": [
+[
+"(full of) platitudes",
+"speak in platitudes"
+]
+],
+"tip": "বহুবচনে বেশি: platitudes।",
+"forms": [
+[
+"Noun",
+"platitude"
+]
+]
+},
+"err": [
+[
+"His original and fresh idea was a platitude.",
+"His stale remark was a platitude.",
+"বিরোধ।"
+],
+[
+"plattitude",
+"platitude",
+"বানান।"
+]
+],
+"acad": [
+[
+"Policy documents should offer concrete targets, not platitudes.",
+"নীতিপত্রে গতানুগতিক কথা নয়, সুনির্দিষ্ট লক্ষ্য থাকা উচিত।"
+],
+[
+"Good essays replace platitudes with evidence and examples.",
+"ভালো রচনায় গতানুগতিক কথার বদলে প্রমাণ ও উদাহরণ থাকে।"
+]
+],
+"test": [
+{
+"q": "A dull, overused remark —",
+"o": [
+"platitude",
+"proverb",
+"paradox"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"cliché",
+"insight",
+"innovation"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"original insight",
+"truism",
+"cliché"
+],
+"a": 0
+}
+],
+"mem": "PLAT (সমতল — plate) → সমতল, স্বাদহীন কথা 🍽️।"
+},
+"o-pseudonym": {
+"core": {
+"en": "A false name used by a writer instead of their real name; pen name.",
+"bn": "অর্থাৎ, ছদ্মনাম — লেখক আসল নামের বদলে যে নাম ব্যবহার করেন।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Bengali writers",
+"tb": "বাংলা লেখক",
+"ex": [
+"‘Banaphool’ was the pseudonym of Balai Chand Mukhopadhyay.",
+"Pyarichand Mitra wrote under the pseudonym ‘Tekchand Thakur’."
+],
+"bn": "‘বনফুল’ বলাইচাঁদ মুখোপাধ্যায়ের ছদ্মনাম।"
+},
+{
+"ic": "🌍",
+"t": "World writers",
+"tb": "বিশ্বসাহিত্য",
+"ex": [
+"‘Mark Twain’ is a pseudonym.",
+"George Orwell's real name was Eric Blair."
+],
+"bn": "জর্জ অরওয়েলের আসল নাম এরিক ব্লেয়ার।"
+},
+{
+"ic": "💻",
+"t": "Online",
+"tb": "অনলাইন",
+"ex": [
+"Many bloggers use pseudonyms.",
+"He posted under a pseudonym."
+],
+"bn": "অনেক ব্লগার ছদ্মনাম ব্যবহার করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pseudonym",
+"ছদ্মনাম",
+"writer"
+],
+[
+"pen name",
+"লেখনাম",
+"author"
+],
+[
+"alias",
+"অন্য নাম (প্রায়ই অপরাধী)",
+"criminal"
+],
+[
+"real name",
+"আসল নাম (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"The thief used several aliases.",
+"চোরটি কয়েকটি ভিন্ন নাম ব্যবহার করত।"
+]
+],
+"note": "PSEUDO (মিথ্যা) + NYM (নাম)। p নীরব: ‘সিউডোনিম’।"
+},
+"pat": {
+"rows": [
+[
+"write under a pseudonym",
+"wrote under a pseudonym"
+]
+],
+"tip": "under + pseudonym।",
+"forms": [
+[
+"Noun",
+"pseudonym"
+]
+]
+},
+"err": [
+[
+"He wrote in a pseudonym.",
+"He wrote under a pseudonym.",
+"under।"
+],
+[
+"suedonym",
+"pseudonym",
+"বানান (ps)।"
+]
+],
+"acad": [
+[
+"Writers in colonial times sometimes used pseudonyms to avoid censorship.",
+"ঔপনিবেশিক আমলে লেখকেরা কখনো সেন্সরশিপ এড়াতে ছদ্মনাম ব্যবহার করতেন।"
+],
+[
+"Online pseudonyms can protect privacy but also enable abuse.",
+"অনলাইন ছদ্মনাম গোপনীয়তা রক্ষা করে, আবার অপব্যবহারের সুযোগও দেয়।"
+]
+],
+"test": [
+{
+"q": "A false name used by a writer —",
+"o": [
+"pseudonym",
+"synonym",
+"antonym"
+],
+"a": 0
+},
+{
+"q": "‘Banaphool’ is the pseudonym of —",
+"o": [
+"Balai Chand Mukhopadhyay",
+"Rabindranath Tagore",
+"Sarat Chandra"
+],
+"a": 0
+},
+{
+"q": "He wrote _____ a pseudonym.",
+"o": [
+"under",
+"in",
+"with"
+],
+"a": 0
+}
+],
+"mem": "PSEUDO (নকল) + NYM (নাম) = নকল নাম ✍️🎭।"
+},
+"o-adjourn": {
+"core": {
+"en": "To stop a meeting, trial or session for a period of time, intending to continue later.",
+"bn": "অর্থাৎ, মুলতবি করা — সভা, বিচার বা অধিবেশন সাময়িকভাবে বন্ধ রেখে পরে আবার চালানোর সিদ্ধান্ত।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"The Speaker adjourned the session till Sunday.",
+"Parliament was adjourned sine die."
+],
+"bn": "স্পিকার রবিবার পর্যন্ত অধিবেশন মুলতবি করলেন।"
+},
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The court adjourned the hearing.",
+"The trial was adjourned for a week."
+],
+"bn": "আদালত শুনানি মুলতবি করলেন।"
+},
+{
+"ic": "🗂️",
+"t": "Meetings",
+"tb": "সভা",
+"ex": [
+"The meeting was adjourned for lunch.",
+"Let's adjourn and meet tomorrow."
+],
+"bn": "দুপুরের খাবারের জন্য সভা মুলতবি হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adjourn",
+"মুলতবি করা",
+"session, hearing"
+],
+[
+"postpone",
+"পিছিয়ে দেওয়া (শুরুর আগে)",
+"exam"
+],
+[
+"prorogue",
+"(সংসদ) অধিবেশন সমাপ্ত করা",
+"Parliament"
+],
+[
+"resume / convene",
+"পুনরায় শুরু / আহ্বান করা (বিপরীত)",
+"session"
+]
+],
+"ex": [
+[
+"The exam was postponed.",
+"পরীক্ষা পিছিয়ে দেওয়া হলো।"
+]
+],
+"note": "adjourn (শুরু হওয়ার পর থামানো) vs postpone (শুরুর আগেই পেছানো)। sine die = অনির্দিষ্টকালের জন্য।"
+},
+"pat": {
+"rows": [
+[
+"adjourn + meeting/session (till/until …)",
+"adjourn till Sunday"
+],
+[
+"be adjourned sine die",
+"adjourned sine die"
+]
+],
+"tip": "Noun: adjournment।",
+"forms": [
+[
+"Verb",
+"adjourn / adjourned"
+],
+[
+"Noun",
+"adjournment"
+]
+]
+},
+"err": [
+[
+"The exam, not yet started, was adjourned.",
+"The exam was postponed.",
+"শুরুর আগে = postpone।"
+],
+[
+"adjurn",
+"adjourn",
+"বানান।"
+]
+],
+"acad": [
+[
+"Frequent adjournments delay justice in lower courts.",
+"ঘন ঘন মুলতবি নিম্ন আদালতে বিচার বিলম্বিত করে।"
+],
+[
+"The session was adjourned after the budget was passed.",
+"বাজেট পাসের পর অধিবেশন মুলতবি করা হয়।"
+]
+],
+"test": [
+{
+"q": "To stop a meeting to continue later —",
+"o": [
+"adjourn",
+"abandon",
+"abolish"
+],
+"a": 0
+},
+{
+"q": "‘Sine die’ means —",
+"o": [
+"without a fixed date",
+"today",
+"forever"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"resume",
+"postpone",
+"suspend"
+],
+"a": 0
+}
+],
+"mem": "AD (দিকে) + JOURN (দিন — journal) → অন্য দিনের দিকে ঠেলে দেওয়া 📅।"
+},
+"o-utopia": {
+"core": {
+"en": "An imaginary place or state where everything is perfect.",
+"bn": "অর্থাৎ, কাল্পনিক আদর্শ রাষ্ট্র — এমন কল্পিত স্থান যেখানে সবকিছু নিখুঁত।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Thomas More wrote ‘Utopia’ in 1516.",
+"Begum Rokeya's ‘Sultana's Dream’ describes a feminist utopia."
+],
+"bn": "বেগম রোকেয়ার ‘সুলতানার স্বপ্ন’ এক নারীবাদী আদর্শ সমাজের কল্পনা।"
+},
+{
+"ic": "💭",
+"t": "Ideals",
+"tb": "আদর্শ",
+"ex": [
+"A society without crime is a utopia.",
+"Their plan is a utopian dream."
+],
+"bn": "তাদের পরিকল্পনা এক অবাস্তব স্বপ্ন।"
+},
+{
+"ic": "⚖️",
+"t": "Contrast",
+"tb": "বৈপরীত্য",
+"ex": [
+"Orwell's ‘1984’ is a dystopia.",
+"Utopia is perfect; dystopia is nightmarish."
+],
+"bn": "অরওয়েলের ‘১৯৮৪’ এক দুঃস্বপ্নের সমাজ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"utopia",
+"আদর্শ কাল্পনিক রাষ্ট্র",
+"Thomas More"
+],
+[
+"dystopia",
+"দুঃস্বপ্নের সমাজ (বিপরীত)",
+"1984"
+],
+[
+"paradise",
+"স্বর্গ",
+"heaven"
+],
+[
+"Shangri-La",
+"কল্পিত স্বর্গরাজ্য",
+"Himalaya"
+]
+],
+"ex": [
+[
+"‘Brave New World’ is a dystopian novel.",
+"‘ব্রেভ নিউ ওয়ার্ল্ড’ একটি ডিস্টোপিয়ান উপন্যাস।"
+]
+],
+"note": "OU (নেই) + TOPOS (স্থান) = যে স্থান নেই। Adjective: utopian (অবাস্তব)।"
+},
+"pat": {
+"rows": [
+[
+"a utopia",
+"dream of a utopia"
+],
+[
+"utopian + dream/idea",
+"a utopian idea"
+]
+],
+"tip": "a utopia (an নয় — উচ্চারণ ‘ইউ’)।",
+"forms": [
+[
+"Noun",
+"utopia"
+],
+[
+"Adjective",
+"utopian"
+]
+]
+},
+"err": [
+[
+"an utopia",
+"a utopia",
+"উচ্চারণ ‘ইউ’।"
+],
+[
+"Orwell's ‘1984’ describes a utopia.",
+"Orwell's ‘1984’ describes a dystopia.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Begum Rokeya imagined a utopia where women led science and society.",
+"বেগম রোকেয়া এমন এক আদর্শ সমাজের কল্পনা করেছিলেন, যেখানে নারী বিজ্ঞান ও সমাজের নেতৃত্ব দেয়।"
+],
+[
+"Policymakers must balance utopian goals with practical realities.",
+"নীতিনির্ধারকদের আদর্শবাদী লক্ষ্য ও বাস্তবতার মধ্যে ভারসাম্য রাখতে হয়।"
+]
+],
+"test": [
+{
+"q": "An imaginary perfect place —",
+"o": [
+"utopia",
+"dystopia",
+"colony"
+],
+"a": 0
+},
+{
+"q": "Who wrote ‘Utopia’?",
+"o": [
+"Thomas More",
+"George Orwell",
+"Shakespeare"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"dystopia",
+"paradise",
+"Shangri-La"
+],
+"a": 0
+}
+],
+"mem": "U-TOPIA = ‘নো-প্লেস’ — এমন জায়গা যা আসলে নেই 🏝️✨।"
+},
+"o-oligarchy": {
+"core": {
+"en": "A form of government in which power is held by a small group of people.",
+"bn": "অর্থাৎ, গোষ্ঠীতন্ত্র — অল্প কয়েকজনের হাতে রাষ্ট্রক্ষমতা কেন্দ্রীভূত এমন শাসনব্যবস্থা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Government",
+"tb": "সরকার",
+"ex": [
+"The country was ruled by an oligarchy.",
+"Oligarchy limits citizens' voice."
+],
+"bn": "দেশটি গোষ্ঠীতন্ত্রে শাসিত ছিল।"
+},
+{
+"ic": "💰",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"A business oligarchy controls the market.",
+"Oligarchs influence politics."
+],
+"bn": "একটি ব্যবসায়ী গোষ্ঠী বাজার নিয়ন্ত্রণ করে।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Monarchy (one), oligarchy (few), democracy (people).",
+"Autocracy is rule by one person."
+],
+"bn": "রাজতন্ত্র, গোষ্ঠীতন্ত্র, গণতন্ত্র — শাসনের ধরন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"oligarchy",
+"গোষ্ঠীতন্ত্র",
+"few rulers"
+],
+[
+"monarchy",
+"রাজতন্ত্র",
+"king"
+],
+[
+"autocracy",
+"স্বৈরতন্ত্র",
+"one person"
+],
+[
+"democracy",
+"গণতন্ত্র (বিপরীত ভাব)",
+"people"
+]
+],
+"ex": [
+[
+"Democracy is government by the people.",
+"গণতন্ত্র হলো জনগণের শাসন।"
+]
+],
+"note": "OLIGOS (অল্প) + ARCHY (শাসন)। -archy পরিবার: anarchy, hierarchy, patriarchy।"
+},
+"pat": {
+"rows": [
+[
+"an oligarchy",
+"ruled by an oligarchy"
+]
+],
+"tip": "Person: oligarch।",
+"forms": [
+[
+"Noun",
+"oligarchy"
+],
+[
+"Person",
+"oligarch"
+]
+]
+},
+"err": [
+[
+"Oligarchy means rule by the people.",
+"Democracy means rule by the people.",
+"অর্থ।"
+],
+[
+"oligarky",
+"oligarchy",
+"বানান।"
+]
+],
+"acad": [
+[
+"When wealth and power concentrate, democracy can slide towards oligarchy.",
+"সম্পদ ও ক্ষমতা কেন্দ্রীভূত হলে গণতন্ত্র গোষ্ঠীতন্ত্রের দিকে সরে যেতে পারে।"
+],
+[
+"Strong institutions prevent economic oligarchies from capturing the state.",
+"শক্তিশালী প্রতিষ্ঠান অর্থনৈতিক গোষ্ঠীকে রাষ্ট্র দখল করা থেকে বিরত রাখে।"
+]
+],
+"test": [
+{
+"q": "Rule by a few —",
+"o": [
+"oligarchy",
+"monarchy",
+"democracy"
+],
+"a": 0
+},
+{
+"q": "Rule by one absolute ruler —",
+"o": [
+"autocracy",
+"oligarchy",
+"anarchy"
+],
+"a": 0
+},
+{
+"q": "Absence of government —",
+"o": [
+"anarchy",
+"oligarchy",
+"bureaucracy"
+],
+"a": 0
+}
+],
+"mem": "OLIGO ≈ ‘অল্প’ (OLI-GO = অল্প কয়েকজন) + ARCHY (শাসন)।"
+},
+"o-armistice": {
+"core": {
+"en": "An agreement between warring sides to stop fighting for a time; truce.",
+"bn": "অর্থাৎ, যুদ্ধবিরতি — যুদ্ধরত পক্ষগুলোর মধ্যে লড়াই থামানোর চুক্তি।"
+},
+"ctx": [
+{
+"ic": "🕊️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The armistice ending World War I was signed in 1918.",
+"The Korean armistice was signed in 1953."
+],
+"bn": "১৯১৮ সালে প্রথম বিশ্বযুদ্ধ অবসানের যুদ্ধবিরতি চুক্তি সই হয়।"
+},
+{
+"ic": "⚔️",
+"t": "Conflicts",
+"tb": "সংঘাত",
+"ex": [
+"Both sides agreed to an armistice.",
+"The armistice broke down after a week."
+],
+"bn": "এক সপ্তাহ পর যুদ্ধবিরতি ভেঙে পড়ল।"
+},
+{
+"ic": "🤝",
+"t": "Diplomacy",
+"tb": "কূটনীতি",
+"ex": [
+"The UN helped negotiate an armistice.",
+"An armistice is not a peace treaty."
+],
+"bn": "যুদ্ধবিরতি আর শান্তিচুক্তি এক নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"armistice",
+"যুদ্ধবিরতি (আনুষ্ঠানিক চুক্তি)",
+"war"
+],
+[
+"truce / ceasefire",
+"সাময়িক যুদ্ধবিরতি",
+"fighting"
+],
+[
+"peace treaty",
+"শান্তিচুক্তি",
+"nations"
+],
+[
+"hostilities / war",
+"যুদ্ধবিগ্রহ (বিপরীত)",
+"countries"
+]
+],
+"ex": [
+[
+"A ceasefire was declared.",
+"যুদ্ধবিরতি ঘোষণা করা হলো।"
+]
+],
+"note": "ARMA (অস্ত্র) + STICE (থামানো)।"
+},
+"pat": {
+"rows": [
+[
+"sign/agree to an armistice",
+"sign an armistice"
+]
+],
+"tip": "11 November = Armistice Day।",
+"forms": [
+[
+"Noun",
+"armistice"
+]
+]
+},
+"err": [
+[
+"The armistice started the war.",
+"The armistice stopped the fighting.",
+"অর্থ।"
+],
+[
+"armistic",
+"armistice",
+"বানান।"
+]
+],
+"acad": [
+[
+"An armistice ends fighting but may leave political disputes unresolved.",
+"যুদ্ধবিরতি লড়াই থামায়, কিন্তু রাজনৈতিক বিরোধ অমীমাংসিত রাখতে পারে।"
+],
+[
+"UN peacekeepers, including Bangladeshi troops, monitor armistice lines worldwide.",
+"বাংলাদেশি সেনাসহ জাতিসংঘ শান্তিরক্ষীরা বিশ্বজুড়ে যুদ্ধবিরতি রেখা পর্যবেক্ষণ করেন।"
+]
+],
+"test": [
+{
+"q": "Agreement to stop fighting —",
+"o": [
+"armistice",
+"armament",
+"armada"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"truce",
+"invasion",
+"siege"
+],
+"a": 0
+},
+{
+"q": "WWI armistice was signed in —",
+"o": [
+"1918",
+"1945",
+"1914"
+],
+"a": 0
+}
+],
+"mem": "ARMS (অস্ত্র) + STICE ≈ STOP → অস্ত্র থামাও 🕊️।"
+},
+"o-horizon": {
+"core": {
+"en": "The line where the earth or sea seems to meet the sky; the limit of a person's knowledge or experience.",
+"bn": "অর্থাৎ, দিগন্ত — যেখানে পৃথিবী বা সমুদ্র আকাশের সাথে মিশে গেছে বলে মনে হয়; জ্ঞান বা অভিজ্ঞতার পরিধি।"
+},
+"ctx": [
+{
+"ic": "🌅",
+"t": "Nature",
+"tb": "প্রকৃতি",
+"ex": [
+"The sun sank below the horizon.",
+"Ships disappeared over the horizon."
+],
+"bn": "সূর্য দিগন্তের নিচে ডুবে গেল।"
+},
+{
+"ic": "📚",
+"t": "Knowledge",
+"tb": "জ্ঞান",
+"ex": [
+"Travel broadens your horizons.",
+"Reading expands our horizons."
+],
+"bn": "ভ্রমণ মানুষের দৃষ্টিভঙ্গি প্রসারিত করে।"
+},
+{
+"ic": "🔮",
+"t": "Future",
+"tb": "ভবিষ্যৎ",
+"ex": [
+"There is trouble on the horizon.",
+"New jobs are on the horizon."
+],
+"bn": "সামনে সমস্যা দেখা দিচ্ছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"horizon",
+"দিগন্ত",
+"sky, sea"
+],
+[
+"skyline",
+"আকাশরেখা (শহরের)",
+"city"
+],
+[
+"perspective",
+"দৃষ্টিভঙ্গি",
+"view"
+],
+[
+"zenith",
+"মধ্যগগন, চূড়া",
+"sun, career"
+]
+],
+"ex": [
+[
+"Dhaka's skyline is changing.",
+"ঢাকার আকাশরেখা বদলাচ্ছে।"
+]
+],
+"note": "broaden one's horizons — জ্ঞান বাড়ানো; on the horizon — আসন্ন।"
+},
+"pat": {
+"rows": [
+[
+"on/over/below the horizon",
+"below the horizon"
+],
+[
+"broaden/expand one's horizons",
+"broaden your horizons"
+]
+],
+"tip": "Adjective: horizontal (অনুভূমিক)।",
+"forms": [
+[
+"Noun",
+"horizon"
+],
+[
+"Adjective",
+"horizontal"
+]
+]
+},
+"err": [
+[
+"broaden your horizon of knowledge narrowly",
+"broaden your horizons",
+"অর্থ।"
+],
+[
+"horrizon",
+"horizon",
+"বানান।"
+]
+],
+"acad": [
+[
+"Higher education broadens students' horizons beyond their local communities.",
+"উচ্চশিক্ষা শিক্ষার্থীদের দৃষ্টিভঙ্গি স্থানীয় পরিসরের বাইরে প্রসারিত করে।"
+],
+[
+"Graduation from LDC status brings new challenges on the horizon.",
+"স্বল্পোন্নত দেশ থেকে উত্তরণ সামনে নতুন চ্যালেঞ্জ নিয়ে আসছে।"
+]
+],
+"test": [
+{
+"q": "Where earth seems to meet the sky —",
+"o": [
+"horizon",
+"zenith",
+"equator"
+],
+"a": 0
+},
+{
+"q": "‘Broaden your horizons’ means —",
+"o": [
+"widen your knowledge",
+"travel by plane",
+"look at the sky"
+],
+"a": 0
+},
+{
+"q": "Adjective form:",
+"o": [
+"horizontal",
+"horizonal",
+"horizonic"
+],
+"a": 0
+}
+],
+"mem": "সাগরপাড়ে দাঁড়িয়ে দেখা আকাশ-জলের মিলনরেখা 🌅।"
+},
+"o-hydrophobia": {
+"core": {
+"en": "Rabies (a disease caused by the bite of an infected animal, causing fear of water); also, an abnormal fear of water.",
+"bn": "অর্থাৎ, জলাতঙ্ক — সংক্রমিত প্রাণীর কামড়ে হওয়া রোগ (রেবিস), যাতে পানি দেখলে আতঙ্ক হয়; আবার পানির অস্বাভাবিক ভয়।"
+},
+"ctx": [
+{
+"ic": "🐕",
+"t": "Disease",
+"tb": "রোগ",
+"ex": [
+"Dog bites can cause hydrophobia.",
+"Hydrophobia is fatal without treatment."
+],
+"bn": "কুকুরের কামড়ে জলাতঙ্ক হতে পারে।"
+},
+{
+"ic": "💉",
+"t": "Prevention",
+"tb": "প্রতিরোধ",
+"ex": [
+"Take vaccines immediately after a dog bite.",
+"Mass dog vaccination prevents hydrophobia."
+],
+"bn": "কুকুর কামড়ালে দ্রুত টিকা নিতে হবে।"
+},
+{
+"ic": "📝",
+"t": "Exam family",
+"tb": "পরীক্ষার পরিবার",
+"ex": [
+"Hydrophobia (water), acrophobia (heights), claustrophobia (closed spaces).",
+"‘Phobia’ means fear."
+],
+"bn": "‘ফোবিয়া’ মানে ভয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hydrophobia",
+"জলাতঙ্ক",
+"water, rabies"
+],
+[
+"acrophobia",
+"উচ্চতাভীতি",
+"heights"
+],
+[
+"claustrophobia",
+"বদ্ধস্থানভীতি",
+"lifts"
+],
+[
+"xenophobia",
+"বিদেশিভীতি",
+"foreigners"
+]
+],
+"ex": [
+[
+"He avoids lifts because of claustrophobia.",
+"বদ্ধস্থানভীতির কারণে সে লিফট এড়িয়ে চলে।"
+]
+],
+"note": "HYDRO (পানি) + PHOBIA (ভয়)। BCS-এ phobia-পরিবার প্রায়ই আসে।"
+},
+"pat": {
+"rows": [
+[
+"suffer from hydrophobia",
+"suffered from hydrophobia"
+]
+],
+"tip": "চিকিৎসা-পরিভাষায় rabies।",
+"forms": [
+[
+"Noun",
+"hydrophobia"
+]
+]
+},
+"err": [
+[
+"Hydrophobia is the fear of heights.",
+"Acrophobia is the fear of heights.",
+"অর্থ।"
+],
+[
+"hydrofobia",
+"hydrophobia",
+"বানান।"
+]
+],
+"acad": [
+[
+"Mass dog vaccination has greatly reduced deaths from hydrophobia in Bangladesh.",
+"ব্যাপক কুকুর টিকাদান বাংলাদেশে জলাতঙ্কে মৃত্যু উল্লেখযোগ্যভাবে কমিয়েছে।"
+],
+[
+"Awareness about immediate treatment after animal bites can prevent hydrophobia.",
+"প্রাণীর কামড়ের পর দ্রুত চিকিৎসা নিয়ে সচেতনতা জলাতঙ্ক প্রতিরোধ করতে পারে।"
+]
+],
+"test": [
+{
+"q": "Fear of water / rabies —",
+"o": [
+"hydrophobia",
+"acrophobia",
+"claustrophobia"
+],
+"a": 0
+},
+{
+"q": "Fear of heights —",
+"o": [
+"acrophobia",
+"hydrophobia",
+"xenophobia"
+],
+"a": 0
+},
+{
+"q": "Fear of foreigners —",
+"o": [
+"xenophobia",
+"claustrophobia",
+"hydrophobia"
+],
+"a": 0
+}
+],
+"mem": "HYDRO (পানি — hydroelectric) + PHOBIA (ভয়) = পানিতে আতঙ্ক 💧😱।"
+},
+"o-extrovert": {
+"core": {
+"en": "A lively, sociable person who enjoys being with others.",
+"bn": "অর্থাৎ, বহির্মুখী — প্রাণবন্ত, মিশুক মানুষ, যে অন্যদের সঙ্গ উপভোগ করে।"
+},
+"ctx": [
+{
+"ic": "🎉",
+"t": "Personality",
+"tb": "ব্যক্তিত্ব",
+"ex": [
+"She is an extrovert who loves parties.",
+"Extroverts make friends easily."
+],
+"bn": "সে বহির্মুখী, পার্টি ভালোবাসে।"
+},
+{
+"ic": "💼",
+"t": "Careers",
+"tb": "পেশা",
+"ex": [
+"Extroverts often do well in sales.",
+"The job suits an extrovert."
+],
+"bn": "বিক্রয়ের কাজে বহির্মুখীরা প্রায়ই ভালো করে।"
+},
+{
+"ic": "📝",
+"t": "Exam pair",
+"tb": "পরীক্ষার জোড়া",
+"ex": [
+"An introvert prefers solitude.",
+"Extrovert ↔ introvert."
+],
+"bn": "অন্তর্মুখী মানুষ একাকিত্ব পছন্দ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"extrovert",
+"বহির্মুখী",
+"person"
+],
+[
+"introvert",
+"অন্তর্মুখী (বিপরীত)",
+"person"
+],
+[
+"ambivert",
+"দুই-ই মিশ্র",
+"person"
+],
+[
+"gregarious",
+"দলপ্রিয়",
+"nature"
+]
+],
+"ex": [
+[
+"He is a quiet introvert.",
+"সে চুপচাপ অন্তর্মুখী।"
+]
+],
+"note": "EXTRO (বাইরে) + VERT (ঘোরা) ↔ INTRO (ভেতরে)।"
+},
+"pat": {
+"rows": [
+[
+"an extrovert",
+"She is an extrovert."
+]
+],
+"tip": "বানানভেদ: extravert (কম প্রচলিত)।",
+"forms": [
+[
+"Noun / Adjective",
+"extrovert"
+],
+[
+"Adjective",
+"extroverted"
+]
+]
+},
+"err": [
+[
+"The extrovert hates meeting people.",
+"The introvert dislikes meeting people.",
+"বিপরীত।"
+],
+[
+"a extrovert",
+"an extrovert",
+"an।"
+]
+],
+"acad": [
+[
+"Effective teams include both extroverts and introverts.",
+"কার্যকর দলে বহির্মুখী ও অন্তর্মুখী উভয় ধরনের মানুষ থাকে।"
+],
+[
+"Schools should value quiet introverts as much as confident extroverts.",
+"স্কুলের উচিত আত্মবিশ্বাসী বহির্মুখীদের মতো শান্ত অন্তর্মুখীদেরও সমান মূল্য দেওয়া।"
+]
+],
+"test": [
+{
+"q": "A sociable outgoing person —",
+"o": [
+"extrovert",
+"introvert",
+"recluse"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"introvert",
+"gregarious",
+"sociable"
+],
+"a": 0
+},
+{
+"q": "Person with mixed traits —",
+"o": [
+"ambivert",
+"extrovert",
+"pervert"
+],
+"a": 0
+}
+],
+"mem": "EXTRO = EXIT — বাইরে গিয়ে সবার সাথে মেশে 🎉।"
+},
+"o-dowry": {
+"core": {
+"en": "Money or property that a bride's family gives to the groom or his family at marriage (illegal in Bangladesh).",
+"bn": "অর্থাৎ, যৌতুক — বিয়ের সময় কনেপক্ষ বরপক্ষকে যে অর্থ বা সম্পদ দেয় (বাংলাদেশে আইনত দণ্ডনীয়)।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Dowry is a punishable offence in Bangladesh.",
+"The Dowry Prohibition Act was passed to stop it."
+],
+"bn": "বাংলাদেশে যৌতুক দণ্ডনীয় অপরাধ।"
+},
+{
+"ic": "👰",
+"t": "Society",
+"tb": "সমাজ",
+"ex": [
+"Dowry puts poor families under pressure.",
+"Many campaigns fight against dowry."
+],
+"bn": "যৌতুক দরিদ্র পরিবারকে চাপে ফেলে।"
+},
+{
+"ic": "📢",
+"t": "Campaigns",
+"tb": "প্রচারণা",
+"ex": [
+"Say no to dowry.",
+"Students pledged to marry without dowry."
+],
+"bn": "যৌতুককে না বলুন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dowry",
+"যৌতুক (কনেপক্ষ থেকে)",
+"marriage"
+],
+[
+"den mohor / mahr",
+"দেনমোহর (বরের দেয় — বৈধ অধিকার)",
+"bride"
+],
+[
+"bride price",
+"কনেপণ",
+"custom"
+],
+[
+"gift (voluntary)",
+"স্বেচ্ছায় উপহার",
+"wedding"
+]
+],
+"ex": [
+[
+"Den mohor is the bride's legal right.",
+"দেনমোহর কনের আইনগত অধিকার।"
+]
+],
+"note": "dowry (অবৈধ দাবি) ≠ den mohor (কনের বৈধ অধিকার) — পার্থক্য মনে রাখো।"
+},
+"pat": {
+"rows": [
+[
+"demand/give/take dowry",
+"demand dowry"
+],
+[
+"the dowry system",
+"fight the dowry system"
+]
+],
+"tip": "Uncountable বা countable — দুটোই।",
+"forms": [
+[
+"Noun",
+"dowry"
+]
+]
+},
+"err": [
+[
+"Dowry is the bride's legal right from the groom.",
+"Den mohor is the bride's legal right.",
+"অর্থ।"
+],
+[
+"dowery",
+"dowry",
+"বানান।"
+]
+],
+"acad": [
+[
+"Despite legal bans, dowry demands still contribute to violence against women.",
+"আইনি নিষেধাজ্ঞা সত্ত্বেও যৌতুকের দাবি এখনো নারী নির্যাতনের কারণ হয়।"
+],
+[
+"Education and economic empowerment of women help eliminate the dowry system.",
+"নারীর শিক্ষা ও অর্থনৈতিক ক্ষমতায়ন যৌতুকপ্রথা নির্মূলে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "Property given by the bride's family at marriage —",
+"o": [
+"dowry",
+"den mohor",
+"alimony"
+],
+"a": 0
+},
+{
+"q": "In Bangladesh, dowry is —",
+"o": [
+"a punishable offence",
+"compulsory",
+"a tax"
+],
+"a": 0
+},
+{
+"q": "The bride's legal right paid by the groom —",
+"o": [
+"den mohor",
+"dowry",
+"bride price"
+],
+"a": 0
+}
+],
+"mem": "DOWRY — ‘দাও-রি’: কনেপক্ষকে ‘দাও’ বলা — এটা অপরাধ! 🚫"
+},
+"o-holocaust": {
+"core": {
+"en": "Destruction and killing on a mass scale; (the Holocaust) the mass murder of Jews by the Nazis in World War II.",
+"bn": "অর্থাৎ, গণবিনাশ — ব্যাপক মাত্রায় ধ্বংস ও হত্যা; (the Holocaust) দ্বিতীয় বিশ্বযুদ্ধে নাৎসিদের দ্বারা ইহুদি গণহত্যা।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The holocaust of the Second World War shocked the world.",
+"Six million Jews died in the Holocaust."
+],
+"bn": "দ্বিতীয় বিশ্বযুদ্ধের গণবিনাশ বিশ্বকে স্তম্ভিত করেছিল।"
+},
+{
+"ic": "☢️",
+"t": "Nuclear threat",
+"tb": "পারমাণবিক হুমকি",
+"ex": [
+"A nuclear holocaust must never happen.",
+"Treaties aim to prevent a nuclear holocaust."
+],
+"bn": "পারমাণবিক মহাবিনাশ কখনো যেন না ঘটে।"
+},
+{
+"ic": "🕯️",
+"t": "Remembrance",
+"tb": "স্মরণ",
+"ex": [
+"27 January is Holocaust Remembrance Day.",
+"Museums preserve memories of the Holocaust."
+],
+"bn": "২৭ জানুয়ারি হলোকাস্ট স্মরণ দিবস।"
+}
+],
+"cmp": {
+"rows": [
+[
+"holocaust",
+"গণবিনাশ",
+"war, nuclear"
+],
+[
+"genocide",
+"গণহত্যা (জাতি নির্মূলের উদ্দেশ্যে)",
+"1971, Rwanda"
+],
+[
+"massacre",
+"হত্যাযজ্ঞ",
+"civilians"
+],
+[
+"carnage",
+"ব্যাপক রক্তপাত",
+"battle"
+]
+],
+"ex": [
+[
+"The 1971 genocide in Bangladesh is a historical fact.",
+"১৯৭১ সালে বাংলাদেশে গণহত্যা একটি ঐতিহাসিক সত্য।"
+]
+],
+"note": "HOLO (সম্পূর্ণ) + CAUST (পোড়ানো)। ২৫ মার্চ বাংলাদেশে গণহত্যা দিবস।"
+},
+"pat": {
+"rows": [
+[
+"a nuclear holocaust",
+"prevent a nuclear holocaust"
+],
+[
+"the Holocaust (capital H)",
+"survivors of the Holocaust"
+]
+],
+"tip": "নির্দিষ্ট ঐতিহাসিক ঘটনায় বড় হাতের H।",
+"forms": [
+[
+"Noun",
+"holocaust"
+]
+]
+},
+"err": [
+[
+"holocost",
+"holocaust",
+"বানান।"
+],
+[
+"the holocaust of a single person",
+"the killing of a single person",
+"holocaust ব্যাপক মাত্রার।"
+]
+],
+"acad": [
+[
+"Remembering the Holocaust and the 1971 genocide teaches the dangers of hatred.",
+"হলোকাস্ট ও ১৯৭১-এর গণহত্যা স্মরণ ঘৃণার বিপদ সম্পর্কে শিক্ষা দেয়।"
+],
+[
+"International law developed after the Holocaust to punish crimes against humanity.",
+"হলোকাস্টের পর মানবতাবিরোধী অপরাধের শাস্তির জন্য আন্তর্জাতিক আইন বিকশিত হয়।"
+]
+],
+"test": [
+{
+"q": "Destruction or killing on a mass scale —",
+"o": [
+"holocaust",
+"armistice",
+"asylum"
+],
+"a": 0
+},
+{
+"q": "Killing intended to destroy a nation or group —",
+"o": [
+"genocide",
+"regicide",
+"suicide"
+],
+"a": 0
+},
+{
+"q": "Bangladesh observes Genocide Day on —",
+"o": [
+"25 March",
+"16 December",
+"21 February"
+],
+"a": 0
+}
+],
+"mem": "HOLO (সম্পূর্ণ — hologram) + CAUST (পোড়ানো) = সব পুড়ে ছাই 🔥।"
 }
 }
