@@ -530,5 +530,2211 @@
 }
 ],
 "mem": "বিয়েতে আংটি পরানো হয় আঙুলে (TO the finger) — married TO।"
+},
+"p-surprised-at": {
+"core": {
+"en": "Feeling surprise because of something unexpected. The traditional preposition is ‘at’; ‘by’ is also common.",
+"bn": "অর্থাৎ, অপ্রত্যাশিত কিছুতে অবাক হওয়া। প্রথাগত ব্যাকরণে ও বিসিএস উত্তরে surprised AT; ঘটনা কর্তা হিসেবে ভাবলে surprised BY-ও চলে।"
+},
+"ctx": [
+{
+"ic": "😮",
+"t": "Results and news",
+"tb": "ফলাফল ও খবর",
+"ex": [
+"We were surprised at his failure.",
+"Everyone was surprised at the news."
+],
+"bn": "তার ব্যর্থতায় আমরা অবাক হলাম।"
+},
+{
+"ic": "🧑",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"I'm surprised at you — that was rude!",
+"She was surprised at his rudeness."
+],
+"bn": "তোমার আচরণে আমি অবাক — এটা অভদ্রতা হলো!"
+},
+{
+"ic": "💡",
+"t": "With a clause or infinitive",
+"tb": "বাক্যাংশসহ",
+"ex": [
+"I was surprised to see him there.",
+"We were surprised that she refused."
+],
+"bn": "তাকে ওখানে দেখে আমি অবাক হলাম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"surprised at/by",
+"অবাক",
+"news, result"
+],
+[
+"astonished at",
+"হতবাক (আরও জোরালো)",
+"sight, behaviour"
+],
+[
+"amazed at",
+"বিস্মিত",
+"beauty, skill"
+],
+[
+"disappointed with/at",
+"হতাশ",
+"result, person"
+]
+],
+"ex": [
+[
+"We were astonished at his courage.",
+"তার সাহসে আমরা হতবাক।"
+],
+[
+"I'm disappointed with the result.",
+"ফলাফলে আমি হতাশ।"
+]
+],
+"note": "আবেগসূচক বিশেষণের preposition: surprised AT, angry WITH (person), proud OF, afraid OF, fond OF।"
+},
+"pat": {
+"rows": [
+[
+"surprised at + noun",
+"surprised at the price"
+],
+[
+"surprised to + verb",
+"surprised to hear it"
+],
+[
+"surprised that + clause",
+"surprised that he came"
+]
+],
+"tip": "surprised (যে অবাক হয়) বনাম surprising (যা অবাক করে)।",
+"forms": [
+[
+"Adjective",
+"surprised / surprising"
+],
+[
+"Noun / Verb",
+"surprise"
+]
+]
+},
+"err": [
+[
+"I was surprised on his success.",
+"I was surprised at his success.",
+"at বসে।"
+],
+[
+"The result was surprised.",
+"The result was surprising.",
+"যা অবাক করে = surprising।"
+]
+],
+"acad": [
+[
+"Observers were surprised at the rapid recovery of the economy.",
+"অর্থনীতির দ্রুত পুনরুদ্ধারে পর্যবেক্ষকেরা অবাক হন।"
+],
+[
+"Many were surprised to learn how much food is wasted every year.",
+"প্রতিবছর কত খাবার নষ্ট হয় জেনে অনেকে অবাক হয়েছেন।"
+],
+[
+"No one should be surprised at the results of years of neglect.",
+"বছরের পর বছর অবহেলার ফলাফলে কারও অবাক হওয়ার কিছু নেই।"
+]
+],
+"test": [
+{
+"q": "We were surprised _____ his rude reply.",
+"o": [
+"at",
+"on",
+"with"
+],
+"a": 0
+},
+{
+"q": "I was surprised _____ see her there.",
+"o": [
+"to",
+"at",
+"for"
+],
+"a": 0
+},
+{
+"q": "The ending of the film was _____.",
+"o": [
+"surprising",
+"surprised",
+"surprise"
+],
+"a": 0
+}
+],
+"mem": "চোখ বড় বড় করে ঘটনার দিকে (AT) তাকিয়ে থাকা — surprised at!"
+},
+"p-addicted-to": {
+"core": {
+"en": "Unable to stop taking or doing something harmful (drugs, gambling) or something you like very much (games, phone).",
+"bn": "অর্থাৎ, কোনো কিছুতে আসক্ত — মাদক, জুয়া, মোবাইল, গেম — যা ছাড়তে পারে না। Preposition সবসময় to, এবং to-এর পরে noun বা V-ing (✗ addicted to play)।"
+},
+"ctx": [
+{
+"ic": "💊",
+"t": "Drugs and harmful habits",
+"tb": "মাদক ও ক্ষতিকর অভ্যাস",
+"ex": [
+"Many young people are addicted to drugs.",
+"He became addicted to gambling."
+],
+"bn": "অনেক তরুণ মাদকে আসক্ত।"
+},
+{
+"ic": "📱",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"Children are getting addicted to mobile games.",
+"She is addicted to social media."
+],
+"bn": "শিশুরা মোবাইল গেমে আসক্ত হয়ে পড়ছে।"
+},
+{
+"ic": "☕",
+"t": "Light, informal use",
+"tb": "হালকা অর্থে",
+"ex": [
+"I'm addicted to tea.",
+"He's addicted to watching cricket."
+],
+"bn": "আমার চায়ের নেশা আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"addicted to",
+"আসক্ত",
+"drugs, phone"
+],
+[
+"accustomed to / used to",
+"অভ্যস্ত",
+"hard work, noise"
+],
+[
+"devoted to",
+"নিবেদিত",
+"family, work"
+],
+[
+"given to",
+"প্রবণ, অভ্যাসবশত",
+"exaggeration"
+]
+],
+"ex": [
+[
+"I am used to getting up early.",
+"আমি ভোরে ওঠায় অভ্যস্ত।"
+],
+[
+"He is given to lying.",
+"তার মিথ্যা বলার অভ্যাস আছে।"
+]
+],
+"note": "to এখানে preposition — তাই addicted to / used to / accustomed to / devoted to-এর পরে V-ing।"
+},
+"pat": {
+"rows": [
+[
+"be addicted to + noun",
+"addicted to nicotine"
+],
+[
+"be addicted to + V-ing",
+"addicted to playing games"
+],
+[
+"become / get addicted to",
+"got addicted to coffee"
+]
+],
+"tip": "Noun addiction (to), person addict, adjective addictive (আসক্তি সৃষ্টিকারী)।",
+"forms": [
+[
+"Adjective",
+"addicted / addictive"
+],
+[
+"Noun",
+"addiction / addict"
+]
+]
+},
+"err": [
+[
+"He is addicted with drugs.",
+"He is addicted to drugs.",
+"to বসে।"
+],
+[
+"She is addicted to play games.",
+"She is addicted to playing games.",
+"to-এর পরে V-ing।"
+]
+],
+"acad": [
+[
+"Adolescents addicted to online games often perform poorly in school.",
+"অনলাইন গেমে আসক্ত কিশোরেরা প্রায়ই স্কুলে খারাপ ফল করে।"
+],
+[
+"Rehabilitation centres help people addicted to narcotics return to normal life.",
+"পুনর্বাসন কেন্দ্র মাদকাসক্তদের স্বাভাবিক জীবনে ফিরতে সাহায্য করে।"
+],
+[
+"Social media platforms are designed to keep users addicted to scrolling.",
+"সামাজিক মাধ্যম ব্যবহারকারীদের স্ক্রলিংয়ে আসক্ত রাখতে নকশা করা।"
+]
+],
+"test": [
+{
+"q": "Many youths are addicted _____ drugs.",
+"o": [
+"to",
+"with",
+"in"
+],
+"a": 0
+},
+{
+"q": "He is addicted to _____ video games.",
+"o": [
+"playing",
+"play",
+"plays"
+],
+"a": 0
+},
+{
+"q": "A substance that causes addiction is —",
+"o": [
+"addictive",
+"addicted",
+"addict"
+],
+"a": 0
+}
+],
+"mem": "নেশা মানুষকে নিজের দিকে (TO) টেনে নেয় — addicted TO।"
+},
+"p-prior-to": {
+"core": {
+"en": "Before (formal). It takes ‘to’, never ‘than’.",
+"bn": "অর্থাৎ, ‘আগে’ — before-এর আনুষ্ঠানিক রূপ। নোটিশ, নিয়মকানুন ও দাপ্তরিক লেখায় খুব চলে। prior-এর পরে সবসময় to, কখনো than নয়।"
+},
+"ctx": [
+{
+"ic": "📅",
+"t": "Deadlines and notices",
+"tb": "সময়সীমা ও নোটিশ",
+"ex": [
+"Submit the form prior to the deadline.",
+"Passengers must check in two hours prior to departure."
+],
+"bn": "যাত্রার দুই ঘণ্টা আগে যাত্রীদের চেক-ইন করতে হবে।"
+},
+{
+"ic": "📜",
+"t": "History and records",
+"tb": "ইতিহাস",
+"ex": [
+"Prior to 1971, Bangladesh was East Pakistan.",
+"Prior to joining the bank, he was a teacher."
+],
+"bn": "ব্যাংকে যোগ দেওয়ার আগে তিনি শিক্ষক ছিলেন।"
+},
+{
+"ic": "🔑",
+"t": "‘Prior’ as an adjective",
+"tb": "বিশেষণ হিসেবে",
+"ex": [
+"No prior experience is required.",
+"He had a prior engagement."
+],
+"bn": "কোনো পূর্ব অভিজ্ঞতার প্রয়োজন নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prior to",
+"আগে (formal)",
+"deadline, departure"
+],
+[
+"superior to / inferior to",
+"শ্রেষ্ঠ / নিকৃষ্ট",
+"quality"
+],
+[
+"senior to / junior to",
+"বয়সে/পদে বড় / ছোট",
+"person"
+],
+[
+"prefer … to …",
+"…এর চেয়ে…পছন্দ",
+"tea to coffee"
+]
+],
+"ex": [
+[
+"This is superior to that.",
+"এটি ওটার চেয়ে উৎকৃষ্ট।"
+],
+[
+"He is junior to me.",
+"সে আমার চেয়ে কনিষ্ঠ।"
+]
+],
+"note": "Latin -ior শব্দ (prior, superior, inferior, senior, junior) + TO, কখনো than নয়।"
+},
+"pat": {
+"rows": [
+[
+"prior to + noun",
+"prior to the meeting"
+],
+[
+"prior to + V-ing",
+"prior to leaving"
+],
+[
+"prior + noun (adj)",
+"prior notice"
+]
+],
+"tip": "to এখানে preposition — পরে V-ing: prior to signing।",
+"forms": [
+[
+"Adjective / Preposition",
+"prior (to)"
+],
+[
+"Noun",
+"priority"
+],
+[
+"Verb",
+"prioritise"
+]
+]
+},
+"err": [
+[
+"Finish it prior than Friday.",
+"Finish it prior to Friday.",
+"to বসে।"
+],
+[
+"Prior to sign the contract, read it.",
+"Prior to signing the contract, read it.",
+"to-এর পরে V-ing।"
+]
+],
+"acad": [
+[
+"Environmental impact assessments must be completed prior to project approval.",
+"প্রকল্প অনুমোদনের আগে পরিবেশগত প্রভাব মূল্যায়ন সম্পন্ন করতে হবে।"
+],
+[
+"Prior to the Green Revolution, the country faced chronic food shortages.",
+"সবুজ বিপ্লবের আগে দেশটি দীর্ঘস্থায়ী খাদ্যসংকটে ভুগত।"
+],
+[
+"Employees must give prior notice before resigning.",
+"পদত্যাগের আগে কর্মীদের পূর্ব নোটিশ দিতে হবে।"
+]
+],
+"test": [
+{
+"q": "Please arrive half an hour prior _____ the exam.",
+"o": [
+"to",
+"than",
+"from"
+],
+"a": 0
+},
+{
+"q": "Prior to _____ the room, switch off the fan.",
+"o": [
+"leaving",
+"leave",
+"left"
+],
+"a": 0
+},
+{
+"q": "Which takes ‘to’ instead of ‘than’?",
+"o": [
+"senior",
+"older",
+"bigger"
+],
+"a": 0
+}
+],
+"mem": "-IOR শব্দেরা (prior, senior, junior, superior, inferior) ‘than’-কে চেনে না, শুধু ‘TO’।"
+},
+"p-adjacent-to": {
+"core": {
+"en": "Next to or very near something; sharing a border or wall.",
+"bn": "অর্থাৎ, ঠিক পাশে বা সংলগ্ন — পাশাপাশি অবস্থিত, অনেক সময় একই দেয়াল বা সীমানা ভাগাভাগি করে। আনুষ্ঠানিক; next to-এর সমার্থক।"
+},
+"ctx": [
+{
+"ic": "🏦",
+"t": "Buildings and places",
+"tb": "ভবন ও স্থান",
+"ex": [
+"The bank is adjacent to the post office.",
+"Our school is adjacent to a park."
+],
+"bn": "ব্যাংকটি ডাকঘরের পাশে।"
+},
+{
+"ic": "🗺️",
+"t": "Land and regions",
+"tb": "ভূমি ও অঞ্চল",
+"ex": [
+"The farm is adjacent to the river.",
+"Villages adjacent to the border face smuggling problems."
+],
+"bn": "সীমান্ত-সংলগ্ন গ্রামগুলো চোরাচালান সমস্যায় ভোগে।"
+},
+{
+"ic": "📐",
+"t": "Geometry",
+"tb": "জ্যামিতি",
+"ex": [
+"Adjacent angles share a common side.",
+"Mark the side adjacent to angle A."
+],
+"bn": "সন্নিহিত কোণের একটি সাধারণ বাহু থাকে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adjacent to",
+"সংলগ্ন, পাশে (formal)",
+"building, land"
+],
+[
+"next to",
+"ঠিক পাশে (সাধারণ)",
+"person, shop"
+],
+[
+"close to / near",
+"কাছে",
+"school, market"
+],
+[
+"far from / distant from",
+"দূরে (বিপরীত)",
+"city"
+]
+],
+"ex": [
+[
+"Sit next to me.",
+"আমার পাশে বসো।"
+],
+[
+"The village is far from the town.",
+"গ্রামটি শহর থেকে দূরে।"
+]
+],
+"note": "adjacent TO; near-এর পরে কোনো preposition লাগে না (✗ near to the school — চলে, তবে near the school বেশি স্বাভাবিক)।"
+},
+"pat": {
+"rows": [
+[
+"be adjacent to + place",
+"adjacent to the hospital"
+],
+[
+"adjacent + noun (adj)",
+"adjacent rooms"
+]
+],
+"tip": "উচ্চারণ ‘অ্যা-জে-সেন্ট’ (d উচ্চারিত হয় না)।",
+"forms": [
+[
+"Adjective",
+"adjacent"
+],
+[
+"Noun",
+"adjacency"
+]
+]
+},
+"err": [
+[
+"The mosque is adjacent with the school.",
+"The mosque is adjacent to the school.",
+"to বসে।"
+],
+[
+"The shop is adjacent from the bus stop.",
+"The shop is adjacent to the bus stop.",
+"from নয়।"
+]
+],
+"acad": [
+[
+"Industries adjacent to rivers often discharge untreated waste.",
+"নদী-সংলগ্ন শিল্পকারখানা প্রায়ই অপরিশোধিত বর্জ্য ফেলে।"
+],
+[
+"Land adjacent to the new highway has risen sharply in value.",
+"নতুন মহাসড়ক-সংলগ্ন জমির দাম হু হু করে বেড়েছে।"
+],
+[
+"Schools should not be located adjacent to busy markets.",
+"স্কুল ব্যস্ত বাজারের পাশে হওয়া উচিত নয়।"
+]
+],
+"test": [
+{
+"q": "The pharmacy is adjacent _____ the hospital.",
+"o": [
+"to",
+"with",
+"from"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘adjacent’ is —",
+"o": [
+"neighbouring",
+"distant",
+"remote"
+],
+"a": 0
+},
+{
+"q": "Angles that share a common side are called _____ angles.",
+"o": [
+"adjacent",
+"opposite",
+"right"
+],
+"a": 0
+}
+],
+"mem": "পাশাপাশি দুটো ফ্ল্যাট, মাঝে একটাই দেয়াল — একটা আরেকটার দিকে (TO) মুখ করে।"
+},
+"p-superior-to": {
+"core": {
+"en": "Better than someone or something in quality, rank or ability. Always followed by ‘to’, never ‘than’.",
+"bn": "অর্থাৎ, মানে, পদে বা যোগ্যতায় শ্রেষ্ঠ/উৎকৃষ্ট। Latin -ior শব্দ বলে পরে to বসে — ✗ superior than। এর আগে more-ও বসে না (✗ more superior)।"
+},
+"ctx": [
+{
+"ic": "🧵",
+"t": "Quality",
+"tb": "মান",
+"ex": [
+"This cloth is superior to that one.",
+"Local mangoes are superior to imported ones."
+],
+"bn": "এই কাপড়টা ওটার চেয়ে উৎকৃষ্ট।"
+},
+{
+"ic": "🎖️",
+"t": "Rank",
+"tb": "পদমর্যাদা",
+"ex": [
+"A major is superior to a captain.",
+"He reported to his superior officer."
+],
+"bn": "মেজর পদমর্যাদায় ক্যাপ্টেনের ঊর্ধ্বে।"
+},
+{
+"ic": "😏",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"He thinks he is superior to everyone.",
+"She gave a superior smile."
+],
+"bn": "সে মনে করে সে সবার চেয়ে শ্রেষ্ঠ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"superior to",
+"শ্রেষ্ঠ",
+"quality, rank"
+],
+[
+"inferior to",
+"নিকৃষ্ট (বিপরীত)",
+"quality"
+],
+[
+"better than",
+"ভালো (than দিয়ে)",
+"anything"
+],
+[
+"preferable to",
+"অধিক পছন্দনীয়",
+"option"
+]
+],
+"ex": [
+[
+"This pen is inferior to that one.",
+"এই কলমটা ওটার চেয়ে নিম্নমানের।"
+],
+[
+"Peace is preferable to war.",
+"যুদ্ধের চেয়ে শান্তি শ্রেয়।"
+]
+],
+"note": "superior/inferior/senior/junior/prior/preferable/prefer → TO।"
+},
+"pat": {
+"rows": [
+[
+"superior to + noun",
+"superior to his rivals"
+],
+[
+"far / much superior to",
+"far superior to the old model"
+],
+[
+"one's superior (noun)",
+"She obeyed her superiors."
+]
+],
+"tip": "নিজেই তুলনাবাচক — ✗ more superior / ✗ superior than। জোর দিতে far/much: far superior to।",
+"forms": [
+[
+"Adjective / Noun",
+"superior"
+],
+[
+"Noun",
+"superiority"
+]
+]
+},
+"err": [
+[
+"This is superior than that.",
+"This is superior to that.",
+"to বসে।"
+],
+[
+"This is more superior to that.",
+"This is (far) superior to that.",
+"more বসে না।"
+]
+],
+"acad": [
+[
+"Indigenous crop varieties are sometimes superior to imported hybrids in resilience.",
+"দেশীয় ফসলের জাত কখনো কখনো সহনশীলতায় আমদানিকৃত হাইব্রিডের চেয়ে উৎকৃষ্ট।"
+],
+[
+"No race or nation is inherently superior to another.",
+"কোনো জাতি বা গোষ্ঠী সহজাতভাবে অন্যের চেয়ে শ্রেষ্ঠ নয়।"
+],
+[
+"Public servants must not ignore lawful orders from their superiors.",
+"সরকারি কর্মচারীদের ঊর্ধ্বতনদের বৈধ আদেশ উপেক্ষা করা উচিত নয়।"
+]
+],
+"test": [
+{
+"q": "This machine is superior _____ that one.",
+"o": [
+"to",
+"than",
+"from"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"far superior to",
+"more superior to",
+"superior than"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘superior’ is —",
+"o": [
+"inferior",
+"senior",
+"prior"
+],
+"a": 0
+}
+],
+"mem": "সুপারম্যান (SUPER) অন্যদের দিকে (TO) উপর থেকে তাকায় — superior TO।"
+},
+"p-senior-to": {
+"core": {
+"en": "Older than someone, or higher in rank or position. Followed by ‘to’, not ‘than’.",
+"bn": "অর্থাৎ, বয়সে বা পদে বড়/জ্যেষ্ঠ। -ior শব্দ বলে পরে to — ✗ senior than। ‘by + সময়’ দিয়ে পার্থক্য বোঝানো হয়: senior to me by two years।"
+},
+"ctx": [
+{
+"ic": "🎂",
+"t": "Age",
+"tb": "বয়স",
+"ex": [
+"He is senior to me by two years.",
+"My sister is three years senior to me."
+],
+"bn": "সে আমার চেয়ে দুই বছরের বড়।"
+},
+{
+"ic": "🏢",
+"t": "Rank and position",
+"tb": "পদ",
+"ex": [
+"A deputy secretary is senior to an assistant secretary.",
+"She is senior to him in the office."
+],
+"bn": "অফিসে সে তার চেয়ে জ্যেষ্ঠ।"
+},
+{
+"ic": "🎓",
+"t": "Education and service",
+"tb": "শিক্ষা ও চাকরি",
+"ex": [
+"He was my senior at university.",
+"Senior citizens get special facilities."
+],
+"bn": "বয়োজ্যেষ্ঠ নাগরিকেরা বিশেষ সুবিধা পান।"
+}
+],
+"cmp": {
+"rows": [
+[
+"senior to",
+"বয়সে/পদে বড়",
+"person"
+],
+[
+"junior to",
+"বয়সে/পদে ছোট (বিপরীত)",
+"person"
+],
+[
+"older than",
+"বয়সে বড় (than দিয়ে)",
+"person"
+],
+[
+"elder (to)",
+"বড় (পরিবারে) — elder brother",
+"sibling"
+]
+],
+"ex": [
+[
+"I am junior to him by a year.",
+"আমি তার চেয়ে এক বছরের ছোট।"
+],
+[
+"She is older than her husband.",
+"সে তার স্বামীর চেয়ে বয়সে বড়।"
+]
+],
+"note": "elder সাধারণত noun-এর আগে (my elder brother); তুলনায় older than।"
+},
+"pat": {
+"rows": [
+[
+"senior to + person",
+"senior to me"
+],
+[
+"senior to + person + by + time",
+"senior to her by five years"
+],
+[
+"one's senior (noun)",
+"He is my senior."
+]
+],
+"tip": "senior to + object pronoun: senior to me (✗ senior to I)।",
+"forms": [
+[
+"Adjective / Noun",
+"senior"
+],
+[
+"Noun",
+"seniority"
+]
+]
+},
+"err": [
+[
+"He is senior than me.",
+"He is senior to me.",
+"to বসে।"
+],
+[
+"He is two years senior than me.",
+"He is senior to me by two years. / two years senior to me.",
+"than নয়।"
+]
+],
+"acad": [
+[
+"Promotions in the civil service often depend on seniority rather than merit.",
+"সিভিল সার্ভিসে পদোন্নতি প্রায়ই মেধার চেয়ে জ্যেষ্ঠতার ওপর নির্ভর করে।"
+],
+[
+"Officers senior to him approved the controversial order.",
+"তাঁর চেয়ে জ্যেষ্ঠ কর্মকর্তারা বিতর্কিত আদেশটি অনুমোদন করেন।"
+],
+[
+"Senior citizens deserve priority in public health services.",
+"বয়োজ্যেষ্ঠ নাগরিকেরা জনস্বাস্থ্যসেবায় অগ্রাধিকার পাওয়ার যোগ্য।"
+]
+],
+"test": [
+{
+"q": "Rahim is senior _____ Karim.",
+"o": [
+"to",
+"than",
+"from"
+],
+"a": 0
+},
+{
+"q": "She is junior to me _____ three years.",
+"o": [
+"by",
+"for",
+"with"
+],
+"a": 0
+},
+{
+"q": "The noun form of ‘senior’ meaning ‘being senior’ is —",
+"o": [
+"seniority",
+"seniorness",
+"seniorship"
+],
+"a": 0
+}
+],
+"mem": "সিনিয়র ভাই সবসময় জুনিয়রের দিকে (TO) তাকিয়ে বলে: ‘আমি তোমার বড়!’"
+},
+"p-prefer-to": {
+"core": {
+"en": "To like one thing more than another. Pattern: prefer A to B (not ‘prefer A than B’).",
+"bn": "অর্থাৎ, একটির চেয়ে অন্যটি বেশি পছন্দ করা। গঠন: prefer A TO B। দুটো verb তুলনায়: prefer doing A to doing B, অথবা prefer to do A rather than (do) B।"
+},
+"ctx": [
+{
+"ic": "☕",
+"t": "Food and drink",
+"tb": "খাবার ও পানীয়",
+"ex": [
+"I prefer tea to coffee.",
+"Most children prefer sweets to vegetables."
+],
+"bn": "আমি কফির চেয়ে চা পছন্দ করি।"
+},
+{
+"ic": "🚶",
+"t": "Activities (V-ing)",
+"tb": "কাজ",
+"ex": [
+"I prefer walking to driving.",
+"She prefers reading to watching TV."
+],
+"bn": "আমি গাড়ি চালানোর চেয়ে হাঁটা পছন্দ করি।"
+},
+{
+"ic": "⚖️",
+"t": "Choices (to-infinitive)",
+"tb": "পছন্দ",
+"ex": [
+"I prefer to stay home rather than go out.",
+"He prefers to work alone."
+],
+"bn": "আমি বাইরে যাওয়ার চেয়ে বাড়িতে থাকা পছন্দ করি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prefer A to B",
+"A-কে B-র চেয়ে পছন্দ",
+"tea to coffee"
+],
+[
+"prefer to do A rather than (do) B",
+"B-র বদলে A করতে চাওয়া",
+"stay rather than go"
+],
+[
+"would rather A than B",
+"বরং A করব (than দিয়ে)",
+"stay than go"
+],
+[
+"like A better than B",
+"A বেশি ভালো লাগে",
+"than দিয়ে"
+]
+],
+"ex": [
+[
+"I would rather walk than take a rickshaw.",
+"রিকশা নেওয়ার চেয়ে আমি বরং হাঁটব।"
+],
+[
+"I like mangoes better than apples.",
+"আপেলের চেয়ে আম আমার বেশি ভালো লাগে।"
+]
+],
+"note": "prefer → TO; would rather / better → THAN।"
+},
+"pat": {
+"rows": [
+[
+"prefer + noun + to + noun",
+"prefer rice to bread"
+],
+[
+"prefer + V-ing + to + V-ing",
+"prefer swimming to running"
+],
+[
+"prefer + to-inf + rather than + bare inf",
+"prefer to read rather than watch"
+]
+],
+"tip": "বানান: preferred, preferring (r দ্বিগুণ)। Noun preference, adjective preferable (to)।",
+"forms": [
+[
+"Present",
+"prefer / prefers"
+],
+[
+"Past",
+"preferred"
+],
+[
+"Noun",
+"preference"
+],
+[
+"Adjective",
+"preferable"
+]
+]
+},
+"err": [
+[
+"I prefer tea than coffee.",
+"I prefer tea to coffee.",
+"to বসে।"
+],
+[
+"I prefer to walk than to drive.",
+"I prefer to walk rather than drive. / I prefer walking to driving.",
+"to-inf হলে rather than।"
+]
+],
+"acad": [
+[
+"Many graduates prefer government jobs to private-sector employment.",
+"অনেক স্নাতক বেসরকারি চাকরির চেয়ে সরকারি চাকরি পছন্দ করেন।"
+],
+[
+"Consumers increasingly prefer local products to imported ones.",
+"ভোক্তারা ক্রমশ আমদানিকৃত পণ্যের চেয়ে দেশীয় পণ্য পছন্দ করছেন।"
+],
+[
+"Policymakers often prefer short-term gains to long-term reform.",
+"নীতিনির্ধারকেরা প্রায়ই দীর্ঘমেয়াদি সংস্কারের চেয়ে স্বল্পমেয়াদি লাভ পছন্দ করেন।"
+]
+],
+"test": [
+{
+"q": "I prefer milk _____ tea.",
+"o": [
+"to",
+"than",
+"from"
+],
+"a": 0
+},
+{
+"q": "I would rather die _____ beg.",
+"o": [
+"than",
+"to",
+"from"
+],
+"a": 0
+},
+{
+"q": "He prefers _____ to walking.",
+"o": [
+"cycling",
+"cycle",
+"to cycle"
+],
+"a": 0
+}
+],
+"mem": "PREFER-এর পেছনে TO বসে — ‘চা TO কফি’ = চা কফির চেয়ে ভালো।"
+},
+"p-angry-with": {
+"core": {
+"en": "Feeling anger towards a person (angry with someone); for things or situations, use ‘angry at/about’.",
+"bn": "অর্থাৎ, কারও ওপর রাগান্বিত। প্রথাগত নিয়ম: মানুষের ওপর angry WITH; বিষয়/ঘটনায় angry AT বা ABOUT।"
+},
+"ctx": [
+{
+"ic": "👨‍🏫",
+"t": "With a person",
+"tb": "মানুষের ওপর",
+"ex": [
+"The teacher was angry with me.",
+"Don't be angry with your little brother."
+],
+"bn": "শিক্ষক আমার ওপর রেগে গেলেন।"
+},
+{
+"ic": "📰",
+"t": "At/about a thing",
+"tb": "বিষয়ে",
+"ex": [
+"People are angry about the price hike.",
+"She was angry at the delay."
+],
+"bn": "দাম বাড়ায় মানুষ ক্ষুব্ধ।"
+},
+{
+"ic": "🔁",
+"t": "Both together",
+"tb": "দুটো একসাথে",
+"ex": [
+"He was angry with me for coming late.",
+"I'm angry with myself about the mistake."
+],
+"bn": "দেরি করে আসায় সে আমার ওপর রাগ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"angry with + person",
+"কারও ওপর রাগ",
+"teacher, friend"
+],
+[
+"angry at/about + thing",
+"বিষয়ে রাগ",
+"delay, price"
+],
+[
+"annoyed with/at",
+"বিরক্ত",
+"noise, person"
+],
+[
+"pleased with",
+"সন্তুষ্ট (বিপরীত)",
+"result, person"
+]
+],
+"ex": [
+[
+"I'm annoyed at the noise.",
+"শব্দে আমি বিরক্ত।"
+],
+[
+"The boss is pleased with my work.",
+"বস আমার কাজে সন্তুষ্ট।"
+]
+],
+"note": "angry with someone FOR doing something — কারণ বলতে for।"
+},
+"pat": {
+"rows": [
+[
+"angry with + person",
+"angry with her"
+],
+[
+"angry at/about + thing",
+"angry about the decision"
+],
+[
+"angry with + person + for + V-ing",
+"angry with him for lying"
+]
+],
+"tip": "Noun anger, adverb angrily।",
+"forms": [
+[
+"Adjective",
+"angry"
+],
+[
+"Noun",
+"anger"
+],
+[
+"Adverb",
+"angrily"
+]
+]
+},
+"err": [
+[
+"He was angry on me.",
+"He was angry with me.",
+"মানুষের ওপর with।"
+],
+[
+"I'm angry with the bad weather.",
+"I'm angry about the bad weather.",
+"বিষয়ে about/at।"
+]
+],
+"acad": [
+[
+"Citizens are angry about the repeated failure to control food prices.",
+"খাদ্যমূল্য নিয়ন্ত্রণে বারবার ব্যর্থতায় নাগরিকেরা ক্ষুব্ধ।"
+],
+[
+"Voters were angry with leaders who ignored their concerns.",
+"যেসব নেতা তাঁদের উদ্বেগ উপেক্ষা করেছেন, তাঁদের ওপর ভোটাররা ক্ষুব্ধ ছিলেন।"
+],
+[
+"Workers grew angry at the delay in paying their wages.",
+"মজুরি পরিশোধে দেরিতে শ্রমিকেরা ক্ষুব্ধ হয়ে ওঠেন।"
+]
+],
+"test": [
+{
+"q": "Father was angry _____ me.",
+"o": [
+"with",
+"at",
+"on"
+],
+"a": 0
+},
+{
+"q": "We were angry _____ the decision.",
+"o": [
+"about",
+"with",
+"on"
+],
+"a": 0
+},
+{
+"q": "She was angry with him _____ breaking the vase.",
+"o": [
+"for",
+"of",
+"about him"
+],
+"a": 0
+}
+],
+"mem": "মানুষ মানুষের সাথে (WITH) রাগ করে; ঘটনার দিকে (AT) রাগ ছুড়ে মারে।"
+},
+"p-different-from": {
+"core": {
+"en": "Not the same as something else. ‘Different from’ is the safest form; never ‘different than’ in exam answers.",
+"bn": "অর্থাৎ, ভিন্ন, আলাদা। পরীক্ষার জন্য সবচেয়ে নিরাপদ different FROM; ব্রিটিশ ইংরেজিতে different to, আমেরিকানে different than চলে, কিন্তু বিসিএস উত্তরে from।"
+},
+"ctx": [
+{
+"ic": "🏙️",
+"t": "Comparisons",
+"tb": "তুলনা",
+"ex": [
+"City life is different from village life.",
+"My opinion is different from yours."
+],
+"bn": "শহরের জীবন গ্রামের জীবন থেকে আলাদা।"
+},
+{
+"ic": "👯",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"The twins are very different from each other.",
+"He is different from what I expected."
+],
+"bn": "যমজ দুজন একে অপরের থেকে খুব আলাদা।"
+},
+{
+"ic": "🔤",
+"t": "Related forms",
+"tb": "সম্পর্কিত রূপ",
+"ex": [
+"How does a crow differ from a raven?",
+"There is a big difference between the two."
+],
+"bn": "দুটোর মধ্যে বড় পার্থক্য আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"different from",
+"ভিন্ন",
+"life, opinion"
+],
+[
+"differ from",
+"পার্থক্য থাকা (verb)",
+"A differs from B"
+],
+[
+"differ with",
+"দ্বিমত পোষণ করা (মানুষের সাথে)",
+"I differ with you"
+],
+[
+"similar to / same as",
+"একই রকম (বিপরীত)",
+"design, colour"
+]
+],
+"ex": [
+[
+"I beg to differ with you on this point.",
+"এ বিষয়ে আমি আপনার সাথে দ্বিমত পোষণ করি।"
+],
+[
+"Her dress is similar to mine.",
+"তার পোশাক আমারটার মতো।"
+]
+],
+"note": "differ FROM (পার্থক্য) বনাম differ WITH (দ্বিমত) — preposition-এ অর্থ বদলায়।"
+},
+"pat": {
+"rows": [
+[
+"be different from + noun",
+"different from mine"
+],
+[
+"differ from + noun",
+"Cats differ from dogs."
+],
+[
+"difference between A and B",
+"the difference between them"
+]
+],
+"tip": "Noun difference (between)। জোর দিতে quite/very/completely different from।",
+"forms": [
+[
+"Adjective",
+"different"
+],
+[
+"Verb",
+"differ"
+],
+[
+"Noun",
+"difference"
+]
+]
+},
+"err": [
+[
+"His style is different than mine.",
+"His style is different from mine.",
+"পরীক্ষায় from।"
+],
+[
+"There is a difference among the two.",
+"There is a difference between the two.",
+"দুটোর মধ্যে between।"
+]
+],
+"acad": [
+[
+"The needs of rural students are different from those of urban students.",
+"গ্রামের শিক্ষার্থীদের প্রয়োজন শহুরে শিক্ষার্থীদের থেকে ভিন্ন।"
+],
+[
+"Development priorities differ from region to region.",
+"উন্নয়ন অগ্রাধিকার অঞ্চলভেদে ভিন্ন হয়।"
+],
+[
+"Today's labour market is very different from that of a decade ago.",
+"আজকের শ্রমবাজার এক দশক আগের থেকে অনেক আলাদা।"
+]
+],
+"test": [
+{
+"q": "Your answer is different _____ mine.",
+"o": [
+"from",
+"than",
+"with"
+],
+"a": 0
+},
+{
+"q": "I differ _____ you on this issue. (= disagree)",
+"o": [
+"with",
+"from",
+"to"
+],
+"a": 0
+},
+{
+"q": "What is the difference _____ ‘affect’ and ‘effect’?",
+"o": [
+"between",
+"among",
+"from"
+],
+"a": 0
+}
+],
+"mem": "আলাদা হওয়া মানে কিছু থেকে (FROM) দূরে সরে যাওয়া — different FROM।"
+},
+"p-suffer-from": {
+"core": {
+"en": "To have an illness or medical condition; or to be badly affected by a problem.",
+"bn": "অর্থাৎ, কোনো রোগ বা অসুস্থতায় ভোগা; অথবা কোনো সমস্যার কারণে ক্ষতিগ্রস্ত হওয়া। দীর্ঘমেয়াদি বা চলমান অবস্থায় সাধারণত continuous: is suffering from।"
+},
+"ctx": [
+{
+"ic": "🤒",
+"t": "Illness",
+"tb": "অসুস্থতা",
+"ex": [
+"He is suffering from fever.",
+"She suffers from asthma."
+],
+"bn": "সে জ্বরে ভুগছে।"
+},
+{
+"ic": "🏙️",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"Dhaka suffers from severe traffic congestion.",
+"The region suffers from a lack of clean water."
+],
+"bn": "ঢাকা তীব্র যানজটে ভোগে।"
+},
+{
+"ic": "😔",
+"t": "Feelings and conditions",
+"tb": "মানসিক অবস্থা",
+"ex": [
+"Many students suffer from exam anxiety.",
+"He suffers from a lack of confidence."
+],
+"bn": "অনেক শিক্ষার্থী পরীক্ষাভীতিতে ভোগে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"suffer from",
+"(রোগ/সমস্যায়) ভোগা",
+"fever, poverty"
+],
+[
+"die of",
+"(রোগে) মারা যাওয়া",
+"cancer"
+],
+[
+"recover from",
+"সেরে ওঠা (বিপরীত দিক)",
+"illness, shock"
+],
+[
+"suffer + loss (no prep.)",
+"ক্ষতির শিকার হওয়া",
+"suffer a loss / injuries"
+]
+],
+"ex": [
+[
+"He recovered from malaria.",
+"সে ম্যালেরিয়া থেকে সেরে উঠল।"
+],
+[
+"The company suffered heavy losses.",
+"কোম্পানিটি বড় ক্ষতির শিকার হলো।"
+]
+],
+"note": "suffer FROM + রোগ; কিন্তু suffer + loss/injury/defeat (preposition ছাড়া)।"
+},
+"pat": {
+"rows": [
+[
+"suffer from + disease",
+"suffer from diabetes"
+],
+[
+"be suffering from + noun",
+"is suffering from a cold"
+],
+[
+"suffer from + problem",
+"suffer from poverty"
+]
+],
+"tip": "Noun sufferer, suffering।",
+"forms": [
+[
+"Present",
+"suffer / suffers"
+],
+[
+"Past / V3",
+"suffered"
+],
+[
+"Noun",
+"suffering / sufferer"
+]
+]
+},
+"err": [
+[
+"He is suffering with fever.",
+"He is suffering from fever.",
+"from বসে।"
+],
+[
+"The team suffered from a heavy defeat.",
+"The team suffered a heavy defeat.",
+"defeat/loss-এর আগে from নেই।"
+]
+],
+"acad": [
+[
+"Millions of children still suffer from malnutrition.",
+"লাখো শিশু এখনও অপুষ্টিতে ভুগছে।"
+],
+[
+"Coastal communities suffer from salinity and frequent cyclones.",
+"উপকূলীয় জনগোষ্ঠী লবণাক্ততা ও ঘন ঘন ঘূর্ণিঝড়ে ভোগে।"
+],
+[
+"The education sector suffers from a shortage of trained teachers.",
+"শিক্ষা খাত প্রশিক্ষিত শিক্ষকের ঘাটতিতে ভুগছে।"
+]
+],
+"test": [
+{
+"q": "My brother is suffering _____ typhoid.",
+"o": [
+"from",
+"with",
+"of"
+],
+"a": 0
+},
+{
+"q": "The company suffered _____ loss last year.",
+"o": [
+"a huge",
+"from huge",
+"of a huge"
+],
+"a": 0
+},
+{
+"q": "He has recovered _____ his illness.",
+"o": [
+"from",
+"of",
+"with"
+],
+"a": 0
+}
+],
+"mem": "কষ্ট আসে রোগ থেকে (FROM) — suffer FROM fever।"
+},
+"p-congratulate-on": {
+"core": {
+"en": "To tell someone you are pleased about their success or good news. Pattern: congratulate someone ON something.",
+"bn": "অর্থাৎ, কারও সাফল্য বা সুখবরে অভিনন্দন জানানো। গঠন: congratulate + মানুষ + ON + বিষয়। ✗ congratulate for / ✗ congratulate at।"
+},
+"ctx": [
+{
+"ic": "🏆",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"I congratulated him on his success.",
+"We congratulate you on passing the BCS exam."
+],
+"bn": "আমি তার সাফল্যে তাকে অভিনন্দন জানালাম।"
+},
+{
+"ic": "💍",
+"t": "Personal events",
+"tb": "ব্যক্তিগত উপলক্ষ",
+"ex": [
+"They congratulated the couple on their wedding.",
+"Congratulations on your new baby!"
+],
+"bn": "নবজাতকের জন্য অভিনন্দন!"
+},
+{
+"ic": "🏛️",
+"t": "Formal messages",
+"tb": "আনুষ্ঠানিক বার্তা",
+"ex": [
+"The President congratulated the team on winning the title.",
+"Congratulations on your appointment."
+],
+"bn": "রাষ্ট্রপতি শিরোপা জয়ের জন্য দলকে অভিনন্দন জানালেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"congratulate + person + on",
+"অভিনন্দন জানানো",
+"success, wedding"
+],
+[
+"congratulations on",
+"অভিনন্দন (noun, বহুবচন)",
+"your result"
+],
+[
+"praise + person + for",
+"প্রশংসা করা",
+"for his work"
+],
+[
+"thank + person + for",
+"ধন্যবাদ দেওয়া",
+"for help"
+]
+],
+"ex": [
+[
+"The teacher praised him for his honesty.",
+"শিক্ষক তার সততার প্রশংসা করলেন।"
+],
+[
+"Thank you for your help.",
+"সাহায্যের জন্য ধন্যবাদ।"
+]
+],
+"note": "congratulate ON, কিন্তু praise/thank/blame FOR — পরীক্ষায় এদের মিশিয়ে দেওয়া হয়।"
+},
+"pat": {
+"rows": [
+[
+"congratulate + person + on + noun",
+"on his promotion"
+],
+[
+"congratulate + person + on + V-ing",
+"on winning the prize"
+],
+[
+"Congratulations on …!",
+"Congratulations on your result!"
+]
+],
+"tip": "Noun সবসময় বহুবচন: congratulations (✗ congratulation on)।",
+"forms": [
+[
+"Verb",
+"congratulate"
+],
+[
+"Noun",
+"congratulations"
+],
+[
+"Adjective",
+"congratulatory (message)"
+]
+]
+},
+"err": [
+[
+"I congratulate you for your success.",
+"I congratulate you on your success.",
+"on বসে।"
+],
+[
+"Congratulation on your result!",
+"Congratulations on your result!",
+"বহুবচন।"
+]
+],
+"acad": [
+[
+"World leaders congratulated Bangladesh on its graduation from LDC status.",
+"বিশ্বনেতারা স্বল্পোন্নত দেশ থেকে উত্তরণে বাংলাদেশকে অভিনন্দন জানান।"
+],
+[
+"The minister congratulated the farmers on achieving a record harvest.",
+"মন্ত্রী রেকর্ড ফলন অর্জনের জন্য কৃষকদের অভিনন্দন জানান।"
+],
+[
+"A congratulatory message was sent to the winning team.",
+"বিজয়ী দলের কাছে অভিনন্দন বার্তা পাঠানো হয়।"
+]
+],
+"test": [
+{
+"q": "I congratulated her _____ her success.",
+"o": [
+"on",
+"for",
+"at"
+],
+"a": 0
+},
+{
+"q": "_____ on your new job!",
+"o": [
+"Congratulations",
+"Congratulation",
+"Congratulate"
+],
+"a": 0
+},
+{
+"q": "He thanked me _____ my help.",
+"o": [
+"for",
+"on",
+"at"
+],
+"a": 0
+}
+],
+"mem": "অভিনন্দনের ফুলের তোড়া সাফল্যের ওপরে (ON) রাখা — congratulate ON।"
+},
+"p-die-of": {
+"core": {
+"en": "To die because of a disease, illness or strong feeling (hunger, thirst, grief).",
+"bn": "অর্থাৎ, কোনো রোগ বা অসুস্থতার কারণে মারা যাওয়া — die of cancer, cholera। ক্ষুধা-তৃষ্ণা-দুঃখেও of। কিন্তু আঘাত, অতিরিক্ত পরিশ্রম বা বাহ্যিক কারণে die from; দুর্ঘটনায় die in।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Diseases",
+"tb": "রোগ",
+"ex": [
+"He died of cholera.",
+"Many people died of cholera in the past."
+],
+"bn": "সে কলেরায় মারা গেল।"
+},
+{
+"ic": "🍞",
+"t": "Hunger, thirst, feelings",
+"tb": "ক্ষুধা, তৃষ্ণা, আবেগ",
+"ex": [
+"Thousands died of hunger in the famine.",
+"The old man died of grief."
+],
+"bn": "দুর্ভিক্ষে হাজার হাজার মানুষ অনাহারে মারা যায়।"
+},
+{
+"ic": "😂",
+"t": "Informal exaggeration",
+"tb": "অতিরঞ্জন",
+"ex": [
+"I'm dying of thirst!",
+"We nearly died of laughter."
+],
+"bn": "তৃষ্ণায় মরে যাচ্ছি!"
+}
+],
+"cmp": {
+"rows": [
+[
+"die of",
+"রোগ/ক্ষুধা/আবেগে মারা যাওয়া",
+"cancer, hunger, grief"
+],
+[
+"die from",
+"আঘাত/বাহ্যিক কারণে মারা যাওয়া",
+"wounds, overwork, injuries"
+],
+[
+"die in",
+"দুর্ঘটনা/যুদ্ধে মারা যাওয়া",
+"accident, war"
+],
+[
+"die for",
+"কোনো আদর্শের জন্য প্রাণ দেওয়া",
+"country, cause"
+],
+[
+"die by",
+"কোনো উপায়ে মৃত্যু",
+"the sword, drowning"
+]
+],
+"ex": [
+[
+"He died from his wounds.",
+"সে আঘাতের কারণে মারা গেল।"
+],
+[
+"They died for their country.",
+"তাঁরা দেশের জন্য প্রাণ দিলেন।"
+]
+],
+"note": "পরীক্ষার নিয়ম: রোগে OF, আঘাতে FROM, দুর্ঘটনায় IN, আদর্শে FOR।"
+},
+"pat": {
+"rows": [
+[
+"die of + disease",
+"die of malaria"
+],
+[
+"die of + hunger/thirst/grief",
+"die of starvation"
+],
+[
+"be dying of + noun (informal)",
+"dying of boredom"
+]
+],
+"tip": "die-এর বানান: dying (✗ dieing)। dye (রং করা) থেকে dyeing।",
+"forms": [
+[
+"Present",
+"die of / dies of"
+],
+[
+"Past",
+"died of"
+],
+[
+"-ing",
+"dying of"
+]
+]
+},
+"err": [
+[
+"He died from cancer.",
+"He died of cancer.",
+"রোগে of (traditional rule)।"
+],
+[
+"She died of a road accident.",
+"She died in a road accident.",
+"দুর্ঘটনায় in।"
+]
+],
+"acad": [
+[
+"Fewer children now die of preventable diseases thanks to immunisation.",
+"টিকাদানের ফলে এখন প্রতিরোধযোগ্য রোগে কম শিশু মারা যায়।"
+],
+[
+"Millions died of starvation in the Bengal famine of 1943.",
+"১৯৪৩ সালের বাংলার দুর্ভিক্ষে লাখো মানুষ অনাহারে মারা যায়।"
+],
+[
+"Many workers died from injuries caused by unsafe conditions.",
+"অনিরাপদ পরিবেশে আঘাতের কারণে অনেক শ্রমিক মারা গেছেন।"
+]
+],
+"test": [
+{
+"q": "He died _____ typhoid.",
+"o": [
+"of",
+"from",
+"in"
+],
+"a": 0
+},
+{
+"q": "The soldier died _____ his wounds.",
+"o": [
+"from",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "They died _____ a plane crash.",
+"o": [
+"in",
+"of",
+"by"
+],
+"a": 0
+}
+],
+"mem": "রোগটা শরীরের ভেতরের (OF = ভেতর থেকে আসা) — আঘাতটা বাইরে থেকে (FROM)।"
+},
+"p-made-of": {
+"core": {
+"en": "Used when the original material can still be seen or recognised in the finished object.",
+"bn": "অর্থাৎ, কোনো জিনিস যে উপাদানে তৈরি এবং তৈরির পরেও সেই উপাদান চেনা যায় — কাঠের টেবিল, সোনার আংটি, কাগজের নৌকা — তখন made OF।"
+},
+"ctx": [
+{
+"ic": "🪑",
+"t": "Furniture and objects",
+"tb": "আসবাব ও বস্তু",
+"ex": [
+"This table is made of wood.",
+"The ring is made of gold."
+],
+"bn": "এই টেবিলটি কাঠের তৈরি।"
+},
+{
+"ic": "🏠",
+"t": "Buildings",
+"tb": "ভবন",
+"ex": [
+"The old house is made of mud and bamboo.",
+"The bridge is made of steel."
+],
+"bn": "পুরোনো বাড়িটা মাটি ও বাঁশে তৈরি।"
+},
+{
+"ic": "💭",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"He is made of strong stuff.",
+"I'm not made of money!"
+],
+"bn": "আমার কাছে টাকার গাছ নেই!"
+}
+],
+"cmp": {
+"rows": [
+[
+"made of",
+"উপাদান চেনা যায়",
+"wood table, gold ring"
+],
+[
+"made from",
+"উপাদান রূপ বদলেছে",
+"paper from wood, curd from milk"
+],
+[
+"made into",
+"কোনো কিছুতে রূপান্তরিত",
+"milk made into cheese"
+],
+[
+"made by",
+"কে তৈরি করেছে",
+"made by a carpenter"
+],
+[
+"made with",
+"প্রধান উপাদানের একটি (খাবারে)",
+"made with sugar"
+]
+],
+"ex": [
+[
+"Paper is made from wood.",
+"কাগজ কাঠ থেকে তৈরি।"
+],
+[
+"The milk was made into butter.",
+"দুধ থেকে মাখন তৈরি করা হলো।"
+]
+],
+"note": "পরীক্ষার নিয়ম: চেনা গেলে OF, চেনা না গেলে FROM, রূপান্তরের ফল INTO, কারিগর BY।"
+},
+"pat": {
+"rows": [
+[
+"be made of + material",
+"made of glass"
+],
+[
+"made (entirely) of",
+"made entirely of plastic"
+]
+],
+"tip": "made (make-এর V3) — passive গঠন।",
+"forms": [
+[
+"Verb",
+"make–made–made"
+]
+]
+},
+"err": [
+[
+"This chair is made from wood.",
+"This chair is made of wood.",
+"কাঠ চেনা যায় → of।"
+],
+[
+"The ring is made by gold.",
+"The ring is made of gold.",
+"by = কারিগর।"
+]
+],
+"acad": [
+[
+"Traditional houses in rural Bengal were made of mud, bamboo and straw.",
+"গ্রামবাংলার প্রথাগত ঘর মাটি, বাঁশ ও খড়ে তৈরি হতো।"
+],
+[
+"Bags made of jute are an eco-friendly alternative to polythene.",
+"পাটের তৈরি ব্যাগ পলিথিনের পরিবেশবান্ধব বিকল্প।"
+],
+[
+"Most modern bridges are made of reinforced concrete and steel.",
+"অধিকাংশ আধুনিক সেতু রড-কংক্রিট ও ইস্পাতে তৈরি।"
+]
+],
+"test": [
+{
+"q": "This table is made _____ wood.",
+"o": [
+"of",
+"from",
+"by"
+],
+"a": 0
+},
+{
+"q": "Curd is made _____ milk.",
+"o": [
+"from",
+"of",
+"with"
+],
+"a": 0
+},
+{
+"q": "This chair was made _____ a skilled carpenter.",
+"o": [
+"by",
+"of",
+"from"
+],
+"a": 0
+}
+],
+"mem": "কাঠের টেবিলে কাঠের দাগ এখনও দেখা যায় — তাই made OF (আসল উপাদান ‘দেখা যায়’)।"
+},
+"p-made-from": {
+"core": {
+"en": "Used when the original material has been changed completely and can no longer be recognised in the finished product.",
+"bn": "অর্থাৎ, যে উপাদান থেকে তৈরি কিন্তু তৈরির পর উপাদানটি পুরোপুরি রূপ বদলেছে, আর চেনা যায় না — দুধ থেকে দই, কাঠ থেকে কাগজ, আখ থেকে চিনি — তখন made FROM।"
+},
+"ctx": [
+{
+"ic": "🥛",
+"t": "Food",
+"tb": "খাদ্য",
+"ex": [
+"Curd is made from milk.",
+"Sugar is made from sugarcane."
+],
+"bn": "দুধ থেকে দই তৈরি হয়।"
+},
+{
+"ic": "📄",
+"t": "Materials",
+"tb": "উপাদান",
+"ex": [
+"Paper is made from wood pulp.",
+"Glass is made from sand."
+],
+"bn": "বালু থেকে কাচ তৈরি হয়।"
+},
+{
+"ic": "♻️",
+"t": "Recycling",
+"tb": "পুনর্ব্যবহার",
+"ex": [
+"These bags are made from recycled plastic.",
+"The fabric is made from jute fibre."
+],
+"bn": "এই ব্যাগগুলো পুনর্ব্যবহৃত প্লাস্টিক থেকে তৈরি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"made from",
+"উপাদান রূপ বদলেছে",
+"curd, paper, glass"
+],
+[
+"made of",
+"উপাদান চেনা যায়",
+"wooden table"
+],
+[
+"made into",
+"রূপান্তরের ফল",
+"milk into cheese"
+],
+[
+"made out of",
+"কোনো কিছু থেকে বানানো (প্রায়ই অপ্রত্যাশিত)",
+"a lamp made out of a bottle"
+]
+],
+"ex": [
+[
+"The table is made of teak.",
+"টেবিলটা সেগুন কাঠের।"
+],
+[
+"She made a vase out of an old bottle.",
+"সে পুরোনো বোতল দিয়ে ফুলদানি বানাল।"
+]
+],
+"note": "মনে রাখুন: চেনা যায় না → FROM।"
+},
+"pat": {
+"rows": [
+[
+"be made from + raw material",
+"made from rice"
+],
+[
+"X is made from Y",
+"Wine is made from grapes."
+]
+],
+"tip": "মূল প্রশ্ন: তৈরি জিনিসে কাঁচামাল কি চোখে দেখা যায়? না দেখা গেলে from।",
+"forms": [
+[
+"Verb",
+"make–made–made"
+]
+]
+},
+"err": [
+[
+"Paper is made of wood.",
+"Paper is made from wood.",
+"কাঠ আর চেনা যায় না → from।"
+],
+[
+"Glass is made by sand.",
+"Glass is made from sand.",
+"by = কারিগর।"
+]
+],
+"acad": [
+[
+"Bio-fuel made from agricultural waste can reduce dependence on imported oil.",
+"কৃষি-বর্জ্য থেকে তৈরি জৈব জ্বালানি আমদানিকৃত তেলের ওপর নির্ভরতা কমাতে পারে।"
+],
+[
+"Sonali bags are made from jute cellulose as a substitute for polythene.",
+"পলিথিনের বিকল্প হিসেবে পাটের সেলুলোজ থেকে সোনালি ব্যাগ তৈরি হয়।"
+],
+[
+"Products made from recycled materials help build a circular economy.",
+"পুনর্ব্যবহৃত উপাদান থেকে তৈরি পণ্য বৃত্তাকার অর্থনীতি গড়ে তুলতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "Sugar is made _____ sugarcane.",
+"o": [
+"from",
+"of",
+"by"
+],
+"a": 0
+},
+{
+"q": "This ring is made _____ silver.",
+"o": [
+"of",
+"from",
+"into"
+],
+"a": 0
+},
+{
+"q": "Grapes are made _____ wine.",
+"o": [
+"into",
+"from",
+"of"
+],
+"a": 0
+}
+],
+"mem": "দুধ থেকে (FROM) দই — দইয়ের মধ্যে দুধ আর ‘খুঁজে’ পাবেন না।"
 }
 }

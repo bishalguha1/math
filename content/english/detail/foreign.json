@@ -310,5 +310,1704 @@
 }
 ],
 "mem": "বিমানবন্দরে জাপানি, ব্রাজিলিয়ান আর বাংলাদেশি যাত্রী — তিনজনই ইংরেজিতে কথা বলছে: lingua franca।"
+},
+"f-de-facto": {
+"core": {
+"en": "(Latin: ‘from the fact’) Existing in reality or practice, even if not officially or legally recognised.",
+"bn": "অর্থাৎ, বাস্তবে বা কার্যত যা আছে — আইনগত বা আনুষ্ঠানিক স্বীকৃতি না থাকলেও। এর বিপরীত de jure (আইনত)। রাজনীতি, আইন ও আন্তর্জাতিক সম্পর্কে খুব প্রচলিত।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Power and leadership",
+"tb": "ক্ষমতা ও নেতৃত্ব",
+"ex": [
+"He is the de facto leader of the party.",
+"The army became the de facto government."
+],
+"bn": "তিনিই কার্যত দলের নেতা।"
+},
+{
+"ic": "🗣️",
+"t": "Language and standards",
+"tb": "ভাষা ও মানদণ্ড",
+"ex": [
+"English is the de facto language of the internet.",
+"This format has become a de facto standard."
+],
+"bn": "ইংরেজি কার্যত ইন্টারনেটের ভাষা।"
+},
+{
+"ic": "🌐",
+"t": "Recognition and control",
+"tb": "স্বীকৃতি ও নিয়ন্ত্রণ",
+"ex": [
+"The rebels had de facto control of the region.",
+"De facto recognition came before legal recognition."
+],
+"bn": "অঞ্চলটির ওপর বিদ্রোহীদের কার্যত নিয়ন্ত্রণ ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"de facto",
+"কার্যত, বাস্তবে",
+"leader, control"
+],
+[
+"de jure",
+"আইনত (বিপরীত)",
+"ruler, recognition"
+],
+[
+"ipso facto",
+"ঘটনার কারণেই, স্বতঃসিদ্ধভাবে",
+"logic, law"
+],
+[
+"ex officio",
+"পদাধিকারবলে",
+"member, chairman"
+]
+],
+"ex": [
+[
+"The king remained the de jure ruler.",
+"রাজা আইনত শাসক রয়ে গেলেন।"
+],
+[
+"The secretary is an ex officio member of the board.",
+"সচিব পদাধিকারবলে বোর্ডের সদস্য।"
+]
+],
+"note": "De facto ↔ de jure — পরীক্ষায় সবসময় জোড়ায় আসে।"
+},
+"pat": {
+"rows": [
+[
+"de facto + noun (adjective)",
+"the de facto capital"
+],
+[
+"exist de facto (adverb)",
+"Segregation existed de facto."
+]
+],
+"tip": "বিশেষণ ও ক্রিয়াবিশেষণ — দুই রূপেই। উচ্চারণ ‘ডি ফ্যাক্টো’ / ‘ডে ফ্যাক্টো’।",
+"forms": [
+[
+"Form",
+"de facto (Latin)"
+],
+[
+"Literal",
+"from the fact"
+]
+]
+},
+"err": [
+[
+"He is the de jure leader, though he holds no legal post.",
+"He is the de facto leader, though he holds no legal post.",
+"আইনি পদ নেই → de facto।"
+],
+[
+"He is the defacto leader.",
+"He is the de facto leader.",
+"দুই শব্দ।"
+]
+],
+"acad": [
+[
+"In many countries, English serves as the de facto language of higher education.",
+"অনেক দেশে ইংরেজি কার্যত উচ্চশিক্ষার ভাষা।"
+],
+[
+"The interim body became the de facto authority during the crisis.",
+"সংকটকালে অন্তর্বর্তী সংস্থাটি কার্যত কর্তৃপক্ষে পরিণত হয়।"
+],
+[
+"A ban that is not enforced becomes a de facto permission.",
+"প্রয়োগ না হওয়া নিষেধাজ্ঞা কার্যত অনুমতিতে পরিণত হয়।"
+]
+],
+"test": [
+{
+"q": "‘De facto’ means —",
+"o": [
+"in reality",
+"by law",
+"by force"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘de facto’ is —",
+"o": [
+"de jure",
+"ipso facto",
+"ex officio"
+],
+"a": 0
+},
+{
+"q": "Though not elected, he is the _____ head of the organisation.",
+"o": [
+"de facto",
+"de jure",
+"sine die"
+],
+"a": 0
+}
+],
+"mem": "FACTO = FACT = বাস্তব ঘটনা। কাগজে না থাকলেও ‘ফ্যাক্ট’ হলো তিনিই চালান।"
+},
+"f-de-jure": {
+"core": {
+"en": "(Latin: ‘by law’) According to law; officially or legally recognised, whether or not it is true in practice.",
+"bn": "অর্থাৎ, আইনত বা আনুষ্ঠানিকভাবে স্বীকৃত — বাস্তবে কার্যকর হোক বা না হোক। বিপরীত de facto (কার্যত)।"
+},
+"ctx": [
+{
+"ic": "👑",
+"t": "Rulers and governments",
+"tb": "শাসক ও সরকার",
+"ex": [
+"The king remained the de jure ruler.",
+"The exiled government was the de jure government."
+],
+"bn": "নির্বাসিত সরকারটি ছিল আইনত বৈধ সরকার।"
+},
+{
+"ic": "🌐",
+"t": "Recognition",
+"tb": "স্বীকৃতি",
+"ex": [
+"The country received de jure recognition in 1974.",
+"De jure recognition is legal and formal."
+],
+"bn": "দেশটি ১৯৭৪ সালে আইনগত স্বীকৃতি পায়।"
+},
+{
+"ic": "⚖️",
+"t": "Rights and equality",
+"tb": "অধিকার ও সমতা",
+"ex": [
+"Women have de jure equality, but not always de facto equality.",
+"De jure, all citizens are equal before the law."
+],
+"bn": "আইনত সব নাগরিক আইনের চোখে সমান।"
+}
+],
+"cmp": {
+"rows": [
+[
+"de jure",
+"আইনত",
+"ruler, recognition, equality"
+],
+[
+"de facto",
+"কার্যত (বিপরীত)",
+"leader, control"
+],
+[
+"bona fide",
+"প্রকৃত, সরল বিশ্বাসে",
+"student, offer"
+],
+[
+"ultra vires",
+"ক্ষমতাবহির্ভূত",
+"act, order"
+]
+],
+"ex": [
+[
+"Only bona fide students can apply.",
+"শুধু প্রকৃত শিক্ষার্থীরা আবেদন করতে পারবে।"
+],
+[
+"The court declared the order ultra vires.",
+"আদালত আদেশটিকে ক্ষমতাবহির্ভূত ঘোষণা করেন।"
+]
+],
+"note": "De jure equality থাকলেও de facto বৈষম্য থাকতে পারে — রচনায় খুব কাজের বাক্য।"
+},
+"pat": {
+"rows": [
+[
+"de jure + noun",
+"de jure sovereignty"
+],
+[
+"de jure (adverb)",
+"De jure, he is still the owner."
+]
+],
+"tip": "উচ্চারণ ‘ডি জুরি’ / ‘ডে ইউরে’।",
+"forms": [
+[
+"Form",
+"de jure (Latin)"
+],
+[
+"Literal",
+"by law"
+]
+]
+},
+"err": [
+[
+"He ruled de jure by force, without any legal right.",
+"He ruled de facto by force, without any legal right.",
+"আইনি অধিকার নেই → de facto।"
+],
+[
+"De juri recognition",
+"De jure recognition",
+"বানান।"
+]
+],
+"acad": [
+[
+"Constitutional guarantees provide de jure equality, but social practices often deny it in reality.",
+"সাংবিধানিক নিশ্চয়তা আইনগত সমতা দেয়, কিন্তু সামাজিক প্রথা বাস্তবে প্রায়ই তা অস্বীকার করে।"
+],
+[
+"Bangladesh received de jure recognition from many countries soon after independence.",
+"স্বাধীনতার পরপরই বাংলাদেশ বহু দেশের আইনগত স্বীকৃতি পায়।"
+],
+[
+"A de jure ban is meaningless without effective enforcement.",
+"কার্যকর প্রয়োগ ছাড়া আইনগত নিষেধাজ্ঞা অর্থহীন।"
+]
+],
+"test": [
+{
+"q": "‘De jure’ means —",
+"o": [
+"by law",
+"in fact",
+"after death"
+],
+"a": 0
+},
+{
+"q": "Legal and formal recognition is _____ recognition.",
+"o": [
+"de jure",
+"de facto",
+"gratis"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘de jure’ is —",
+"o": [
+"de facto",
+"bona fide",
+"ex officio"
+],
+"a": 0
+}
+],
+"mem": "JURE ≈ JURY/JURIST (আইন) → আইনের খাতায় যা লেখা।"
+},
+"f-vice-versa": {
+"core": {
+"en": "(Latin: ‘the position being turned’) The other way round; with the order of the two things reversed.",
+"bn": "অর্থাৎ, উল্টোভাবেও একই কথা সত্য — দুটি জিনিসের অবস্থান বদলে দিলেও বক্তব্য খাটে। বাক্যের শেষে ‘and vice versa’ রূপে বেশি বসে।"
+},
+"ctx": [
+{
+"ic": "👩‍🏫",
+"t": "Relationships",
+"tb": "সম্পর্ক",
+"ex": [
+"Teachers learn from students and vice versa.",
+"Parents should respect children, and vice versa."
+],
+"bn": "শিক্ষকেরা ছাত্রদের কাছ থেকে শেখেন, ছাত্ররাও শিক্ষকদের কাছ থেকে।"
+},
+{
+"ic": "🚌",
+"t": "Travel and direction",
+"tb": "যাতায়াত",
+"ex": [
+"Buses run from Dhaka to Chattogram and vice versa.",
+"You can convert taka to dollars and vice versa."
+],
+"bn": "ঢাকা থেকে চট্টগ্রাম এবং চট্টগ্রাম থেকে ঢাকা বাস চলে।"
+},
+{
+"ic": "🔁",
+"t": "Logic and cause",
+"tb": "যুক্তি ও কার্যকারণ",
+"ex": [
+"Poverty causes poor health, and vice versa.",
+"Not all squares are rectangles' opposites — careful with vice versa!"
+],
+"bn": "দারিদ্র্য খারাপ স্বাস্থ্যের কারণ, আবার খারাপ স্বাস্থ্যও দারিদ্র্যের কারণ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"vice versa",
+"উল্টোভাবেও",
+"relationships, directions"
+],
+[
+"mutatis mutandis",
+"প্রয়োজনীয় পরিবর্তনসহ",
+"rules, contracts"
+],
+[
+"reciprocal",
+"পারস্পরিক",
+"respect, agreement"
+],
+[
+"one-way",
+"একমুখী (বিপরীত ভাব)",
+"street, relationship"
+]
+],
+"ex": [
+[
+"Their respect is reciprocal.",
+"তাদের শ্রদ্ধা পারস্পরিক।"
+],
+[
+"This is a one-way street.",
+"এটি একমুখী রাস্তা।"
+]
+],
+"note": "Vice versa বসানোর আগে নিশ্চিত হোন উল্টোটা সত্যিই খাটে কি না।"
+},
+"pat": {
+"rows": [
+[
+"A … B, and vice versa",
+"Cats chase dogs, and vice versa."
+],
+[
+"from X to Y and vice versa",
+"from English to Bangla and vice versa"
+]
+],
+"tip": "উচ্চারণ ‘ভাইস ভার্সা’ / ‘ভাইসি ভার্সা’। দুই শব্দ, hyphen নেই।",
+"forms": [
+[
+"Form",
+"vice versa (Latin)"
+]
+]
+},
+"err": [
+[
+"Viceversa, students learn from teachers.",
+"Students learn from teachers and vice versa.",
+"বাক্যের শেষে, দুই শব্দে।"
+],
+[
+"Fish live in water and vice versa.",
+"Fish live in water.",
+"উল্টোটা (পানি মাছে থাকে) অর্থহীন।"
+]
+],
+"acad": [
+[
+"Economic growth supports education, and vice versa.",
+"অর্থনৈতিক প্রবৃদ্ধি শিক্ষাকে সহায়তা করে, শিক্ষাও প্রবৃদ্ধিকে।"
+],
+[
+"Good governance builds public trust, and vice versa.",
+"সুশাসন জনআস্থা গড়ে তোলে, জনআস্থাও সুশাসনকে শক্তিশালী করে।"
+],
+[
+"Translators must render meaning from Bangla to English and vice versa.",
+"অনুবাদকদের বাংলা থেকে ইংরেজি এবং ইংরেজি থেকে বাংলায় অর্থ প্রকাশ করতে হয়।"
+]
+],
+"test": [
+{
+"q": "‘Vice versa’ means —",
+"o": [
+"the other way round",
+"in the same way",
+"by the way"
+],
+"a": 0
+},
+{
+"q": "Trains run from Dhaka to Sylhet and _____.",
+"o": [
+"vice versa",
+"de facto",
+"gratis"
+],
+"a": 0
+},
+{
+"q": "‘Vice versa’ comes from —",
+"o": [
+"Latin",
+"French",
+"Greek"
+],
+"a": 0
+}
+],
+"mem": "ঢাকা ⇄ চট্টগ্রাম — তীরটা দুই দিকে: vice versa।"
+},
+"f-habeas-corpus": {
+"core": {
+"en": "(Latin: ‘you may have the body’) A legal order that requires a detained person to be brought before a court, so the court can decide if the detention is lawful.",
+"bn": "অর্থাৎ, আদালতের একটি রিট বা আদেশ — আটক ব্যক্তিকে আদালতে হাজির করে দেখাতে হবে যে আটক আইনসম্মত। বেআইনি আটক থেকে নাগরিককে রক্ষার সবচেয়ে পুরোনো আইনি হাতিয়ার। বাংলাদেশ সংবিধানের ১০২ অনুচ্ছেদে হাইকোর্ট বিভাগ এ ধরনের রিট জারি করতে পারে।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts and writs",
+"tb": "আদালত ও রিট",
+"ex": [
+"His lawyer filed a writ of habeas corpus.",
+"The High Court issued a rule of habeas corpus."
+],
+"bn": "তার আইনজীবী একটি হেবিয়াস কর্পাস রিট দায়ের করলেন।"
+},
+{
+"ic": "🔒",
+"t": "Unlawful detention",
+"tb": "বেআইনি আটক",
+"ex": [
+"Habeas corpus protects citizens from unlawful detention.",
+"The family sought habeas corpus after he disappeared."
+],
+"bn": "হেবিয়াস কর্পাস নাগরিকদের বেআইনি আটক থেকে রক্ষা করে।"
+},
+{
+"ic": "📜",
+"t": "Rights and history",
+"tb": "অধিকার ও ইতিহাস",
+"ex": [
+"The Habeas Corpus Act was passed in England in 1679.",
+"Suspending habeas corpus weakens civil liberties."
+],
+"bn": "হেবিয়াস কর্পাস স্থগিত করা নাগরিক স্বাধীনতাকে দুর্বল করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"habeas corpus",
+"আটক ব্যক্তিকে আদালতে হাজিরের আদেশ",
+"unlawful detention"
+],
+[
+"mandamus",
+"দায়িত্ব পালনে বাধ্য করার আদেশ",
+"public official"
+],
+[
+"certiorari",
+"নিম্ন আদালতের নথি তলব/বাতিল",
+"lower court"
+],
+[
+"prohibition",
+"এখতিয়ারবহির্ভূত কাজ নিষেধ",
+"tribunal"
+],
+[
+"quo warranto",
+"কোন অধিকারে পদে আছেন — জানতে চাওয়া",
+"office holder"
+]
+],
+"ex": [
+[
+"The court issued a writ of mandamus.",
+"আদালত দায়িত্ব পালনের নির্দেশ দিয়ে রিট জারি করলেন।"
+],
+[
+"A quo warranto writ challenged his appointment.",
+"কো ওয়ারেন্টো রিটে তাঁর নিয়োগ চ্যালেঞ্জ করা হয়।"
+]
+],
+"note": "পাঁচ ধরনের রিট — বিসিএসে প্রায়ই প্রশ্ন আসে; habeas corpus সবচেয়ে বেশি।"
+},
+"pat": {
+"rows": [
+[
+"a writ of habeas corpus",
+"file a writ of habeas corpus"
+],
+[
+"seek / file / issue habeas corpus",
+"issue habeas corpus"
+],
+[
+"suspend habeas corpus",
+"suspend habeas corpus in an emergency"
+]
+],
+"tip": "উচ্চারণ ‘হেবিয়াস কর্পাস’। corpus = শরীর (corpse শব্দের আত্মীয়)।",
+"forms": [
+[
+"Form",
+"habeas corpus (Latin)"
+],
+[
+"Literal",
+"you may have the body"
+]
+]
+},
+"err": [
+[
+"The court issued habeas corpus to make the official do his duty.",
+"The court issued a writ of mandamus to make the official do his duty.",
+"দায়িত্ব পালনে বাধ্য করা = mandamus।"
+],
+[
+"Habeas corpus means a dead body.",
+"Habeas corpus is a writ to produce a detained person in court.",
+"আক্ষরিক অর্থ নয়।"
+]
+],
+"acad": [
+[
+"Habeas corpus is a fundamental safeguard against arbitrary arrest.",
+"হেবিয়াস কর্পাস খেয়ালখুশিমতো গ্রেপ্তারের বিরুদ্ধে একটি মৌলিক সুরক্ষা।"
+],
+[
+"Under Article 102, the High Court Division can direct that a detained person be produced before it.",
+"১০২ অনুচ্ছেদের অধীনে হাইকোর্ট বিভাগ আটক ব্যক্তিকে আদালতে হাজির করার নির্দেশ দিতে পারে।"
+],
+[
+"Human rights groups filed habeas corpus petitions on behalf of the missing persons.",
+"মানবাধিকার সংগঠনগুলো নিখোঁজ ব্যক্তিদের পক্ষে হেবিয়াস কর্পাস আবেদন করে।"
+]
+],
+"test": [
+{
+"q": "‘Habeas corpus’ is a writ to —",
+"o": [
+"produce a detained person before a court",
+"order an official to perform duty",
+"stop a lower court"
+],
+"a": 0
+},
+{
+"q": "The writ commanding a public official to perform a duty is —",
+"o": [
+"mandamus",
+"habeas corpus",
+"certiorari"
+],
+"a": 0
+},
+{
+"q": "‘Habeas corpus’ literally means —",
+"o": [
+"you may have the body",
+"by law",
+"after death"
+],
+"a": 0
+}
+],
+"mem": "CORPUS = শরীর → ‘শরীরটা (আটক মানুষটিকে) আদালতে আনো!’"
+},
+"f-viva-voce": {
+"core": {
+"en": "(Latin: ‘with the living voice’) An oral examination; spoken rather than written.",
+"bn": "অর্থাৎ, মৌখিক পরীক্ষা — লিখিত নয়, মুখে প্রশ্নোত্তর। সংক্ষেপে viva। বিসিএস, চাকরি ও থিসিস প্রতিরক্ষায় চূড়ান্ত ধাপ।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Exams and jobs",
+"tb": "পরীক্ষা ও চাকরি",
+"ex": [
+"The viva voce of the BCS is held after the written test.",
+"He was nervous before his viva."
+],
+"bn": "বিসিএসের মৌখিক পরীক্ষা লিখিত পরীক্ষার পরে হয়।"
+},
+{
+"ic": "📚",
+"t": "Universities",
+"tb": "বিশ্ববিদ্যালয়",
+"ex": [
+"PhD candidates must defend their thesis in a viva voce.",
+"The viva board asked about her research."
+],
+"bn": "পিএইচডি প্রার্থীদের মৌখিক পরীক্ষায় থিসিস প্রতিরক্ষা করতে হয়।"
+},
+{
+"ic": "⚖️",
+"t": "Oral evidence (adjective/adverb)",
+"tb": "মৌখিক সাক্ষ্য",
+"ex": [
+"The witness gave viva voce evidence.",
+"Votes were taken viva voce."
+],
+"bn": "সাক্ষী মৌখিক সাক্ষ্য দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"viva voce / viva",
+"মৌখিক পরীক্ষা",
+"BCS, thesis"
+],
+[
+"written test",
+"লিখিত পরীক্ষা",
+"exam"
+],
+[
+"interview",
+"সাক্ষাৎকার",
+"job"
+],
+[
+"in writing",
+"লিখিতভাবে (বিপরীত)",
+"complaint"
+]
+],
+"ex": [
+[
+"Submit your complaint in writing.",
+"অভিযোগ লিখিতভাবে জমা দিন।"
+],
+[
+"The interview lasted twenty minutes.",
+"সাক্ষাৎকার বিশ মিনিট চলল।"
+]
+],
+"note": "Viva voce noun (মৌখিক পরীক্ষা), আবার adjective/adverb (মৌখিক/মৌখিকভাবে)।"
+},
+"pat": {
+"rows": [
+[
+"sit / face / attend a viva voce",
+"face the viva voce"
+],
+[
+"the viva voce board",
+"appear before the viva board"
+],
+[
+"viva voce + evidence/vote (adj)",
+"viva voce evidence"
+]
+],
+"tip": "উচ্চারণ ‘ভাইভা ভোচি’। সংক্ষিপ্ত রূপ viva (বহুবচন vivas)।",
+"forms": [
+[
+"Form",
+"viva voce (Latin)"
+],
+[
+"Short",
+"viva"
+]
+]
+},
+"err": [
+[
+"The viva voce was a written test.",
+"The viva voce was an oral test.",
+"viva = মৌখিক।"
+],
+[
+"He passed the vive voce.",
+"He passed the viva voce.",
+"বানান।"
+]
+],
+"acad": [
+[
+"The viva voce assesses a candidate's personality, presence of mind and communication skills.",
+"মৌখিক পরীক্ষা প্রার্থীর ব্যক্তিত্ব, উপস্থিত বুদ্ধি ও যোগাযোগ দক্ষতা যাচাই করে।"
+],
+[
+"Transparent marking in the viva voce is essential for fair recruitment.",
+"ন্যায্য নিয়োগের জন্য মৌখিক পরীক্ষায় স্বচ্ছ নম্বর প্রদান অপরিহার্য।"
+],
+[
+"Many candidates prepare for the viva by reading newspapers daily.",
+"অনেক প্রার্থী প্রতিদিন পত্রিকা পড়ে ভাইভার প্রস্তুতি নেন।"
+]
+],
+"test": [
+{
+"q": "‘Viva voce’ means —",
+"o": [
+"an oral examination",
+"a written test",
+"a practical test"
+],
+"a": 0
+},
+{
+"q": "‘Viva voce’ literally means —",
+"o": [
+"with the living voice",
+"long live",
+"in writing"
+],
+"a": 0
+},
+{
+"q": "The BCS _____ is the final stage of selection.",
+"o": [
+"viva voce",
+"post mortem",
+"habeas corpus"
+],
+"a": 0
+}
+],
+"mem": "VOCE = VOICE (কণ্ঠ) → কণ্ঠ দিয়ে দেওয়া পরীক্ষা — বোর্ডের সামনে মুখে উত্তর।"
+},
+"f-post-mortem": {
+"core": {
+"en": "(Latin: ‘after death’) A medical examination of a dead body to find the cause of death (autopsy); figuratively, a detailed analysis of something after it has failed or ended.",
+"bn": "অর্থাৎ, মৃত্যুর কারণ নির্ণয়ে মৃতদেহের চিকিৎসা পরীক্ষা — ময়নাতদন্ত। রূপকভাবে, কোনো ঘটনা (প্রায়ই ব্যর্থতা) শেষ হওয়ার পর তার কারণ খুঁটিয়ে বিশ্লেষণ।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Medicine and police",
+"tb": "চিকিৎসা ও পুলিশ",
+"ex": [
+"The body was sent for post mortem.",
+"The post-mortem report revealed the cause of death."
+],
+"bn": "মৃতদেহটি ময়নাতদন্তের জন্য পাঠানো হলো।"
+},
+{
+"ic": "📉",
+"t": "Analysing failure",
+"tb": "ব্যর্থতার বিশ্লেষণ",
+"ex": [
+"The party held a post-mortem on its election defeat.",
+"Let's do a post-mortem of the failed project."
+],
+"bn": "দলটি নির্বাচনী পরাজয়ের কারণ বিশ্লেষণ করল।"
+},
+{
+"ic": "🏏",
+"t": "Sport",
+"tb": "খেলা",
+"ex": [
+"The coach conducted a post-mortem after the loss.",
+"Fans did a post-mortem of every wicket."
+],
+"bn": "হারের পর কোচ খুঁটিনাটি বিশ্লেষণ করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"post-mortem",
+"ময়নাতদন্ত; পরবর্তী বিশ্লেষণ",
+"body; defeat"
+],
+[
+"autopsy",
+"ময়নাতদন্ত (সমার্থক)",
+"body"
+],
+[
+"inquest",
+"মৃত্যুর কারণ নিয়ে আনুষ্ঠানিক তদন্ত",
+"sudden death"
+],
+[
+"ante-mortem",
+"মৃত্যুর পূর্ববর্তী (বিপরীত)",
+"injury, statement"
+]
+],
+"ex": [
+[
+"An autopsy was performed.",
+"একটি ময়নাতদন্ত সম্পন্ন হলো।"
+],
+[
+"The inquest recorded an accidental death.",
+"তদন্তে দুর্ঘটনাজনিত মৃত্যু উল্লেখ করা হলো।"
+]
+],
+"note": "Post (পরে) ↔ ante (আগে): post-mortem ↔ ante-mortem, p.m. ↔ a.m.।"
+},
+"pat": {
+"rows": [
+[
+"send a body for post-mortem",
+"sent for post-mortem"
+],
+[
+"conduct / carry out a post-mortem",
+"conduct a post-mortem"
+],
+[
+"a post-mortem report",
+"the post-mortem report"
+],
+[
+"a post-mortem on/of + event",
+"a post-mortem on the defeat"
+]
+],
+"tip": "post-mortem (hyphen) বা post mortem — দুটোই চলে।",
+"forms": [
+[
+"Form",
+"post-mortem / post mortem"
+],
+[
+"Literal",
+"after death"
+]
+]
+},
+"err": [
+[
+"The doctor did a post-mortem on the living patient.",
+"The doctor examined the patient.",
+"post-mortem শুধু মৃতদেহে।"
+],
+[
+"Post-mortem means before death.",
+"Post-mortem means after death.",
+"post = পরে।"
+]
+],
+"acad": [
+[
+"Post-mortem reports play a crucial role in criminal investigations.",
+"ফৌজদারি তদন্তে ময়নাতদন্ত প্রতিবেদন গুরুত্বপূর্ণ ভূমিকা রাখে।"
+],
+[
+"A thorough post-mortem of the failed policy can prevent future mistakes.",
+"ব্যর্থ নীতির খুঁটিনাটি বিশ্লেষণ ভবিষ্যতের ভুল ঠেকাতে পারে।"
+],
+[
+"Delays in post-mortem examinations often obstruct justice.",
+"ময়নাতদন্তে দেরি প্রায়ই বিচারপ্রক্রিয়ায় বাধা সৃষ্টি করে।"
+]
+],
+"test": [
+{
+"q": "‘Post-mortem’ means —",
+"o": [
+"an examination after death",
+"an oral examination",
+"a writ of the court"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘post-mortem’ (medical) is —",
+"o": [
+"autopsy",
+"biopsy",
+"therapy"
+],
+"a": 0
+},
+{
+"q": "‘Post’ in ‘post-mortem’ means —",
+"o": [
+"after",
+"before",
+"during"
+],
+"a": 0
+}
+],
+"mem": "POST (পরে) + MORTEM (মৃত্যু) → মৃত্যুর পরে — p.m.-এর ‘post’-ও তাই, দুপুরের পরে।"
+},
+"f-nota-bene-n-b": {
+"core": {
+"en": "(Latin: ‘note well’) Used, usually as N.B., to draw special attention to an important piece of information.",
+"bn": "অর্থাৎ, ‘বিশেষভাবে লক্ষণীয়’ বা ‘ভালো করে খেয়াল করুন’। নোটিশ, চিঠি, প্রশ্নপত্রে কোনো গুরুত্বপূর্ণ তথ্যের আগে সংক্ষেপে N.B. লেখা হয়।"
+},
+"ctx": [
+{
+"ic": "📋",
+"t": "Notices",
+"tb": "নোটিশ",
+"ex": [
+"N.B.: Late applications will not be accepted.",
+"N.B. Bring your admit card to the exam hall."
+],
+"bn": "বি.দ্র.: দেরিতে জমা দেওয়া আবেদন গ্রহণ করা হবে না।"
+},
+{
+"ic": "✉️",
+"t": "Letters and emails",
+"tb": "চিঠি ও ইমেইল",
+"ex": [
+"N.B. The office will be closed on Friday.",
+"N.B.: All prices include VAT."
+],
+"bn": "বি.দ্র. শুক্রবার অফিস বন্ধ থাকবে।"
+},
+{
+"ic": "📝",
+"t": "Question papers",
+"tb": "প্রশ্নপত্র",
+"ex": [
+"N.B.: Answer any five questions.",
+"N.B. Figures in the margin indicate full marks."
+],
+"bn": "বি.দ্র.: যেকোনো পাঁচটি প্রশ্নের উত্তর দাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"N.B. (nota bene)",
+"বিশেষভাবে লক্ষণীয় (বি.দ্র.)",
+"notice, letter"
+],
+[
+"P.S. (post scriptum)",
+"পুনশ্চ — চিঠির শেষে সংযোজন",
+"letter"
+],
+[
+"i.e. (id est)",
+"অর্থাৎ",
+"explanation"
+],
+[
+"e.g. (exempli gratia)",
+"যেমন, উদাহরণস্বরূপ",
+"examples"
+],
+[
+"etc. (et cetera)",
+"ইত্যাদি",
+"lists"
+]
+],
+"ex": [
+[
+"P.S. I'll call you tomorrow.",
+"পুনশ্চ: কাল তোমাকে ফোন করব।"
+],
+[
+"Bring fruit, e.g. apples and bananas.",
+"ফল আনো, যেমন আপেল ও কলা।"
+]
+],
+"note": "N.B. = বিশেষ দ্রষ্টব্য; P.S. = পুনশ্চ — দুটোর অর্থ আলাদা।"
+},
+"pat": {
+"rows": [
+[
+"N.B.: + important note",
+"N.B.: No phones allowed."
+],
+[
+"N.B. at the end of a notice",
+"…  N.B. Seats are limited."
+]
+],
+"tip": "সাধারণত বড় হাতের অক্ষরে, ডট বা কোলনসহ: N.B. / NB।",
+"forms": [
+[
+"Full form",
+"nota bene (Latin)"
+],
+[
+"Short",
+"N.B. / NB"
+]
+]
+},
+"err": [
+[
+"N.B. stands for ‘new business’.",
+"N.B. stands for nota bene (note well).",
+"ল্যাটিন সংক্ষেপ।"
+],
+[
+"P.S. means ‘note well’.",
+"N.B. means ‘note well’; P.S. means postscript.",
+"পার্থক্য।"
+]
+],
+"acad": [
+[
+"Official circulars often end with an N.B. highlighting key deadlines.",
+"সরকারি পরিপত্র প্রায়ই গুরুত্বপূর্ণ সময়সীমা তুলে ধরে একটি বি.দ্র. দিয়ে শেষ হয়।"
+],
+[
+"Candidates should read every N.B. on the admit card carefully.",
+"প্রার্থীদের প্রবেশপত্রের প্রতিটি বিশেষ দ্রষ্টব্য মনোযোগ দিয়ে পড়া উচিত।"
+],
+[
+"An N.B. draws the reader's eye to information that must not be missed.",
+"বি.দ্র. পাঠকের দৃষ্টি এমন তথ্যের দিকে টানে, যা বাদ পড়া চলবে না।"
+]
+],
+"test": [
+{
+"q": "‘N.B.’ stands for —",
+"o": [
+"nota bene",
+"new book",
+"no bargain"
+],
+"a": 0
+},
+{
+"q": "‘Nota bene’ means —",
+"o": [
+"note well",
+"that is",
+"after writing"
+],
+"a": 0
+},
+{
+"q": "A note added at the end of a letter is —",
+"o": [
+"P.S.",
+"N.B.",
+"i.e."
+],
+"a": 0
+}
+],
+"mem": "NOTA = NOTE + BENE = ভালো (benefit) → ‘ভালো করে নোট করো!’ — লাল কালিতে লেখা বি.দ্র.।"
+},
+"f-id-est-i-e": {
+"core": {
+"en": "(Latin: ‘that is’) Used, as i.e., to explain or clarify exactly what was just said — introducing a restatement, not examples.",
+"bn": "অর্থাৎ, ‘অর্থাৎ’ বা ‘মানে’ — আগের কথাটিকে স্পষ্ট বা নির্দিষ্ট করে বলতে i.e. ব্যবহার হয়। উদাহরণ দিতে নয় (উদাহরণে e.g.)। i.e.-এর পরে পুরো তালিকা বা ঠিক সেই জিনিসটিই আসে।"
+},
+"ctx": [
+{
+"ic": "📄",
+"t": "Clarifying in documents",
+"tb": "নথিতে স্পষ্ট করা",
+"ex": [
+"Bring your documents, i.e. certificates and photos.",
+"The office is closed on weekends, i.e. Friday and Saturday."
+],
+"bn": "সাপ্তাহিক ছুটির দিনে, অর্থাৎ শুক্র ও শনিবার, অফিস বন্ধ।"
+},
+{
+"ic": "📚",
+"t": "Academic writing",
+"tb": "একাডেমিক লেখা",
+"ex": [
+"The study focuses on SDG 4, i.e. quality education.",
+"Use the active voice, i.e. make the subject do the action."
+],
+"bn": "গবেষণাটি এসডিজি ৪, অর্থাৎ মানসম্মত শিক্ষার ওপর কেন্দ্রীভূত।"
+},
+{
+"ic": "🗓️",
+"t": "Dates and numbers",
+"tb": "তারিখ ও সংখ্যা",
+"ex": [
+"The exam is next Sunday, i.e. 5 January.",
+"He scored full marks, i.e. 100."
+],
+"bn": "পরীক্ষা আগামী রবিবার, অর্থাৎ ৫ জানুয়ারি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"i.e. (id est)",
+"অর্থাৎ — একই কথা স্পষ্ট করা",
+"restatement"
+],
+[
+"e.g. (exempli gratia)",
+"যেমন — কয়েকটি উদাহরণ",
+"examples"
+],
+[
+"viz. (videlicet)",
+"যথা, নামত",
+"naming items"
+],
+[
+"etc. (et cetera)",
+"ইত্যাদি",
+"incomplete list"
+]
+],
+"ex": [
+[
+"Eat fruit, e.g. mangoes or guavas.",
+"ফল খাও, যেমন আম বা পেয়ারা।"
+],
+[
+"Three colours, viz. red, green and blue.",
+"তিনটি রং, যথা লাল, সবুজ ও নীল।"
+]
+],
+"note": "i.e. = in other words; e.g. = for example — পরীক্ষায় ও লেখায় সবচেয়ে বেশি গুলিয়ে যায়।"
+},
+"pat": {
+"rows": [
+[
+"…, i.e. + clarification",
+"the capital, i.e. Dhaka"
+],
+[
+"(i.e. + clarification)",
+"in winter (i.e. Dec–Feb)"
+]
+],
+"tip": "ছোট হাতের অক্ষরে দুটি ডটসহ: i.e.। আগে কমা দেওয়া ভালো; ব্রিটিশ রীতিতে পরে কমা দেওয়া হয় না।",
+"forms": [
+[
+"Full form",
+"id est (Latin)"
+],
+[
+"Short",
+"i.e."
+]
+]
+},
+"err": [
+[
+"Bring a fruit, i.e. an apple or a banana or a mango.",
+"Bring a fruit, e.g. an apple or a banana.",
+"উদাহরণে e.g.।"
+],
+[
+"i.e. means ‘for example’.",
+"i.e. means ‘that is’.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"The country aims to become a developed nation by 2041, i.e. within two decades.",
+"দেশটি ২০৪১ সালের মধ্যে, অর্থাৎ দুই দশকের মধ্যে, উন্নত দেশ হওয়ার লক্ষ্য রেখেছে।"
+],
+[
+"Primary education, i.e. classes one to five, is free and compulsory.",
+"প্রাথমিক শিক্ষা, অর্থাৎ প্রথম থেকে পঞ্চম শ্রেণি, অবৈতনিক ও বাধ্যতামূলক।"
+],
+[
+"The policy targets vulnerable groups, i.e. women, children and the elderly.",
+"নীতিটি ঝুঁকিপূর্ণ গোষ্ঠী, অর্থাৎ নারী, শিশু ও বয়স্কদের লক্ষ্য করে।"
+]
+],
+"test": [
+{
+"q": "‘i.e.’ stands for —",
+"o": [
+"id est",
+"in effect",
+"example given"
+],
+"a": 0
+},
+{
+"q": "‘i.e.’ means —",
+"o": [
+"that is",
+"for example",
+"and so on"
+],
+"a": 0
+},
+{
+"q": "Bring some vegetables, _____ potatoes, onions or tomatoes.",
+"o": [
+"e.g.",
+"i.e.",
+"N.B."
+],
+"a": 0
+}
+],
+"mem": "i.e. = ‘in essence’ (মূল কথা হলো) — e.g. = ‘example given’ (উদাহরণ দিলাম)।"
+},
+"f-ante-meridiem-a-m": {
+"core": {
+"en": "(Latin: ‘before midday’) Used as a.m. for times between midnight and noon.",
+"bn": "অর্থাৎ, ‘মধ্যাহ্নের পূর্বে’ — রাত ১২টার পর থেকে দুপুর ১২টার আগ পর্যন্ত সময় বোঝাতে a.m.। বিপরীত p.m. (post meridiem = মধ্যাহ্নের পরে)।"
+},
+"ctx": [
+{
+"ic": "⏰",
+"t": "Times",
+"tb": "সময়",
+"ex": [
+"The exam starts at 10 a.m.",
+"The train leaves at 6:30 a.m."
+],
+"bn": "পরীক্ষা সকাল ১০টায় শুরু।"
+},
+{
+"ic": "🏢",
+"t": "Office hours and schedules",
+"tb": "অফিস সময়",
+"ex": [
+"Office hours: 9 a.m. to 5 p.m.",
+"The shop opens at 8 a.m."
+],
+"bn": "অফিস সময়: সকাল ৯টা থেকে বিকেল ৫টা।"
+},
+{
+"ic": "🌙",
+"t": "Night hours",
+"tb": "রাতের সময়",
+"ex": [
+"The earthquake struck at 2 a.m.",
+"He came home at 1 a.m."
+],
+"bn": "ভূমিকম্পটি রাত ২টায় আঘাত হানে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"a.m. (ante meridiem)",
+"মধ্যাহ্নের আগে",
+"10 a.m."
+],
+[
+"p.m. (post meridiem)",
+"মধ্যাহ্নের পরে",
+"3 p.m."
+],
+[
+"noon / 12 p.m.",
+"দুপুর ১২টা",
+"midday"
+],
+[
+"midnight / 12 a.m.",
+"রাত ১২টা",
+"night"
+]
+],
+"ex": [
+[
+"The meeting is at 3 p.m.",
+"সভা বিকেল ৩টায়।"
+],
+[
+"The shop closes at midnight.",
+"দোকানটি রাত ১২টায় বন্ধ হয়।"
+]
+],
+"note": "Ante (আগে) ↔ post (পরে); meridiem = মধ্যাহ্ন। বিভ্রান্তি এড়াতে 12-এর বদলে noon/midnight লেখা নিরাপদ।"
+},
+"pat": {
+"rows": [
+[
+"number + a.m.",
+"7 a.m."
+],
+[
+"from … a.m. to … p.m.",
+"from 9 a.m. to 5 p.m."
+]
+],
+"tip": "a.m.-এর সাথে ‘in the morning’ লিখবেন না (✗ 7 a.m. in the morning) — একই কথা দুবার।",
+"forms": [
+[
+"Full form",
+"ante meridiem (Latin)"
+],
+[
+"Short",
+"a.m. / am"
+]
+]
+},
+"err": [
+[
+"The class starts at 8 a.m. in the morning.",
+"The class starts at 8 a.m.",
+"a.m. মানেই সকাল।"
+],
+[
+"Dinner is at 8 a.m.",
+"Dinner is at 8 p.m.",
+"রাতের খাবার মধ্যাহ্নের পরে।"
+]
+],
+"acad": [
+[
+"Most government offices in Bangladesh open at 9 a.m.",
+"বাংলাদেশের অধিকাংশ সরকারি অফিস সকাল ৯টায় খোলে।"
+],
+[
+"Load-shedding was scheduled from 2 a.m. to 4 a.m. to reduce public suffering.",
+"জনদুর্ভোগ কমাতে রাত ২টা থেকে ৪টা পর্যন্ত লোডশেডিং নির্ধারণ করা হয়।"
+],
+[
+"The cyclone made landfall at around 5 a.m.",
+"ঘূর্ণিঝড়টি ভোর ৫টার দিকে উপকূলে আঘাত হানে।"
+]
+],
+"test": [
+{
+"q": "‘a.m.’ stands for —",
+"o": [
+"ante meridiem",
+"after midday",
+"at morning"
+],
+"a": 0
+},
+{
+"q": "‘p.m.’ stands for —",
+"o": [
+"post meridiem",
+"past morning",
+"post mortem"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"at 7 a.m.",
+"at 7 a.m. in the morning",
+"at 7 in a.m."
+],
+"a": 0
+}
+],
+"mem": "ANTE = আগে (ante-room = মূল ঘরের আগের ঘর) → দুপুরের আগে।"
+},
+"f-nouveau-riche": {
+"core": {
+"en": "(French: ‘new rich’) People who have recently become rich and often show off their wealth in a way considered vulgar.",
+"bn": "অর্থাৎ, হঠাৎ ধনী হওয়া মানুষ — যারা সম্প্রতি প্রচুর টাকার মালিক হয়েছে এবং প্রায়ই সেই সম্পদ জাঁকজমক করে দেখায়। কিছুটা অবজ্ঞার সুর আছে।"
+},
+"ctx": [
+{
+"ic": "🚘",
+"t": "Showing off",
+"tb": "জাঁকজমক দেখানো",
+"ex": [
+"The nouveau riche love to show off their cars.",
+"Their mansion was typical of the nouveau riche."
+],
+"bn": "হঠাৎ ধনীরা গাড়ি দেখাতে ভালোবাসে।"
+},
+{
+"ic": "🏙️",
+"t": "Society and class",
+"tb": "সমাজ ও শ্রেণি",
+"ex": [
+"The old aristocracy looked down on the nouveau riche.",
+"A nouveau riche class emerged after the boom."
+],
+"bn": "পুরোনো অভিজাতরা হঠাৎ ধনীদের অবজ্ঞার চোখে দেখত।"
+},
+{
+"ic": "📚",
+"t": "Literature and criticism",
+"tb": "সাহিত্য ও সমালোচনা",
+"ex": [
+"The novel satirises the nouveau riche.",
+"Critics called the wedding a nouveau riche spectacle."
+],
+"bn": "উপন্যাসটি হঠাৎ ধনীদের ব্যঙ্গ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"nouveau riche",
+"হঠাৎ ধনী (অবজ্ঞাসূচক)",
+"class, taste"
+],
+[
+"parvenu",
+"হঠাৎ উঠে আসা লোক (সমার্থক)",
+"person"
+],
+[
+"upstart",
+"হঠাৎ ক্ষমতা/মর্যাদা পাওয়া অহংকারী",
+"politician"
+],
+[
+"old money / aristocracy",
+"বংশানুক্রমিক ধনী (বিপরীত)",
+"family"
+]
+],
+"ex": [
+[
+"The upstart treated everyone rudely.",
+"হঠাৎ প্রতিপত্তি পাওয়া লোকটি সবার সাথে অভদ্র আচরণ করত।"
+],
+[
+"They come from old money.",
+"তারা পুরোনো ধনী পরিবারের।"
+]
+],
+"note": "Nouveau riche noun (সমষ্টিগত: the nouveau riche) ও adjective — দুই রূপেই।"
+},
+"pat": {
+"rows": [
+[
+"the nouveau riche (group)",
+"the nouveau riche of Dhaka"
+],
+[
+"nouveau riche + noun (adj)",
+"nouveau riche tastes"
+]
+],
+"tip": "উচ্চারণ ‘নুভো রিশ’। বহুবচন nouveaux riches (ফরাসি)।",
+"forms": [
+[
+"Form",
+"nouveau riche (French)"
+],
+[
+"Plural",
+"nouveaux riches"
+]
+]
+},
+"err": [
+[
+"The nouveau riche family had been wealthy for centuries.",
+"The aristocratic family had been wealthy for centuries.",
+"পুরোনো ধনী = old money।"
+],
+[
+"He is a noveau rich.",
+"He is nouveau riche.",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rapid economic growth has created a nouveau riche class with conspicuous consumption habits.",
+"দ্রুত অর্থনৈতিক প্রবৃদ্ধি দেখনদারি ভোগাভ্যাসের এক হঠাৎ ধনী শ্রেণি তৈরি করেছে।"
+],
+[
+"The extravagance of the nouveau riche widens the visible gap between rich and poor.",
+"হঠাৎ ধনীদের অপব্যয় ধনী-গরিবের দৃশ্যমান ব্যবধান বাড়ায়।"
+],
+[
+"Sociologists study how the nouveau riche seek social acceptance.",
+"সমাজবিজ্ঞানীরা গবেষণা করেন হঠাৎ ধনীরা কীভাবে সামাজিক স্বীকৃতি খোঁজে।"
+]
+],
+"test": [
+{
+"q": "‘Nouveau riche’ means —",
+"o": [
+"people who have recently become rich",
+"very poor people",
+"old aristocrats"
+],
+"a": 0
+},
+{
+"q": "‘Nouveau riche’ comes from —",
+"o": [
+"French",
+"Latin",
+"Greek"
+],
+"a": 0
+},
+{
+"q": "The opposite idea is —",
+"o": [
+"old money",
+"parvenu",
+"upstart"
+],
+"a": 0
+}
+],
+"mem": "NOUVEAU = NEW (নতুন) + RICHE = RICH → নতুন বড়লোক, সোনার চেইন ঝুলিয়ে নতুন গাড়িতে।"
+},
+"f-gratis": {
+"core": {
+"en": "(Latin) Free of charge; without payment.",
+"bn": "অর্থাৎ, বিনামূল্যে, কোনো টাকা ছাড়াই। free-এর আনুষ্ঠানিক বা পুরোনো রূপ; বিশেষণ ও ক্রিয়াবিশেষণ — দুই রূপেই।"
+},
+"ctx": [
+{
+"ic": "💊",
+"t": "Services and medicine",
+"tb": "সেবা ও ওষুধ",
+"ex": [
+"The medicines were given gratis.",
+"The clinic treats poor patients gratis."
+],
+"bn": "ওষুধগুলো বিনামূল্যে দেওয়া হলো।"
+},
+{
+"ic": "📚",
+"t": "Books and materials",
+"tb": "বই ও উপকরণ",
+"ex": [
+"Textbooks are distributed gratis to students.",
+"The booklet is available gratis."
+],
+"bn": "শিক্ষার্থীদের মধ্যে বিনামূল্যে পাঠ্যবই বিতরণ করা হয়।"
+},
+{
+"ic": "🎁",
+"t": "Gifts and offers",
+"tb": "উপহার ও অফার",
+"ex": [
+"He did the work gratis for his old school.",
+"Entry is gratis for children."
+],
+"bn": "শিশুদের জন্য প্রবেশ বিনামূল্যে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"gratis",
+"বিনামূল্যে (formal)",
+"medicine, books"
+],
+[
+"free of charge",
+"বিনা খরচে",
+"service"
+],
+[
+"complimentary",
+"সৌজন্যমূলক, বিনামূল্যে",
+"ticket, breakfast"
+],
+[
+"gratuity",
+"বখশিশ; অবসরকালীন এককালীন অর্থ",
+"waiter, employee"
+],
+[
+"paid / chargeable",
+"মূল্য পরিশোধযোগ্য (বিপরীত)",
+"service"
+]
+],
+"ex": [
+[
+"Breakfast is complimentary.",
+"নাশতা সৌজন্যমূলক (বিনামূল্যে)।"
+],
+[
+"He received a gratuity on retirement.",
+"অবসরে তিনি আনুতোষিক পেলেন।"
+]
+],
+"note": "Gratis (বিনামূল্যে) ≠ gratuity (বখশিশ/আনুতোষিক)।"
+},
+"pat": {
+"rows": [
+[
+"give / provide + something + gratis",
+"provide service gratis"
+],
+[
+"be (available) gratis",
+"The leaflet is gratis."
+]
+],
+"tip": "উচ্চারণ ‘গ্র্যাটিস’ / ‘গ্রাটিস’।",
+"forms": [
+[
+"Adjective / Adverb",
+"gratis"
+],
+[
+"Related",
+"gratitude, gratuity (Latin gratia = favour)"
+]
+]
+},
+"err": [
+[
+"The service is gratis; you must pay 500 taka.",
+"The service is gratis; you need not pay anything.",
+"gratis = বিনামূল্যে।"
+],
+[
+"He got a gratis of 5 lakh on retirement.",
+"He got a gratuity of 5 lakh on retirement.",
+"আনুতোষিক = gratuity।"
+]
+],
+"acad": [
+[
+"The government distributes textbooks gratis to millions of students every January.",
+"সরকার প্রতি জানুয়ারিতে লাখো শিক্ষার্থীর মধ্যে বিনামূল্যে পাঠ্যবই বিতরণ করে।"
+],
+[
+"Community clinics provide basic medicines gratis to rural people.",
+"কমিউনিটি ক্লিনিক গ্রামের মানুষকে বিনামূল্যে প্রাথমিক ওষুধ দেয়।"
+],
+[
+"Legal aid is offered gratis to those who cannot afford a lawyer.",
+"যারা আইনজীবী রাখতে অক্ষম, তাদের বিনামূল্যে আইনি সহায়তা দেওয়া হয়।"
+]
+],
+"test": [
+{
+"q": "‘Gratis’ means —",
+"o": [
+"free of charge",
+"with gratitude",
+"very expensive"
+],
+"a": 0
+},
+{
+"q": "Money paid to an employee on retirement is —",
+"o": [
+"gratuity",
+"gratis",
+"gratitude"
+],
+"a": 0
+},
+{
+"q": "The leaflets were distributed _____.",
+"o": [
+"gratis",
+"de jure",
+"vice versa"
+],
+"a": 0
+}
+],
+"mem": "GRATIS ≈ ‘গ্রাহকের টাকা ছাড়া’ — দোকানদার হেসে বলল, ‘এটা ফ্রি!’"
 }
 }
