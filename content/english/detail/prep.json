@@ -2736,5 +2736,6265 @@
 }
 ],
 "mem": "দুধ থেকে (FROM) দই — দইয়ের মধ্যে দুধ আর ‘খুঁজে’ পাবেন না।"
+},
+"p-averse-to": {
+"core": {
+"en": "Strongly disliking or opposed to something; unwilling.",
+"bn": "অর্থাৎ, বিমুখ, অনিচ্ছুক — কোনো কিছুর প্রতি তীব্র অনীহা বা বিরোধিতা।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"He is averse to hard work.",
+"She is not averse to working late."
+],
+"bn": "সে কঠোর পরিশ্রমে বিমুখ।"
+},
+{
+"ic": "📉",
+"t": "Risk",
+"tb": "ঝুঁকি",
+"ex": [
+"Banks are averse to risky loans.",
+"Most investors are risk-averse."
+],
+"bn": "বেশির ভাগ বিনিয়োগকারী ঝুঁকি এড়িয়ে চলেন।"
+},
+{
+"ic": "🔄",
+"t": "Change",
+"tb": "পরিবর্তন",
+"ex": [
+"Old officials are often averse to change.",
+"I'm not averse to the idea."
+],
+"bn": "পুরোনো কর্মকর্তারা প্রায়ই পরিবর্তনে অনিচ্ছুক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"averse to",
+"বিমুখ, অনিচ্ছুক",
+"work, risk"
+],
+[
+"adverse",
+"প্রতিকূল, ক্ষতিকর",
+"weather, effect"
+],
+[
+"opposed to",
+"বিরোধী",
+"plan"
+],
+[
+"keen on / eager for",
+"আগ্রহী (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"Adverse weather delayed the flight.",
+"প্রতিকূল আবহাওয়ায় ফ্লাইট দেরি হলো।"
+]
+],
+"note": "averse (মানুষ — অনিচ্ছুক) ≠ adverse (পরিস্থিতি — প্রতিকূল) — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"be averse to + noun",
+"averse to change"
+],
+[
+"be averse to + V-ing",
+"averse to taking risks"
+]
+],
+"tip": "এখানে to = preposition, তাই V-ing।",
+"forms": [
+[
+"Adjective",
+"averse"
+],
+[
+"Noun",
+"aversion (to)"
+]
+]
+},
+"err": [
+[
+"He is averse from hard work.",
+"He is averse to hard work.",
+"to।"
+],
+[
+"The drug has averse effects.",
+"The drug has adverse effects.",
+"প্রতিকূল = adverse।"
+]
+],
+"acad": [
+[
+"Banks that are averse to lending to small firms limit entrepreneurship.",
+"ছোট প্রতিষ্ঠানে ঋণ দিতে অনিচ্ছুক ব্যাংক উদ্যোক্তা বিকাশ সীমিত করে।"
+],
+[
+"Farmers are often averse to new crops without proof of profit.",
+"লাভের প্রমাণ ছাড়া কৃষকেরা প্রায়ই নতুন ফসলে অনিচ্ছুক।"
+]
+],
+"test": [
+{
+"q": "He is averse _____ hard work.",
+"o": [
+"to",
+"from",
+"of"
+],
+"a": 0
+},
+{
+"q": "_____ weather delayed the match.",
+"o": [
+"Adverse",
+"Averse",
+"Aversion"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘averse to’:",
+"o": [
+"keen on",
+"opposed to",
+"against"
+],
+"a": 0
+}
+],
+"mem": "AVERSE TO → মুখ ফিরিয়ে নেওয়া (A-VERSE = turn away) কিছুর দিকে (TO)।"
+},
+"p-aware-of": {
+"core": {
+"en": "Knowing that something exists or is happening; informed about.",
+"bn": "অর্থাৎ, সচেতন — কোনো কিছু সম্পর্কে জানা বা অবগত থাকা।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Are you aware of the new rules?",
+"Drivers must be aware of traffic laws."
+],
+"bn": "তুমি কি নতুন নিয়ম সম্পর্কে জানো?"
+},
+{
+"ic": "⚠️",
+"t": "Danger",
+"tb": "বিপদ",
+"ex": [
+"People are aware of the dangers of smoking.",
+"She wasn't aware of the risk."
+],
+"bn": "মানুষ ধূমপানের ক্ষতি সম্পর্কে সচেতন।"
+},
+{
+"ic": "🗣️",
+"t": "Rights",
+"tb": "অধিকার",
+"ex": [
+"Citizens should be aware of their rights.",
+"Make farmers aware of new seeds."
+],
+"bn": "নাগরিকদের নিজেদের অধিকার সম্পর্কে সচেতন হওয়া উচিত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"aware of",
+"অবগত, সচেতন",
+"rules, danger"
+],
+[
+"conscious of",
+"সচেতন (অনুভূতিতে)",
+"mistake"
+],
+[
+"informed about",
+"অবহিত",
+"news"
+],
+[
+"unaware of / ignorant of",
+"অবগত নয় (বিপরীত)",
+"facts"
+]
+],
+"ex": [
+[
+"He was unaware of the change.",
+"সে পরিবর্তন সম্পর্কে জানত না।"
+]
+],
+"note": "aware of + noun; aware that + clause।"
+},
+"pat": {
+"rows": [
+[
+"be aware of + noun/V-ing",
+"aware of the problem"
+],
+[
+"be aware that + clause",
+"aware that it was late"
+],
+[
+"make + someone + aware of",
+"make people aware of it"
+]
+],
+"tip": "Noun: awareness (of)।",
+"forms": [
+[
+"Adjective",
+"aware"
+],
+[
+"Noun",
+"awareness"
+]
+]
+},
+"err": [
+[
+"Are you aware about the rules?",
+"Are you aware of the rules?",
+"of।"
+],
+[
+"I am aware of that it is late.",
+"I am aware that it is late.",
+"clause-এর আগে of নয়।"
+]
+],
+"acad": [
+[
+"Many citizens are not aware of the services available at union digital centres.",
+"অনেক নাগরিক ইউনিয়ন ডিজিটাল সেন্টারের সেবা সম্পর্কে জানেন না।"
+],
+[
+"Campaigns have made people more aware of the dangers of dengue.",
+"প্রচারণা মানুষকে ডেঙ্গুর বিপদ সম্পর্কে বেশি সচেতন করেছে।"
+]
+],
+"test": [
+{
+"q": "Are you aware _____ the danger?",
+"o": [
+"of",
+"about",
+"with"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"unaware of",
+"conscious of",
+"informed of"
+],
+"a": 0
+},
+{
+"q": "I am aware _____ he is busy.",
+"o": [
+"that",
+"of that",
+"of"
+],
+"a": 0
+}
+],
+"mem": "AWARE OF → ‘অমুক বিষয়ের (OF) খবর রাখি’।"
+},
+"p-afraid-of": {
+"core": {
+"en": "Feeling fear or worry about something or someone.",
+"bn": "অর্থাৎ, ভীত — কোনো কিছু বা কাউকে ভয় পাওয়া।"
+},
+"ctx": [
+{
+"ic": "🌑",
+"t": "Fears",
+"tb": "ভয়",
+"ex": [
+"The child is afraid of the dark.",
+"She is afraid of snakes."
+],
+"bn": "শিশুটি অন্ধকারকে ভয় পায়।"
+},
+{
+"ic": "📝",
+"t": "Failure",
+"tb": "ব্যর্থতা",
+"ex": [
+"Don't be afraid of making mistakes.",
+"He was afraid of failing the exam."
+],
+"bn": "ভুল করতে ভয় পেয়ো না।"
+},
+{
+"ic": "🙏",
+"t": "Polite regret",
+"tb": "ভদ্র দুঃখপ্রকাশ",
+"ex": [
+"I'm afraid I can't come.",
+"I'm afraid the shop is closed."
+],
+"bn": "দুঃখিত, আমি আসতে পারব না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"afraid of",
+"ভীত",
+"dark, snakes"
+],
+[
+"scared of",
+"ভয় পাওয়া (informal)",
+"dogs"
+],
+[
+"terrified of",
+"প্রচণ্ড ভীত",
+"heights"
+],
+[
+"fearless / brave",
+"নির্ভীক (বিপরীত)",
+"soldier"
+]
+],
+"ex": [
+[
+"She is terrified of heights.",
+"উচ্চতায় সে আতঙ্কিত হয়।"
+]
+],
+"note": "I'm afraid … = দুঃখিত (ভয় নয়, ভদ্রতা)।"
+},
+"pat": {
+"rows": [
+[
+"be afraid of + noun/V-ing",
+"afraid of losing"
+],
+[
+"be afraid to + verb",
+"afraid to ask"
+],
+[
+"I'm afraid (that) + clause",
+"I'm afraid it's late."
+]
+],
+"tip": "afraid বিশেষ্যের আগে বসে না: an afraid child ✗ → a frightened child।",
+"forms": [
+[
+"Adjective (predicative)",
+"afraid"
+]
+]
+},
+"err": [
+[
+"He is afraid from dogs.",
+"He is afraid of dogs.",
+"of।"
+],
+[
+"an afraid boy",
+"a frightened boy",
+"attributive হয় না।"
+]
+],
+"acad": [
+[
+"Many students are afraid of speaking English because of fear of mistakes.",
+"ভুলের ভয়ে অনেক শিক্ষার্থী ইংরেজি বলতে ভয় পায়।"
+],
+[
+"Whistleblowers should not have to be afraid of retaliation.",
+"তথ্য ফাঁসকারীদের প্রতিশোধের ভয় পাওয়ার কথা নয়।"
+]
+],
+"test": [
+{
+"q": "She is afraid _____ cockroaches.",
+"o": [
+"of",
+"from",
+"with"
+],
+"a": 0
+},
+{
+"q": "‘I'm afraid I can't help’ expresses —",
+"o": [
+"polite regret",
+"fear",
+"anger"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"a frightened child",
+"an afraid child",
+"a child afraid from"
+],
+"a": 0
+}
+],
+"mem": "AFRAID OF → ‘ওটার (OF) ভয়ে কাঁপছি’ 😨।"
+},
+"p-ashamed-of": {
+"core": {
+"en": "Feeling shame or embarrassment about something you did or about someone.",
+"bn": "অর্থাৎ, লজ্জিত — নিজের কাজ বা কারও জন্য লজ্জাবোধ করা।"
+},
+"ctx": [
+{
+"ic": "😳",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"He was ashamed of his behaviour.",
+"You should be ashamed of yourself."
+],
+"bn": "সে তার আচরণের জন্য লজ্জিত হলো।"
+},
+{
+"ic": "👨‍👩‍👦",
+"t": "Family and origin",
+"tb": "পরিবার ও শিকড়",
+"ex": [
+"Never be ashamed of your parents.",
+"Don't be ashamed of your village roots."
+],
+"bn": "নিজের গ্রামের শিকড় নিয়ে লজ্জা পেয়ো না।"
+},
+{
+"ic": "🗣️",
+"t": "Language",
+"tb": "ভাষা",
+"ex": [
+"Don't be ashamed of your accent.",
+"No one should be ashamed of their mother tongue."
+],
+"bn": "কারও মাতৃভাষা নিয়ে লজ্জা পাওয়া উচিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ashamed of",
+"লজ্জিত (নৈতিক)",
+"behaviour"
+],
+[
+"embarrassed by/about",
+"বিব্রত",
+"mistake"
+],
+[
+"guilty about",
+"অপরাধবোধে",
+"lying"
+],
+[
+"proud of",
+"গর্বিত (বিপরীত)",
+"country"
+]
+],
+"ex": [
+[
+"We are proud of our language.",
+"আমরা আমাদের ভাষা নিয়ে গর্বিত।"
+]
+],
+"note": "ashamed of ↔ proud of — দুটোতেই of।"
+},
+"pat": {
+"rows": [
+[
+"be ashamed of + noun/V-ing",
+"ashamed of lying"
+],
+[
+"be ashamed to + verb",
+"ashamed to admit"
+]
+],
+"tip": "Noun: shame।",
+"forms": [
+[
+"Adjective",
+"ashamed"
+],
+[
+"Noun",
+"shame"
+]
+]
+},
+"err": [
+[
+"He was ashamed for his behaviour.",
+"He was ashamed of his behaviour.",
+"of।"
+],
+[
+"She is ashamed of her success and very proud.",
+"She is proud of her success.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"No citizen should be ashamed of their dialect or regional identity.",
+"কোনো নাগরিকের নিজের আঞ্চলিক ভাষা বা পরিচয় নিয়ে লজ্জিত হওয়া উচিত নয়।"
+],
+[
+"Corrupt officials are rarely ashamed of misusing public money.",
+"দুর্নীতিবাজ কর্মকর্তারা জনগণের অর্থ অপব্যবহারে কদাচিৎ লজ্জিত হন।"
+]
+],
+"test": [
+{
+"q": "He is ashamed _____ his mistake.",
+"o": [
+"of",
+"for",
+"at"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"proud of",
+"guilty of",
+"afraid of"
+],
+"a": 0
+},
+{
+"q": "The noun of ‘ashamed’ is —",
+"o": [
+"shame",
+"ashamement",
+"ashamedness only"
+],
+"a": 0
+}
+],
+"mem": "ASHAMED OF ↔ PROUD OF — দুটোই ‘OF’!"
+},
+"p-capable-of": {
+"core": {
+"en": "Having the ability or skill to do something.",
+"bn": "অর্থাৎ, সক্ষম — কোনো কিছু করার যোগ্যতা বা সামর্থ্য আছে এমন।"
+},
+"ctx": [
+{
+"ic": "👩‍💼",
+"t": "Ability",
+"tb": "সামর্থ্য",
+"ex": [
+"She is capable of doing the job alone.",
+"He is capable of great things."
+],
+"bn": "সে একাই কাজটি করতে সক্ষম।"
+},
+{
+"ic": "🏗️",
+"t": "Machines and systems",
+"tb": "যন্ত্র ও ব্যবস্থা",
+"ex": [
+"The bridge is capable of carrying heavy trucks.",
+"The port is capable of handling big ships."
+],
+"bn": "সেতুটি ভারী ট্রাক বহনে সক্ষম।"
+},
+{
+"ic": "⚠️",
+"t": "Negative potential",
+"tb": "নেতিবাচক সম্ভাবনা",
+"ex": [
+"He is capable of lying.",
+"Anger makes people capable of anything."
+],
+"bn": "রাগ মানুষকে যা খুশি করতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"capable of + V-ing",
+"সক্ষম",
+"doing, handling"
+],
+[
+"able to + verb",
+"সক্ষম",
+"do"
+],
+[
+"competent in/at",
+"দক্ষ",
+"job"
+],
+[
+"incapable of / unable to",
+"অক্ষম (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"She is able to swim.",
+"সে সাঁতার কাটতে পারে।"
+]
+],
+"note": "capable OF + V-ing; able TO + verb — গঠন আলাদা!"
+},
+"pat": {
+"rows": [
+[
+"be capable of + noun/V-ing",
+"capable of winning"
+]
+],
+"tip": "capable to do ✗।",
+"forms": [
+[
+"Adjective",
+"capable"
+],
+[
+"Noun",
+"capability"
+]
+]
+},
+"err": [
+[
+"She is capable to do it.",
+"She is capable of doing it.",
+"of + V-ing।"
+],
+[
+"He is able of swimming.",
+"He is able to swim.",
+"able to।"
+]
+],
+"acad": [
+[
+"Women entrepreneurs are fully capable of leading large enterprises.",
+"নারী উদ্যোক্তারা বড় প্রতিষ্ঠান পরিচালনায় পুরোপুরি সক্ষম।"
+],
+[
+"The new port will be capable of handling larger container ships.",
+"নতুন বন্দরটি বড় কনটেইনার জাহাজ পরিচালনায় সক্ষম হবে।"
+]
+],
+"test": [
+{
+"q": "He is capable _____ solving it.",
+"o": [
+"of",
+"to",
+"for"
+],
+"a": 0
+},
+{
+"q": "She is able _____ solve it.",
+"o": [
+"to",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"incapable of",
+"able to",
+"competent in"
+],
+"a": 0
+}
+],
+"mem": "CAPABLE OF + ING; ABLE TO + V — দুই ভাইয়ের দুই নিয়ম!"
+},
+"p-fond-of": {
+"core": {
+"en": "Liking someone or something very much.",
+"bn": "অর্থাৎ, অনুরাগী — কাউকে বা কিছুকে খুব পছন্দ করে এমন।"
+},
+"ctx": [
+{
+"ic": "🎣",
+"t": "Hobbies",
+"tb": "শখ",
+"ex": [
+"My brother is fond of fishing.",
+"She is fond of reading novels."
+],
+"bn": "আমার ভাই মাছ ধরতে ভালোবাসে।"
+},
+{
+"ic": "🍚",
+"t": "Food",
+"tb": "খাবার",
+"ex": [
+"Bengalis are fond of fish and rice.",
+"He is fond of sweets."
+],
+"bn": "বাঙালি মাছ-ভাত ভালোবাসে।"
+},
+{
+"ic": "❤️",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"The teacher is fond of her students.",
+"I've grown fond of this city."
+],
+"bn": "শিক্ষিকা তার ছাত্রদের খুব ভালোবাসেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fond of",
+"অনুরাগী",
+"fishing, sweets"
+],
+[
+"keen on",
+"আগ্রহী",
+"football"
+],
+[
+"devoted to",
+"নিবেদিত",
+"family"
+],
+[
+"averse to / dislike",
+"বিমুখ, অপছন্দ (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"He is keen on cricket.",
+"সে ক্রিকেটে আগ্রহী।"
+]
+],
+"note": "fond of + V-ing।"
+},
+"pat": {
+"rows": [
+[
+"be fond of + noun/V-ing",
+"fond of singing"
+],
+[
+"grow fond of + noun",
+"grew fond of her"
+]
+],
+"tip": "fond to do ✗।",
+"forms": [
+[
+"Adjective",
+"fond"
+],
+[
+"Noun",
+"fondness (for)"
+]
+]
+},
+"err": [
+[
+"He is fond to fish.",
+"He is fond of fishing.",
+"of + V-ing।"
+],
+[
+"She is fond with music.",
+"She is fond of music.",
+"of।"
+]
+],
+"acad": [
+[
+"Bengalis are traditionally fond of literature, music and adda.",
+"বাঙালি ঐতিহ্যগতভাবে সাহিত্য, সংগীত ও আড্ডার অনুরাগী।"
+],
+[
+"Children who are fond of reading tend to perform better in school.",
+"যে শিশুরা পড়তে ভালোবাসে, তারা সাধারণত স্কুলে ভালো করে।"
+]
+],
+"test": [
+{
+"q": "She is fond _____ gardening.",
+"o": [
+"of",
+"to",
+"with"
+],
+"a": 0
+},
+{
+"q": "He is fond of _____ songs.",
+"o": [
+"singing",
+"sing",
+"to sing"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"averse to",
+"keen on",
+"devoted to"
+],
+"a": 0
+}
+],
+"mem": "FOND OF → ‘ওটার (OF) প্রতি টান’ ❤️।"
+},
+"p-devoid-of": {
+"core": {
+"en": "Completely lacking something; without.",
+"bn": "অর্থাৎ, বর্জিত, শূন্য — কোনো কিছু একেবারেই নেই এমন।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"The speech was devoid of any new idea.",
+"His essay is devoid of originality."
+],
+"bn": "বক্তৃতায় কোনো নতুন ধারণা ছিল না।"
+},
+{
+"ic": "💔",
+"t": "Feelings",
+"tb": "অনুভূতি",
+"ex": [
+"He is devoid of pity.",
+"Her voice was devoid of emotion."
+],
+"bn": "তার মধ্যে কোনো দয়ামায়া নেই।"
+},
+{
+"ic": "🏜️",
+"t": "Places",
+"tb": "স্থান",
+"ex": [
+"The desert is devoid of life.",
+"The room was devoid of furniture."
+],
+"bn": "মরুভূমি প্রাণশূন্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"devoid of",
+"সম্পূর্ণ বর্জিত",
+"idea, pity"
+],
+[
+"lacking in",
+"কম/অভাব",
+"skill"
+],
+[
+"free from",
+"মুক্ত (ভালো অর্থে)",
+"crime"
+],
+[
+"full of / rich in",
+"পূর্ণ, সমৃদ্ধ (বিপরীত)",
+"ideas"
+]
+],
+"ex": [
+[
+"The plan is lacking in detail.",
+"পরিকল্পনায় বিস্তারিতের অভাব।"
+]
+],
+"note": "devoid of সাধারণত নেতিবাচক — ভালো কিছুর অভাব বোঝায়।"
+},
+"pat": {
+"rows": [
+[
+"be devoid of + noun",
+"devoid of meaning"
+]
+],
+"tip": "of ছাড়া অন্য preposition নয়।",
+"forms": [
+[
+"Adjective",
+"devoid"
+]
+]
+},
+"err": [
+[
+"The speech was devoid from ideas.",
+"The speech was devoid of ideas.",
+"of।"
+],
+[
+"The book is devoid of ideas and full of new ones.",
+"The book is full of new ideas.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Rote learning produces answers devoid of real understanding.",
+"মুখস্থনির্ভর শিক্ষা প্রকৃত উপলব্ধিশূন্য উত্তর তৈরি করে।"
+],
+[
+"Policies devoid of public consultation often face resistance.",
+"জনমত উপেক্ষা করা নীতি প্রায়ই প্রতিরোধের মুখে পড়ে।"
+]
+],
+"test": [
+{
+"q": "His speech was devoid _____ substance.",
+"o": [
+"of",
+"from",
+"in"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"lacking",
+"full of",
+"rich in"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"full of",
+"devoid of",
+"empty of"
+],
+"a": 0
+}
+],
+"mem": "DEVOID ≈ VOID (শূন্য) — ভেতরটা ফাঁকা।"
+},
+"p-envious-of": {
+"core": {
+"en": "Wanting something that another person has; jealous.",
+"bn": "অর্থাৎ, ঈর্ষান্বিত — অন্যের কোনো কিছু দেখে নিজের জন্য চাওয়া।"
+},
+"ctx": [
+{
+"ic": "🏆",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"He is envious of his brother's success.",
+"Don't be envious of others' achievements."
+],
+"bn": "সে ভাইয়ের সাফল্যে ঈর্ষান্বিত।"
+},
+{
+"ic": "🏠",
+"t": "Wealth",
+"tb": "সম্পদ",
+"ex": [
+"Neighbours were envious of their new house.",
+"She is envious of her friend's car."
+],
+"bn": "প্রতিবেশীরা তাদের নতুন বাড়ি দেখে ঈর্ষা করল।"
+},
+{
+"ic": "🙂",
+"t": "Positive envy",
+"tb": "ইতিবাচক ঈর্ষা",
+"ex": [
+"I'm envious of your holiday!",
+"Many countries are envious of our green landscape."
+],
+"bn": "তোমার ছুটি দেখে হিংসে হচ্ছে!"
+}
+],
+"cmp": {
+"rows": [
+[
+"envious of",
+"ঈর্ষান্বিত",
+"success, wealth"
+],
+[
+"jealous of",
+"হিংসুক; (সম্পর্কে) ঈর্ষাপরায়ণ",
+"rival"
+],
+[
+"covetous",
+"লোভী (অন্যের জিনিসে)",
+"eyes"
+],
+[
+"content / happy for",
+"সন্তুষ্ট, খুশি (বিপরীত)",
+"friend"
+]
+],
+"ex": [
+[
+"I'm happy for you.",
+"তোমার জন্য আমি খুশি।"
+]
+],
+"note": "envious ও jealous দুটোতেই of। Noun: envy।"
+},
+"pat": {
+"rows": [
+[
+"be envious of + someone/something",
+"envious of her talent"
+]
+],
+"tip": "Verb: envy someone (preposition ছাড়া)।",
+"forms": [
+[
+"Adjective",
+"envious"
+],
+[
+"Noun/Verb",
+"envy"
+]
+]
+},
+"err": [
+[
+"He is envious on his brother.",
+"He is envious of his brother.",
+"of।"
+],
+[
+"I envy of you.",
+"I envy you.",
+"verb হলে of নয়।"
+]
+],
+"acad": [
+[
+"Envious rivalry can undermine teamwork in organisations.",
+"ঈর্ষাপরায়ণ প্রতিযোগিতা প্রতিষ্ঠানে দলগত কাজ দুর্বল করতে পারে।"
+],
+[
+"Instead of being envious of others' success, we should learn from it.",
+"অন্যের সাফল্যে ঈর্ষা না করে তা থেকে শেখা উচিত।"
+]
+],
+"test": [
+{
+"q": "She is envious _____ her cousin.",
+"o": [
+"of",
+"on",
+"with"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"I envy you.",
+"I envy of you.",
+"I envious you."
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"envy",
+"enviousness only",
+"enviment"
+],
+"a": 0
+}
+],
+"mem": "ENVY-এর চোখ সবুজ 💚 — অন্যের জিনিসের (OF) দিকে তাকিয়ে।"
+},
+"p-guilty-of": {
+"core": {
+"en": "Having done something wrong or illegal; responsible for a crime or fault.",
+"bn": "অর্থাৎ, দোষী — কোনো অপরাধ বা অন্যায় করেছে এমন।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Court",
+"tb": "আদালত",
+"ex": [
+"The court found him guilty of fraud.",
+"She pleaded guilty of the charge."
+],
+"bn": "আদালত তাকে প্রতারণার দায়ে দোষী সাব্যস্ত করলেন।"
+},
+{
+"ic": "🙊",
+"t": "Faults",
+"tb": "দোষ",
+"ex": [
+"I'm guilty of eating too much sugar.",
+"We are all guilty of wasting time."
+],
+"bn": "আমরা সবাই সময় নষ্টের দোষে দোষী।"
+},
+{
+"ic": "😔",
+"t": "Feeling",
+"tb": "অনুভূতি",
+"ex": [
+"I feel guilty about lying.",
+"She felt guilty for leaving early."
+],
+"bn": "মিথ্যা বলায় আমার অপরাধবোধ হচ্ছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"guilty of + offence",
+"দোষী",
+"fraud, murder"
+],
+[
+"feel guilty about/for",
+"অপরাধবোধ",
+"lying"
+],
+[
+"accused of",
+"অভিযুক্ত (প্রমাণিত নয়)",
+"theft"
+],
+[
+"innocent of",
+"নির্দোষ (বিপরীত)",
+"crime"
+]
+],
+"ex": [
+[
+"He was found innocent of the charge.",
+"তিনি অভিযোগ থেকে নির্দোষ প্রমাণিত হলেন।"
+]
+],
+"note": "guilty of (প্রমাণিত দোষী) vs accused of (অভিযুক্ত মাত্র)।"
+},
+"pat": {
+"rows": [
+[
+"be guilty of + noun/V-ing",
+"guilty of stealing"
+],
+[
+"find + someone + guilty of",
+"found him guilty of murder"
+]
+],
+"tip": "Noun: guilt।",
+"forms": [
+[
+"Adjective",
+"guilty"
+],
+[
+"Noun",
+"guilt"
+]
+]
+},
+"err": [
+[
+"He was found guilty for murder.",
+"He was found guilty of murder.",
+"of।"
+],
+[
+"He is guilty of the crime and completely innocent.",
+"He is guilty of the crime.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Officials found guilty of corruption must face exemplary punishment.",
+"দুর্নীতিতে দোষী প্রমাণিত কর্মকর্তাদের দৃষ্টান্তমূলক শাস্তি পেতে হবে।"
+],
+[
+"War criminals guilty of crimes against humanity were brought to trial.",
+"মানবতাবিরোধী অপরাধে দোষী যুদ্ধাপরাধীদের বিচারের মুখোমুখি করা হয়েছে।"
+]
+],
+"test": [
+{
+"q": "He was found guilty _____ theft.",
+"o": [
+"of",
+"for",
+"with"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"innocent of",
+"accused of",
+"charged with"
+],
+"a": 0
+},
+{
+"q": "The noun of ‘guilty’ is —",
+"o": [
+"guilt",
+"guiltness",
+"guiltiness only"
+],
+"a": 0
+}
+],
+"mem": "GUILTY OF ↔ INNOCENT OF — দুটোই ‘OF’!"
+},
+"p-accused-of": {
+"core": {
+"en": "Said to have done something wrong or illegal (not yet proved).",
+"bn": "অর্থাৎ, অভিযুক্ত — কারও বিরুদ্ধে অপরাধের অভিযোগ আনা হয়েছে (এখনো প্রমাণিত নয়)।"
+},
+"ctx": [
+{
+"ic": "🚔",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"He was accused of theft.",
+"She was accused of taking bribes."
+],
+"bn": "তাকে চুরির অভিযোগে অভিযুক্ত করা হলো।"
+},
+{
+"ic": "📰",
+"t": "Politics and media",
+"tb": "রাজনীতি ও গণমাধ্যম",
+"ex": [
+"The minister was accused of corruption.",
+"The paper was accused of spreading lies."
+],
+"bn": "মন্ত্রীর বিরুদ্ধে দুর্নীতির অভিযোগ উঠল।"
+},
+{
+"ic": "🗣️",
+"t": "Everyday",
+"tb": "দৈনন্দিন",
+"ex": [
+"Don't accuse me of lying.",
+"He accused his friend of cheating."
+],
+"bn": "আমাকে মিথ্যাবাদী বলো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"accused of",
+"অভিযুক্ত",
+"theft, bribery"
+],
+[
+"charged with",
+"(আনুষ্ঠানিক) অভিযুক্ত",
+"murder"
+],
+[
+"blamed for",
+"দোষারোপ করা",
+"accident"
+],
+[
+"acquitted of / cleared of",
+"খালাস (বিপরীত)",
+"charge"
+]
+],
+"ex": [
+[
+"He was charged with murder.",
+"তার বিরুদ্ধে হত্যার অভিযোগ আনা হলো।"
+],
+[
+"She was cleared of all charges.",
+"সে সব অভিযোগ থেকে খালাস পেল।"
+]
+],
+"note": "accuse OF vs charge WITH — preposition আলাদা, অর্থ প্রায় এক (BCS প্রিয়)।"
+},
+"pat": {
+"rows": [
+[
+"accuse + someone + of + noun/V-ing",
+"accused him of stealing"
+],
+[
+"be accused of",
+"was accused of fraud"
+]
+],
+"tip": "Noun: accusation।",
+"forms": [
+[
+"Verb",
+"accuse / accused"
+],
+[
+"Noun",
+"accusation"
+]
+]
+},
+"err": [
+[
+"He was accused for theft.",
+"He was accused of theft.",
+"of।"
+],
+[
+"He was accused with murder.",
+"He was charged with murder. / accused of murder.",
+"with = charged।"
+]
+],
+"acad": [
+[
+"Anyone accused of a crime is presumed innocent until proven guilty.",
+"অপরাধে অভিযুক্ত যে কেউ দোষী প্রমাণিত না হওয়া পর্যন্ত নির্দোষ বলে গণ্য।"
+],
+[
+"Companies accused of polluting rivers should face independent inquiries.",
+"নদীদূষণে অভিযুক্ত কোম্পানিগুলোর বিরুদ্ধে স্বাধীন তদন্ত হওয়া উচিত।"
+]
+],
+"test": [
+{
+"q": "He was accused _____ murder.",
+"o": [
+"of",
+"with",
+"for"
+],
+"a": 0
+},
+{
+"q": "He was charged _____ murder.",
+"o": [
+"with",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"acquitted of",
+"blamed for",
+"charged with"
+],
+"a": 0
+}
+],
+"mem": "ACCUSE OF / CHARGE WITH — ‘অ’-তে OF, ‘চ’-তে WITH!"
+},
+"p-charged-with": {
+"core": {
+"en": "Formally accused by the police or court of a crime.",
+"bn": "অর্থাৎ, (আনুষ্ঠানিকভাবে) অভিযুক্ত — পুলিশ বা আদালত কোনো অপরাধের অভিযোগ এনেছে।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"He was charged with murder.",
+"The suspect was charged with robbery."
+],
+"bn": "তার বিরুদ্ধে হত্যার অভিযোগ আনা হলো।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The officer was charged with misconduct.",
+"Five were charged with fraud."
+],
+"bn": "পাঁচজনের বিরুদ্ধে প্রতারণার অভিযোগ গঠন হলো।"
+},
+{
+"ic": "📋",
+"t": "Duty (another meaning)",
+"tb": "দায়িত্ব (ভিন্ন অর্থ)",
+"ex": [
+"She was charged with managing the project.",
+"The committee is charged with reviewing the law."
+],
+"bn": "কমিটিকে আইনটি পর্যালোচনার দায়িত্ব দেওয়া হয়েছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"charged with",
+"(আনুষ্ঠানিক) অভিযুক্ত; দায়িত্বপ্রাপ্ত",
+"murder, task"
+],
+[
+"accused of",
+"অভিযুক্ত",
+"theft"
+],
+[
+"indicted for",
+"অভিযোগপত্রভুক্ত",
+"crime"
+],
+[
+"acquitted of",
+"খালাস (বিপরীত)",
+"charge"
+]
+],
+"ex": [
+[
+"He was acquitted of all charges.",
+"সে সব অভিযোগ থেকে খালাস পেল।"
+]
+],
+"note": "charged with = দায়িত্বপ্রাপ্ত অর্থেও — প্রসঙ্গ দেখে বোঝো।"
+},
+"pat": {
+"rows": [
+[
+"charge + someone + with + crime",
+"charged him with theft"
+],
+[
+"be charged with + V-ing",
+"charged with stealing"
+]
+],
+"tip": "Noun: charge (অভিযোগ)।",
+"forms": [
+[
+"Verb",
+"charge / charged"
+],
+[
+"Noun",
+"charge"
+]
+]
+},
+"err": [
+[
+"He was charged of murder.",
+"He was charged with murder.",
+"with।"
+],
+[
+"He was charged for murder.",
+"He was charged with murder.",
+"with।"
+]
+],
+"acad": [
+[
+"Those charged with violence during elections must be tried quickly.",
+"নির্বাচনী সহিংসতায় অভিযুক্তদের দ্রুত বিচার হওয়া উচিত।"
+],
+[
+"The commission is charged with ensuring free and fair elections.",
+"কমিশনের দায়িত্ব অবাধ ও সুষ্ঠু নির্বাচন নিশ্চিত করা।"
+]
+],
+"test": [
+{
+"q": "He was charged _____ robbery.",
+"o": [
+"with",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "She was accused _____ robbery.",
+"o": [
+"of",
+"with",
+"by"
+],
+"a": 0
+},
+{
+"q": "‘Charged with a task’ means —",
+"o": [
+"given responsibility",
+"accused",
+"paid"
+],
+"a": 0
+}
+],
+"mem": "CHARGE WITH — চার্জশিটের সাথে (WITH) অপরাধের নাম।"
+},
+"p-angry-at": {
+"core": {
+"en": "Feeling anger about a thing or situation (angry at/about something; angry with someone).",
+"bn": "অর্থাৎ, (কোনো বিষয়ে) রাগান্বিত — কোনো ঘটনা বা আচরণে রেগে যাওয়া। ব্যক্তির ক্ষেত্রে সাধারণত angry with।"
+},
+"ctx": [
+{
+"ic": "😠",
+"t": "Remarks and actions",
+"tb": "মন্তব্য ও কাজ",
+"ex": [
+"She was angry at his rude remark.",
+"People are angry at the price hike."
+],
+"bn": "তার রূঢ় মন্তব্যে সে রেগে গেল।"
+},
+{
+"ic": "👨‍👦",
+"t": "People (with)",
+"tb": "মানুষ (with)",
+"ex": [
+"Father was angry with me for coming late.",
+"Don't be angry with her."
+],
+"bn": "দেরি করায় বাবা আমার ওপর রাগ করলেন।"
+},
+{
+"ic": "🏛️",
+"t": "Public anger",
+"tb": "জনক্ষোভ",
+"ex": [
+"Citizens were angry about the traffic.",
+"Farmers are angry at low prices."
+],
+"bn": "কম দামে কৃষকেরা ক্ষুব্ধ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"angry at/about + thing",
+"কোনো বিষয়ে রাগ",
+"remark, price"
+],
+[
+"angry with + person",
+"কারও ওপর রাগ",
+"friend"
+],
+[
+"annoyed at/with",
+"বিরক্ত",
+"noise"
+],
+[
+"pleased with / happy about",
+"সন্তুষ্ট (বিপরীত)",
+"result"
+]
+],
+"ex": [
+[
+"He is annoyed at the delay.",
+"দেরিতে সে বিরক্ত।"
+]
+],
+"note": "ব্যাকরণ বইয়ের নিয়ম: angry with a person, angry at a thing।"
+},
+"pat": {
+"rows": [
+[
+"be angry at/about + something",
+"angry at the decision"
+],
+[
+"be angry with + someone (for + V-ing)",
+"angry with him for lying"
+]
+],
+"tip": "Noun: anger।",
+"forms": [
+[
+"Adjective",
+"angry"
+],
+[
+"Noun",
+"anger"
+]
+]
+},
+"err": [
+[
+"She was angry on his remark.",
+"She was angry at his remark.",
+"at।"
+],
+[
+"He was angry at me for lying (exam rule).",
+"He was angry with me for lying.",
+"person = with।"
+]
+],
+"acad": [
+[
+"Citizens are angry at repeated fuel price hikes.",
+"বারবার জ্বালানির দাম বাড়ায় নাগরিকেরা ক্ষুব্ধ।"
+],
+[
+"Public anger at road accidents led to a new transport law.",
+"সড়ক দুর্ঘটনায় জনক্ষোভ নতুন পরিবহন আইনের জন্ম দেয়।"
+]
+],
+"test": [
+{
+"q": "He was angry _____ the insult.",
+"o": [
+"at",
+"with",
+"on"
+],
+"a": 0
+},
+{
+"q": "I am angry _____ my brother.",
+"o": [
+"with",
+"at",
+"on"
+],
+"a": 0
+},
+{
+"q": "Opposite feeling:",
+"o": [
+"pleased with",
+"annoyed at",
+"furious at"
+],
+"a": 0
+}
+],
+"mem": "জিনিসে AT 🎯, মানুষের সাথে WITH 👤।"
+},
+"p-comply-with": {
+"core": {
+"en": "To obey a rule, law, order or request.",
+"bn": "অর্থাৎ, মেনে চলা — নিয়ম, আইন, আদেশ বা অনুরোধ অনুযায়ী কাজ করা।"
+},
+"ctx": [
+{
+"ic": "🏦",
+"t": "Regulations",
+"tb": "বিধিমালা",
+"ex": [
+"All banks must comply with the new policy.",
+"Factories must comply with safety standards."
+],
+"bn": "সব ব্যাংককে নতুন নীতি মেনে চলতে হবে।"
+},
+{
+"ic": "⚖️",
+"t": "Court orders",
+"tb": "আদালতের আদেশ",
+"ex": [
+"The company failed to comply with the court order.",
+"They refused to comply with the ruling."
+],
+"bn": "কোম্পানিটি আদালতের আদেশ মানেনি।"
+},
+{
+"ic": "🙏",
+"t": "Requests",
+"tb": "অনুরোধ",
+"ex": [
+"He complied with my request.",
+"Please comply with the instructions."
+],
+"bn": "সে আমার অনুরোধ রাখল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"comply with",
+"মেনে চলা",
+"rule, order"
+],
+[
+"abide by",
+"মেনে চলা",
+"law, decision"
+],
+[
+"conform to",
+"অনুরূপ হওয়া/মানা",
+"standard"
+],
+[
+"violate / defy / flout",
+"লঙ্ঘন করা (বিপরীত)",
+"law"
+]
+],
+"ex": [
+[
+"We must abide by the rules.",
+"আমাদের নিয়ম মেনে চলতে হবে।"
+],
+[
+"They flouted the law.",
+"তারা আইনের তোয়াক্কা করল না।"
+]
+],
+"note": "comply WITH, abide BY, conform TO — preposition মনে রাখো।"
+},
+"pat": {
+"rows": [
+[
+"comply with + rule/order/request",
+"comply with the law"
+]
+],
+"tip": "Noun: compliance (with)।",
+"forms": [
+[
+"Verb",
+"comply / complied"
+],
+[
+"Noun",
+"compliance"
+]
+]
+},
+"err": [
+[
+"Banks must comply to the policy.",
+"Banks must comply with the policy.",
+"with।"
+],
+[
+"He complied the order.",
+"He complied with the order.",
+"with লাগবে।"
+]
+],
+"acad": [
+[
+"Garment factories that comply with safety standards attract more buyers.",
+"নিরাপত্তা মান মেনে চলা পোশাক কারখানা বেশি ক্রেতা আকর্ষণ করে।"
+],
+[
+"Strict monitoring ensures that industries comply with environmental laws.",
+"কঠোর তদারকি শিল্পকারখানার পরিবেশ আইন মেনে চলা নিশ্চিত করে।"
+]
+],
+"test": [
+{
+"q": "You must comply _____ the rules.",
+"o": [
+"with",
+"to",
+"by"
+],
+"a": 0
+},
+{
+"q": "Abide _____ the law.",
+"o": [
+"by",
+"with",
+"to"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"violate",
+"obey",
+"follow"
+],
+"a": 0
+}
+],
+"mem": "COMPLY WITH, ABIDE BY, CONFORM TO — তিন ভাই, তিন প্রিপোজিশন!"
+},
+"p-cope-with": {
+"core": {
+"en": "To deal successfully with a difficult situation or problem.",
+"bn": "অর্থাৎ, সামাল দেওয়া — কঠিন পরিস্থিতি বা সমস্যা সফলভাবে সামলানো।"
+},
+"ctx": [
+{
+"ic": "🚗",
+"t": "Cities",
+"tb": "শহর",
+"ex": [
+"The city cannot cope with so much traffic.",
+"Hospitals struggled to cope with patients."
+],
+"bn": "শহর এত যানজট সামলাতে পারছে না।"
+},
+{
+"ic": "😰",
+"t": "Stress",
+"tb": "মানসিক চাপ",
+"ex": [
+"How do you cope with exam stress?",
+"She couldn't cope with the pressure."
+],
+"bn": "পরীক্ষার চাপ তুমি কীভাবে সামলাও?"
+},
+{
+"ic": "🌀",
+"t": "Disasters",
+"tb": "দুর্যোগ",
+"ex": [
+"Coastal people have learned to cope with cyclones.",
+"Farmers cope with drought by changing crops."
+],
+"bn": "উপকূলের মানুষ ঘূর্ণিঝড় সামলাতে শিখেছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cope with",
+"সামাল দেওয়া",
+"stress, traffic"
+],
+[
+"deal with",
+"মোকাবিলা করা",
+"problem"
+],
+[
+"handle",
+"সামলানো",
+"situation"
+],
+[
+"succumb to / break down",
+"হার মানা, ভেঙে পড়া (বিপরীত)",
+"pressure"
+]
+],
+"ex": [
+[
+"He broke down under pressure.",
+"চাপে সে ভেঙে পড়ল।"
+]
+],
+"note": "cope with — with ছাড়া চলে না।"
+},
+"pat": {
+"rows": [
+[
+"cope with + problem/situation",
+"cope with change"
+]
+],
+"tip": "Noun phrase: coping strategy।",
+"forms": [
+[
+"Verb",
+"cope / coped"
+]
+]
+},
+"err": [
+[
+"She cannot cope up with stress.",
+"She cannot cope with stress.",
+"up নেই।"
+],
+[
+"We must cope the problem.",
+"We must cope with the problem.",
+"with।"
+]
+],
+"acad": [
+[
+"Bangladesh has developed community-based strategies to cope with climate disasters.",
+"বাংলাদেশ জলবায়ু দুর্যোগ সামলাতে জনগোষ্ঠীভিত্তিক কৌশল গড়ে তুলেছে।"
+],
+[
+"Urban infrastructure cannot cope with the pace of migration to Dhaka.",
+"শহুরে অবকাঠামো ঢাকামুখী অভিবাসনের গতি সামলাতে পারছে না।"
+]
+],
+"test": [
+{
+"q": "She coped well _____ the crisis.",
+"o": [
+"with",
+"to",
+"up with"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"deal with",
+"succumb to",
+"give in to"
+],
+"a": 0
+},
+{
+"q": "Common error to avoid:",
+"o": [
+"cope up with",
+"cope with",
+"coping with"
+],
+"a": 0
+}
+],
+"mem": "COPE WITH — ‘কপ’ করে সমস্যাটা ধরে সামলে ফেলা; UP লাগে না!"
+},
+"p-consist-of": {
+"core": {
+"en": "To be made up of or formed from particular parts or members.",
+"bn": "অর্থাৎ, গঠিত হওয়া — নির্দিষ্ট অংশ বা সদস্য নিয়ে তৈরি।"
+},
+"ctx": [
+{
+"ic": "👥",
+"t": "Groups",
+"tb": "দল",
+"ex": [
+"The committee consists of five members.",
+"The team consists of eleven players."
+],
+"bn": "কমিটি পাঁচজন সদস্য নিয়ে গঠিত।"
+},
+{
+"ic": "📚",
+"t": "Documents and exams",
+"tb": "নথি ও পরীক্ষা",
+"ex": [
+"The exam consists of 200 questions.",
+"The book consists of ten chapters."
+],
+"bn": "পরীক্ষায় ২০০টি প্রশ্ন থাকে।"
+},
+{
+"ic": "🧪",
+"t": "Substances",
+"tb": "পদার্থ",
+"ex": [
+"Water consists of hydrogen and oxygen.",
+"Air consists mainly of nitrogen."
+],
+"bn": "পানি হাইড্রোজেন ও অক্সিজেন নিয়ে গঠিত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"consist of",
+"গঠিত হওয়া",
+"members, parts"
+],
+[
+"consist in",
+"মূলত নিহিত থাকা",
+"happiness"
+],
+[
+"be made up of / comprise",
+"গঠিত (comprise-এর পর of নয়)",
+"team"
+],
+[
+"compose",
+"গঠন করা",
+"poem"
+]
+],
+"ex": [
+[
+"Happiness consists in contentment.",
+"সুখ সন্তুষ্টিতে নিহিত।"
+],
+[
+"The team comprises eleven players.",
+"দলটি এগারোজন খেলোয়াড় নিয়ে গঠিত।"
+]
+],
+"note": "consist of (গঠিত) vs consist in (নিহিত) — পরীক্ষার ফাঁদ; comprise of ✗।"
+},
+"pat": {
+"rows": [
+[
+"consist of + parts",
+"consists of three parts"
+]
+],
+"tip": "Continuous ও passive হয় না: is consisting ✗, is consisted ✗।",
+"forms": [
+[
+"Verb",
+"consist / consisted"
+]
+]
+},
+"err": [
+[
+"The committee is consisted of five members.",
+"The committee consists of five members.",
+"passive নয়।"
+],
+[
+"The team comprises of eleven players.",
+"The team comprises eleven players.",
+"comprise-এর পর of নয়।"
+]
+],
+"acad": [
+[
+"The Jatiya Sangsad consists of 350 members, including 50 reserved seats for women.",
+"জাতীয় সংসদ নারীদের জন্য সংরক্ষিত ৫০টি আসনসহ ৩৫০ সদস্য নিয়ে গঠিত।"
+],
+[
+"A balanced diet consists of carbohydrates, proteins, fats, vitamins and minerals.",
+"সুষম খাদ্য শর্করা, আমিষ, চর্বি, ভিটামিন ও খনিজ নিয়ে গঠিত।"
+]
+],
+"test": [
+{
+"q": "The panel _____ five experts.",
+"o": [
+"consists of",
+"is consisted of",
+"comprises of"
+],
+"a": 0
+},
+{
+"q": "True happiness consists _____ contentment.",
+"o": [
+"in",
+"of",
+"with"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"The team comprises 11 players.",
+"The team comprises of 11 players.",
+"The team is comprised in 11 players."
+],
+"a": 0
+}
+],
+"mem": "CONSIST OF = টুকরো দিয়ে (OF) তৈরি; CONSIST IN = ভেতরে (IN) লুকানো সারকথা।"
+},
+"p-dispose-of": {
+"core": {
+"en": "To get rid of something, especially by throwing it away, selling it, or dealing with it.",
+"bn": "অর্থাৎ, নিষ্পত্তি করা — ফেলে দেওয়া, বিক্রি করা বা কোনো বিষয় মীমাংসা করা।"
+},
+"ctx": [
+{
+"ic": "🗑️",
+"t": "Waste",
+"tb": "বর্জ্য",
+"ex": [
+"Dispose of waste properly.",
+"Hospitals must dispose of medical waste safely."
+],
+"bn": "বর্জ্য সঠিকভাবে ফেলো।"
+},
+{
+"ic": "🚗",
+"t": "Selling",
+"tb": "বিক্রি",
+"ex": [
+"He disposed of his old car.",
+"They disposed of their land."
+],
+"bn": "সে তার পুরোনো গাড়ি বিক্রি করে দিল।"
+},
+{
+"ic": "📂",
+"t": "Cases and matters",
+"tb": "মামলা ও বিষয়",
+"ex": [
+"The court disposed of the case quickly.",
+"We disposed of the first item on the agenda."
+],
+"bn": "আদালত মামলাটি দ্রুত নিষ্পত্তি করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dispose of",
+"নিষ্পত্তি; ফেলে দেওয়া",
+"waste, case"
+],
+[
+"get rid of",
+"রেহাই পাওয়া",
+"habit"
+],
+[
+"discard",
+"ফেলে দেওয়া",
+"paper"
+],
+[
+"keep / retain",
+"রেখে দেওয়া (বিপরীত)",
+"car"
+]
+],
+"ex": [
+[
+"Discard the old files.",
+"পুরোনো ফাইলগুলো ফেলে দাও।"
+]
+],
+"note": "Noun: disposal (waste disposal)। প্রবাদ: Man proposes, God disposes।"
+},
+"pat": {
+"rows": [
+[
+"dispose of + noun",
+"dispose of rubbish"
+]
+],
+"tip": "of ছাড়া চলে না।",
+"forms": [
+[
+"Verb",
+"dispose / disposed"
+],
+[
+"Noun",
+"disposal"
+]
+]
+},
+"err": [
+[
+"Dispose the waste properly.",
+"Dispose of the waste properly.",
+"of লাগবে।"
+],
+[
+"He disposed off his car.",
+"He disposed of his car.",
+"of (off নয়)।"
+]
+],
+"acad": [
+[
+"Cities must dispose of solid waste in ways that protect groundwater.",
+"শহরকে ভূগর্ভস্থ পানি রক্ষা করে কঠিন বর্জ্য নিষ্পত্তি করতে হবে।"
+],
+[
+"Special tribunals were set up to dispose of pending cases quickly.",
+"ঝুলে থাকা মামলা দ্রুত নিষ্পত্তিতে বিশেষ ট্রাইব্যুনাল গঠন করা হয়।"
+]
+],
+"test": [
+{
+"q": "Please dispose _____ the rubbish.",
+"o": [
+"of",
+"off",
+"from"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"disposal",
+"disposition only",
+"disposure"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"get rid of",
+"retain",
+"keep"
+],
+"a": 0
+}
+],
+"mem": "DISPOSE OF — ‘off’ নয়, ‘of’! ডাস্টবিনে জিনিসটা (OF)।"
+},
+"p-abstain-from": {
+"core": {
+"en": "To choose not to do something, especially something enjoyable; to not vote.",
+"bn": "অর্থাৎ, বিরত থাকা — ইচ্ছা করে কোনো কাজ (বিশেষত উপভোগ্য কিছু) না করা; ভোটদানে বিরত থাকা।"
+},
+"ctx": [
+{
+"ic": "🌙",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"Muslims abstain from food during the day in Ramadan.",
+"Some abstain from meat during festivals."
+],
+"bn": "রমজানে মুসলমানরা দিনের বেলা পানাহার থেকে বিরত থাকেন।"
+},
+{
+"ic": "🗳️",
+"t": "Voting",
+"tb": "ভোট",
+"ex": [
+"Three members abstained from voting.",
+"Several countries abstained in the UN vote."
+],
+"bn": "তিনজন সদস্য ভোটদানে বিরত রইলেন।"
+},
+{
+"ic": "🚭",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Abstain from smoking and alcohol.",
+"Patients should abstain from salty food."
+],
+"bn": "ধূমপান থেকে বিরত থাকো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"abstain from",
+"বিরত থাকা (ইচ্ছাকৃত)",
+"food, voting"
+],
+[
+"refrain from",
+"বিরত থাকা (অনুরোধে)",
+"smoking"
+],
+[
+"give up",
+"ছেড়ে দেওয়া",
+"habit"
+],
+[
+"indulge in",
+"মেতে থাকা (বিপরীত)",
+"pleasure"
+]
+],
+"ex": [
+[
+"Please refrain from talking.",
+"অনুগ্রহ করে কথা বলা থেকে বিরত থাকুন।"
+],
+[
+"He indulged in luxury.",
+"সে বিলাসিতায় মেতে রইল।"
+]
+],
+"note": "Noun: abstinence; abstention (ভোটে বিরত থাকা)।"
+},
+"pat": {
+"rows": [
+[
+"abstain from + noun/V-ing",
+"abstain from voting"
+]
+],
+"tip": "from + V-ing।",
+"forms": [
+[
+"Verb",
+"abstain / abstained"
+],
+[
+"Noun",
+"abstinence, abstention"
+]
+]
+},
+"err": [
+[
+"He abstained to vote.",
+"He abstained from voting.",
+"from + V-ing।"
+],
+[
+"They abstain of meat.",
+"They abstain from meat.",
+"from।"
+]
+],
+"acad": [
+[
+"Members who abstain from voting avoid taking a clear position.",
+"ভোটদানে বিরত থাকা সদস্যরা স্পষ্ট অবস্থান নেওয়া এড়িয়ে যান।"
+],
+[
+"Doctors advise heart patients to abstain from smoking.",
+"চিকিৎসকেরা হৃদরোগীদের ধূমপান থেকে বিরত থাকতে বলেন।"
+]
+],
+"test": [
+{
+"q": "He abstained _____ voting.",
+"o": [
+"from",
+"to",
+"of"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"indulge in",
+"refrain from",
+"give up"
+],
+"a": 0
+},
+{
+"q": "Not voting is called —",
+"o": [
+"abstention",
+"abstraction",
+"absence"
+],
+"a": 0
+}
+],
+"mem": "ABSTAIN FROM → ‘কিছু থেকে (FROM) দূরে থাকা’ 🙅।"
+},
+"p-refrain-from": {
+"core": {
+"en": "To stop yourself from doing something (often used in polite requests and notices).",
+"bn": "অর্থাৎ, বিরত থাকা — নিজেকে কোনো কাজ থেকে সংযত রাখা (প্রায়ই ভদ্র অনুরোধ বা নোটিশে)।"
+},
+"ctx": [
+{
+"ic": "🚭",
+"t": "Notices",
+"tb": "নোটিশ",
+"ex": [
+"Please refrain from smoking.",
+"Kindly refrain from using mobile phones."
+],
+"bn": "অনুগ্রহ করে ধূমপান থেকে বিরত থাকুন।"
+},
+{
+"ic": "🗣️",
+"t": "Comments",
+"tb": "মন্তব্য",
+"ex": [
+"He refrained from commenting on the issue.",
+"Refrain from personal attacks."
+],
+"bn": "বিষয়টি নিয়ে সে মন্তব্য থেকে বিরত রইল।"
+},
+{
+"ic": "🤐",
+"t": "Self-control",
+"tb": "আত্মসংযম",
+"ex": [
+"I couldn't refrain from laughing.",
+"She refrained from telling him the truth."
+],
+"bn": "আমি হাসি চেপে রাখতে পারলাম না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"refrain from",
+"বিরত থাকা",
+"smoking, comment"
+],
+[
+"abstain from",
+"(ইচ্ছাকৃত) বিরত থাকা",
+"food, voting"
+],
+[
+"avoid",
+"এড়িয়ে চলা",
+"junk food"
+],
+[
+"indulge in / engage in",
+"মেতে থাকা/জড়িয়ে পড়া (বিপরীত)",
+"gossip"
+]
+],
+"ex": [
+[
+"Avoid oily food.",
+"তেলযুক্ত খাবার এড়িয়ে চলো।"
+]
+],
+"note": "refrain (noun) = গানের ধুয়া — ভিন্ন অর্থ।"
+},
+"pat": {
+"rows": [
+[
+"refrain from + V-ing",
+"refrain from talking"
+]
+],
+"tip": "refrain to do ✗।",
+"forms": [
+[
+"Verb",
+"refrain / refrained"
+]
+]
+},
+"err": [
+[
+"Please refrain to smoke.",
+"Please refrain from smoking.",
+"from + V-ing।"
+],
+[
+"He refrained of comment.",
+"He refrained from comment.",
+"from।"
+]
+],
+"acad": [
+[
+"Political leaders should refrain from inflammatory speeches.",
+"রাজনৈতিক নেতাদের উসকানিমূলক বক্তব্য থেকে বিরত থাকা উচিত।"
+],
+[
+"The court asked the media to refrain from speculation during the trial.",
+"বিচার চলাকালে আদালত গণমাধ্যমকে অনুমাননির্ভর খবর থেকে বিরত থাকতে বলেন।"
+]
+],
+"test": [
+{
+"q": "Please refrain _____ talking.",
+"o": [
+"from",
+"to",
+"of"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"refrain from smoking",
+"refrain to smoke",
+"refrain smoking"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"abstain from",
+"indulge in",
+"engage in"
+],
+"a": 0
+}
+],
+"mem": "REFRAIN FROM → লাগাম টেনে (rein) ‘থেকে’ (FROM) সরে থাকা।"
+},
+"p-prevent-from": {
+"core": {
+"en": "To stop someone or something from doing something or from happening.",
+"bn": "অর্থাৎ, বাধা দেওয়া — কাউকে কিছু করা থেকে বা কোনো কিছু ঘটা থেকে আটকানো।"
+},
+"ctx": [
+{
+"ic": "🌧️",
+"t": "Weather",
+"tb": "আবহাওয়া",
+"ex": [
+"Rain prevented us from going out.",
+"Fog prevented the plane from landing."
+],
+"bn": "বৃষ্টি আমাদের বাইরে যেতে দিল না।"
+},
+{
+"ic": "💉",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Vaccines prevent children from getting polio.",
+"Nets prevent mosquitoes from biting."
+],
+"bn": "টিকা শিশুদের পোলিও থেকে রক্ষা করে।"
+},
+{
+"ic": "🚧",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"The law prevents children from working in factories.",
+"Guards prevented them from entering."
+],
+"bn": "আইন শিশুদের কারখানায় কাজ করতে বাধা দেয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prevent … from + V-ing",
+"বাধা দেওয়া",
+"rain, law"
+],
+[
+"stop … from + V-ing",
+"থামানো",
+"guard"
+],
+[
+"prohibit … from + V-ing",
+"(আইনে) নিষেধ করা",
+"law"
+],
+[
+"allow … to + verb",
+"অনুমতি দেওয়া (বিপরীত)",
+"teacher"
+]
+],
+"ex": [
+[
+"The teacher allowed us to leave.",
+"শিক্ষক আমাদের যেতে দিলেন।"
+]
+],
+"note": "prevent somebody FROM doing (✗ prevent to do)।"
+},
+"pat": {
+"rows": [
+[
+"prevent + someone/something + from + V-ing",
+"prevent floods from damaging crops"
+],
+[
+"prevent + noun",
+"prevent accidents"
+]
+],
+"tip": "Noun: prevention (Prevention is better than cure)।",
+"forms": [
+[
+"Verb",
+"prevent / prevented"
+],
+[
+"Noun",
+"prevention"
+]
+]
+},
+"err": [
+[
+"Rain prevented us to go out.",
+"Rain prevented us from going out.",
+"from + V-ing।"
+],
+[
+"Rain prevented us from go out.",
+"Rain prevented us from going out.",
+"V-ing।"
+]
+],
+"acad": [
+[
+"Embankments help prevent saline water from entering farmland.",
+"বাঁধ কৃষিজমিতে লবণাক্ত পানি ঢোকা ঠেকাতে সাহায্য করে।"
+],
+[
+"Early marriage often prevents girls from completing their education.",
+"বাল্যবিবাহ প্রায়ই মেয়েদের শিক্ষা সম্পন্ন করতে বাধা দেয়।"
+]
+],
+"test": [
+{
+"q": "Illness prevented him _____ the exam.",
+"o": [
+"from attending",
+"to attend",
+"attend"
+],
+"a": 0
+},
+{
+"q": "‘_____ is better than cure.’",
+"o": [
+"Prevention",
+"Preventing from",
+"Prevent"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"allow … to",
+"stop … from",
+"prohibit … from"
+],
+"a": 0
+}
+],
+"mem": "PREVENT FROM → দরজায় দাঁড়িয়ে ‘এখান থেকে (FROM) যেতে দেব না!’"
+},
+"p-differ-from": {
+"core": {
+"en": "To be different from something or someone.",
+"bn": "অর্থাৎ, (কিছুর থেকে) ভিন্ন হওয়া। মতামতে কারও সাথে ভিন্নমত হলে differ with।"
+},
+"ctx": [
+{
+"ic": "💭",
+"t": "Opinions",
+"tb": "মতামত",
+"ex": [
+"My view differs from yours.",
+"Her approach differs from mine."
+],
+"bn": "আমার মত তোমার থেকে ভিন্ন।"
+},
+{
+"ic": "🌍",
+"t": "Cultures and places",
+"tb": "সংস্কৃতি ও স্থান",
+"ex": [
+"Village life differs from city life.",
+"Dialects differ from region to region."
+],
+"bn": "গ্রামের জীবন শহরের জীবন থেকে আলাদা।"
+},
+{
+"ic": "🔬",
+"t": "Comparison",
+"tb": "তুলনা",
+"ex": [
+"Bats differ from birds in many ways.",
+"Prices differ from shop to shop."
+],
+"bn": "দোকানভেদে দাম ভিন্ন হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"differ from + thing",
+"কিছু থেকে ভিন্ন",
+"view, life"
+],
+[
+"differ with + person",
+"কারও সাথে ভিন্নমত",
+"colleague"
+],
+[
+"different from",
+"ভিন্ন (adjective)",
+"others"
+],
+[
+"resemble / be similar to",
+"মিল থাকা (বিপরীত)",
+"father"
+]
+],
+"ex": [
+[
+"I differ with you on this point.",
+"এ বিষয়ে আমি তোমার সাথে একমত নই।"
+],
+[
+"He resembles his father.",
+"সে বাবার মতো দেখতে।"
+]
+],
+"note": "differ from (ভিন্ন হওয়া) vs differ with (মতভেদ) — পরীক্ষার প্রিয়।"
+},
+"pat": {
+"rows": [
+[
+"A + differ from + B",
+"A differs from B."
+],
+[
+"differ with + someone + on/about",
+"differ with him on politics"
+]
+],
+"tip": "Noun: difference; adjective: different (from)।",
+"forms": [
+[
+"Verb",
+"differ / differed"
+],
+[
+"Adjective",
+"different"
+],
+[
+"Noun",
+"difference"
+]
+]
+},
+"err": [
+[
+"My view differs than yours.",
+"My view differs from yours.",
+"from।"
+],
+[
+"I differ from you on this issue (opinion).",
+"I differ with you on this issue.",
+"মতভেদ = with।"
+]
+],
+"acad": [
+[
+"The needs of coastal communities differ from those of urban residents.",
+"উপকূলীয় জনগোষ্ঠীর চাহিদা শহরবাসীর চাহিদা থেকে ভিন্ন।"
+],
+[
+"Education outcomes differ widely from district to district.",
+"শিক্ষার ফলাফল জেলাভেদে ব্যাপকভাবে ভিন্ন।"
+]
+],
+"test": [
+{
+"q": "His style differs _____ mine.",
+"o": [
+"from",
+"than",
+"to"
+],
+"a": 0
+},
+{
+"q": "I differ _____ you on this matter (disagree).",
+"o": [
+"with",
+"from",
+"to"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"resemble",
+"vary",
+"contrast"
+],
+"a": 0
+}
+],
+"mem": "জিনিস থেকে আলাদা = FROM; মানুষের সাথে তর্ক = WITH।"
+},
+"p-free-from": {
+"core": {
+"en": "Not affected by something unpleasant or harmful; without.",
+"bn": "অর্থাৎ, মুক্ত — অপ্রীতিকর বা ক্ষতিকর কিছু থেকে রেহাই পাওয়া অবস্থা।"
+},
+"ctx": [
+{
+"ic": "🛡️",
+"t": "Crime and danger",
+"tb": "অপরাধ ও বিপদ",
+"ex": [
+"The area is now free from crime.",
+"The country is free from polio."
+],
+"bn": "এলাকাটি এখন অপরাধমুক্ত।"
+},
+{
+"ic": "😌",
+"t": "Worry and pain",
+"tb": "দুশ্চিন্তা ও ব্যথা",
+"ex": [
+"She is free from worry now.",
+"He is finally free from pain."
+],
+"bn": "সে এখন দুশ্চিন্তামুক্ত।"
+},
+{
+"ic": "🥗",
+"t": "Products",
+"tb": "পণ্য",
+"ex": [
+"This food is free from chemicals.",
+"Water free from arsenic is safe to drink."
+],
+"bn": "আর্সেনিকমুক্ত পানি পানযোগ্য।"
+}
+],
+"cmp": {
+"rows": [
+[
+"free from",
+"(ক্ষতিকর কিছু) থেকে মুক্ত",
+"crime, pain"
+],
+[
+"free of",
+"মুক্ত; বিনা খরচে",
+"charge, cost"
+],
+[
+"devoid of",
+"শূন্য (ভালো কিছুর অভাব)",
+"ideas"
+],
+[
+"full of / affected by",
+"পূর্ণ, আক্রান্ত (বিপরীত)",
+"danger"
+]
+],
+"ex": [
+[
+"Delivery is free of charge.",
+"ডেলিভারি বিনামূল্যে।"
+]
+],
+"note": "free from ও free of প্রায় একই; free of charge প্রতিষ্ঠিত বাগধারা।"
+},
+"pat": {
+"rows": [
+[
+"be free from + noun",
+"free from fear"
+]
+],
+"tip": "Noun: freedom (from)।",
+"forms": [
+[
+"Adjective",
+"free"
+],
+[
+"Noun",
+"freedom"
+]
+]
+},
+"err": [
+[
+"The area is free with crime.",
+"The area is free from crime.",
+"from।"
+],
+[
+"Free from charge",
+"Free of charge",
+"প্রতিষ্ঠিত রূপ।"
+]
+],
+"acad": [
+[
+"Every child has the right to grow up free from exploitation.",
+"প্রতিটি শিশুর শোষণমুক্ত পরিবেশে বেড়ে ওঠার অধিকার আছে।"
+],
+[
+"Bangladesh has been declared free from polio.",
+"বাংলাদেশকে পোলিওমুক্ত ঘোষণা করা হয়েছে।"
+]
+],
+"test": [
+{
+"q": "The village is free _____ disease now.",
+"o": [
+"from",
+"with",
+"by"
+],
+"a": 0
+},
+{
+"q": "The service is free _____ charge.",
+"o": [
+"of",
+"from",
+"with"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"full of",
+"free from",
+"devoid of"
+],
+"a": 0
+}
+],
+"mem": "শিকল থেকে (FROM) মুক্ত 🔓।"
+},
+"p-absent-from": {
+"core": {
+"en": "Not present at a place, especially school, work or a meeting.",
+"bn": "অর্থাৎ, অনুপস্থিত — স্কুল, অফিস বা সভায় উপস্থিত না থাকা।"
+},
+"ctx": [
+{
+"ic": "🏫",
+"t": "School",
+"tb": "স্কুল",
+"ex": [
+"He was absent from the class yesterday.",
+"She has never been absent from school."
+],
+"bn": "গতকাল সে ক্লাসে অনুপস্থিত ছিল।"
+},
+{
+"ic": "💼",
+"t": "Work and meetings",
+"tb": "কাজ ও সভা",
+"ex": [
+"The minister was absent from the meeting.",
+"Doctors absent from duty will be punished."
+],
+"bn": "মন্ত্রী সভায় অনুপস্থিত ছিলেন।"
+},
+{
+"ic": "🔍",
+"t": "Missing qualities",
+"tb": "অনুপস্থিত গুণ",
+"ex": [
+"Humour is absent from his writing.",
+"Honesty was absent from the deal."
+],
+"bn": "তার লেখায় রসবোধ নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"absent from",
+"অনুপস্থিত",
+"class, meeting"
+],
+[
+"missing from",
+"হারানো/নেই",
+"list"
+],
+[
+"away from",
+"দূরে",
+"home"
+],
+[
+"present at / in",
+"উপস্থিত (বিপরীত)",
+"meeting, class"
+]
+],
+"ex": [
+[
+"All members were present at the meeting.",
+"সভায় সব সদস্য উপস্থিত ছিলেন।"
+]
+],
+"note": "absent FROM ↔ present AT/IN।"
+},
+"pat": {
+"rows": [
+[
+"be absent from + place/event",
+"absent from work"
+]
+],
+"tip": "Noun: absence; absentee (অনুপস্থিত ব্যক্তি)।",
+"forms": [
+[
+"Adjective",
+"absent"
+],
+[
+"Noun",
+"absence"
+]
+]
+},
+"err": [
+[
+"He was absent in the class.",
+"He was absent from the class.",
+"from।"
+],
+[
+"He was absent at the meeting.",
+"He was absent from the meeting.",
+"from।"
+]
+],
+"acad": [
+[
+"Teachers absent from rural schools weaken the quality of education.",
+"গ্রামের স্কুলে শিক্ষকদের অনুপস্থিতি শিক্ষার মান দুর্বল করে।"
+],
+[
+"Students absent from class for long periods are at risk of dropping out.",
+"দীর্ঘদিন ক্লাসে অনুপস্থিত শিক্ষার্থীরা ঝরে পড়ার ঝুঁকিতে থাকে।"
+]
+],
+"test": [
+{
+"q": "She was absent _____ school.",
+"o": [
+"from",
+"in",
+"at"
+],
+"a": 0
+},
+{
+"q": "He was present _____ the meeting.",
+"o": [
+"at",
+"from",
+"to"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"absence",
+"absentness",
+"absency"
+],
+"a": 0
+}
+],
+"mem": "জায়গা থেকে (FROM) দূরে = ABSENT FROM; জায়গায় (AT) = PRESENT AT।"
+},
+"p-aim-at": {
+"core": {
+"en": "To have something as a goal; to point a weapon or remark at a target.",
+"bn": "অর্থাৎ, লক্ষ্য করা — কোনো উদ্দেশ্য সামনে রেখে কাজ করা; অস্ত্র বা মন্তব্য কারও দিকে তাক করা।"
+},
+"ctx": [
+{
+"ic": "🎯",
+"t": "Goals",
+"tb": "লক্ষ্য",
+"ex": [
+"The project aims at reducing poverty.",
+"The policy aims at creating jobs."
+],
+"bn": "প্রকল্পটির লক্ষ্য দারিদ্র্য কমানো।"
+},
+{
+"ic": "🏹",
+"t": "Targets",
+"tb": "নিশানা",
+"ex": [
+"He aimed at the target.",
+"The hunter aimed at the bird."
+],
+"bn": "সে লক্ষ্যবস্তুর দিকে তাক করল।"
+},
+{
+"ic": "📣",
+"t": "Audience",
+"tb": "শ্রোতা",
+"ex": [
+"The campaign is aimed at young voters.",
+"His remarks were aimed at the government."
+],
+"bn": "প্রচারণাটি তরুণ ভোটারদের লক্ষ্য করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"aim at + V-ing/noun",
+"লক্ষ্য করা",
+"reducing poverty"
+],
+[
+"aim to + verb",
+"লক্ষ্য রাখা",
+"reduce"
+],
+[
+"target",
+"লক্ষ্যবস্তু করা",
+"group"
+],
+[
+"miss",
+"লক্ষ্যভ্রষ্ট হওয়া (বিপরীত)",
+"target"
+]
+],
+"ex": [
+[
+"We aim to finish by June.",
+"আমরা জুনের মধ্যে শেষ করতে চাই।"
+]
+],
+"note": "aim at + V-ing = aim to + V — দুটোই শুদ্ধ।"
+},
+"pat": {
+"rows": [
+[
+"aim at + noun/V-ing",
+"aim at improving"
+],
+[
+"be aimed at + noun/V-ing",
+"aimed at students"
+]
+],
+"tip": "Noun: aim (লক্ষ্য)।",
+"forms": [
+[
+"Verb",
+"aim / aimed"
+],
+[
+"Noun",
+"aim"
+]
+]
+},
+"err": [
+[
+"The plan aims at reduce poverty.",
+"The plan aims at reducing poverty.",
+"V-ing।"
+],
+[
+"He aimed on the target.",
+"He aimed at the target.",
+"at।"
+]
+],
+"acad": [
+[
+"The Eighth Five Year Plan aims at inclusive and sustainable growth.",
+"অষ্টম পঞ্চবার্ষিক পরিকল্পনার লক্ষ্য অন্তর্ভুক্তিমূলক ও টেকসই প্রবৃদ্ধি।"
+],
+[
+"Stipend programmes are aimed at keeping girls in school.",
+"উপবৃত্তি কর্মসূচির লক্ষ্য মেয়েদের স্কুলে ধরে রাখা।"
+]
+],
+"test": [
+{
+"q": "The scheme aims _____ empowering women.",
+"o": [
+"at",
+"to",
+"for"
+],
+"a": 0
+},
+{
+"q": "We aim _____ win.",
+"o": [
+"to",
+"at",
+"for"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘hit the target’:",
+"o": [
+"miss the target",
+"aim at the target",
+"reach the target"
+],
+"a": 0
+}
+],
+"mem": "তির-ধনুকে চোখ রেখে লক্ষ্যে (AT) 🎯।"
+},
+"p-good-at": {
+"core": {
+"en": "Skilled or talented in a particular activity or subject.",
+"bn": "অর্থাৎ, (কোনো বিষয়ে) দক্ষ, পারদর্শী।"
+},
+"ctx": [
+{
+"ic": "🧮",
+"t": "Subjects",
+"tb": "বিষয়",
+"ex": [
+"She is good at mathematics.",
+"He is good at English."
+],
+"bn": "সে গণিতে ভালো।"
+},
+{
+"ic": "⚽",
+"t": "Skills",
+"tb": "দক্ষতা",
+"ex": [
+"He is good at football.",
+"She is good at drawing."
+],
+"bn": "সে ফুটবলে দক্ষ।"
+},
+{
+"ic": "🤝",
+"t": "Social skills",
+"tb": "সামাজিক দক্ষতা",
+"ex": [
+"He is good at making friends.",
+"She is good at solving problems."
+],
+"bn": "সে সহজে বন্ধু বানাতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"good at",
+"দক্ষ",
+"maths, sports"
+],
+[
+"good for",
+"উপকারী",
+"health"
+],
+[
+"good to",
+"সদয়",
+"others"
+],
+[
+"bad at / poor at",
+"দুর্বল (বিপরীত)",
+"maths"
+]
+],
+"ex": [
+[
+"Exercise is good for health.",
+"ব্যায়াম স্বাস্থ্যের জন্য উপকারী।"
+],
+[
+"She is good to her servants.",
+"সে তার কাজের লোকদের প্রতি সদয়।"
+]
+],
+"note": "good at (দক্ষ) / for (উপকারী) / to (সদয়) — পরীক্ষার ক্লাসিক।"
+},
+"pat": {
+"rows": [
+[
+"be good at + noun/V-ing",
+"good at singing"
+]
+],
+"tip": "good in ✗ (দক্ষতা অর্থে)।",
+"forms": [
+[
+"Adjective",
+"good (at)"
+]
+]
+},
+"err": [
+[
+"She is good in maths.",
+"She is good at maths.",
+"at।"
+],
+[
+"Milk is good at health.",
+"Milk is good for health.",
+"for।"
+]
+],
+"acad": [
+[
+"Students who are good at problem-solving adapt better to changing jobs.",
+"যারা সমস্যা সমাধানে দক্ষ, তারা পরিবর্তনশীল চাকরিতে ভালো মানিয়ে নেয়।"
+],
+[
+"Bangladeshi workers are good at learning technical skills quickly.",
+"বাংলাদেশি শ্রমিকেরা দ্রুত কারিগরি দক্ষতা শিখতে পারদর্শী।"
+]
+],
+"test": [
+{
+"q": "He is good _____ chess.",
+"o": [
+"at",
+"in",
+"for"
+],
+"a": 0
+},
+{
+"q": "Vegetables are good _____ health.",
+"o": [
+"for",
+"at",
+"to"
+],
+"a": 0
+},
+{
+"q": "She is good _____ her neighbours (kind).",
+"o": [
+"to",
+"at",
+"for"
+],
+"a": 0
+}
+],
+"mem": "দক্ষতায় AT 🎯, উপকারে FOR 💊, দয়ায় TO 🤝।"
+},
+"p-arrive-at": {
+"core": {
+"en": "To reach a small or specific place (station, airport, building); to reach a decision or conclusion.",
+"bn": "অর্থাৎ, (ছোট বা নির্দিষ্ট স্থানে) পৌঁছানো — স্টেশন, বিমানবন্দর, ভবন; সিদ্ধান্তে পৌঁছানো।"
+},
+"ctx": [
+{
+"ic": "🚉",
+"t": "Small places",
+"tb": "ছোট স্থান",
+"ex": [
+"We arrived at the station at noon.",
+"She arrived at the airport early."
+],
+"bn": "আমরা দুপুরে স্টেশনে পৌঁছালাম।"
+},
+{
+"ic": "⚖️",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"The committee arrived at a decision.",
+"We arrived at the same conclusion."
+],
+"bn": "কমিটি একটি সিদ্ধান্তে পৌঁছাল।"
+},
+{
+"ic": "🏫",
+"t": "Buildings",
+"tb": "ভবন",
+"ex": [
+"He arrived at school late.",
+"They arrived at the hotel by taxi."
+],
+"bn": "সে দেরিতে স্কুলে পৌঁছাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"arrive at",
+"ছোট/নির্দিষ্ট স্থানে পৌঁছানো",
+"station, decision"
+],
+[
+"arrive in",
+"বড় শহর/দেশে পৌঁছানো",
+"Dhaka, London"
+],
+[
+"reach",
+"পৌঁছানো (preposition ছাড়া)",
+"home"
+],
+[
+"leave / depart from",
+"ছেড়ে যাওয়া (বিপরীত)",
+"station"
+]
+],
+"ex": [
+[
+"He arrived in Dhaka yesterday.",
+"সে গতকাল ঢাকায় পৌঁছেছে।"
+],
+[
+"We reached home at ten.",
+"আমরা দশটায় বাড়ি পৌঁছালাম।"
+]
+],
+"note": "arrive home (preposition নেই) — home ক্রিয়াবিশেষণ।"
+},
+"pat": {
+"rows": [
+[
+"arrive at + small place",
+"arrive at the bus stop"
+],
+[
+"arrive at + decision/conclusion",
+"arrive at a solution"
+]
+],
+"tip": "arrive to ✗।",
+"forms": [
+[
+"Verb",
+"arrive / arrived"
+],
+[
+"Noun",
+"arrival"
+]
+]
+},
+"err": [
+[
+"We arrived to the station.",
+"We arrived at the station.",
+"at।"
+],
+[
+"He reached at home.",
+"He reached home.",
+"reach-এর পর at নয়।"
+]
+],
+"acad": [
+[
+"After long negotiations, both sides arrived at a compromise.",
+"দীর্ঘ আলোচনার পর দুই পক্ষ একটি সমঝোতায় পৌঁছাল।"
+],
+[
+"Passengers arriving at Shahjalal Airport now use e-gates.",
+"শাহজালাল বিমানবন্দরে পৌঁছানো যাত্রীরা এখন ই-গেট ব্যবহার করেন।"
+]
+],
+"test": [
+{
+"q": "The train arrived _____ Kamalapur.",
+"o": [
+"at",
+"in",
+"to"
+],
+"a": 0
+},
+{
+"q": "They arrived _____ Paris.",
+"o": [
+"in",
+"at",
+"to"
+],
+"a": 0
+},
+{
+"q": "We reached _____ home late.",
+"o": [
+"(no preposition)",
+"at",
+"to"
+],
+"a": 0
+}
+],
+"mem": "ছোট বিন্দুতে AT 📍, বড় শহরের ভেতরে IN 🏙️।"
+},
+"p-arrive-in": {
+"core": {
+"en": "To reach a large place such as a city or country.",
+"bn": "অর্থাৎ, (বড় শহর বা দেশে) পৌঁছানো।"
+},
+"ctx": [
+{
+"ic": "✈️",
+"t": "Cities",
+"tb": "শহর",
+"ex": [
+"He arrived in London last night.",
+"The minister arrived in Delhi for talks."
+],
+"bn": "সে গতরাতে লন্ডনে পৌঁছেছে।"
+},
+{
+"ic": "🌍",
+"t": "Countries",
+"tb": "দেশ",
+"ex": [
+"The team arrived in Australia for the series.",
+"Refugees arrived in Bangladesh in 2017."
+],
+"bn": "২০১৭ সালে শরণার্থীরা বাংলাদেশে আসে।"
+},
+{
+"ic": "🌸",
+"t": "Seasons (figurative)",
+"tb": "ঋতু (রূপক)",
+"ex": [
+"Spring has arrived in Bengal.",
+"Winter arrived in the north first."
+],
+"bn": "বাংলায় বসন্ত এসেছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"arrive in",
+"বড় স্থানে পৌঁছানো",
+"city, country"
+],
+[
+"arrive at",
+"ছোট স্থানে পৌঁছানো",
+"station"
+],
+[
+"get to",
+"পৌঁছানো (informal)",
+"Dhaka"
+],
+[
+"leave",
+"ছেড়ে যাওয়া (বিপরীত)",
+"country"
+]
+],
+"ex": [
+[
+"How did you get to Sylhet?",
+"সিলেটে কীভাবে পৌঁছালে?"
+]
+],
+"note": "in Dhaka, at Kamalapur Station — একই বাক্যে দুটোই আসতে পারে।"
+},
+"pat": {
+"rows": [
+[
+"arrive in + city/country",
+"arrive in Chattogram"
+]
+],
+"tip": "arrive to ✗।",
+"forms": [
+[
+"Verb",
+"arrive / arrived"
+]
+]
+},
+"err": [
+[
+"He arrived at London.",
+"He arrived in London.",
+"বড় শহর = in।"
+],
+[
+"They arrived to Bangladesh.",
+"They arrived in Bangladesh.",
+"in।"
+]
+],
+"acad": [
+[
+"Over a million Rohingya refugees arrived in Bangladesh, creating a humanitarian crisis.",
+"দশ লাখের বেশি রোহিঙ্গা শরণার্থী বাংলাদেশে আসায় মানবিক সংকট তৈরি হয়।"
+],
+[
+"Tourists arriving in Cox's Bazar need better infrastructure.",
+"কক্সবাজারে আসা পর্যটকদের জন্য উন্নত অবকাঠামো দরকার।"
+]
+],
+"test": [
+{
+"q": "She arrived _____ Tokyo yesterday.",
+"o": [
+"in",
+"at",
+"to"
+],
+"a": 0
+},
+{
+"q": "He arrived _____ the airport.",
+"o": [
+"at",
+"in",
+"to"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"arrived in Dhaka",
+"arrived to Dhaka",
+"arrived at Dhaka city"
+],
+"a": 0
+}
+],
+"mem": "বড় শহরের ভেতরে (IN) ঢুকে পড়া 🏙️।"
+},
+"p-believe-in": {
+"core": {
+"en": "To be sure that something exists; to trust in the value of an idea, principle or person.",
+"bn": "অর্থাৎ, (অস্তিত্বে বা নীতিতে) বিশ্বাস করা; কোনো আদর্শ বা মানুষের ওপর আস্থা রাখা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Principles",
+"tb": "নীতি",
+"ex": [
+"We believe in democracy.",
+"She believes in equal rights."
+],
+"bn": "আমরা গণতন্ত্রে বিশ্বাস করি।"
+},
+{
+"ic": "🙏",
+"t": "Existence",
+"tb": "অস্তিত্ব",
+"ex": [
+"Do you believe in ghosts?",
+"They believe in God."
+],
+"bn": "তুমি কি ভূতে বিশ্বাস করো?"
+},
+{
+"ic": "💪",
+"t": "Trust",
+"tb": "আস্থা",
+"ex": [
+"Believe in yourself.",
+"The coach believes in his players."
+],
+"bn": "নিজের ওপর বিশ্বাস রাখো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"believe in",
+"অস্তিত্বে/নীতিতে বিশ্বাস",
+"God, democracy"
+],
+[
+"believe + someone/statement",
+"কথা সত্য বলে মানা",
+"him, the news"
+],
+[
+"trust",
+"ভরসা করা",
+"friend"
+],
+[
+"doubt / distrust",
+"সন্দেহ করা (বিপরীত)",
+"story"
+]
+],
+"ex": [
+[
+"I believe him. (his words are true)",
+"আমি তার কথা বিশ্বাস করি।"
+]
+],
+"note": "believe in him (তার ওপর আস্থা) vs believe him (তার কথা সত্য) — পরীক্ষার সূক্ষ্ম পার্থক্য।"
+},
+"pat": {
+"rows": [
+[
+"believe in + idea/existence",
+"believe in justice"
+],
+[
+"believe + person/what someone says",
+"believe her"
+]
+],
+"tip": "Noun: belief (in)।",
+"forms": [
+[
+"Verb",
+"believe / believed"
+],
+[
+"Noun",
+"belief"
+]
+]
+},
+"err": [
+[
+"We believe on democracy.",
+"We believe in democracy.",
+"in।"
+],
+[
+"I believe in his words.",
+"I believe his words.",
+"কথা = believe।"
+]
+],
+"acad": [
+[
+"The framers of the Constitution believed in secularism, democracy and socialism.",
+"সংবিধান প্রণেতারা ধর্মনিরপেক্ষতা, গণতন্ত্র ও সমাজতন্ত্রে বিশ্বাস করতেন।"
+],
+[
+"Entrepreneurs must believe in their ideas to survive early failures.",
+"প্রথম দিকের ব্যর্থতা কাটাতে উদ্যোক্তাদের নিজের ধারণায় বিশ্বাস রাখতে হয়।"
+]
+],
+"test": [
+{
+"q": "We believe _____ freedom of speech.",
+"o": [
+"in",
+"on",
+"at"
+],
+"a": 0
+},
+{
+"q": "‘I believe him’ means —",
+"o": [
+"his words are true",
+"he exists",
+"he is God"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"belief",
+"believement",
+"believing only"
+],
+"a": 0
+}
+],
+"mem": "আদর্শের ভেতরে (IN) ডুব দেওয়া বিশ্বাস 🙏।"
+},
+"p-confident-of": {
+"core": {
+"en": "Feeling sure that something will happen or that you will achieve it.",
+"bn": "অর্থাৎ, আত্মবিশ্বাসী, নিশ্চিত — কোনো কিছু ঘটবে বা অর্জন করবে বলে দৃঢ় বিশ্বাস।"
+},
+"ctx": [
+{
+"ic": "🏆",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"She is confident of success.",
+"The team is confident of winning."
+],
+"bn": "সে সাফল্যের ব্যাপারে নিশ্চিত।"
+},
+{
+"ic": "📝",
+"t": "Exams",
+"tb": "পরীক্ষা",
+"ex": [
+"I'm confident of passing the BCS.",
+"He felt confident of getting a good result."
+],
+"bn": "বিসিএস পাসের ব্যাপারে আমি আত্মবিশ্বাসী।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The minister is confident of meeting the target.",
+"Experts are confident of growth."
+],
+"bn": "মন্ত্রী লক্ষ্য পূরণে আত্মবিশ্বাসী।"
+}
+],
+"cmp": {
+"rows": [
+[
+"confident of",
+"কিছু ঘটবে বলে নিশ্চিত",
+"success"
+],
+[
+"confident in",
+"কারও/নিজের সামর্থ্যে আস্থাশীল",
+"ability"
+],
+[
+"sure of / certain of",
+"নিশ্চিত",
+"result"
+],
+[
+"doubtful of / unsure of",
+"সন্দিহান (বিপরীত)",
+"success"
+]
+],
+"ex": [
+[
+"She is confident in her abilities.",
+"সে নিজের সামর্থ্যে আস্থাশীল।"
+]
+],
+"note": "confident of (ফলাফল) vs confident in (সামর্থ্য)।"
+},
+"pat": {
+"rows": [
+[
+"be confident of + noun/V-ing",
+"confident of winning"
+],
+[
+"be confident that + clause",
+"confident that we'll win"
+]
+],
+"tip": "Noun: confidence।",
+"forms": [
+[
+"Adjective",
+"confident"
+],
+[
+"Noun",
+"confidence"
+]
+]
+},
+"err": [
+[
+"He is confident about to win.",
+"He is confident of winning.",
+"of + V-ing।"
+],
+[
+"She is confident of that she will pass.",
+"She is confident that she will pass.",
+"clause-এর আগে of নয়।"
+]
+],
+"acad": [
+[
+"Policymakers are confident of achieving middle-income status on schedule.",
+"নীতিনির্ধারকেরা সময়মতো মধ্যম আয়ের মর্যাদা অর্জনে আত্মবিশ্বাসী।"
+],
+[
+"Exporters are confident of regaining lost markets.",
+"রপ্তানিকারকেরা হারানো বাজার ফিরে পাওয়ার ব্যাপারে আত্মবিশ্বাসী।"
+]
+],
+"test": [
+{
+"q": "We are confident _____ victory.",
+"o": [
+"of",
+"on",
+"at"
+],
+"a": 0
+},
+{
+"q": "She is confident _____ her own ability.",
+"o": [
+"in",
+"of",
+"at"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"doubtful of",
+"sure of",
+"certain of"
+],
+"a": 0
+}
+],
+"mem": "ফলের (OF) ব্যাপারে নিশ্চিত; নিজের ভেতরে (IN) আস্থা।"
+},
+"p-interested-in": {
+"core": {
+"en": "Wanting to know or learn about something; keen on.",
+"bn": "অর্থাৎ, আগ্রহী — কোনো বিষয় জানতে বা করতে চায় এমন।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Subjects",
+"tb": "বিষয়",
+"ex": [
+"He is interested in politics.",
+"She is interested in history."
+],
+"bn": "সে রাজনীতিতে আগ্রহী।"
+},
+{
+"ic": "💼",
+"t": "Jobs and offers",
+"tb": "চাকরি ও প্রস্তাব",
+"ex": [
+"Are you interested in the job?",
+"Investors are interested in Bangladesh."
+],
+"bn": "তুমি কি চাকরিটিতে আগ্রহী?"
+},
+{
+"ic": "🎨",
+"t": "Activities",
+"tb": "কাজ",
+"ex": [
+"I'm interested in learning French.",
+"Children are interested in games."
+],
+"bn": "আমি ফরাসি শিখতে আগ্রহী।"
+}
+],
+"cmp": {
+"rows": [
+[
+"interested in",
+"আগ্রহী",
+"politics"
+],
+[
+"interesting",
+"আকর্ষণীয় (জিনিস)",
+"book"
+],
+[
+"keen on",
+"উৎসুক",
+"football"
+],
+[
+"indifferent to / uninterested in",
+"উদাসীন (বিপরীত)",
+"news"
+]
+],
+"ex": [
+[
+"The book is interesting.",
+"বইটি আকর্ষণীয়।"
+]
+],
+"note": "interested (মানুষ অনুভব করে) vs interesting (জিনিস আকর্ষণ করে); disinterested = নিরপেক্ষ!"
+},
+"pat": {
+"rows": [
+[
+"be interested in + noun/V-ing",
+"interested in reading"
+]
+],
+"tip": "interested to know-ও চলে, তবে in + V-ing বেশি পরীক্ষায়।",
+"forms": [
+[
+"Adjective",
+"interested"
+],
+[
+"Noun",
+"interest"
+]
+]
+},
+"err": [
+[
+"He is interested on politics.",
+"He is interested in politics.",
+"in।"
+],
+[
+"I am interesting in music.",
+"I am interested in music.",
+"-ed।"
+]
+],
+"acad": [
+[
+"Young people are increasingly interested in entrepreneurship.",
+"তরুণেরা ক্রমেই উদ্যোক্তা হতে আগ্রহী হয়ে উঠছে।"
+],
+[
+"Foreign investors are interested in Bangladesh's economic zones.",
+"বিদেশি বিনিয়োগকারীরা বাংলাদেশের অর্থনৈতিক অঞ্চলে আগ্রহী।"
+]
+],
+"test": [
+{
+"q": "She is interested _____ painting.",
+"o": [
+"in",
+"on",
+"at"
+],
+"a": 0
+},
+{
+"q": "The film was very _____.",
+"o": [
+"interesting",
+"interested",
+"interest"
+],
+"a": 0
+},
+{
+"q": "‘Disinterested’ means —",
+"o": [
+"impartial",
+"not interested",
+"bored"
+],
+"a": 0
+}
+],
+"mem": "বিষয়ের ভেতরে (IN) ঢুকে জানতে চাওয়া = INTERESTED IN।"
+},
+"p-rich-in": {
+"core": {
+"en": "Having a large amount of a particular thing (resource, quality, nutrient).",
+"bn": "অর্থাৎ, (কিছুতে) সমৃদ্ধ — কোনো সম্পদ, গুণ বা উপাদান প্রচুর আছে এমন।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Resources",
+"tb": "সম্পদ",
+"ex": [
+"Bangladesh is rich in natural gas.",
+"The Bay of Bengal is rich in fish."
+],
+"bn": "বাংলাদেশ প্রাকৃতিক গ্যাসে সমৃদ্ধ।"
+},
+{
+"ic": "🥬",
+"t": "Nutrition",
+"tb": "পুষ্টি",
+"ex": [
+"Spinach is rich in iron.",
+"Milk is rich in calcium."
+],
+"bn": "পালংশাক আয়রনে সমৃদ্ধ।"
+},
+{
+"ic": "🎭",
+"t": "Culture",
+"tb": "সংস্কৃতি",
+"ex": [
+"Bengali literature is rich in folk tales.",
+"The region is rich in history."
+],
+"bn": "বাংলা সাহিত্য লোককাহিনিতে সমৃদ্ধ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"rich in",
+"সমৃদ্ধ",
+"gas, iron"
+],
+[
+"full of",
+"পূর্ণ",
+"water"
+],
+[
+"abundant in",
+"প্রচুর",
+"minerals"
+],
+[
+"deficient in / poor in",
+"ঘাটতিযুক্ত (বিপরীত)",
+"vitamins"
+]
+],
+"ex": [
+[
+"The soil is poor in nitrogen.",
+"মাটিতে নাইট্রোজেন কম।"
+]
+],
+"note": "rich in ↔ deficient in — দুটোতেই in।"
+},
+"pat": {
+"rows": [
+[
+"be rich in + noun",
+"rich in protein"
+]
+],
+"tip": "rich with কাব্যিক; পরীক্ষায় rich in।",
+"forms": [
+[
+"Adjective",
+"rich"
+]
+]
+},
+"err": [
+[
+"Bangladesh is rich of natural gas.",
+"Bangladesh is rich in natural gas.",
+"in।"
+],
+[
+"Spinach is rich in iron and deficient in iron.",
+"Spinach is rich in iron.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"The Sundarbans is rich in biodiversity, including the Royal Bengal Tiger.",
+"রয়েল বেঙ্গল টাইগারসহ সুন্দরবন জীববৈচিত্র্যে সমৃদ্ধ।"
+],
+[
+"Bangladesh's maritime zone is rich in untapped marine resources.",
+"বাংলাদেশের সমুদ্রসীমা অব্যবহৃত সামুদ্রিক সম্পদে সমৃদ্ধ।"
+]
+],
+"test": [
+{
+"q": "Fish is rich _____ protein.",
+"o": [
+"in",
+"of",
+"with"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"deficient in",
+"abundant in",
+"full of"
+],
+"a": 0
+},
+{
+"q": "Bangladesh is rich in natural _____.",
+"o": [
+"gas",
+"gold",
+"oil sands"
+],
+"a": 0
+}
+],
+"mem": "ভেতরে (IN) ভরা ধনসম্পদ = RICH IN 💎।"
+},
+"p-deficient-in": {
+"core": {
+"en": "Lacking enough of something, especially a nutrient or quality.",
+"bn": "অর্থাৎ, (কিছুর) ঘাটতি আছে এমন — বিশেষত পুষ্টি উপাদান বা গুণের অভাব।"
+},
+"ctx": [
+{
+"ic": "🍎",
+"t": "Nutrition",
+"tb": "পুষ্টি",
+"ex": [
+"The food is deficient in vitamins.",
+"Many children are deficient in iron."
+],
+"bn": "খাবারে ভিটামিনের ঘাটতি আছে।"
+},
+{
+"ic": "🌱",
+"t": "Soil",
+"tb": "মাটি",
+"ex": [
+"The soil is deficient in zinc.",
+"Farmers add fertiliser to soil deficient in nitrogen."
+],
+"bn": "মাটিতে দস্তার ঘাটতি আছে।"
+},
+{
+"ic": "📋",
+"t": "Skills and systems",
+"tb": "দক্ষতা ও ব্যবস্থা",
+"ex": [
+"The plan is deficient in detail.",
+"Graduates are often deficient in practical skills."
+],
+"bn": "স্নাতকদের প্রায়ই ব্যবহারিক দক্ষতার ঘাটতি থাকে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deficient in",
+"ঘাটতিযুক্ত",
+"vitamins, skill"
+],
+[
+"lacking in",
+"অভাব",
+"confidence"
+],
+[
+"short of",
+"কম পড়া",
+"money"
+],
+[
+"rich in / sufficient",
+"সমৃদ্ধ, পর্যাপ্ত (বিপরীত)",
+"iron"
+]
+],
+"ex": [
+[
+"We are short of money.",
+"আমাদের টাকা কম পড়েছে।"
+]
+],
+"note": "Noun: deficiency (vitamin A deficiency)।"
+},
+"pat": {
+"rows": [
+[
+"be deficient in + noun",
+"deficient in calcium"
+]
+],
+"tip": "deficient of ✗।",
+"forms": [
+[
+"Adjective",
+"deficient"
+],
+[
+"Noun",
+"deficiency"
+]
+]
+},
+"err": [
+[
+"The diet is deficient of protein.",
+"The diet is deficient in protein.",
+"in।"
+],
+[
+"He is deficient in confidence, so he is very confident.",
+"He is deficient in confidence.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Diets deficient in micronutrients cause stunting among children.",
+"অণুপুষ্টি ঘাটতিযুক্ত খাদ্য শিশুদের খর্বতার কারণ।"
+],
+[
+"Many rural schools are deficient in science laboratories.",
+"অনেক গ্রামীণ স্কুলে বিজ্ঞানাগারের ঘাটতি রয়েছে।"
+]
+],
+"test": [
+{
+"q": "The soil is deficient _____ nitrogen.",
+"o": [
+"in",
+"of",
+"from"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"rich in",
+"lacking in",
+"short of"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"deficiency",
+"deficience",
+"deficit only"
+],
+"a": 0
+}
+],
+"mem": "ভেতরে (IN) ফাঁকা জায়গা — ঘাটতি = DEFICIENT IN।"
+},
+"p-insist-on": {
+"core": {
+"en": "To demand something firmly and refuse to accept otherwise.",
+"bn": "অর্থাৎ, জোর দেওয়া, পীড়াপীড়ি করা — দৃঢ়ভাবে কিছু দাবি করা এবং ছাড় না দেওয়া।"
+},
+"ctx": [
+{
+"ic": "💳",
+"t": "Paying",
+"tb": "বিল",
+"ex": [
+"He insisted on paying the bill.",
+"She insisted on buying the tickets."
+],
+"bn": "সে বিল দিতে পীড়াপীড়ি করল।"
+},
+{
+"ic": "📜",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"The teacher insists on punctuality.",
+"They insisted on a written agreement."
+],
+"bn": "শিক্ষক সময়ানুবর্তিতায় জোর দেন।"
+},
+{
+"ic": "🗣️",
+"t": "Demands",
+"tb": "দাবি",
+"ex": [
+"Workers insisted on fair wages.",
+"He insisted on his innocence."
+],
+"bn": "শ্রমিকেরা ন্যায্য মজুরির দাবিতে অনড় রইল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"insist on",
+"জোর দেওয়া",
+"paying, rule"
+],
+[
+"persist in",
+"অধ্যবসায়ে লেগে থাকা",
+"efforts"
+],
+[
+"demand",
+"দাবি করা",
+"answer"
+],
+[
+"give up / waive",
+"ছেড়ে দেওয়া (বিপরীত)",
+"claim"
+]
+],
+"ex": [
+[
+"He persisted in his efforts.",
+"সে তার চেষ্টায় লেগে রইল।"
+]
+],
+"note": "insist ON + V-ing; persist IN + V-ing — দুটো আলাদা preposition।"
+},
+"pat": {
+"rows": [
+[
+"insist on + noun/V-ing",
+"insist on going"
+],
+[
+"insist that + clause (subjunctive)",
+"insist that he come"
+]
+],
+"tip": "insist to do ✗।",
+"forms": [
+[
+"Verb",
+"insist / insisted"
+],
+[
+"Noun",
+"insistence"
+]
+]
+},
+"err": [
+[
+"He insisted to pay the bill.",
+"He insisted on paying the bill.",
+"on + V-ing।"
+],
+[
+"She insisted in going.",
+"She insisted on going.",
+"on।"
+]
+],
+"acad": [
+[
+"Buyers increasingly insist on compliance with labour standards.",
+"ক্রেতারা ক্রমেই শ্রমমান মেনে চলার ওপর জোর দিচ্ছেন।"
+],
+[
+"Good teachers insist on understanding rather than memorisation.",
+"ভালো শিক্ষকেরা মুখস্থের বদলে বোঝার ওপর জোর দেন।"
+]
+],
+"test": [
+{
+"q": "She insisted _____ seeing the manager.",
+"o": [
+"on",
+"in",
+"to"
+],
+"a": 0
+},
+{
+"q": "He persisted _____ asking.",
+"o": [
+"in",
+"on",
+"at"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"insisted on going",
+"insisted to go",
+"insisted in going"
+],
+"a": 0
+}
+],
+"mem": "এক পায়ে দাঁড়িয়ে ON — ‘এটাই করতে হবে!’"
+},
+"p-depend-on": {
+"core": {
+"en": "To rely on someone or something; to be decided or influenced by something.",
+"bn": "অর্থাৎ, নির্ভর করা — কারও বা কিছুর ওপর ভরসা করা; কোনো কিছুর দ্বারা নির্ধারিত হওয়া।"
+},
+"ctx": [
+{
+"ic": "💪",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"Success depends on hard work.",
+"The result depends on you."
+],
+"bn": "সাফল্য পরিশ্রমের ওপর নির্ভর করে।"
+},
+{
+"ic": "👨‍👩‍👧",
+"t": "Support",
+"tb": "সহায়তা",
+"ex": [
+"Children depend on their parents.",
+"Many families depend on remittance."
+],
+"bn": "অনেক পরিবার রেমিট্যান্সের ওপর নির্ভরশীল।"
+},
+{
+"ic": "🌦️",
+"t": "Conditions",
+"tb": "শর্ত",
+"ex": [
+"Our trip depends on the weather.",
+"It depends on how much it costs."
+],
+"bn": "আমাদের ভ্রমণ আবহাওয়ার ওপর নির্ভর করছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"depend on/upon",
+"নির্ভর করা",
+"work, parents"
+],
+[
+"rely on",
+"ভরসা করা",
+"friend"
+],
+[
+"count on",
+"আশা/ভরসা করা",
+"support"
+],
+[
+"be independent of",
+"স্বাধীন (বিপরীত)",
+"help"
+]
+],
+"ex": [
+[
+"You can count on me.",
+"তুমি আমার ওপর ভরসা রাখতে পারো।"
+]
+],
+"note": "depend on কিন্তু independent OF — পরীক্ষার ফাঁদ!"
+},
+"pat": {
+"rows": [
+[
+"depend on + noun",
+"depend on rain"
+],
+[
+"It depends on + wh-clause",
+"It depends on what he says."
+]
+],
+"tip": "Adjective: dependent on; independent of।",
+"forms": [
+[
+"Verb",
+"depend / depended"
+],
+[
+"Adjective",
+"dependent (on)"
+],
+[
+"Noun",
+"dependence"
+]
+]
+},
+"err": [
+[
+"Success depends in hard work.",
+"Success depends on hard work.",
+"on।"
+],
+[
+"He is independent on his parents.",
+"He is independent of his parents.",
+"of।"
+]
+],
+"acad": [
+[
+"Bangladesh's agriculture still depends heavily on monsoon rainfall.",
+"বাংলাদেশের কৃষি এখনো বর্ষার বৃষ্টির ওপর ব্যাপকভাবে নির্ভরশীল।"
+],
+[
+"Over-dependence on a single export product makes the economy vulnerable.",
+"একক রপ্তানিপণ্যের ওপর অতিনির্ভরতা অর্থনীতিকে ঝুঁকিপূর্ণ করে।"
+]
+],
+"test": [
+{
+"q": "Health depends _____ good habits.",
+"o": [
+"on",
+"in",
+"of"
+],
+"a": 0
+},
+{
+"q": "She is independent _____ her family.",
+"o": [
+"of",
+"on",
+"from"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"rely on",
+"give up",
+"take off"
+],
+"a": 0
+}
+],
+"mem": "DEPEND ON — ঝুলে (PEND) আছে কিছুর ওপর (ON)!"
+},
+"p-comment-on": {
+"core": {
+"en": "To express an opinion or remark about something.",
+"bn": "অর্থাৎ, (কোনো বিষয়ে) মন্তব্য করা, মতামত দেওয়া।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The minister refused to comment on the issue.",
+"Police declined to comment on the case."
+],
+"bn": "মন্ত্রী বিষয়টি নিয়ে মন্তব্য করতে অস্বীকার করলেন।"
+},
+{
+"ic": "📝",
+"t": "Feedback",
+"tb": "মতামত",
+"ex": [
+"The teacher commented on my essay.",
+"Please comment on the draft."
+],
+"bn": "শিক্ষক আমার রচনা নিয়ে মন্তব্য করলেন।"
+},
+{
+"ic": "📱",
+"t": "Social media",
+"tb": "সামাজিক মাধ্যম",
+"ex": [
+"Thousands commented on the post.",
+"Think before you comment on others' lives."
+],
+"bn": "হাজারো মানুষ পোস্টটিতে মন্তব্য করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"comment on",
+"মন্তব্য করা",
+"issue, essay"
+],
+[
+"remark on",
+"মন্তব্য করা (সাধারণ)",
+"change"
+],
+[
+"criticise",
+"সমালোচনা করা",
+"policy"
+],
+[
+"keep silent about",
+"নীরব থাকা (বিপরীত)",
+"matter"
+]
+],
+"ex": [
+[
+"He remarked on the weather.",
+"সে আবহাওয়া নিয়ে মন্তব্য করল।"
+]
+],
+"note": "Noun: comment (on); No comment = মন্তব্য নেই।"
+},
+"pat": {
+"rows": [
+[
+"comment on + noun",
+"comment on the result"
+],
+[
+"make a comment on/about",
+"make a comment about it"
+]
+],
+"tip": "comment about-ও শোনা যায়, তবে পরীক্ষায় comment on।",
+"forms": [
+[
+"Verb / Noun",
+"comment"
+],
+[
+"Noun",
+"commentary"
+]
+]
+},
+"err": [
+[
+"He refused to comment about on it.",
+"He refused to comment on it.",
+"একটি preposition।"
+],
+[
+"She commented at my dress.",
+"She commented on my dress.",
+"on।"
+]
+],
+"acad": [
+[
+"Experts commented on the budget's impact on low-income groups.",
+"বিশেষজ্ঞরা বাজেটের প্রভাব নিম্ন আয়ের মানুষের ওপর নিয়ে মন্তব্য করলেন।"
+],
+[
+"Public officials should comment on matters within their mandate only.",
+"সরকারি কর্মকর্তাদের কেবল নিজেদের দায়িত্বের বিষয়েই মন্তব্য করা উচিত।"
+]
+],
+"test": [
+{
+"q": "He declined to comment _____ the matter.",
+"o": [
+"on",
+"at",
+"for"
+],
+"a": 0
+},
+{
+"q": "‘No comment’ means —",
+"o": [
+"I won't give an opinion",
+"I agree",
+"I disagree"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"remark on",
+"keep silent",
+"ignore"
+],
+"a": 0
+}
+],
+"mem": "বিষয়ের ওপর (ON) কলম চালিয়ে মন্তব্য ✍️।"
+},
+"p-famous-for": {
+"core": {
+"en": "Known and admired by many people because of a particular quality or thing.",
+"bn": "অর্থাৎ, (কিছুর জন্য) বিখ্যাত — নির্দিষ্ট কোনো গুণ বা জিনিসের কারণে পরিচিত।"
+},
+"ctx": [
+{
+"ic": "🏖️",
+"t": "Places",
+"tb": "স্থান",
+"ex": [
+"Cox's Bazar is famous for its long sea beach.",
+"Bogura is famous for curd."
+],
+"bn": "কক্সবাজার দীর্ঘ সমুদ্রসৈকতের জন্য বিখ্যাত।"
+},
+{
+"ic": "🍬",
+"t": "Products",
+"tb": "পণ্য",
+"ex": [
+"Natore is famous for kancha golla.",
+"Rajshahi is famous for mangoes."
+],
+"bn": "রাজশাহী আমের জন্য বিখ্যাত।"
+},
+{
+"ic": "✍️",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"Nazrul is famous for his rebellious poems.",
+"Lalon is famous for his mystic songs."
+],
+"bn": "নজরুল বিদ্রোহী কবিতার জন্য বিখ্যাত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"famous for",
+"(গুণের জন্য) বিখ্যাত",
+"beach, curd"
+],
+[
+"famous as",
+"(পরিচয়ে) বিখ্যাত",
+"a poet"
+],
+[
+"notorious for",
+"কুখ্যাত",
+"crime"
+],
+[
+"unknown / obscure",
+"অখ্যাত (বিপরীত)",
+"village"
+]
+],
+"ex": [
+[
+"He is famous as a singer.",
+"তিনি গায়ক হিসেবে বিখ্যাত।"
+],
+[
+"The area is notorious for crime.",
+"এলাকাটি অপরাধের জন্য কুখ্যাত।"
+]
+],
+"note": "famous for (কী কারণে) vs famous as (কী পরিচয়ে); notorious = কুখ্যাত।"
+},
+"pat": {
+"rows": [
+[
+"be famous for + noun/V-ing",
+"famous for its sweets"
+],
+[
+"be famous as + role",
+"famous as a writer"
+]
+],
+"tip": "Noun: fame।",
+"forms": [
+[
+"Adjective",
+"famous"
+],
+[
+"Noun",
+"fame"
+]
+]
+},
+"err": [
+[
+"Sylhet is famous of tea.",
+"Sylhet is famous for tea.",
+"for।"
+],
+[
+"He is famous for a poet.",
+"He is famous as a poet.",
+"পরিচয় = as।"
+]
+],
+"acad": [
+[
+"Sylhet is famous for its tea gardens, which employ thousands of workers.",
+"সিলেট চা-বাগানের জন্য বিখ্যাত, যেখানে হাজারো শ্রমিক কাজ করেন।"
+],
+[
+"Jamdani is famous for its intricate hand-woven designs.",
+"জামদানি সূক্ষ্ম হাতে বোনা নকশার জন্য বিখ্যাত।"
+]
+],
+"test": [
+{
+"q": "Rajshahi is famous _____ mangoes.",
+"o": [
+"for",
+"of",
+"as"
+],
+"a": 0
+},
+{
+"q": "Tagore is famous _____ a poet.",
+"o": [
+"as",
+"for",
+"of"
+],
+"a": 0
+},
+{
+"q": "‘Notorious’ means —",
+"o": [
+"famous for bad things",
+"famous for good things",
+"unknown"
+],
+"a": 0
+}
+],
+"mem": "কিসের জন্য (FOR) বিখ্যাত? — বগুড়ার দই, নাটোরের কাঁচাগোল্লা!"
+},
+"p-responsible-for": {
+"core": {
+"en": "Having the duty of dealing with something; being the cause of something (especially bad).",
+"bn": "অর্থাৎ, (কিছুর জন্য) দায়ী — কোনো কাজের দায়িত্বপ্রাপ্ত, বা কোনো ঘটনার (বিশেষত খারাপ) কারণ।"
+},
+"ctx": [
+{
+"ic": "🗑️",
+"t": "Blame",
+"tb": "দোষ",
+"ex": [
+"Who is responsible for this mess?",
+"Careless driving is responsible for most accidents."
+],
+"bn": "এই বিশৃঙ্খলার জন্য দায়ী কে?"
+},
+{
+"ic": "📋",
+"t": "Duty",
+"tb": "দায়িত্ব",
+"ex": [
+"She is responsible for the accounts.",
+"Parents are responsible for their children."
+],
+"bn": "সে হিসাবের দায়িত্বে আছে।"
+},
+{
+"ic": "🏛️",
+"t": "Accountability (to)",
+"tb": "জবাবদিহি (to)",
+"ex": [
+"Ministers are responsible to Parliament.",
+"Officers are responsible to the public."
+],
+"bn": "মন্ত্রীরা সংসদের কাছে দায়বদ্ধ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"responsible for + thing",
+"কিছুর জন্য দায়ী",
+"mess, accounts"
+],
+[
+"responsible to + person/body",
+"কারও কাছে দায়বদ্ধ",
+"Parliament"
+],
+[
+"accountable for/to",
+"জবাবদিহিমূলক",
+"actions"
+],
+[
+"irresponsible / blameless",
+"দায়িত্বহীন / নির্দোষ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"Officials are accountable to the public.",
+"কর্মকর্তারা জনগণের কাছে জবাবদিহিমূলক।"
+]
+],
+"note": "responsible FOR (কাজ/ঘটনা) vs responsible TO (ব্যক্তি/কর্তৃপক্ষ)।"
+},
+"pat": {
+"rows": [
+[
+"be responsible for + noun/V-ing",
+"responsible for cleaning"
+],
+[
+"be responsible to + person",
+"responsible to the board"
+]
+],
+"tip": "Noun: responsibility।",
+"forms": [
+[
+"Adjective",
+"responsible"
+],
+[
+"Noun",
+"responsibility"
+]
+]
+},
+"err": [
+[
+"Who is responsible of this?",
+"Who is responsible for this?",
+"for।"
+],
+[
+"The cabinet is responsible for Parliament (accountable).",
+"The cabinet is responsible to Parliament.",
+"কর্তৃপক্ষ = to।"
+]
+],
+"acad": [
+[
+"Under the Constitution, the cabinet is collectively responsible to Parliament.",
+"সংবিধান অনুযায়ী মন্ত্রিসভা যৌথভাবে সংসদের কাছে দায়ী।"
+],
+[
+"Unplanned urbanisation is partly responsible for waterlogging in Dhaka.",
+"অপরিকল্পিত নগরায়ণ ঢাকার জলাবদ্ধতার জন্য আংশিক দায়ী।"
+]
+],
+"test": [
+{
+"q": "Who is responsible _____ the delay?",
+"o": [
+"for",
+"of",
+"to"
+],
+"a": 0
+},
+{
+"q": "The cabinet is responsible _____ Parliament.",
+"o": [
+"to",
+"for",
+"of"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"responsibility",
+"responsibleness",
+"responsion"
+],
+"a": 0
+}
+],
+"mem": "কাজের জন্য (FOR) দায়ী, কর্তার কাছে (TO) জবাবদিহি।"
+},
+"p-long-for": {
+"core": {
+"en": "To want something very much, especially something difficult to get.",
+"bn": "অর্থাৎ, আকুলভাবে কামনা করা — কোনো কিছুর জন্য তীব্র আকাঙ্ক্ষা।"
+},
+"ctx": [
+{
+"ic": "⛓️",
+"t": "Freedom",
+"tb": "স্বাধীনতা",
+"ex": [
+"The prisoners longed for freedom.",
+"The nation longed for independence."
+],
+"bn": "বন্দিরা মুক্তির জন্য ব্যাকুল ছিল।"
+},
+{
+"ic": "🏡",
+"t": "Home",
+"tb": "বাড়ি",
+"ex": [
+"Migrant workers long for home.",
+"She longed for her mother's cooking."
+],
+"bn": "প্রবাসী শ্রমিকেরা বাড়ির জন্য ব্যাকুল থাকেন।"
+},
+{
+"ic": "🌧️",
+"t": "Relief",
+"tb": "স্বস্তি",
+"ex": [
+"Farmers longed for rain.",
+"We longed for a holiday."
+],
+"bn": "কৃষকেরা বৃষ্টির জন্য চাতকের মতো অপেক্ষা করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"long for",
+"আকুলভাবে চাওয়া",
+"freedom, home"
+],
+[
+"yearn for",
+"গভীরভাবে আকাঙ্ক্ষা",
+"peace"
+],
+[
+"crave",
+"তীব্রভাবে চাওয়া",
+"sweets"
+],
+[
+"dread / be indifferent to",
+"ভয় পাওয়া/উদাসীন (বিপরীত)",
+"exam"
+]
+],
+"ex": [
+[
+"Refugees yearn for peace.",
+"শরণার্থীরা শান্তির জন্য ব্যাকুল।"
+]
+],
+"note": "long to + verb-ও চলে: long to see her।"
+},
+"pat": {
+"rows": [
+[
+"long for + noun",
+"long for peace"
+],
+[
+"long to + verb",
+"long to return"
+]
+],
+"tip": "Noun: longing।",
+"forms": [
+[
+"Verb",
+"long / longed"
+],
+[
+"Noun",
+"longing"
+]
+]
+},
+"err": [
+[
+"They longed to freedom.",
+"They longed for freedom.",
+"noun-এর আগে for।"
+],
+[
+"She longs of home.",
+"She longs for home.",
+"for।"
+]
+],
+"acad": [
+[
+"People in conflict zones long for peace and security.",
+"সংঘাতপীড়িত এলাকার মানুষ শান্তি ও নিরাপত্তার জন্য ব্যাকুল।"
+],
+[
+"Displaced families long for a permanent home.",
+"বাস্তুচ্যুত পরিবারগুলো একটি স্থায়ী ঘরের জন্য আকুল।"
+]
+],
+"test": [
+{
+"q": "The prisoners longed _____ freedom.",
+"o": [
+"for",
+"to",
+"of"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"yearn for",
+"dread",
+"ignore"
+],
+"a": 0
+},
+{
+"q": "She longed _____ see her son.",
+"o": [
+"to",
+"for",
+"of"
+],
+"a": 0
+}
+],
+"mem": "লম্বা (LONG) অপেক্ষা কিছুর জন্য (FOR) — চাতকের মতো!"
+},
+"p-apply-for": {
+"core": {
+"en": "To make a formal request for something such as a job, leave, loan or visa.",
+"bn": "অর্থাৎ, (চাকরি, ছুটি, ঋণ, ভিসা) আবেদন করা।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Jobs",
+"tb": "চাকরি",
+"ex": [
+"She applied for the post of Assistant Director.",
+"Thousands applied for the BCS."
+],
+"bn": "সে সহকারী পরিচালক পদে আবেদন করল।"
+},
+{
+"ic": "🛂",
+"t": "Documents",
+"tb": "কাগজপত্র",
+"ex": [
+"He applied for a passport.",
+"Apply for a visa early."
+],
+"bn": "সে পাসপোর্টের জন্য আবেদন করল।"
+},
+{
+"ic": "🏦",
+"t": "Loans and leave",
+"tb": "ঋণ ও ছুটি",
+"ex": [
+"Farmers applied for agricultural loans.",
+"I applied for two days' leave."
+],
+"bn": "আমি দুই দিনের ছুটির আবেদন করলাম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"apply for + thing",
+"কিছুর জন্য আবেদন",
+"job, loan"
+],
+[
+"apply to + person/body",
+"কারও কাছে আবেদন; প্রযোজ্য হওয়া",
+"the principal, everyone"
+],
+[
+"submit",
+"জমা দেওয়া",
+"form"
+],
+[
+"withdraw",
+"প্রত্যাহার করা (বিপরীত)",
+"application"
+]
+],
+"ex": [
+[
+"Apply to the principal for leave.",
+"ছুটির জন্য অধ্যক্ষের কাছে আবেদন করো।"
+],
+[
+"The rule applies to all.",
+"নিয়মটি সবার জন্য প্রযোজ্য।"
+]
+],
+"note": "apply TO someone FOR something — দুটোই এক বাক্যে।"
+},
+"pat": {
+"rows": [
+[
+"apply for + job/leave/visa",
+"apply for a scholarship"
+],
+[
+"apply to + person + for + thing",
+"apply to the bank for a loan"
+]
+],
+"tip": "Noun: application; applicant (আবেদনকারী)।",
+"forms": [
+[
+"Verb",
+"apply / applied"
+],
+[
+"Noun",
+"application, applicant"
+]
+]
+},
+"err": [
+[
+"She applied to the post.",
+"She applied for the post.",
+"for।"
+],
+[
+"He applied for the principal for leave.",
+"He applied to the principal for leave.",
+"to + ব্যক্তি।"
+]
+],
+"acad": [
+[
+"Lakhs of graduates apply for a limited number of BCS posts every year.",
+"প্রতিবছর লাখো স্নাতক সীমিত সংখ্যক বিসিএস পদের জন্য আবেদন করেন।"
+],
+[
+"Online systems have made it easier to apply for trade licences.",
+"অনলাইন ব্যবস্থায় ট্রেড লাইসেন্সের আবেদন সহজ হয়েছে।"
+]
+],
+"test": [
+{
+"q": "He applied _____ the job.",
+"o": [
+"for",
+"to",
+"at"
+],
+"a": 0
+},
+{
+"q": "Apply _____ the headmaster for leave.",
+"o": [
+"to",
+"for",
+"at"
+],
+"a": 0
+},
+{
+"q": "The person who applies is the —",
+"o": [
+"applicant",
+"application",
+"appliance"
+],
+"a": 0
+}
+],
+"mem": "কারও কাছে (TO) কিছুর জন্য (FOR) আবেদন 📝।"
+},
+"p-blind-of": {
+"core": {
+"en": "Unable to see with a particular eye (blind of one eye).",
+"bn": "অর্থাৎ, (এক চোখে) অন্ধ — নির্দিষ্ট চোখে দেখতে পায় না।"
+},
+"ctx": [
+{
+"ic": "👁️",
+"t": "One eye",
+"tb": "এক চোখ",
+"ex": [
+"The old man is blind of one eye.",
+"He became blind of the left eye after the accident."
+],
+"bn": "বৃদ্ধ লোকটি এক চোখে অন্ধ।"
+},
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"The giant was blind of one eye.",
+"Characters blind of an eye appear in folk tales."
+],
+"bn": "দৈত্যটি ছিল এক চোখে কানা।"
+},
+{
+"ic": "🩺",
+"t": "Medical",
+"tb": "চিকিৎসা",
+"ex": [
+"Untreated cataract left her blind of one eye.",
+"Vitamin A deficiency can make children blind."
+],
+"bn": "চিকিৎসা না হওয়া ছানিতে সে এক চোখে অন্ধ হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"blind of + one eye",
+"এক চোখে অন্ধ",
+"eye"
+],
+[
+"blind in + one eye",
+"এক চোখে অন্ধ (আধুনিক ব্যবহার)",
+"eye"
+],
+[
+"blind to",
+"(দোষ) দেখতে না পাওয়া",
+"faults"
+],
+[
+"sighted / clear-sighted",
+"দৃষ্টিসম্পন্ন (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"He is blind to his son's faults.",
+"সে ছেলের দোষ দেখতে পায় না।"
+]
+],
+"note": "পরীক্ষার পুরোনো নিয়ম: blind of one eye; আধুনিক ইংরেজিতে blind in one eye বেশি প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"be blind of + one/the left/right eye",
+"blind of one eye"
+]
+],
+"tip": "blind to = ভিন্ন অর্থ (উপেক্ষা)।",
+"forms": [
+[
+"Adjective",
+"blind"
+],
+[
+"Noun",
+"blindness"
+]
+]
+},
+"err": [
+[
+"He is blind to one eye.",
+"He is blind of one eye.",
+"শারীরিক = of।"
+],
+[
+"Parents are blind of their child's faults.",
+"Parents are blind to their child's faults.",
+"উপেক্ষা = to।"
+]
+],
+"acad": [
+[
+"Early treatment of eye infections can prevent people from becoming blind of one eye.",
+"চোখের সংক্রমণের দ্রুত চিকিৎসা মানুষকে এক চোখে অন্ধ হওয়া থেকে রক্ষা করতে পারে।"
+],
+[
+"Free cataract camps have restored sight to many who were blind of one eye.",
+"বিনামূল্যে ছানি শিবির এক চোখে অন্ধ অনেককে দৃষ্টি ফিরিয়ে দিয়েছে।"
+]
+],
+"test": [
+{
+"q": "The beggar was blind _____ one eye.",
+"o": [
+"of",
+"to",
+"at"
+],
+"a": 0
+},
+{
+"q": "She is blind _____ her own mistakes.",
+"o": [
+"to",
+"of",
+"in"
+],
+"a": 0
+},
+{
+"q": "Modern alternative:",
+"o": [
+"blind in one eye",
+"blind at one eye",
+"blind for one eye"
+],
+"a": 0
+}
+],
+"mem": "শরীরের এক চোখ (OF) কানা; মনের চোখ বন্ধ (TO) দোষের দিকে।"
+},
+"p-blind-to": {
+"core": {
+"en": "Unable or unwilling to notice or understand something, especially faults or problems.",
+"bn": "অর্থাৎ, (দোষ বা সমস্যা) দেখতে না পাওয়া বা দেখতে না চাওয়া।"
+},
+"ctx": [
+{
+"ic": "👨‍👩‍👦",
+"t": "Parents",
+"tb": "অভিভাবক",
+"ex": [
+"Parents are often blind to their children's faults.",
+"Love made her blind to his flaws."
+],
+"bn": "বাবা-মা প্রায়ই সন্তানের দোষ দেখতে পান না।"
+},
+{
+"ic": "⚠️",
+"t": "Danger",
+"tb": "বিপদ",
+"ex": [
+"He was blind to the danger.",
+"Investors were blind to the risks."
+],
+"bn": "বিনিয়োগকারীরা ঝুঁকি দেখেও দেখলেন না।"
+},
+{
+"ic": "🏛️",
+"t": "Society",
+"tb": "সমাজ",
+"ex": [
+"Society cannot be blind to poverty.",
+"The rich are often blind to others' suffering."
+],
+"bn": "সমাজ দারিদ্র্যের প্রতি অন্ধ থাকতে পারে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"blind to",
+"দেখতে না পাওয়া (মানসিক)",
+"faults, danger"
+],
+[
+"blind of",
+"এক চোখে অন্ধ (শারীরিক)",
+"one eye"
+],
+[
+"turn a blind eye to",
+"ইচ্ছা করে উপেক্ষা করা",
+"corruption"
+],
+[
+"aware of / alert to",
+"সচেতন (বিপরীত)",
+"danger"
+]
+],
+"ex": [
+[
+"Officials turned a blind eye to illegal sand mining.",
+"কর্মকর্তারা অবৈধ বালু উত্তোলন দেখেও না দেখার ভান করলেন।"
+]
+],
+"note": "turn a blind eye to — খুব প্রচলিত idiom।"
+},
+"pat": {
+"rows": [
+[
+"be blind to + noun",
+"blind to the truth"
+]
+],
+"tip": "Noun phrase: blindness to।",
+"forms": [
+[
+"Adjective",
+"blind"
+]
+]
+},
+"err": [
+[
+"He is blind of his own faults.",
+"He is blind to his own faults.",
+"মানসিক = to।"
+],
+[
+"She is blind to the danger and fully aware of it.",
+"She is blind to the danger.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Development planners cannot be blind to the environmental costs of growth.",
+"উন্নয়ন পরিকল্পনাকারীরা প্রবৃদ্ধির পরিবেশগত ক্ষতির প্রতি অন্ধ থাকতে পারেন না।"
+],
+[
+"Authorities who turn a blind eye to river grabbing share the blame.",
+"নদী দখলে চোখ বুজে থাকা কর্তৃপক্ষও দায়ী।"
+]
+],
+"test": [
+{
+"q": "He is blind _____ his son's misdeeds.",
+"o": [
+"to",
+"of",
+"in"
+],
+"a": 0
+},
+{
+"q": "‘Turn a blind eye to’ means —",
+"o": [
+"deliberately ignore",
+"become blind",
+"look closely"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"alert to",
+"blind to",
+"indifferent to"
+],
+"a": 0
+}
+],
+"mem": "মনের চোখ বন্ধ কিছুর দিকে (TO) 🙈।"
+},
+"p-conducive-to": {
+"core": {
+"en": "Making it easy or likely for something to happen; helpful for.",
+"bn": "অর্থাৎ, সহায়ক — কোনো কিছু ঘটতে বা হতে সাহায্য করে এমন।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Study",
+"tb": "পড়াশোনা",
+"ex": [
+"A quiet room is conducive to study.",
+"Noise is not conducive to learning."
+],
+"bn": "শান্ত ঘর পড়াশোনার সহায়ক।"
+},
+{
+"ic": "💪",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Fresh air is conducive to good health.",
+"Stress is not conducive to sleep."
+],
+"bn": "বিশুদ্ধ বাতাস সুস্বাস্থ্যের সহায়ক।"
+},
+{
+"ic": "📈",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"Political stability is conducive to investment.",
+"The climate is conducive to growing tea."
+],
+"bn": "রাজনৈতিক স্থিতিশীলতা বিনিয়োগের সহায়ক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"conducive to",
+"সহায়ক",
+"study, investment"
+],
+[
+"favourable to/for",
+"অনুকূল",
+"growth"
+],
+[
+"beneficial to",
+"উপকারী",
+"health"
+],
+[
+"detrimental to / harmful to",
+"ক্ষতিকর (বিপরীত)",
+"health"
+]
+],
+"ex": [
+[
+"Smoking is detrimental to health.",
+"ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।"
+]
+],
+"note": "conducive TO + noun/V-ing (to = preposition)।"
+},
+"pat": {
+"rows": [
+[
+"be conducive to + noun/V-ing",
+"conducive to learning"
+]
+],
+"tip": "conducive for ✗।",
+"forms": [
+[
+"Adjective",
+"conducive"
+]
+]
+},
+"err": [
+[
+"A quiet room is conducive for study.",
+"A quiet room is conducive to study.",
+"to।"
+],
+[
+"Noise is conducive to study, so we can't concentrate.",
+"Noise is not conducive to study.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"A business-friendly environment is conducive to foreign direct investment.",
+"ব্যবসাবান্ধব পরিবেশ প্রত্যক্ষ বিদেশি বিনিয়োগের সহায়ক।"
+],
+[
+"Crowded classrooms are not conducive to effective learning.",
+"গাদাগাদি শ্রেণিকক্ষ কার্যকর শিখনের সহায়ক নয়।"
+]
+],
+"test": [
+{
+"q": "Peace is conducive _____ progress.",
+"o": [
+"to",
+"for",
+"of"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"detrimental to",
+"favourable to",
+"helpful to"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"favourable",
+"harmful",
+"adverse"
+],
+"a": 0
+}
+],
+"mem": "CONDUCIVE ≈ CONDUCT (পরিচালনা) → লক্ষ্যের দিকে (TO) নিয়ে যায়।"
+},
+"p-indebted-to": {
+"core": {
+"en": "Feeling grateful to someone for their help; owing money to someone.",
+"bn": "অর্থাৎ, ঋণী, কৃতজ্ঞ — কারও সাহায্যের জন্য কৃতজ্ঞ; কারও কাছে টাকা ধারী।"
+},
+"ctx": [
+{
+"ic": "🙏",
+"t": "Gratitude",
+"tb": "কৃতজ্ঞতা",
+"ex": [
+"I am indebted to my teachers.",
+"We are indebted to the freedom fighters."
+],
+"bn": "আমি আমার শিক্ষকদের কাছে ঋণী।"
+},
+{
+"ic": "📖",
+"t": "Acknowledgement",
+"tb": "কৃতজ্ঞতা স্বীকার",
+"ex": [
+"The author is indebted to his editor for help.",
+"I'm indebted to you for your advice."
+],
+"bn": "সাহায্যের জন্য লেখক সম্পাদকের কাছে কৃতজ্ঞ।"
+},
+{
+"ic": "💰",
+"t": "Money",
+"tb": "অর্থ",
+"ex": [
+"The company is heavily indebted to banks.",
+"Farmers are indebted to moneylenders."
+],
+"bn": "কৃষকেরা মহাজনের কাছে ঋণগ্রস্ত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"indebted to + person (for + thing)",
+"কৃতজ্ঞ/ঋণী",
+"teacher, bank"
+],
+[
+"grateful to … for",
+"কৃতজ্ঞ",
+"friend"
+],
+[
+"obliged to",
+"বাধিত",
+"host"
+],
+[
+"ungrateful",
+"অকৃতজ্ঞ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"I'm grateful to you for your help.",
+"তোমার সাহায্যের জন্য আমি কৃতজ্ঞ।"
+]
+],
+"note": "indebted TO someone FOR something — দুটো preposition।"
+},
+"pat": {
+"rows": [
+[
+"be indebted to + person + for + noun",
+"indebted to him for his kindness"
+]
+],
+"tip": "Noun: indebtedness।",
+"forms": [
+[
+"Adjective",
+"indebted"
+],
+[
+"Noun",
+"indebtedness"
+]
+]
+},
+"err": [
+[
+"I am indebted with my teachers.",
+"I am indebted to my teachers.",
+"to।"
+],
+[
+"I am indebted to you of your help.",
+"I am indebted to you for your help.",
+"for।"
+]
+],
+"acad": [
+[
+"The nation remains indebted to the martyrs of 1952 and 1971.",
+"জাতি ১৯৫২ ও ১৯৭১-এর শহীদদের কাছে চিরঋণী।"
+],
+[
+"Rural households indebted to informal lenders often pay very high interest.",
+"অনানুষ্ঠানিক ঋণদাতার কাছে ঋণী গ্রামীণ পরিবার প্রায়ই খুব উচ্চ সুদ দেয়।"
+]
+],
+"test": [
+{
+"q": "I am indebted _____ you _____ your help.",
+"o": [
+"to / for",
+"for / to",
+"with / of"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"grateful",
+"ungrateful",
+"indifferent"
+],
+"a": 0
+},
+{
+"q": "The noun is —",
+"o": [
+"indebtedness",
+"indebtment",
+"indebtion"
+],
+"a": 0
+}
+],
+"mem": "কারও কাছে (TO) ঋণের (DEBT) বোঝা — কৃতজ্ঞতায় মাথা নত।"
+},
+"p-according-to": {
+"core": {
+"en": "As stated or reported by someone or something; in a way that agrees with a rule or plan.",
+"bn": "অর্থাৎ, অনুসারে — কারও বক্তব্য বা কোনো সূত্র মতে; নিয়ম বা পরিকল্পনা মোতাবেক।"
+},
+"ctx": [
+{
+"ic": "🌦️",
+"t": "Sources",
+"tb": "সূত্র",
+"ex": [
+"According to the weather report, it will rain today.",
+"According to the BBS, literacy has risen."
+],
+"bn": "আবহাওয়ার খবর অনুযায়ী আজ বৃষ্টি হবে।"
+},
+{
+"ic": "📋",
+"t": "Rules and plans",
+"tb": "নিয়ম ও পরিকল্পনা",
+"ex": [
+"Everything went according to plan.",
+"Act according to the law."
+],
+"bn": "সবকিছু পরিকল্পনামতো হলো।"
+},
+{
+"ic": "📏",
+"t": "Proportion",
+"tb": "অনুপাত",
+"ex": [
+"Pay varies according to experience.",
+"Students were grouped according to age."
+],
+"bn": "অভিজ্ঞতা অনুযায়ী বেতন ভিন্ন হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"according to",
+"অনুসারে",
+"report, plan"
+],
+[
+"in accordance with",
+"মোতাবেক (formal)",
+"law"
+],
+[
+"as per",
+"অনুযায়ী (office English)",
+"rules"
+],
+[
+"contrary to",
+"বিপরীতে (বিপরীত)",
+"expectations"
+]
+],
+"ex": [
+[
+"Contrary to expectations, he passed.",
+"প্রত্যাশার বিপরীতে সে পাস করল।"
+]
+],
+"note": "According to me ✗ (নিজের মতের জন্য) → In my opinion ✓।"
+},
+"pat": {
+"rows": [
+[
+"according to + source/rule",
+"according to the survey"
+]
+],
+"tip": "Compound preposition; according with ✗।",
+"forms": [
+[
+"Preposition",
+"according to"
+]
+]
+},
+"err": [
+[
+"According to me, he is right.",
+"In my opinion, he is right.",
+"নিজের মতে according to নয়।"
+],
+[
+"According with the report…",
+"According to the report…",
+"to।"
+]
+],
+"acad": [
+[
+"According to the 2022 census, Bangladesh has a population of about 170 million.",
+"২০২২ সালের জনশুমারি অনুযায়ী বাংলাদেশের জনসংখ্যা প্রায় ১৭ কোটি।"
+],
+[
+"Public funds must be spent according to approved procedures.",
+"সরকারি অর্থ অনুমোদিত পদ্ধতি অনুসারে ব্যয় করতে হবে।"
+]
+],
+"test": [
+{
+"q": "_____ the report, prices will rise.",
+"o": [
+"According to",
+"According with",
+"Accordance to"
+],
+"a": 0
+},
+{
+"q": "Better than ‘According to me’:",
+"o": [
+"In my opinion",
+"As per me",
+"According me"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"contrary to",
+"in line with",
+"as per"
+],
+"a": 0
+}
+],
+"mem": "সূত্রের দিকে (TO) আঙুল তুলে — ‘ওর কথা অনুযায়ী…’"
+},
+"p-in-spite-of": {
+"core": {
+"en": "Without being prevented by something; despite.",
+"bn": "অর্থাৎ, সত্ত্বেও — কোনো বাধা থাকার পরেও।"
+},
+"ctx": [
+{
+"ic": "🤒",
+"t": "Illness",
+"tb": "অসুস্থতা",
+"ex": [
+"In spite of his illness, he attended the exam.",
+"She came in spite of the fever."
+],
+"bn": "অসুস্থ থাকা সত্ত্বেও সে পরীক্ষা দিল।"
+},
+{
+"ic": "🌧️",
+"t": "Weather",
+"tb": "আবহাওয়া",
+"ex": [
+"In spite of the rain, the match went on.",
+"They worked in spite of the heat."
+],
+"bn": "বৃষ্টি সত্ত্বেও খেলা চলল।"
+},
+{
+"ic": "💪",
+"t": "Hardship",
+"tb": "কষ্ট",
+"ex": [
+"In spite of poverty, he became a doctor.",
+"In spite of many obstacles, Bangladesh progressed."
+],
+"bn": "দারিদ্র্য সত্ত্বেও সে ডাক্তার হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"in spite of + noun/V-ing",
+"সত্ত্বেও",
+"illness, rain"
+],
+[
+"despite + noun/V-ing",
+"সত্ত্বেও (of ছাড়া)",
+"rain"
+],
+[
+"although + clause",
+"যদিও",
+"it rained"
+],
+[
+"because of",
+"কারণে (বিপরীত যুক্তি)",
+"rain"
+]
+],
+"ex": [
+[
+"Despite the rain, we went out.",
+"বৃষ্টি সত্ত্বেও আমরা বের হলাম।"
+],
+[
+"Although it rained, we went out.",
+"যদিও বৃষ্টি হচ্ছিল, আমরা বের হলাম।"
+]
+],
+"note": "in spite of = despite (✗ despite of); clause হলে although।"
+},
+"pat": {
+"rows": [
+[
+"in spite of + noun/V-ing, + clause",
+"In spite of being tired, he worked."
+],
+[
+"in spite of the fact that + clause",
+"in spite of the fact that it rained"
+]
+],
+"tip": "in spite of + clause ✗ (the fact that লাগবে)।",
+"forms": [
+[
+"Preposition",
+"in spite of"
+]
+]
+},
+"err": [
+[
+"Despite of the rain, we went out.",
+"Despite the rain, we went out.",
+"despite-এর পর of নয়।"
+],
+[
+"In spite of it rained, we went out.",
+"Although it rained, we went out.",
+"clause = although।"
+]
+],
+"acad": [
+[
+"In spite of frequent natural disasters, Bangladesh has achieved steady economic growth.",
+"প্রায়ই প্রাকৃতিক দুর্যোগ সত্ত্বেও বাংলাদেশ স্থিতিশীল অর্থনৈতিক প্রবৃদ্ধি অর্জন করেছে।"
+],
+[
+"In spite of legal bans, child marriage persists in some areas.",
+"আইনি নিষেধাজ্ঞা সত্ত্বেও কিছু এলাকায় বাল্যবিবাহ রয়ে গেছে।"
+]
+],
+"test": [
+{
+"q": "_____ the traffic, we arrived on time.",
+"o": [
+"In spite of",
+"Despite of",
+"Although"
+],
+"a": 0
+},
+{
+"q": "_____ it was cold, he went swimming.",
+"o": [
+"Although",
+"In spite of",
+"Despite"
+],
+"a": 0
+},
+{
+"q": "Synonym of ‘in spite of’:",
+"o": [
+"despite",
+"because of",
+"due to"
+],
+"a": 0
+}
+],
+"mem": "IN SPITE OF = DESPITE (OF ছাড়া!) — দুই যমজ, একজনের লেজ (OF) আছে।"
 }
 }
