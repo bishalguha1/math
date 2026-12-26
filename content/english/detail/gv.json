@@ -4815,5 +4815,8193 @@
 }
 ],
 "mem": "বিপদে আঙুলে গুনে (COUNT) দেখি কার ওপর (ON) ভরসা করা যায় — সে-ই আসল বন্ধু।"
+},
+"g-bear-with": {
+"core": {
+"en": "To be patient with someone or something, especially while waiting.",
+"bn": "অর্থাৎ, ধৈর্য ধরে সহ্য করা — কারও জন্য একটু অপেক্ষা করা বা তার অসুবিধা মেনে নেওয়া।"
+},
+"ctx": [
+{
+"ic": "📞",
+"t": "Service",
+"tb": "সেবা",
+"ex": [
+"Please bear with me while I find your file.",
+"Bear with us; the system is slow today."
+],
+"bn": "ফাইলটা খুঁজে পাওয়া পর্যন্ত একটু ধৈর্য ধরুন।"
+},
+{
+"ic": "🧓",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"We must bear with the old man's moods.",
+"Bear with her; she is new here."
+],
+"bn": "ওর সাথে একটু ধৈর্য ধরো; সে নতুন।"
+},
+{
+"ic": "🚧",
+"t": "Inconvenience",
+"tb": "অসুবিধা",
+"ex": [
+"Please bear with the road repairs.",
+"Citizens bore with the load-shedding."
+],
+"bn": "নাগরিকেরা লোডশেডিং সহ্য করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bear with",
+"ধৈর্য ধরা",
+"person, delay"
+],
+[
+"put up with",
+"(বিরক্তিকর কিছু) সহ্য করা",
+"noise"
+],
+[
+"tolerate",
+"সহ্য করা",
+"behaviour"
+],
+[
+"lose patience with",
+"ধৈর্য হারানো (বিপরীত)",
+"child"
+]
+],
+"ex": [
+[
+"I can't put up with this noise.",
+"এই আওয়াজ আর সহ্য করতে পারছি না।"
+]
+],
+"note": "bear with (ধৈর্য) ≠ bear out (সমর্থন/প্রমাণ করা)।"
+},
+"pat": {
+"rows": [
+[
+"bear with + someone/something",
+"bear with me"
+],
+[
+"Please bear with + object + while …",
+"bear with us while we check"
+]
+],
+"tip": "Inseparable: bear with me ✓ (bear me with ✗)।",
+"forms": [
+[
+"Present",
+"bear with"
+],
+[
+"Past",
+"bore with"
+],
+[
+"Past participle",
+"borne with"
+]
+]
+},
+"err": [
+[
+"Please bear me with.",
+"Please bear with me.",
+"inseparable।"
+],
+[
+"The facts bear with his claim.",
+"The facts bear out his claim.",
+"সমর্থন = bear out।"
+]
+],
+"acad": [
+[
+"Citizens are often asked to bear with temporary disruption during infrastructure projects.",
+"অবকাঠামো প্রকল্পের সময় নাগরিকদের সাময়িক দুর্ভোগ সহ্য করতে বলা হয়।"
+],
+[
+"Good teachers bear with slow learners and help them catch up.",
+"ভালো শিক্ষক ধীরগতির শিক্ষার্থীদের প্রতি ধৈর্য ধরেন।"
+]
+],
+"test": [
+{
+"q": "‘Bear with’ means —",
+"o": [
+"be patient with",
+"carry",
+"support a claim"
+],
+"a": 0
+},
+{
+"q": "Please _____ me for a moment.",
+"o": [
+"bear with",
+"bear out",
+"bear up"
+],
+"a": 0
+},
+{
+"q": "The evidence _____ his statement (confirms).",
+"o": [
+"bears out",
+"bears with",
+"bears off"
+],
+"a": 0
+}
+],
+"mem": "‘একটু সাথে (WITH) থাকুন, সহ্য (BEAR) করুন’ — কল সেন্টারের লাইন!"
+},
+"g-blow-up": {
+"core": {
+"en": "To explode or destroy something with explosives; also to inflate, enlarge (a photo), or suddenly become angry.",
+"bn": "অর্থাৎ, বিস্ফোরণে উড়িয়ে দেওয়া; আবার ফোলানো (বেলুন), ছবি বড় করা বা হঠাৎ রেগে ওঠা।"
+},
+"ctx": [
+{
+"ic": "🎖️",
+"t": "War history",
+"tb": "যুদ্ধের ইতিহাস",
+"ex": [
+"The freedom fighters blew up the railway bridge in 1971.",
+"Guerrillas blew up power stations."
+],
+"bn": "১৯৭১ সালে মুক্তিযোদ্ধারা রেলসেতু উড়িয়ে দেন।"
+},
+{
+"ic": "🎈",
+"t": "Inflate / enlarge",
+"tb": "ফোলানো / বড় করা",
+"ex": [
+"Blow up the balloons for the party.",
+"He blew up the photo to poster size."
+],
+"bn": "পার্টির জন্য বেলুন ফোলাও।"
+},
+{
+"ic": "😡",
+"t": "Anger",
+"tb": "রাগ",
+"ex": [
+"He blew up at me for no reason.",
+"Don't blow up over small things."
+],
+"bn": "সে অকারণে আমার ওপর রেগে ফেটে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"blow up",
+"উড়িয়ে দেওয়া; ফোলানো; রেগে ওঠা",
+"bridge, balloon"
+],
+[
+"blow out",
+"ফুঁ দিয়ে নেভানো",
+"candle"
+],
+[
+"go off",
+"(বোমা) বিস্ফোরিত হওয়া",
+"bomb"
+],
+[
+"build / repair",
+"নির্মাণ/মেরামত (বিপরীত)",
+"bridge"
+]
+],
+"ex": [
+[
+"Blow out the candles.",
+"মোমবাতিগুলো ফুঁ দিয়ে নেভাও।"
+],
+[
+"The bomb went off at noon.",
+"দুপুরে বোমাটি বিস্ফোরিত হলো।"
+]
+],
+"note": "blow up (উড়িয়ে দেওয়া) vs blow out (নেভানো) — পরীক্ষায় জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"blow up + object / blow + object + up",
+"blow up the bridge / blow it up"
+],
+[
+"blow up at + someone",
+"blew up at her"
+]
+],
+"tip": "Separable: pronoun মাঝখানে — blow it up।",
+"forms": [
+[
+"Present",
+"blow up"
+],
+[
+"Past",
+"blew up"
+],
+[
+"Past participle",
+"blown up"
+]
+]
+},
+"err": [
+[
+"They blowed up the bridge.",
+"They blew up the bridge.",
+"past form।"
+],
+[
+"Blow up the candle.",
+"Blow out the candle.",
+"নেভানো = blow out।"
+]
+],
+"acad": [
+[
+"During the Liberation War, guerrillas blew up bridges to cut enemy supply lines.",
+"মুক্তিযুদ্ধে গেরিলারা শত্রুর রসদ সরবরাহ বিচ্ছিন্ন করতে সেতু উড়িয়ে দিতেন।"
+],
+[
+"Minor disputes can blow up into serious conflicts if ignored.",
+"উপেক্ষা করলে ছোট বিরোধ বড় সংঘাতে রূপ নিতে পারে।"
+]
+],
+"test": [
+{
+"q": "The guerrillas _____ the bridge.",
+"o": [
+"blew up",
+"blew out",
+"blew off"
+],
+"a": 0
+},
+{
+"q": "_____ the candles on the cake.",
+"o": [
+"Blow out",
+"Blow up",
+"Blow in"
+],
+"a": 0
+},
+{
+"q": "‘He blew up at me’ means he —",
+"o": [
+"got angry",
+"exploded a bomb",
+"inflated me"
+],
+"a": 0
+}
+],
+"mem": "BLOW UP → সব ওপরে (UP) উড়ে যায় 💥।"
+},
+"g-break-off": {
+"core": {
+"en": "To stop suddenly (especially while speaking); to end a relationship or talks; to separate a piece from something.",
+"bn": "অর্থাৎ, হঠাৎ থেমে যাওয়া; সম্পর্ক বা আলোচনা ছিন্ন করা; কোনো অংশ ভেঙে আলাদা করা।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speech",
+"tb": "কথা",
+"ex": [
+"The speaker broke off in the middle of a sentence.",
+"She broke off when the phone rang."
+],
+"bn": "বক্তা বাক্যের মাঝখানে হঠাৎ থেমে গেলেন।"
+},
+{
+"ic": "🤝",
+"t": "Relations and talks",
+"tb": "সম্পর্ক ও আলোচনা",
+"ex": [
+"The two countries broke off diplomatic relations.",
+"They broke off the engagement."
+],
+"bn": "দুই দেশ কূটনৈতিক সম্পর্ক ছিন্ন করল।"
+},
+{
+"ic": "🍫",
+"t": "Pieces",
+"tb": "টুকরো",
+"ex": [
+"He broke off a piece of chocolate.",
+"A branch broke off in the storm."
+],
+"bn": "ঝড়ে একটা ডাল ভেঙে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"break off",
+"হঠাৎ থামা; ছিন্ন করা",
+"speech, relations"
+],
+[
+"break down",
+"বিকল হওয়া; ভেঙে পড়া",
+"car, talks"
+],
+[
+"break up",
+"(সম্পর্ক/সভা) ভেঙে যাওয়া",
+"couple, meeting"
+],
+[
+"resume / continue",
+"আবার শুরু করা (বিপরীত)",
+"talks"
+]
+],
+"ex": [
+[
+"The car broke down on the highway.",
+"মহাসড়কে গাড়ি বিকল হলো।"
+],
+[
+"The meeting broke up at noon.",
+"দুপুরে সভা ভাঙল।"
+]
+],
+"note": "break off / down / up / into / out — পরীক্ষার প্রিয় পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"break off (intransitive)",
+"He broke off suddenly."
+],
+[
+"break off + relations/talks/engagement",
+"break off talks"
+]
+],
+"tip": "Separable: break it off।",
+"forms": [
+[
+"Present",
+"break off"
+],
+[
+"Past",
+"broke off"
+],
+[
+"Past participle",
+"broken off"
+]
+]
+},
+"err": [
+[
+"The car broke off on the way.",
+"The car broke down on the way.",
+"বিকল = break down।"
+],
+[
+"They breaked off relations.",
+"They broke off relations.",
+"past form।"
+]
+],
+"acad": [
+[
+"Bangladesh never broke off talks despite disagreements over water sharing.",
+"পানিবণ্টন নিয়ে মতভেদ সত্ত্বেও বাংলাদেশ আলোচনা ছিন্ন করেনি।"
+],
+[
+"Negotiations broke off when neither side would compromise.",
+"কোনো পক্ষ আপস না করায় আলোচনা ভেঙে গেল।"
+]
+],
+"test": [
+{
+"q": "The two nations _____ diplomatic ties.",
+"o": [
+"broke off",
+"broke down",
+"broke into"
+],
+"a": 0
+},
+{
+"q": "Our bus _____ near Gazipur (stopped working).",
+"o": [
+"broke down",
+"broke off",
+"broke out"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘break off talks’:",
+"o": [
+"resume talks",
+"end talks",
+"stop talks"
+],
+"a": 0
+}
+],
+"mem": "BREAK OFF → ডাল ভেঙে আলাদা (OFF) — কথাও মাঝপথে ছিঁড়ে যায়।"
+},
+"g-bring-about": {
+"core": {
+"en": "To cause something to happen, especially a change.",
+"bn": "অর্থাৎ, ঘটানো, কারণ হওয়া — বিশেষত কোনো পরিবর্তন সংঘটিত করা।"
+},
+"ctx": [
+{
+"ic": "🔄",
+"t": "Change",
+"tb": "পরিবর্তন",
+"ex": [
+"Education can bring about social change.",
+"The internet brought about a revolution in communication."
+],
+"bn": "শিক্ষা সামাজিক পরিবর্তন আনতে পারে।"
+},
+{
+"ic": "📉",
+"t": "Downfall",
+"tb": "পতন",
+"ex": [
+"His pride brought about his ruin.",
+"Corruption brought about the fall of the company."
+],
+"bn": "অহংকারই তার পতন ডেকে আনল।"
+},
+{
+"ic": "🕊️",
+"t": "Peace",
+"tb": "শান্তি",
+"ex": [
+"The treaty brought about peace in the hills.",
+"Dialogue can bring about a solution."
+],
+"bn": "চুক্তিটি পাহাড়ে শান্তি আনল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bring about",
+"ঘটানো",
+"change, ruin"
+],
+[
+"bring up",
+"লালনপালন; প্রসঙ্গ তোলা",
+"child, topic"
+],
+[
+"bring out",
+"প্রকাশ করা",
+"book"
+],
+[
+"prevent / avert",
+"প্রতিরোধ করা (বিপরীত)",
+"disaster"
+]
+],
+"ex": [
+[
+"She was brought up by her aunt.",
+"তাকে তার খালা লালনপালন করেছেন।"
+]
+],
+"note": "bring about / up / out / in / round — পরীক্ষায় বারবার।"
+},
+"pat": {
+"rows": [
+[
+"bring about + change/reform/ruin",
+"bring about reform"
+],
+[
+"be brought about by + noun",
+"brought about by war"
+]
+],
+"tip": "বেশির ভাগ সময় object পরে বসে: bring about change।",
+"forms": [
+[
+"Present",
+"bring about"
+],
+[
+"Past",
+"brought about"
+],
+[
+"Past participle",
+"brought about"
+]
+]
+},
+"err": [
+[
+"His pride brought up his ruin.",
+"His pride brought about his ruin.",
+"ঘটানো = bring about।"
+],
+[
+"brang about",
+"brought about",
+"past form।"
+]
+],
+"acad": [
+[
+"Microcredit helped bring about a change in rural women's economic status.",
+"ক্ষুদ্রঋণ গ্রামীণ নারীর অর্থনৈতিক অবস্থানে পরিবর্তন আনতে সাহায্য করেছে।"
+],
+[
+"Digital services have brought about greater transparency in public offices.",
+"ডিজিটাল সেবা সরকারি দপ্তরে অধিকতর স্বচ্ছতা এনেছে।"
+]
+],
+"test": [
+{
+"q": "His pride _____ his downfall.",
+"o": [
+"brought about",
+"brought up",
+"brought out"
+],
+"a": 0
+},
+{
+"q": "‘Bring about’ means —",
+"o": [
+"cause",
+"rear",
+"publish"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"prevent",
+"cause",
+"produce"
+],
+"a": 0
+}
+],
+"mem": "BRING ABOUT → ঘটনাকে আশপাশে (ABOUT) এনে হাজির করা।"
+},
+"g-bring-up": {
+"core": {
+"en": "To raise and care for a child until adulthood; to mention a subject for discussion.",
+"bn": "অর্থাৎ, লালনপালন করা (শিশুকে বড় করা); আলোচনায় প্রসঙ্গ তোলা।"
+},
+"ctx": [
+{
+"ic": "👵",
+"t": "Raising children",
+"tb": "লালনপালন",
+"ex": [
+"She was brought up by her grandmother.",
+"He was brought up in a village."
+],
+"bn": "তাকে তার দাদি লালনপালন করেছেন।"
+},
+{
+"ic": "💬",
+"t": "Mentioning",
+"tb": "প্রসঙ্গ তোলা",
+"ex": [
+"He brought up the issue at the meeting.",
+"Don't bring up that topic now."
+],
+"bn": "সে সভায় বিষয়টা তুলল।"
+},
+{
+"ic": "🏫",
+"t": "Upbringing",
+"tb": "বেড়ে ওঠা",
+"ex": [
+"Children brought up with love become confident.",
+"She was well brought up."
+],
+"bn": "ভালোবাসায় বড় হওয়া শিশু আত্মবিশ্বাসী হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bring up",
+"লালনপালন; প্রসঙ্গ তোলা",
+"child, topic"
+],
+[
+"grow up",
+"(নিজে) বড় হওয়া",
+"child"
+],
+[
+"raise",
+"লালনপালন; উত্থাপন",
+"child, question"
+],
+[
+"drop / let go",
+"(প্রসঙ্গ) বাদ দেওয়া (বিপরীত)",
+"topic"
+]
+],
+"ex": [
+[
+"I grew up in Rajshahi.",
+"আমি রাজশাহীতে বড় হয়েছি।"
+]
+],
+"note": "bring up (অন্যকে বড় করা) vs grow up (নিজে বড় হওয়া)।"
+},
+"pat": {
+"rows": [
+[
+"bring up + child / be brought up by",
+"brought up by her aunt"
+],
+[
+"bring up + topic / bring it up",
+"bring it up later"
+]
+],
+"tip": "Separable: bring it up। Noun: upbringing।",
+"forms": [
+[
+"Present",
+"bring up"
+],
+[
+"Past",
+"brought up"
+],
+[
+"Noun",
+"upbringing"
+]
+]
+},
+"err": [
+[
+"I was grown up by my uncle.",
+"I was brought up by my uncle.",
+"অন্যকে বড় করা = bring up।"
+],
+[
+"He brought up in Dhaka.",
+"He grew up in Dhaka. / He was brought up in Dhaka.",
+"গঠন।"
+]
+],
+"acad": [
+[
+"Children brought up in poverty often face barriers to education.",
+"দারিদ্র্যে বড় হওয়া শিশুরা প্রায়ই শিক্ষায় বাধার মুখে পড়ে।"
+],
+[
+"Members brought up the issue of air pollution in Parliament.",
+"সংসদ সদস্যরা সংসদে বায়ুদূষণের প্রসঙ্গ তুললেন।"
+]
+],
+"test": [
+{
+"q": "She was _____ by her grandparents.",
+"o": [
+"brought up",
+"grown up",
+"brought about"
+],
+"a": 0
+},
+{
+"q": "He _____ the matter at the meeting.",
+"o": [
+"brought up",
+"brought out",
+"brought off"
+],
+"a": 0
+},
+{
+"q": "The noun related to ‘bring up’ is —",
+"o": [
+"upbringing",
+"uprising",
+"bringing"
+],
+"a": 0
+}
+],
+"mem": "BRING UP → শিশুকে ওপরে (UP) তুলে বড় করা; বিষয়কেও টেবিলে তোলা।"
+},
+"g-bring-out": {
+"core": {
+"en": "To publish or produce something (a book, product); to make a quality noticeable.",
+"bn": "অর্থাৎ, প্রকাশ করা (বই, পণ্য বাজারে আনা); কোনো গুণ বা অর্থ ফুটিয়ে তোলা।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Publishing",
+"tb": "প্রকাশনা",
+"ex": [
+"The publisher will bring out his new novel before the Book Fair.",
+"They brought out a new edition."
+],
+"bn": "বইমেলার আগে প্রকাশক তার নতুন উপন্যাস বের করবেন।"
+},
+{
+"ic": "📱",
+"t": "Products",
+"tb": "পণ্য",
+"ex": [
+"The company brought out a new phone.",
+"They will bring out a cheaper model."
+],
+"bn": "কোম্পানিটি নতুন ফোন বাজারে আনল।"
+},
+{
+"ic": "✨",
+"t": "Qualities",
+"tb": "গুণ",
+"ex": [
+"A crisis brings out the best in people.",
+"Explain to bring out the meaning of the poem."
+],
+"bn": "সংকট মানুষের সেরা গুণগুলো বের করে আনে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bring out",
+"প্রকাশ করা; ফুটিয়ে তোলা",
+"book, quality"
+],
+[
+"come out",
+"প্রকাশিত হওয়া (intransitive)",
+"result, book"
+],
+[
+"publish",
+"প্রকাশ করা",
+"newspaper"
+],
+[
+"withdraw / suppress",
+"প্রত্যাহার/চাপা দেওয়া (বিপরীত)",
+"book"
+]
+],
+"ex": [
+[
+"The result will come out tomorrow.",
+"ফল আগামীকাল বের হবে।"
+]
+],
+"note": "bring out (কেউ প্রকাশ করে) vs come out (নিজে প্রকাশ পায়)।"
+},
+"pat": {
+"rows": [
+[
+"bring out + book/product",
+"bring out a magazine"
+],
+[
+"bring out the best/worst in + someone",
+"bring out the best in her"
+]
+],
+"tip": "Separable: bring it out।",
+"forms": [
+[
+"Present",
+"bring out"
+],
+[
+"Past",
+"brought out"
+]
+]
+},
+"err": [
+[
+"The publisher came out the book.",
+"The publisher brought out the book.",
+"transitive = bring out।"
+],
+[
+"The result will bring out tomorrow.",
+"The result will come out tomorrow.",
+"intransitive = come out।"
+]
+],
+"acad": [
+[
+"Many publishers bring out new titles to coincide with the Ekushey Book Fair.",
+"অনেক প্রকাশক একুশে বইমেলাকে সামনে রেখে নতুন বই বের করেন।"
+],
+[
+"Disasters often bring out remarkable solidarity among citizens.",
+"দুর্যোগ প্রায়ই নাগরিকদের মধ্যে অসাধারণ সংহতি ফুটিয়ে তোলে।"
+]
+],
+"test": [
+{
+"q": "The publisher will _____ her book next month.",
+"o": [
+"bring out",
+"come out",
+"bring up"
+],
+"a": 0
+},
+{
+"q": "The book will _____ next month.",
+"o": [
+"come out",
+"bring out",
+"bring about"
+],
+"a": 0
+},
+{
+"q": "Hard times _____ the best in him.",
+"o": [
+"bring out",
+"bring up",
+"bring in"
+],
+"a": 0
+}
+],
+"mem": "BRING OUT → ছাপাখানা থেকে বাইরে (OUT) এনে দেওয়া 📚।"
+},
+"g-burst-into": {
+"core": {
+"en": "To suddenly start doing something (crying, laughing, singing); to suddenly start (flames).",
+"bn": "অর্থাৎ, হঠাৎ (কান্না/হাসিতে) ফেটে পড়া; হঠাৎ দাউদাউ করে জ্বলে ওঠা।"
+},
+"ctx": [
+{
+"ic": "😭",
+"t": "Tears",
+"tb": "কান্না",
+"ex": [
+"The widow burst into tears at the sad news.",
+"She burst into tears when she saw her result."
+],
+"bn": "দুঃসংবাদে বিধবা কান্নায় ভেঙে পড়লেন।"
+},
+{
+"ic": "😂",
+"t": "Laughter and song",
+"tb": "হাসি ও গান",
+"ex": [
+"The class burst into laughter.",
+"The crowd burst into song."
+],
+"bn": "পুরো ক্লাস হাসিতে ফেটে পড়ল।"
+},
+{
+"ic": "🔥",
+"t": "Fire",
+"tb": "আগুন",
+"ex": [
+"The car burst into flames after the crash.",
+"The warehouse burst into flames."
+],
+"bn": "দুর্ঘটনার পর গাড়িটি দাউদাউ করে জ্বলে উঠল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"burst into + noun",
+"হঠাৎ ফেটে পড়া",
+"tears, laughter"
+],
+[
+"burst out + -ing",
+"হঠাৎ শুরু করা",
+"crying, laughing"
+],
+[
+"break into",
+"হঠাৎ শুরু করা; জোর করে ঢোকা",
+"song, house"
+],
+[
+"hold back / restrain",
+"চেপে রাখা (বিপরীত)",
+"tears"
+]
+],
+"ex": [
+[
+"She burst out crying.",
+"সে হঠাৎ কাঁদতে শুরু করল।"
+]
+],
+"note": "burst into tears = burst out crying — গঠন আলাদা!"
+},
+"pat": {
+"rows": [
+[
+"burst into + tears/laughter/flames/song",
+"burst into tears"
+],
+[
+"burst out + V-ing",
+"burst out laughing"
+]
+],
+"tip": "burst-এর past ও past participle: burst।",
+"forms": [
+[
+"Present",
+"burst into"
+],
+[
+"Past",
+"burst into"
+],
+[
+"Past participle",
+"burst into"
+]
+]
+},
+"err": [
+[
+"She bursted into tears.",
+"She burst into tears.",
+"past = burst।"
+],
+[
+"She burst into crying.",
+"She burst into tears. / She burst out crying.",
+"গঠন।"
+]
+],
+"acad": [
+[
+"Factories without fire safety can burst into flames within minutes.",
+"অগ্নিনিরাপত্তাহীন কারখানা কয়েক মিনিটেই দাউদাউ করে জ্বলে উঠতে পারে।"
+],
+[
+"The whole nation burst into joy on 16 December 1971.",
+"১৯৭১ সালের ১৬ ডিসেম্বর গোটা জাতি আনন্দে ফেটে পড়ে।"
+]
+],
+"test": [
+{
+"q": "She _____ tears.",
+"o": [
+"burst into",
+"burst out",
+"burst in"
+],
+"a": 0
+},
+{
+"q": "He burst out _____.",
+"o": [
+"laughing",
+"laughter",
+"to laugh"
+],
+"a": 0
+},
+{
+"q": "Past form of ‘burst’ is —",
+"o": [
+"burst",
+"bursted",
+"brust"
+],
+"a": 0
+}
+],
+"mem": "বেলুন ফেটে (BURST) ভেতরে (INTO) কান্না/হাসি ছড়িয়ে পড়ল!"
+},
+"g-call-in": {
+"core": {
+"en": "To ask someone (usually an expert) to come and help; to visit briefly.",
+"bn": "অর্থাৎ, (বিশেষজ্ঞ বা সাহায্যকারীকে) ডেকে আনা; পথে অল্প সময়ের জন্য ঢুঁ মারা।"
+},
+"ctx": [
+{
+"ic": "🩺",
+"t": "Experts",
+"tb": "বিশেষজ্ঞ",
+"ex": [
+"Call in a doctor at once.",
+"The police called in the bomb squad."
+],
+"bn": "এখনই একজন ডাক্তার ডাকো।"
+},
+{
+"ic": "🪖",
+"t": "Forces",
+"tb": "বাহিনী",
+"ex": [
+"The army was called in to help flood victims.",
+"Firefighters were called in from nearby towns."
+],
+"bn": "বন্যার্তদের সাহায্যে সেনাবাহিনী তলব করা হলো।"
+},
+{
+"ic": "📞",
+"t": "Phone-in",
+"tb": "ফোন করা",
+"ex": [
+"Listeners called in to the radio show.",
+"Call in sick if you have a fever."
+],
+"bn": "শ্রোতারা রেডিও অনুষ্ঠানে ফোন করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"call in",
+"ডেকে আনা",
+"doctor, army"
+],
+[
+"call on",
+"কারও সাথে দেখা করা",
+"teacher"
+],
+[
+"call off",
+"বাতিল করা",
+"strike, match"
+],
+[
+"dismiss / send away",
+"বিদায় করা (বিপরীত)",
+"expert"
+]
+],
+"ex": [
+[
+"The strike was called off.",
+"ধর্মঘট প্রত্যাহার করা হলো।"
+]
+],
+"note": "call in / on / at / off / for — পরীক্ষার অতি প্রিয় পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"call in + expert/army/police",
+"call in experts"
+],
+[
+"be called in",
+"The army was called in."
+]
+],
+"tip": "Separable: call him in।",
+"forms": [
+[
+"Present",
+"call in"
+],
+[
+"Past",
+"called in"
+]
+]
+},
+"err": [
+[
+"Call on a doctor at once (meaning bring one).",
+"Call in a doctor at once.",
+"ডেকে আনা = call in।"
+],
+[
+"The match was called in due to rain.",
+"The match was called off due to rain.",
+"বাতিল = call off।"
+]
+],
+"acad": [
+[
+"Disaster agencies may call in the armed forces when local capacity is overwhelmed.",
+"স্থানীয় সক্ষমতা ছাপিয়ে গেলে দুর্যোগ সংস্থা সশস্ত্র বাহিনী তলব করতে পারে।"
+],
+[
+"Independent auditors were called in to examine the accounts.",
+"হিসাব খতিয়ে দেখতে স্বাধীন নিরীক্ষক ডাকা হলো।"
+]
+],
+"test": [
+{
+"q": "_____ a doctor immediately.",
+"o": [
+"Call in",
+"Call off",
+"Call at"
+],
+"a": 0
+},
+{
+"q": "The match was _____ because of rain.",
+"o": [
+"called off",
+"called in",
+"called on"
+],
+"a": 0
+},
+{
+"q": "‘Call in’ means —",
+"o": [
+"summon for help",
+"cancel",
+"visit a person"
+],
+"a": 0
+}
+],
+"mem": "CALL IN → ডেকে ভেতরে (IN) আনা — ‘ডাক্তার সাহেব, আসুন!’"
+},
+"g-call-on": {
+"core": {
+"en": "To visit a person (formally or briefly); also, to formally ask someone to do something.",
+"bn": "অর্থাৎ, কারও সাথে দেখা করতে যাওয়া (ব্যক্তির ক্ষেত্রে); আনুষ্ঠানিকভাবে কাউকে কিছু করার আহ্বান জানানো।"
+},
+"ctx": [
+{
+"ic": "👨‍🏫",
+"t": "Visiting people",
+"tb": "সাক্ষাৎ",
+"ex": [
+"I called on my old teacher yesterday.",
+"The ambassador called on the Prime Minister."
+],
+"bn": "গতকাল আমি আমার পুরোনো শিক্ষকের সাথে দেখা করলাম।"
+},
+{
+"ic": "📢",
+"t": "Appeals",
+"tb": "আহ্বান",
+"ex": [
+"The UN called on both sides to stop fighting.",
+"The minister called on citizens to save electricity."
+],
+"bn": "জাতিসংঘ দুই পক্ষকে লড়াই থামানোর আহ্বান জানাল।"
+},
+{
+"ic": "🎤",
+"t": "Inviting to speak",
+"tb": "বক্তব্যে আমন্ত্রণ",
+"ex": [
+"The chairman called on the chief guest to speak.",
+"The teacher called on me to answer."
+],
+"bn": "সভাপতি প্রধান অতিথিকে বক্তব্য দিতে আহ্বান জানালেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"call on + person",
+"ব্যক্তির সাথে দেখা করা",
+"teacher, minister"
+],
+[
+"call at + place",
+"কোনো স্থানে যাওয়া",
+"office, house"
+],
+[
+"call for",
+"দাবি করা; প্রয়োজন হওয়া",
+"action"
+],
+[
+"ignore / avoid",
+"এড়িয়ে চলা (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"He called at my office.",
+"সে আমার অফিসে এল।"
+],
+[
+"The situation calls for action.",
+"পরিস্থিতি পদক্ষেপ দাবি করে।"
+]
+],
+"note": "call ON a person, call AT a place — সবচেয়ে প্রচলিত পরীক্ষার প্রশ্ন।"
+},
+"pat": {
+"rows": [
+[
+"call on + person",
+"call on the minister"
+],
+[
+"call on + someone + to + verb",
+"called on them to act"
+]
+],
+"tip": "Inseparable: call on him ✓।",
+"forms": [
+[
+"Present",
+"call on"
+],
+[
+"Past",
+"called on"
+]
+]
+},
+"err": [
+[
+"I called at my teacher.",
+"I called on my teacher.",
+"person = on।"
+],
+[
+"I called on his house.",
+"I called at his house.",
+"place = at।"
+]
+],
+"acad": [
+[
+"The Election Commission called on all parties to respect the code of conduct.",
+"নির্বাচন কমিশন সব দলকে আচরণবিধি মেনে চলার আহ্বান জানাল।"
+],
+[
+"Visiting dignitaries customarily call on the head of government.",
+"সফররত বিশিষ্টজনেরা রীতি অনুযায়ী সরকারপ্রধানের সাথে সাক্ষাৎ করেন।"
+]
+],
+"test": [
+{
+"q": "I _____ my uncle yesterday.",
+"o": [
+"called on",
+"called at",
+"called in"
+],
+"a": 0
+},
+{
+"q": "He _____ my house on his way.",
+"o": [
+"called at",
+"called on",
+"called off"
+],
+"a": 0
+},
+{
+"q": "The UN called _____ both sides to stop.",
+"o": [
+"on",
+"at",
+"in"
+],
+"a": 0
+}
+],
+"mem": "মানুষের ওপর (ON) ভিজিট — বাড়ির (AT) ঠিকানায়।"
+},
+"g-call-at": {
+"core": {
+"en": "To visit a place briefly; (of a ship or train) to stop at a place.",
+"bn": "অর্থাৎ, কোনো স্থানে গিয়ে দেখা করা বা অল্প সময় থামা; জাহাজ/ট্রেনের কোনো বন্দরে/স্টেশনে থামা।"
+},
+"ctx": [
+{
+"ic": "🏢",
+"t": "Places",
+"tb": "স্থান",
+"ex": [
+"He called at my office on his way home.",
+"I'll call at the bank tomorrow."
+],
+"bn": "বাড়ি ফেরার পথে সে আমার অফিসে এল।"
+},
+{
+"ic": "🚢",
+"t": "Ships",
+"tb": "জাহাজ",
+"ex": [
+"The ship called at Chattogram port.",
+"Cruise ships call at many ports."
+],
+"bn": "জাহাজটি চট্টগ্রাম বন্দরে থামল।"
+},
+{
+"ic": "🚆",
+"t": "Trains",
+"tb": "ট্রেন",
+"ex": [
+"This train calls at Bhairab and Akhaura.",
+"The express doesn't call at small stations."
+],
+"bn": "এই ট্রেন ভৈরব ও আখাউড়ায় থামে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"call at + place",
+"স্থানে যাওয়া/থামা",
+"office, port"
+],
+[
+"call on + person",
+"ব্যক্তির সাথে দেখা",
+"friend"
+],
+[
+"drop in at",
+"হঠাৎ ঢুঁ মারা",
+"shop"
+],
+[
+"pass by / skip",
+"পাশ কাটিয়ে যাওয়া (বিপরীত)",
+"station"
+]
+],
+"ex": [
+[
+"Drop in at our house anytime.",
+"যেকোনো সময় আমাদের বাড়িতে চলে এসো।"
+]
+],
+"note": "call AT + place / call ON + person।"
+},
+"pat": {
+"rows": [
+[
+"call at + place",
+"call at the post office"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"call at"
+],
+[
+"Past",
+"called at"
+]
+]
+},
+"err": [
+[
+"I called at Mr. Rahman.",
+"I called on Mr. Rahman.",
+"person = on।"
+],
+[
+"The ship called on Mongla.",
+"The ship called at Mongla.",
+"place = at।"
+]
+],
+"acad": [
+[
+"Larger vessels can now call at Payra port after dredging.",
+"খননের পর এখন বড় জাহাজ পায়রা বন্দরে ভিড়তে পারে।"
+],
+[
+"Citizens no longer need to call at offices repeatedly for services available online.",
+"অনলাইনে পাওয়া সেবার জন্য নাগরিকদের আর বারবার অফিসে যেতে হয় না।"
+]
+],
+"test": [
+{
+"q": "The ship _____ Chattogram.",
+"o": [
+"called at",
+"called on",
+"called in"
+],
+"a": 0
+},
+{
+"q": "I _____ my friend's house last night.",
+"o": [
+"called at",
+"called on",
+"called up"
+],
+"a": 0
+},
+{
+"q": "‘Call at’ is used with a —",
+"o": [
+"place",
+"person",
+"phone"
+],
+"a": 0
+}
+],
+"mem": "AT = ঠিকানা (place) 📍; ON = মানুষ (person) 👤।"
+},
+"g-come-across": {
+"core": {
+"en": "To meet or find someone or something by chance; also, to give an impression.",
+"bn": "অর্থাৎ, হঠাৎ দেখা পাওয়া বা খুঁজে পাওয়া; আবার কারও সম্পর্কে একটা ধারণা দেওয়া (come across as)।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "By chance",
+"tb": "হঠাৎ",
+"ex": [
+"I came across an old friend at the book fair.",
+"She came across a rare book in Nilkhet."
+],
+"bn": "বইমেলায় হঠাৎ এক পুরোনো বন্ধুর দেখা পেলাম।"
+},
+{
+"ic": "🔍",
+"t": "Finding",
+"tb": "খুঁজে পাওয়া",
+"ex": [
+"I came across this word in the newspaper.",
+"Researchers came across new evidence."
+],
+"bn": "শব্দটি পত্রিকায় হঠাৎ চোখে পড়ল।"
+},
+{
+"ic": "🙂",
+"t": "Impression",
+"tb": "ধারণা",
+"ex": [
+"He comes across as a confident person.",
+"She came across well in the interview."
+],
+"bn": "সাক্ষাৎকারে সে ভালো ছাপ ফেলল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"come across",
+"হঠাৎ দেখা পাওয়া",
+"friend, word"
+],
+[
+"run into",
+"হঠাৎ দেখা হওয়া",
+"friend"
+],
+[
+"stumble upon",
+"হঠাৎ খুঁজে পাওয়া",
+"discovery"
+],
+[
+"look for / seek",
+"খোঁজা (পরিকল্পিত — বিপরীত ভাব)",
+"book"
+]
+],
+"ex": [
+[
+"I ran into my teacher at the market.",
+"বাজারে শিক্ষকের সাথে হঠাৎ দেখা হলো।"
+]
+],
+"note": "come across = run into = bump into (হঠাৎ দেখা)।"
+},
+"pat": {
+"rows": [
+[
+"come across + someone/something",
+"came across a letter"
+],
+[
+"come across as + adjective/noun",
+"comes across as honest"
+]
+],
+"tip": "Inseparable: came across him ✓।",
+"forms": [
+[
+"Present",
+"come across"
+],
+[
+"Past",
+"came across"
+],
+[
+"Past participle",
+"come across"
+]
+]
+},
+"err": [
+[
+"I came him across.",
+"I came across him.",
+"inseparable।"
+],
+[
+"I came across my lost book after searching all day.",
+"I found my lost book after searching all day.",
+"পরিকল্পিত খোঁজা।"
+]
+],
+"acad": [
+[
+"Researchers often come across valuable folk songs while working in remote villages.",
+"গবেষকেরা প্রত্যন্ত গ্রামে কাজ করতে গিয়ে প্রায়ই মূল্যবান লোকগান খুঁজে পান।"
+],
+[
+"Students who come across unfamiliar words should note and revise them.",
+"অপরিচিত শব্দ চোখে পড়লে শিক্ষার্থীদের তা লিখে রেখে পুনরাবৃত্তি করা উচিত।"
+]
+],
+"test": [
+{
+"q": "I _____ an old photo while cleaning.",
+"o": [
+"came across",
+"came by",
+"came of"
+],
+"a": 0
+},
+{
+"q": "Synonym of ‘come across’ (meet by chance):",
+"o": [
+"run into",
+"look for",
+"set up"
+],
+"a": 0
+},
+{
+"q": "He comes across _____ a kind man.",
+"o": [
+"as",
+"like to",
+"for"
+],
+"a": 0
+}
+],
+"mem": "রাস্তা পেরোতে (ACROSS) গিয়ে হঠাৎ বন্ধুর সাথে দেখা!"
+},
+"g-come-by": {
+"core": {
+"en": "To obtain or get something, especially something that is rare or difficult to find.",
+"bn": "অর্থাৎ, (কষ্ট করে) পাওয়া, জোগাড় করা — বিশেষত দুর্লভ কিছু।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Jobs",
+"tb": "চাকরি",
+"ex": [
+"Good jobs are hard to come by these days.",
+"Government jobs are not easy to come by."
+],
+"bn": "আজকাল ভালো চাকরি পাওয়া কঠিন।"
+},
+{
+"ic": "💰",
+"t": "Money and things",
+"tb": "টাকা ও জিনিস",
+"ex": [
+"How did you come by this rare coin?",
+"Cash was hard to come by during the war."
+],
+"bn": "এই দুর্লভ মুদ্রা তুমি কীভাবে পেলে?"
+},
+{
+"ic": "🤝",
+"t": "Qualities",
+"tb": "গুণ",
+"ex": [
+"Honest friends are hard to come by.",
+"True loyalty is rare to come by."
+],
+"bn": "সৎ বন্ধু পাওয়া দুষ্কর।"
+}
+],
+"cmp": {
+"rows": [
+[
+"come by",
+"জোগাড় করা",
+"job, money"
+],
+[
+"come across",
+"হঠাৎ পাওয়া",
+"friend, book"
+],
+[
+"obtain / acquire",
+"অর্জন করা",
+"permit"
+],
+[
+"lose",
+"হারানো (বিপরীত)",
+"job"
+]
+],
+"ex": [
+[
+"He obtained a visa.",
+"সে ভিসা পেল।"
+]
+],
+"note": "hard to come by — সবচেয়ে প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"be hard/difficult to come by",
+"Jobs are hard to come by."
+],
+[
+"come by + something",
+"How did you come by it?"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"come by"
+],
+[
+"Past",
+"came by"
+]
+]
+},
+"err": [
+[
+"Good jobs are easy to come by, so many are unemployed.",
+"Good jobs are hard to come by, so many are unemployed.",
+"বিরোধ।"
+],
+[
+"How did you come it by?",
+"How did you come by it?",
+"inseparable।"
+]
+],
+"acad": [
+[
+"Reliable data on informal employment is hard to come by.",
+"অনানুষ্ঠানিক কর্মসংস্থানের নির্ভরযোগ্য তথ্য পাওয়া কঠিন।"
+],
+[
+"Affordable housing is increasingly hard to come by in Dhaka.",
+"ঢাকায় সাশ্রয়ী আবাসন ক্রমেই দুষ্প্রাপ্য হয়ে উঠছে।"
+]
+],
+"test": [
+{
+"q": "Good teachers are hard to _____.",
+"o": [
+"come by",
+"come of",
+"come off"
+],
+"a": 0
+},
+{
+"q": "‘Come by’ means —",
+"o": [
+"obtain",
+"visit only",
+"be born"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"lose",
+"acquire",
+"get"
+],
+"a": 0
+}
+],
+"mem": "পাশ দিয়ে (BY) যাওয়ার সময় হাতে পাওয়া — কিন্তু সহজে আসে না!"
+},
+"g-come-of": {
+"core": {
+"en": "To be born into or descended from a particular family; also, to result from.",
+"bn": "অর্থাৎ, (কোনো বংশে) জন্ম নেওয়া; আবার কোনো কিছুর ফল হিসেবে ঘটা।"
+},
+"ctx": [
+{
+"ic": "👑",
+"t": "Family",
+"tb": "বংশ",
+"ex": [
+"He comes of a noble family.",
+"She comes of a family of teachers."
+],
+"bn": "সে অভিজাত বংশে জন্মেছে।"
+},
+{
+"ic": "🔮",
+"t": "Result",
+"tb": "ফলাফল",
+"ex": [
+"Nothing good will come of this quarrel.",
+"What came of your job application?"
+],
+"bn": "এই ঝগড়া থেকে ভালো কিছু আসবে না।"
+},
+{
+"ic": "⚠️",
+"t": "Consequence",
+"tb": "পরিণতি",
+"ex": [
+"That's what comes of being careless.",
+"This is what comes of ignoring advice."
+],
+"bn": "অসাবধান হলে এটাই হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"come of",
+"বংশে জন্ম; ফল হওয়া",
+"family, quarrel"
+],
+[
+"come from",
+"(স্থান/বংশ) থেকে আসা",
+"village, family"
+],
+[
+"result from",
+"ফল হিসেবে ঘটা",
+"accident"
+],
+[
+"come of age",
+"সাবালক হওয়া",
+"person"
+]
+],
+"ex": [
+[
+"He comes from Barishal.",
+"সে বরিশালের মানুষ।"
+],
+[
+"She came of age at eighteen.",
+"আঠারোতে সে সাবালিকা হলো।"
+]
+],
+"note": "come of (বংশ) — come from (স্থান) বেশি প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"come of + family",
+"comes of a poor family"
+],
+[
+"nothing/good + come of + noun",
+"Nothing came of it."
+]
+],
+"tip": "Simple present-এ বংশ বোঝায়: He comes of …",
+"forms": [
+[
+"Present",
+"come of"
+],
+[
+"Past",
+"came of"
+]
+]
+},
+"err": [
+[
+"He comes of Sylhet.",
+"He comes from Sylhet.",
+"স্থান = from।"
+],
+[
+"He is coming of a noble family.",
+"He comes of a noble family.",
+"simple present।"
+]
+],
+"acad": [
+[
+"Many leaders of the Language Movement came of ordinary middle-class families.",
+"ভাষা আন্দোলনের অনেক নেতা সাধারণ মধ্যবিত্ত পরিবারে জন্মেছিলেন।"
+],
+[
+"Little has come of repeated promises to clean the rivers.",
+"নদী পরিষ্কারের বারবার প্রতিশ্রুতি থেকে তেমন কিছু আসেনি।"
+]
+],
+"test": [
+{
+"q": "He comes _____ a respectable family.",
+"o": [
+"of",
+"by",
+"across"
+],
+"a": 0
+},
+{
+"q": "Nothing good will _____ this.",
+"o": [
+"come of",
+"come by",
+"come out"
+],
+"a": 0
+},
+{
+"q": "She comes _____ Khulna (place).",
+"o": [
+"from",
+"of",
+"at"
+],
+"a": 0
+}
+],
+"mem": "COME OF → ‘অমুক বংশের’ (OF) সন্তান।"
+},
+"g-come-out": {
+"core": {
+"en": "To be published or made public; (of results, news, truth) to become known; to appear.",
+"bn": "অর্থাৎ, প্রকাশিত হওয়া — ফল, বই, খবর বা সত্য প্রকাশ্যে আসা; বেরিয়ে আসা।"
+},
+"ctx": [
+{
+"ic": "📋",
+"t": "Results",
+"tb": "ফলাফল",
+"ex": [
+"The BCS result will come out next week.",
+"SSC results came out today."
+],
+"bn": "বিসিএসের ফল আগামী সপ্তাহে বের হবে।"
+},
+{
+"ic": "📚",
+"t": "Books and films",
+"tb": "বই ও চলচ্চিত্র",
+"ex": [
+"His new book came out last month.",
+"The film comes out on Eid."
+],
+"bn": "তার নতুন বই গত মাসে বেরিয়েছে।"
+},
+{
+"ic": "🌞",
+"t": "Appearing",
+"tb": "দেখা দেওয়া",
+"ex": [
+"The sun came out after the rain.",
+"The truth will come out."
+],
+"bn": "বৃষ্টির পর সূর্য বেরিয়ে এল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"come out",
+"প্রকাশিত হওয়া",
+"result, book"
+],
+[
+"bring out",
+"প্রকাশ করা (transitive)",
+"book"
+],
+[
+"come to light",
+"প্রকাশ পাওয়া",
+"scandal"
+],
+[
+"be withheld / remain hidden",
+"আটকে থাকা (বিপরীত)",
+"result"
+]
+],
+"ex": [
+[
+"The publisher brought out the book.",
+"প্রকাশক বইটি বের করলেন।"
+]
+],
+"note": "come out (নিজে) vs bring out (কেউ বের করে)।"
+},
+"pat": {
+"rows": [
+[
+"result/book/news + come out",
+"The news came out."
+],
+[
+"come out of + place",
+"came out of the room"
+]
+],
+"tip": "Intransitive।",
+"forms": [
+[
+"Present",
+"come out"
+],
+[
+"Past",
+"came out"
+],
+[
+"Past participle",
+"come out"
+]
+]
+},
+"err": [
+[
+"The result will be come out.",
+"The result will come out.",
+"passive নয়।"
+],
+[
+"They came out the book.",
+"They brought out the book.",
+"transitive = bring out।"
+]
+],
+"acad": [
+[
+"When audit findings come out, they must be acted upon.",
+"নিরীক্ষার ফলাফল প্রকাশ পেলে তার ভিত্তিতে ব্যবস্থা নিতে হবে।"
+],
+[
+"Census data that came out in 2022 showed rapid urbanisation.",
+"২০২২ সালে প্রকাশিত জনশুমারির তথ্যে দ্রুত নগরায়ণ দেখা যায়।"
+]
+],
+"test": [
+{
+"q": "The HSC result will _____ tomorrow.",
+"o": [
+"come out",
+"bring out",
+"come of"
+],
+"a": 0
+},
+{
+"q": "The truth will _____ one day.",
+"o": [
+"come out",
+"come by",
+"come across"
+],
+"a": 0
+},
+{
+"q": "The publisher _____ the book.",
+"o": [
+"brought out",
+"came out",
+"came off"
+],
+"a": 0
+}
+],
+"mem": "COME OUT → খবর বাইরে (OUT) চলে এল 📢।"
+},
+"g-cut-off": {
+"core": {
+"en": "To separate or isolate; to stop a supply (electricity, water); to end a relationship; to interrupt.",
+"bn": "অর্থাৎ, বিচ্ছিন্ন করা; (বিদ্যুৎ/পানি) সরবরাহ বন্ধ করা; সম্পর্ক ছিন্ন করা; কাউকে কথার মাঝে থামিয়ে দেওয়া।"
+},
+"ctx": [
+{
+"ic": "🌊",
+"t": "Isolation",
+"tb": "বিচ্ছিন্নতা",
+"ex": [
+"The flood cut off many villages.",
+"The island was cut off by the storm."
+],
+"bn": "বন্যায় অনেক গ্রাম বিচ্ছিন্ন হয়ে পড়ল।"
+},
+{
+"ic": "💡",
+"t": "Supply",
+"tb": "সরবরাহ",
+"ex": [
+"The gas supply was cut off.",
+"They cut off our electricity for unpaid bills."
+],
+"bn": "বিল না দেওয়ায় আমাদের বিদ্যুৎ বিচ্ছিন্ন করা হলো।"
+},
+{
+"ic": "🤝",
+"t": "Relationships",
+"tb": "সম্পর্ক",
+"ex": [
+"We should never cut off our relationship with old friends.",
+"He was cut off by his family."
+],
+"bn": "পুরোনো বন্ধুদের সাথে সম্পর্ক কখনো ছিন্ন করা উচিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cut off",
+"বিচ্ছিন্ন করা",
+"village, supply"
+],
+[
+"cut down",
+"কমানো; কেটে ফেলা",
+"cost, tree"
+],
+[
+"cut out",
+"বাদ দেওয়া",
+"sugar"
+],
+[
+"connect / restore",
+"সংযুক্ত/পুনরায় চালু করা (বিপরীত)",
+"supply"
+]
+],
+"ex": [
+[
+"Cut down on sugar.",
+"চিনি কমাও।"
+],
+[
+"Power was restored at night.",
+"রাতে বিদ্যুৎ ফিরে এল।"
+]
+],
+"note": "cut off / down / out / up — পরীক্ষার পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"cut off + supply/area",
+"cut off the water"
+],
+[
+"be cut off (from + noun)",
+"cut off from the mainland"
+]
+],
+"tip": "Separable: cut it off।",
+"forms": [
+[
+"Present",
+"cut off"
+],
+[
+"Past",
+"cut off"
+],
+[
+"Past participle",
+"cut off"
+]
+]
+},
+"err": [
+[
+"Cut down the electricity.",
+"Cut off the electricity.",
+"সংযোগ বিচ্ছিন্ন = cut off।"
+],
+[
+"The village was cutted off.",
+"The village was cut off.",
+"past participle = cut।"
+]
+],
+"acad": [
+[
+"Char communities are often cut off from health services during floods.",
+"বন্যার সময় চরের মানুষ প্রায়ই স্বাস্থ্যসেবা থেকে বিচ্ছিন্ন হয়ে পড়ে।"
+],
+[
+"Internet shutdowns cut off citizens from vital information.",
+"ইন্টারনেট বন্ধ নাগরিকদের জরুরি তথ্য থেকে বিচ্ছিন্ন করে।"
+]
+],
+"test": [
+{
+"q": "The flood _____ the village.",
+"o": [
+"cut off",
+"cut down",
+"cut out"
+],
+"a": 0
+},
+{
+"q": "You should _____ on fried food.",
+"o": [
+"cut down",
+"cut off",
+"cut in"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘cut off the supply’:",
+"o": [
+"restore the supply",
+"stop the supply",
+"end the supply"
+],
+"a": 0
+}
+],
+"mem": "কাঁচি দিয়ে লাইন কেটে আলাদা (OFF) করা ✂️।"
+},
+"g-die-from": {
+"core": {
+"en": "To die as a result of an external cause such as an injury, overwork, starvation or an accident.",
+"bn": "অর্থাৎ, বাহ্যিক কারণে মারা যাওয়া — আঘাত, অতিরিক্ত পরিশ্রম, অনাহার বা দুর্ঘটনার ফলে।"
+},
+"ctx": [
+{
+"ic": "🍚",
+"t": "Hunger",
+"tb": "অনাহার",
+"ex": [
+"Many people died from hunger during the famine of 1974.",
+"Thousands died from starvation in 1943."
+],
+"bn": "১৯৭৪ সালের দুর্ভিক্ষে অনেক মানুষ অনাহারে মারা যায়।"
+},
+{
+"ic": "🤕",
+"t": "Injury",
+"tb": "আঘাত",
+"ex": [
+"He died from his injuries.",
+"She died from a snake bite."
+],
+"bn": "আঘাতের কারণে সে মারা গেল।"
+},
+{
+"ic": "💼",
+"t": "Overwork",
+"tb": "অতিরিক্ত পরিশ্রম",
+"ex": [
+"He died from overwork.",
+"Some died from heatstroke."
+],
+"bn": "অতিরিক্ত পরিশ্রমে সে মারা গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"die from",
+"বাহ্যিক কারণে মৃত্যু",
+"wound, overwork"
+],
+[
+"die of",
+"রোগ/ক্ষুধা/বয়সে মৃত্যু",
+"cholera, old age"
+],
+[
+"die for",
+"কোনো আদর্শের জন্য প্রাণ দেওয়া",
+"country"
+],
+[
+"survive",
+"বেঁচে যাওয়া (বিপরীত)",
+"accident"
+]
+],
+"ex": [
+[
+"He died of cholera.",
+"সে কলেরায় মারা গেল।"
+],
+[
+"They died for their mother tongue.",
+"তারা মাতৃভাষার জন্য প্রাণ দিলেন।"
+]
+],
+"note": "ব্যাকরণ বইয়ের নিয়ম: রোগে = die of; আঘাত/পরিশ্রমে = die from (হাংগার-এ দুটোই দেখা যায়)।"
+},
+"pat": {
+"rows": [
+[
+"die from + wound/injury/overwork",
+"died from wounds"
+]
+],
+"tip": "die of / from / for / by — পরীক্ষার পরিবার।",
+"forms": [
+[
+"Present",
+"die from"
+],
+[
+"Past",
+"died from"
+]
+]
+},
+"err": [
+[
+"He died from cholera.",
+"He died of cholera.",
+"রোগ = of।"
+],
+[
+"They died from their country.",
+"They died for their country.",
+"আদর্শ = for।"
+]
+],
+"acad": [
+[
+"Many workers die from injuries caused by unsafe working conditions.",
+"অনিরাপদ কর্মপরিবেশে আঘাতজনিত কারণে অনেক শ্রমিক মারা যান।"
+],
+[
+"During heatwaves, outdoor labourers may die from heatstroke.",
+"তাপপ্রবাহে খোলা জায়গার শ্রমিকেরা হিটস্ট্রোকে মারা যেতে পারেন।"
+]
+],
+"test": [
+{
+"q": "He died _____ his wounds.",
+"o": [
+"from",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "She died _____ cancer.",
+"o": [
+"of",
+"from",
+"by"
+],
+"a": 0
+},
+{
+"q": "Rafiq and Salam died _____ their mother tongue.",
+"o": [
+"for",
+"of",
+"from"
+],
+"a": 0
+}
+],
+"mem": "বাইরে থেকে (FROM) আসা আঘাত → die from; ভেতরের রোগ → die of।"
+},
+"g-fall-back-on": {
+"core": {
+"en": "To use or rely on something (savings, support) when other things have failed or in difficulty.",
+"bn": "অর্থাৎ, বিপদে (কিছুর) আশ্রয় নেওয়া — অন্য উপায় না থাকলে সঞ্চয় বা কোনো সহায়তার ওপর নির্ভর করা।"
+},
+"ctx": [
+{
+"ic": "🏦",
+"t": "Savings",
+"tb": "সঞ্চয়",
+"ex": [
+"Savings give you something to fall back on.",
+"We fell back on our savings during the lockdown."
+],
+"bn": "সঞ্চয় থাকলে বিপদে ভরসা থাকে।"
+},
+{
+"ic": "🎓",
+"t": "Skills",
+"tb": "দক্ষতা",
+"ex": [
+"A second skill gives you something to fall back on.",
+"She fell back on teaching when her business failed."
+],
+"bn": "ব্যবসা ব্যর্থ হলে সে শিক্ষকতায় ফিরে গেল।"
+},
+{
+"ic": "👨‍👩‍👧",
+"t": "Support",
+"tb": "সহায়তা",
+"ex": [
+"Villagers fall back on relatives in hard times.",
+"They had no one to fall back on."
+],
+"bn": "বিপদে তাদের ভরসা করার কেউ ছিল না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fall back on",
+"বিপদে আশ্রয় নেওয়া",
+"savings, skill"
+],
+[
+"resort to",
+"(শেষ উপায় হিসেবে) অবলম্বন করা",
+"force"
+],
+[
+"rely on",
+"নির্ভর করা",
+"friend"
+],
+[
+"fall back",
+"পিছু হটা",
+"army"
+]
+],
+"ex": [
+[
+"The police resorted to tear gas.",
+"পুলিশ টিয়ার গ্যাস ছুড়তে বাধ্য হলো।"
+],
+[
+"The troops fell back.",
+"সৈন্যরা পিছু হটল।"
+]
+],
+"note": "fall back (পিছু হটা) vs fall back on (ভরসা করা)।"
+},
+"pat": {
+"rows": [
+[
+"fall back on + noun",
+"fall back on savings"
+],
+[
+"something to fall back on",
+"have something to fall back on"
+]
+],
+"tip": "Three-word, inseparable।",
+"forms": [
+[
+"Present",
+"fall back on"
+],
+[
+"Past",
+"fell back on"
+],
+[
+"Past participle",
+"fallen back on"
+]
+]
+},
+"err": [
+[
+"We fell back our savings.",
+"We fell back on our savings.",
+"on লাগবে।"
+],
+[
+"We falled back on savings.",
+"We fell back on savings.",
+"past form।"
+]
+],
+"acad": [
+[
+"Without social safety nets, poor households must fall back on high-interest loans.",
+"সামাজিক সুরক্ষা ছাড়া দরিদ্র পরিবারকে উচ্চসুদের ঋণের ওপর নির্ভর করতে হয়।"
+],
+[
+"Remittances give rural families something to fall back on in crises.",
+"রেমিট্যান্স গ্রামীণ পরিবারকে সংকটে ভরসার জায়গা দেয়।"
+]
+],
+"test": [
+{
+"q": "Savings give you something to _____.",
+"o": [
+"fall back on",
+"fall in with",
+"fall out"
+],
+"a": 0
+},
+{
+"q": "The army _____ (retreated).",
+"o": [
+"fell back",
+"fell back on",
+"fell in"
+],
+"a": 0
+},
+{
+"q": "Past form:",
+"o": [
+"fell back on",
+"falled back on",
+"fall backed on"
+],
+"a": 0
+}
+],
+"mem": "পেছনে (BACK) হেলান দেওয়ার মতো একটা দেয়াল (ON) — বিপদের ভরসা।"
+},
+"g-fall-in-with": {
+"core": {
+"en": "To agree to or accept a plan, idea or suggestion; also, to meet and become friendly with someone.",
+"bn": "অর্থাৎ, রাজি হওয়া, মেনে নেওয়া (প্রস্তাব/পরিকল্পনা); আবার কারও সঙ্গে মিশে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "🗂️",
+"t": "Proposals",
+"tb": "প্রস্তাব",
+"ex": [
+"The committee fell in with our proposal.",
+"He readily fell in with the plan."
+],
+"bn": "কমিটি আমাদের প্রস্তাবে রাজি হলো।"
+},
+{
+"ic": "👥",
+"t": "Company",
+"tb": "সঙ্গ",
+"ex": [
+"He fell in with bad company at college.",
+"She fell in with a group of artists."
+],
+"bn": "কলেজে সে খারাপ সঙ্গে মিশে গেল।"
+},
+{
+"ic": "🤝",
+"t": "Wishes",
+"tb": "ইচ্ছা",
+"ex": [
+"I fell in with her wishes.",
+"They fell in with the majority view."
+],
+"bn": "আমি তার ইচ্ছা মেনে নিলাম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fall in with",
+"রাজি হওয়া; মিশে যাওয়া",
+"plan, company"
+],
+[
+"go along with",
+"মেনে নেওয়া",
+"decision"
+],
+[
+"agree to",
+"সম্মত হওয়া",
+"proposal"
+],
+[
+"fall out with / oppose",
+"ঝগড়া করা / বিরোধিতা (বিপরীত)",
+"friend, plan"
+]
+],
+"ex": [
+[
+"He fell out with his brother.",
+"তার ভাইয়ের সাথে ঝগড়া হলো।"
+]
+],
+"note": "fall in with (মিলে যাওয়া) ↔ fall out with (ঝগড়া)।"
+},
+"pat": {
+"rows": [
+[
+"fall in with + plan/proposal/wishes",
+"fall in with the plan"
+],
+[
+"fall in with + people",
+"fall in with bad company"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"fall in with"
+],
+[
+"Past",
+"fell in with"
+]
+]
+},
+"err": [
+[
+"They fell in with the plan and rejected it.",
+"They fell in with the plan and accepted it.",
+"বিরোধ।"
+],
+[
+"fell in to the plan",
+"fell in with the plan",
+"with।"
+]
+],
+"acad": [
+[
+"Donors eventually fell in with the government's revised development plan.",
+"দাতারা শেষ পর্যন্ত সরকারের সংশোধিত উন্নয়ন পরিকল্পনায় সম্মত হলো।"
+],
+[
+"Young people who fall in with criminal gangs need rehabilitation, not just punishment.",
+"অপরাধী চক্রের সাথে জড়িয়ে পড়া তরুণদের শুধু শাস্তি নয়, পুনর্বাসনও দরকার।"
+]
+],
+"test": [
+{
+"q": "The board _____ our suggestion.",
+"o": [
+"fell in with",
+"fell out with",
+"fell back on"
+],
+"a": 0
+},
+{
+"q": "He _____ his partner over money (quarrelled).",
+"o": [
+"fell out with",
+"fell in with",
+"fell for"
+],
+"a": 0
+},
+{
+"q": "‘Fall in with a plan’ means —",
+"o": [
+"agree to it",
+"fall into it",
+"forget it"
+],
+"a": 0
+}
+],
+"mem": "সারিতে (IN) দাঁড়িয়ে সবার সাথে (WITH) একমত।"
+},
+"g-get-over": {
+"core": {
+"en": "To recover from an illness, shock, or disappointment; to overcome a difficulty.",
+"bn": "অর্থাৎ, (অসুখ, ধাক্কা, দুঃখ) কাটিয়ে ওঠা; বাধা অতিক্রম করা।"
+},
+"ctx": [
+{
+"ic": "🤒",
+"t": "Illness",
+"tb": "অসুখ",
+"ex": [
+"It took him a month to get over the flu.",
+"She is getting over dengue."
+],
+"bn": "ফ্লু সারতে তার এক মাস লাগল।"
+},
+{
+"ic": "💔",
+"t": "Shock and loss",
+"tb": "ধাক্কা ও শোক",
+"ex": [
+"He never got over his father's death.",
+"It's hard to get over a failure."
+],
+"bn": "বাবার মৃত্যুর শোক সে কখনো কাটিয়ে উঠতে পারেনি।"
+},
+{
+"ic": "🧗",
+"t": "Difficulties",
+"tb": "বাধা",
+"ex": [
+"We must get over this problem.",
+"She got over her fear of speaking."
+],
+"bn": "সে কথা বলার ভয় কাটিয়ে উঠল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"get over",
+"কাটিয়ে ওঠা",
+"illness, shock"
+],
+[
+"recover from",
+"সেরে ওঠা",
+"illness"
+],
+[
+"pull through",
+"(গুরুতর অসুখ) সামলে বেঁচে ওঠা",
+"patient"
+],
+[
+"succumb to",
+"কাছে হার মানা (বিপরীত)",
+"illness"
+]
+],
+"ex": [
+[
+"He succumbed to his injuries.",
+"আঘাতের কাছে সে হার মানল।"
+]
+],
+"note": "get over / through / along / rid of — পরীক্ষার পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"get over + illness/shock/fear",
+"get over the shock"
+]
+],
+"tip": "Inseparable: get over it ✓ (get it over = শেষ করে ফেলা, ভিন্ন অর্থ)।",
+"forms": [
+[
+"Present",
+"get over"
+],
+[
+"Past",
+"got over"
+],
+[
+"Past participle",
+"got/gotten over"
+]
+]
+},
+"err": [
+[
+"He got over from the flu.",
+"He got over the flu.",
+"from লাগে না।"
+],
+[
+"She got her illness over.",
+"She got over her illness.",
+"অর্থ বদলে যায়।"
+]
+],
+"acad": [
+[
+"Communities take years to get over the trauma of major disasters.",
+"বড় দুর্যোগের মানসিক আঘাত কাটিয়ে উঠতে সমাজের বহু বছর লাগে।"
+],
+[
+"Small businesses struggled to get over the losses of the pandemic.",
+"মহামারির ক্ষতি কাটিয়ে উঠতে ছোট ব্যবসাগুলো হিমশিম খেয়েছে।"
+]
+],
+"test": [
+{
+"q": "He has _____ his illness.",
+"o": [
+"got over",
+"got through",
+"got on"
+],
+"a": 0
+},
+{
+"q": "Correct sentence:",
+"o": [
+"She got over the shock.",
+"She got over from the shock.",
+"She got the shock over from."
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"succumb to",
+"recover from",
+"overcome"
+],
+"a": 0
+}
+],
+"mem": "বাধার দেয়ালের ওপর (OVER) দিয়ে পার হয়ে যাওয়া।"
+},
+"g-give-in": {
+"core": {
+"en": "To finally agree to something or stop resisting; to surrender; (also) to hand in work.",
+"bn": "অর্থাৎ, হার মানা, বশ্যতা স্বীকার করা — প্রতিরোধ থামিয়ে রাজি হওয়া; আবার (খাতা/আবেদন) জমা দেওয়া।"
+},
+"ctx": [
+{
+"ic": "⚔️",
+"t": "Surrender",
+"tb": "আত্মসমর্পণ",
+"ex": [
+"After a long siege the soldiers gave in.",
+"The enemy finally gave in."
+],
+"bn": "দীর্ঘ অবরোধের পর সৈন্যরা হার মানল।"
+},
+{
+"ic": "🙇",
+"t": "Pressure",
+"tb": "চাপ",
+"ex": [
+"The government gave in to the protesters' demands.",
+"Don't give in to peer pressure."
+],
+"bn": "সহপাঠীদের চাপে নতি স্বীকার কোরো না।"
+},
+{
+"ic": "📝",
+"t": "Submit",
+"tb": "জমা দেওয়া",
+"ex": [
+"Give in your scripts now.",
+"Applications must be given in by Friday."
+],
+"bn": "এখন খাতা জমা দাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"give in",
+"হার মানা; জমা দেওয়া",
+"enemy, script"
+],
+[
+"give up",
+"ছেড়ে দেওয়া (চেষ্টা/অভ্যাস)",
+"smoking, hope"
+],
+[
+"surrender",
+"আত্মসমর্পণ করা",
+"army"
+],
+[
+"hold out / resist",
+"টিকে থাকা, প্রতিরোধ (বিপরীত)",
+"fort"
+]
+],
+"ex": [
+[
+"He gave up smoking.",
+"সে ধূমপান ছেড়ে দিল।"
+],
+[
+"The fort held out for weeks.",
+"দুর্গটি সপ্তাহের পর সপ্তাহ টিকে ছিল।"
+]
+],
+"note": "give in (to someone) = নতি স্বীকার; give up = হাল ছেড়ে দেওয়া।"
+},
+"pat": {
+"rows": [
+[
+"give in (to + someone/demand)",
+"give in to demands"
+],
+[
+"give in + scripts/forms",
+"give in the forms"
+]
+],
+"tip": "নতি স্বীকার অর্থে intransitive; জমা অর্থে separable।",
+"forms": [
+[
+"Present",
+"give in"
+],
+[
+"Past",
+"gave in"
+],
+[
+"Past participle",
+"given in"
+]
+]
+},
+"err": [
+[
+"He gave in smoking.",
+"He gave up smoking.",
+"অভ্যাস ছাড়া = give up।"
+],
+[
+"They gave in for the demands.",
+"They gave in to the demands.",
+"to।"
+]
+],
+"acad": [
+[
+"Leaders must not give in to pressure that compromises national interest.",
+"জাতীয় স্বার্থ ক্ষুণ্ণ করে এমন চাপের কাছে নেতাদের নতি স্বীকার করা উচিত নয়।"
+],
+[
+"Students should not give in to despair after a single failure.",
+"একবার ব্যর্থ হলেই শিক্ষার্থীদের হতাশার কাছে হার মানা উচিত নয়।"
+]
+],
+"test": [
+{
+"q": "The army finally _____.",
+"o": [
+"gave in",
+"gave up smoking",
+"gave off"
+],
+"a": 0
+},
+{
+"q": "He _____ smoking last year.",
+"o": [
+"gave up",
+"gave in",
+"gave out"
+],
+"a": 0
+},
+{
+"q": "Don't give in _____ pressure.",
+"o": [
+"to",
+"for",
+"at"
+],
+"a": 0
+}
+],
+"mem": "হাত তুলে ভেতরে (IN) ঢুকে যাওয়া — ‘আমি হার মানলাম!’"
+},
+"g-go-through": {
+"core": {
+"en": "To experience or suffer something difficult; to examine or read something carefully; to be officially approved.",
+"bn": "অর্থাৎ, (কষ্ট/অভিজ্ঞতা) ভোগ করা; খুঁটিয়ে পড়া বা পরীক্ষা করা; (আইন/চুক্তি) অনুমোদিত হওয়া।"
+},
+"ctx": [
+{
+"ic": "🌊",
+"t": "Suffering",
+"tb": "দুর্ভোগ",
+"ex": [
+"The flood victims went through great sufferings.",
+"She went through a hard time."
+],
+"bn": "বন্যাদুর্গতরা চরম দুর্ভোগ পোহালেন।"
+},
+{
+"ic": "📄",
+"t": "Examining",
+"tb": "খুঁটিয়ে দেখা",
+"ex": [
+"Go through the paper before you sign.",
+"The examiner went through every script."
+],
+"bn": "সই করার আগে কাগজটা খুঁটিয়ে পড়ো।"
+},
+{
+"ic": "🏛️",
+"t": "Approval",
+"tb": "অনুমোদন",
+"ex": [
+"The bill went through Parliament.",
+"The deal finally went through."
+],
+"bn": "বিলটি সংসদে পাস হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"go through",
+"ভোগ করা; খুঁটিয়ে দেখা",
+"hardship, file"
+],
+[
+"undergo",
+"(প্রক্রিয়া) ভোগ করা",
+"surgery"
+],
+[
+"look through",
+"দ্রুত চোখ বুলানো",
+"notes"
+],
+[
+"skip / skim",
+"বাদ দেওয়া/ভাসাভাসা দেখা (বিপরীত)",
+"chapter"
+]
+],
+"ex": [
+[
+"He underwent surgery.",
+"তার অস্ত্রোপচার হলো।"
+]
+],
+"note": "go through (খুঁটিয়ে) vs look through (দ্রুত চোখ বুলানো)।"
+},
+"pat": {
+"rows": [
+[
+"go through + hardship",
+"go through pain"
+],
+[
+"go through + document",
+"go through the file"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"go through"
+],
+[
+"Past",
+"went through"
+],
+[
+"Past participle",
+"gone through"
+]
+]
+},
+"err": [
+[
+"She goed through a lot.",
+"She went through a lot.",
+"past form।"
+],
+[
+"Go the file through.",
+"Go through the file.",
+"inseparable।"
+]
+],
+"acad": [
+[
+"Families displaced by river erosion go through severe economic hardship.",
+"নদীভাঙনে বাস্তুচ্যুত পরিবারগুলো তীব্র অর্থনৈতিক কষ্ট ভোগ করে।"
+],
+[
+"Every bill must go through committee scrutiny before it becomes law.",
+"আইন হওয়ার আগে প্রতিটি বিলকে কমিটির যাচাই পেরোতে হয়।"
+]
+],
+"test": [
+{
+"q": "The refugees _____ terrible hardship.",
+"o": [
+"went through",
+"went off",
+"went on"
+],
+"a": 0
+},
+{
+"q": "Please _____ the contract carefully.",
+"o": [
+"go through",
+"go off",
+"go on"
+],
+"a": 0
+},
+{
+"q": "Synonym (suffer):",
+"o": [
+"undergo",
+"skip",
+"avoid"
+],
+"a": 0
+}
+],
+"mem": "অন্ধকার সুড়ঙ্গের ভেতর দিয়ে (THROUGH) পার হওয়া — কষ্ট সয়ে।"
+},
+"g-go-off": {
+"core": {
+"en": "(Of a bomb) to explode; (of an alarm) to ring; (of lights/power) to stop working; (of food) to go bad.",
+"bn": "অর্থাৎ, বিস্ফোরিত হওয়া; (অ্যালার্ম) বেজে ওঠা; (বিদ্যুৎ/বাতি) চলে যাওয়া; (খাবার) নষ্ট হয়ে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "💡",
+"t": "Power",
+"tb": "বিদ্যুৎ",
+"ex": [
+"The lights went off during the exam.",
+"The power goes off every evening."
+],
+"bn": "পরীক্ষার সময় বাতি চলে গেল।"
+},
+{
+"ic": "💥",
+"t": "Explosions and alarms",
+"tb": "বিস্ফোরণ ও অ্যালার্ম",
+"ex": [
+"A bomb went off near the market.",
+"My alarm went off at five."
+],
+"bn": "পাঁচটায় আমার অ্যালার্ম বেজে উঠল।"
+},
+{
+"ic": "🥛",
+"t": "Food",
+"tb": "খাবার",
+"ex": [
+"The milk has gone off.",
+"Fish goes off quickly in summer."
+],
+"bn": "দুধ নষ্ট হয়ে গেছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"go off",
+"বিস্ফোরিত হওয়া; বাতি যাওয়া",
+"bomb, lights"
+],
+[
+"blow up",
+"উড়িয়ে দেওয়া",
+"bridge"
+],
+[
+"turn off",
+"বন্ধ করা (কেউ বন্ধ করে)",
+"fan"
+],
+[
+"come on / go on",
+"(বাতি) জ্বলে ওঠা (বিপরীত)",
+"lights"
+]
+],
+"ex": [
+[
+"Turn off the fan.",
+"ফ্যানটা বন্ধ করো।"
+],
+[
+"The lights came on at six.",
+"ছয়টায় বাতি জ্বলে উঠল।"
+]
+],
+"note": "go off (নিজে চলে যায়) vs turn off (কেউ বন্ধ করে)।"
+},
+"pat": {
+"rows": [
+[
+"lights/power/bomb/alarm + go off",
+"The alarm went off."
+]
+],
+"tip": "Intransitive।",
+"forms": [
+[
+"Present",
+"go off"
+],
+[
+"Past",
+"went off"
+],
+[
+"Past participle",
+"gone off"
+]
+]
+},
+"err": [
+[
+"Please go off the light.",
+"Please turn off the light.",
+"কেউ বন্ধ করলে turn off।"
+],
+[
+"The bomb was gone off.",
+"The bomb went off.",
+"passive নয়।"
+]
+],
+"acad": [
+[
+"When the power goes off frequently, small factories lose productivity.",
+"ঘন ঘন বিদ্যুৎ চলে গেলে ছোট কারখানার উৎপাদনশীলতা কমে।"
+],
+[
+"Without cold storage, perishable produce goes off before reaching markets.",
+"হিমাগার না থাকায় পচনশীল পণ্য বাজারে পৌঁছানোর আগেই নষ্ট হয়।"
+]
+],
+"test": [
+{
+"q": "The lights _____ suddenly.",
+"o": [
+"went off",
+"turned off",
+"went through"
+],
+"a": 0
+},
+{
+"q": "Please _____ the TV.",
+"o": [
+"turn off",
+"go off",
+"go on"
+],
+"a": 0
+},
+{
+"q": "‘The milk has gone off’ means —",
+"o": [
+"it is spoiled",
+"it is finished",
+"it boiled"
+],
+"a": 0
+}
+],
+"mem": "আলো নিভে (OFF) গেল — বোমা ফাটল — দুধ টকে গেল!"
+},
+"g-go-on": {
+"core": {
+"en": "To continue doing something; to happen; to proceed to the next thing.",
+"bn": "অর্থাৎ, চালিয়ে যাওয়া; ঘটা (What's going on?); এরপর অন্য কাজে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "⏳",
+"t": "Continue",
+"tb": "চালিয়ে যাওয়া",
+"ex": [
+"How long are you going to go on working tonight?",
+"Go on; I'm listening."
+],
+"bn": "আজ রাতে আর কতক্ষণ কাজ চালিয়ে যাবে?"
+},
+{
+"ic": "❓",
+"t": "Happening",
+"tb": "ঘটনা",
+"ex": [
+"What's going on here?",
+"A meeting is going on."
+],
+"bn": "এখানে কী হচ্ছে?"
+},
+{
+"ic": "➡️",
+"t": "Next step",
+"tb": "পরের ধাপ",
+"ex": [
+"After the BA, she went on to do an MA.",
+"He went on to become a minister."
+],
+"bn": "বিএ-র পর সে এমএ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"go on + V-ing",
+"একই কাজ চালিয়ে যাওয়া",
+"talking, working"
+],
+[
+"go on to + verb",
+"পরে অন্য কাজ করা",
+"become, discuss"
+],
+[
+"carry on",
+"চালিয়ে যাওয়া",
+"work"
+],
+[
+"stop / give up",
+"থামা (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"He went on talking. (same thing)",
+"সে কথা বলেই চলল।"
+],
+[
+"He went on to talk about prices. (new topic)",
+"এরপর সে দাম নিয়ে বলল।"
+]
+],
+"note": "go on + V-ing (একই কাজ) ≠ go on to + V (নতুন কাজ) — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"go on + V-ing",
+"go on reading"
+],
+[
+"go on to + verb",
+"go on to win"
+],
+[
+"go on with + noun",
+"go on with your work"
+]
+],
+"tip": "keep on-এর কাছাকাছি।",
+"forms": [
+[
+"Present",
+"go on"
+],
+[
+"Past",
+"went on"
+],
+[
+"Past participle",
+"gone on"
+]
+]
+},
+"err": [
+[
+"Go on to work (meaning continue the same work).",
+"Go on working.",
+"একই কাজ = V-ing।"
+],
+[
+"He went on work.",
+"He went on working.",
+"V-ing।"
+]
+],
+"acad": [
+[
+"Many girls who receive stipends go on to complete higher education.",
+"উপবৃত্তি পাওয়া অনেক মেয়ে পরে উচ্চশিক্ষা সম্পন্ন করে।"
+],
+[
+"Debates on river management go on, but action remains slow.",
+"নদী ব্যবস্থাপনা নিয়ে বিতর্ক চলছে, কিন্তু পদক্ষেপ ধীর।"
+]
+],
+"test": [
+{
+"q": "Don't stop; go on _____.",
+"o": [
+"reading",
+"to read",
+"read"
+],
+"a": 0
+},
+{
+"q": "After school, she went on _____ a doctor.",
+"o": [
+"to become",
+"becoming",
+"become"
+],
+"a": 0
+},
+{
+"q": "What's _____ here?",
+"o": [
+"going on",
+"going off",
+"going through"
+],
+"a": 0
+}
+],
+"mem": "GO ON → সামনে (ON) এগোতে থাকো ▶️।"
+},
+"g-hold-up": {
+"core": {
+"en": "To delay someone or something; to stop and rob someone with a weapon; to support or raise.",
+"bn": "অর্থাৎ, আটকে রাখা, বিলম্বিত করা; অস্ত্রের মুখে ডাকাতি করা; তুলে ধরা বা ঠেকিয়ে রাখা।"
+},
+"ctx": [
+{
+"ic": "🚗",
+"t": "Delay",
+"tb": "বিলম্ব",
+"ex": [
+"We were held up by heavy traffic at Jatrabari.",
+"The project was held up by lack of funds."
+],
+"bn": "যাত্রাবাড়ীর যানজটে আমরা আটকে ছিলাম।"
+},
+{
+"ic": "🔫",
+"t": "Robbery",
+"tb": "ডাকাতি",
+"ex": [
+"Robbers held up the bus at night.",
+"The bank was held up yesterday."
+],
+"bn": "রাতে ডাকাতেরা বাসটি আটকে লুট করল।"
+},
+{
+"ic": "🏛️",
+"t": "Support / example",
+"tb": "ঠেকানো / দৃষ্টান্ত",
+"ex": [
+"Pillars hold up the roof.",
+"She was held up as a model student."
+],
+"bn": "তাকে আদর্শ ছাত্রী হিসেবে তুলে ধরা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hold up",
+"আটকে রাখা; ডাকাতি",
+"traffic, bus"
+],
+[
+"hold on",
+"অপেক্ষা করা; শক্ত করে ধরা",
+"phone"
+],
+[
+"hold back",
+"সংযত রাখা",
+"tears"
+],
+[
+"speed up / expedite",
+"ত্বরান্বিত করা (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"Hold on, please.",
+"একটু অপেক্ষা করুন।"
+],
+[
+"She held back her tears.",
+"সে কান্না চেপে রাখল।"
+]
+],
+"note": "Noun: hold-up (বিলম্ব; ডাকাতি)।"
+},
+"pat": {
+"rows": [
+[
+"be held up (by + noun)",
+"held up by traffic"
+],
+[
+"hold up + bank/bus",
+"hold up a bank"
+],
+[
+"hold up + someone + as + model",
+"held up as an example"
+]
+],
+"tip": "Separable: hold it up।",
+"forms": [
+[
+"Present",
+"hold up"
+],
+[
+"Past",
+"held up"
+],
+[
+"Noun",
+"hold-up"
+]
+]
+},
+"err": [
+[
+"We were held on by traffic.",
+"We were held up by traffic.",
+"আটকে থাকা = held up।"
+],
+[
+"We were holded up.",
+"We were held up.",
+"past form।"
+]
+],
+"acad": [
+[
+"Land acquisition disputes often hold up major infrastructure projects.",
+"জমি অধিগ্রহণ বিরোধ প্রায়ই বড় অবকাঠামো প্রকল্প আটকে দেয়।"
+],
+[
+"Bangladesh's disaster preparedness is held up as a model internationally.",
+"বাংলাদেশের দুর্যোগ প্রস্তুতি আন্তর্জাতিকভাবে দৃষ্টান্ত হিসেবে তুলে ধরা হয়।"
+]
+],
+"test": [
+{
+"q": "I was _____ by a traffic jam.",
+"o": [
+"held up",
+"held on",
+"held back"
+],
+"a": 0
+},
+{
+"q": "_____, I'll check (wait).",
+"o": [
+"Hold on",
+"Hold up the bank",
+"Hold out"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘hold up the work’:",
+"o": [
+"speed up the work",
+"delay the work",
+"stop the work"
+],
+"a": 0
+}
+],
+"mem": "যানজটে গাড়ি ওপরে (UP) তুলে আটকে রাখা হয়েছে যেন!"
+},
+"g-keep-on": {
+"core": {
+"en": "To continue doing something, often repeatedly or annoyingly.",
+"bn": "অর্থাৎ, অনবরত করতে থাকা — থামাথামি ছাড়া বারবার (প্রায়ই বিরক্তিকরভাবে)।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Annoying habits",
+"tb": "বিরক্তিকর অভ্যাস",
+"ex": [
+"Zakia kept on talking during the class.",
+"He keeps on interrupting me."
+],
+"bn": "ক্লাসে জাকিয়া অনবরত কথা বলতে থাকল।"
+},
+{
+"ic": "💪",
+"t": "Persistence",
+"tb": "অধ্যবসায়",
+"ex": [
+"Keep on trying; you'll succeed.",
+"She kept on practising every day."
+],
+"bn": "চেষ্টা চালিয়ে যাও, সফল হবে।"
+},
+{
+"ic": "🌧️",
+"t": "Ongoing events",
+"tb": "চলমান ঘটনা",
+"ex": [
+"It kept on raining all night.",
+"Prices keep on rising."
+],
+"bn": "সারা রাত অনবরত বৃষ্টি হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"keep on + V-ing",
+"অনবরত করা",
+"talking, rising"
+],
+[
+"go on + V-ing",
+"চালিয়ে যাওয়া",
+"working"
+],
+[
+"persist in",
+"লেগে থাকা",
+"efforts"
+],
+[
+"stop / quit",
+"থামা, ছেড়ে দেওয়া (বিপরীত)",
+"talking"
+]
+],
+"ex": [
+[
+"He persisted in his efforts.",
+"সে তার চেষ্টায় লেগে রইল।"
+]
+],
+"note": "keep on সবসময় V-ing নেয়।"
+},
+"pat": {
+"rows": [
+[
+"keep on + V-ing",
+"keep on asking"
+]
+],
+"tip": "keep on to do ✗।",
+"forms": [
+[
+"Present",
+"keep on"
+],
+[
+"Past",
+"kept on"
+]
+]
+},
+"err": [
+[
+"She kept on to talk.",
+"She kept on talking.",
+"V-ing।"
+],
+[
+"He keeped on working.",
+"He kept on working.",
+"past form।"
+]
+],
+"acad": [
+[
+"Prices of essentials keep on rising, squeezing low-income families.",
+"নিত্যপণ্যের দাম অনবরত বাড়ছে, নিম্ন আয়ের পরিবার চাপে পড়ছে।"
+],
+[
+"Successful entrepreneurs keep on learning from failure.",
+"সফল উদ্যোক্তারা ব্যর্থতা থেকে অনবরত শিখতে থাকেন।"
+]
+],
+"test": [
+{
+"q": "He kept on _____ questions.",
+"o": [
+"asking",
+"to ask",
+"ask"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"go on",
+"give up",
+"stop"
+],
+"a": 0
+},
+{
+"q": "Past form:",
+"o": [
+"kept on",
+"keeped on",
+"keep onned"
+],
+"a": 0
+}
+],
+"mem": "KEEP ON → সুইচ ‘ON’ রেখে দাও — চলতেই থাকবে।"
+},
+"g-keep-up-with": {
+"core": {
+"en": "To move or progress at the same speed as someone or something; to stay informed about.",
+"bn": "অর্থাৎ, (কারও/কিছুর) সাথে তাল মিলিয়ে চলা — একই গতিতে এগোনো; হালনাগাদ থাকা।"
+},
+"ctx": [
+{
+"ic": "🚶",
+"t": "Speed",
+"tb": "গতি",
+"ex": [
+"Walk slowly; the child cannot keep up with you.",
+"I couldn't keep up with the runners."
+],
+"bn": "আস্তে হাঁটো; শিশুটি তোমার সাথে তাল রাখতে পারছে না।"
+},
+{
+"ic": "📰",
+"t": "News and change",
+"tb": "খবর ও পরিবর্তন",
+"ex": [
+"Read daily to keep up with current affairs.",
+"It's hard to keep up with technology."
+],
+"bn": "সাম্প্রতিক বিষয়ে হালনাগাদ থাকতে রোজ পড়ো।"
+},
+{
+"ic": "📚",
+"t": "Study",
+"tb": "পড়াশোনা",
+"ex": [
+"He couldn't keep up with the class.",
+"Wages can't keep up with prices."
+],
+"bn": "মজুরি দামের সাথে তাল মেলাতে পারছে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"keep up with",
+"তাল মিলিয়ে চলা",
+"pace, news"
+],
+[
+"catch up with",
+"পিছিয়ে থেকে ধরে ফেলা",
+"class, friend"
+],
+[
+"keep pace with",
+"সমান গতিতে চলা",
+"growth"
+],
+[
+"fall behind / lag behind",
+"পিছিয়ে পড়া (বিপরীত)",
+"class"
+]
+],
+"ex": [
+[
+"I missed a week and must catch up with the class.",
+"এক সপ্তাহ মিস করেছি, ক্লাস ধরে ফেলতে হবে।"
+]
+],
+"note": "keep up with (সমান থাকা) vs catch up with (পিছিয়ে থেকে ধরে ফেলা)।"
+},
+"pat": {
+"rows": [
+[
+"keep up with + someone/something",
+"keep up with the times"
+]
+],
+"tip": "Three-word, inseparable।",
+"forms": [
+[
+"Present",
+"keep up with"
+],
+[
+"Past",
+"kept up with"
+]
+]
+},
+"err": [
+[
+"I can't keep up the class.",
+"I can't keep up with the class.",
+"with লাগবে।"
+],
+[
+"He kept up with the class and fell far behind.",
+"He couldn't keep up with the class and fell far behind.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Education systems must keep up with rapid changes in the labour market.",
+"শিক্ষাব্যবস্থাকে শ্রমবাজারের দ্রুত পরিবর্তনের সাথে তাল মেলাতে হবে।"
+],
+[
+"Wages have failed to keep up with inflation in recent years.",
+"সাম্প্রতিক বছরগুলোতে মজুরি মূল্যস্ফীতির সাথে তাল রাখতে পারেনি।"
+]
+],
+"test": [
+{
+"q": "Wages can't _____ rising prices.",
+"o": [
+"keep up with",
+"keep on",
+"keep off"
+],
+"a": 0
+},
+{
+"q": "I was absent and need to _____ the class.",
+"o": [
+"catch up with",
+"keep on",
+"put up"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"fall behind",
+"keep pace",
+"catch up"
+],
+"a": 0
+}
+],
+"mem": "দৌড়ে পাশাপাশি (WITH) থাকা, পিছিয়ে না পড়া 🏃‍♂️🏃।"
+},
+"g-look-down-upon": {
+"core": {
+"en": "To think that you are better than someone; to treat with contempt.",
+"bn": "অর্থাৎ, অবজ্ঞা করা, হেয় চোখে দেখা — নিজেকে কারও চেয়ে শ্রেষ্ঠ ভেবে তাকে ছোট করে দেখা।"
+},
+"ctx": [
+{
+"ic": "🤝",
+"t": "The poor",
+"tb": "দরিদ্র",
+"ex": [
+"Never look down upon the poor.",
+"Rich people sometimes look down on workers."
+],
+"bn": "দরিদ্রদের কখনো হেয় চোখে দেখো না।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Don't look down on manual work.",
+"Society looked down upon farmers."
+],
+"bn": "শারীরিক শ্রমকে অবজ্ঞা কোরো না।"
+},
+{
+"ic": "🌍",
+"t": "Culture",
+"tb": "সংস্কৃতি",
+"ex": [
+"We should not look down upon other cultures.",
+"He looks down on people who speak dialects."
+],
+"bn": "অন্য সংস্কৃতিকে ছোট করে দেখা উচিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"look down upon/on",
+"অবজ্ঞা করা",
+"poor, work"
+],
+[
+"despise",
+"ঘৃণা করা",
+"liar"
+],
+[
+"belittle",
+"ছোট করা",
+"effort"
+],
+[
+"look up to / respect",
+"শ্রদ্ধা করা (বিপরীত)",
+"teacher"
+]
+],
+"ex": [
+[
+"We look up to our teachers.",
+"আমরা শিক্ষকদের শ্রদ্ধা করি।"
+]
+],
+"note": "look down upon ↔ look up to — পরীক্ষার ক্লাসিক জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"look down upon/on + someone",
+"look down upon others"
+]
+],
+"tip": "upon ও on দুটোই চলে।",
+"forms": [
+[
+"Present",
+"look down upon/on"
+],
+[
+"Past",
+"looked down upon"
+]
+]
+},
+"err": [
+[
+"We should look down upon our parents.",
+"We should look up to our parents.",
+"বিপরীত।"
+],
+[
+"look down to the poor",
+"look down upon the poor",
+"upon/on।"
+]
+],
+"acad": [
+[
+"A society that looks down upon manual labour undervalues its workers.",
+"যে সমাজ শারীরিক শ্রমকে অবজ্ঞা করে, তা শ্রমিকদের মূল্য কম দেয়।"
+],
+[
+"Indigenous cultures should be preserved, not looked down upon.",
+"আদিবাসী সংস্কৃতি অবজ্ঞা নয়, সংরক্ষণ করা উচিত।"
+]
+],
+"test": [
+{
+"q": "Never _____ the poor.",
+"o": [
+"look down upon",
+"look up to",
+"look after"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"look up to",
+"despise",
+"belittle"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"despise",
+"respect",
+"admire"
+],
+"a": 0
+}
+],
+"mem": "উঁচু থেকে নিচে (DOWN) তাকানো — অহংকারী দৃষ্টি।"
+},
+"g-look-up-to": {
+"core": {
+"en": "To admire and respect someone.",
+"bn": "অর্থাৎ, শ্রদ্ধা করা — কাউকে আদর্শ হিসেবে সম্মান ও প্রশংসা করা।"
+},
+"ctx": [
+{
+"ic": "👨‍🏫",
+"t": "Teachers and elders",
+"tb": "শিক্ষক ও গুরুজন",
+"ex": [
+"Students look up to good teachers.",
+"I've always looked up to my elder brother."
+],
+"bn": "ছাত্ররা ভালো শিক্ষককে শ্রদ্ধা করে।"
+},
+{
+"ic": "🏛️",
+"t": "Leaders",
+"tb": "নেতা",
+"ex": [
+"A leader must be one whom the people can look up to.",
+"Young people look up to national heroes."
+],
+"bn": "নেতাকে এমন হতে হবে যাকে মানুষ শ্রদ্ধা করতে পারে।"
+},
+{
+"ic": "⭐",
+"t": "Role models",
+"tb": "আদর্শ",
+"ex": [
+"Children look up to sports stars.",
+"She is someone I look up to."
+],
+"bn": "শিশুরা খেলোয়াড়দের আদর্শ মানে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"look up to",
+"শ্রদ্ধা করা",
+"teacher, leader"
+],
+[
+"admire",
+"প্রশংসা করা",
+"work"
+],
+[
+"revere",
+"ভক্তিভরে শ্রদ্ধা",
+"saint"
+],
+[
+"look down upon",
+"অবজ্ঞা করা (বিপরীত)",
+"poor"
+]
+],
+"ex": [
+[
+"People revere Lalon Shah.",
+"মানুষ লালন শাহকে ভক্তিভরে শ্রদ্ধা করে।"
+]
+],
+"note": "look up (অভিধানে খোঁজা) ≠ look up to (শ্রদ্ধা করা)।"
+},
+"pat": {
+"rows": [
+[
+"look up to + someone",
+"look up to parents"
+]
+],
+"tip": "Three-word, inseparable।",
+"forms": [
+[
+"Present",
+"look up to"
+],
+[
+"Past",
+"looked up to"
+]
+]
+},
+"err": [
+[
+"Look up to the word in a dictionary.",
+"Look up the word in a dictionary.",
+"খোঁজা = look up।"
+],
+[
+"We look up our teachers.",
+"We look up to our teachers.",
+"to।"
+]
+],
+"acad": [
+[
+"Public figures whom young people look up to should set ethical examples.",
+"তরুণেরা যাদের শ্রদ্ধা করে, সেই জনপরিচিত ব্যক্তিদের নৈতিক দৃষ্টান্ত স্থাপন করা উচিত।"
+],
+[
+"Students look up to teachers who are fair and dedicated.",
+"শিক্ষার্থীরা ন্যায়পরায়ণ ও নিবেদিত শিক্ষকদের শ্রদ্ধা করে।"
+]
+],
+"test": [
+{
+"q": "We should _____ our elders.",
+"o": [
+"look up to",
+"look down upon",
+"look into"
+],
+"a": 0
+},
+{
+"q": "_____ the meaning in a dictionary.",
+"o": [
+"Look up",
+"Look up to",
+"Look for to"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"look down upon",
+"admire",
+"respect"
+],
+"a": 0
+}
+],
+"mem": "উঁচু মানুষের দিকে ওপরে (UP) তাকানো — শ্রদ্ধার দৃষ্টি।"
+},
+"g-look-up": {
+"core": {
+"en": "To search for information in a book (dictionary, reference) or online; also, to improve.",
+"bn": "অর্থাৎ, (অভিধানে বা বইয়ে) খোঁজা; আবার অবস্থার উন্নতি হওয়া (Things are looking up)।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Dictionary",
+"tb": "অভিধান",
+"ex": [
+"Look up the word in a dictionary.",
+"I looked up her number in the directory."
+],
+"bn": "শব্দটা অভিধানে দেখো।"
+},
+{
+"ic": "💻",
+"t": "Online",
+"tb": "অনলাইন",
+"ex": [
+"Look up the train times online.",
+"She looked it up on her phone."
+],
+"bn": "ট্রেনের সময় অনলাইনে দেখে নাও।"
+},
+{
+"ic": "📈",
+"t": "Improving",
+"tb": "উন্নতি",
+"ex": [
+"Things are looking up for the business.",
+"Exports are looking up."
+],
+"bn": "ব্যবসার অবস্থা ভালো হচ্ছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"look up",
+"খোঁজা (তথ্য)",
+"word, number"
+],
+[
+"look for",
+"খোঁজা (হারানো জিনিস)",
+"keys"
+],
+[
+"look into",
+"তদন্ত করা",
+"complaint"
+],
+[
+"look up to",
+"শ্রদ্ধা করা",
+"teacher"
+]
+],
+"ex": [
+[
+"Police are looking into the case.",
+"পুলিশ মামলাটি তদন্ত করছে।"
+]
+],
+"note": "look up / for / into / after / up to — পরীক্ষার পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"look up + word/fact (in + source)",
+"look up a word in a dictionary"
+],
+[
+"look + it + up",
+"look it up"
+]
+],
+"tip": "Separable: pronoun মাঝখানে — look it up।",
+"forms": [
+[
+"Present",
+"look up"
+],
+[
+"Past",
+"looked up"
+]
+]
+},
+"err": [
+[
+"Look up it.",
+"Look it up.",
+"pronoun মাঝখানে।"
+],
+[
+"I'm looking up my lost keys.",
+"I'm looking for my lost keys.",
+"হারানো জিনিস = look for।"
+]
+],
+"acad": [
+[
+"Students should look up unfamiliar terms instead of guessing.",
+"শিক্ষার্থীদের অনুমান না করে অপরিচিত পরিভাষা খুঁজে দেখা উচিত।"
+],
+[
+"Citizens can now look up land records online.",
+"নাগরিকেরা এখন অনলাইনে ভূমি রেকর্ড খুঁজে দেখতে পারেন।"
+]
+],
+"test": [
+{
+"q": "_____ the word in the dictionary.",
+"o": [
+"Look up",
+"Look for",
+"Look after"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"Look it up.",
+"Look up it.",
+"Look it to up."
+],
+"a": 0
+},
+{
+"q": "I'm _____ my pen (lost).",
+"o": [
+"looking for",
+"looking up",
+"looking into"
+],
+"a": 0
+}
+],
+"mem": "অভিধানের পাতায় ওপর-নিচ (UP) আঙুল চালিয়ে শব্দ খোঁজা 🔎।"
+},
+"g-look-forward-to": {
+"core": {
+"en": "To feel happy and excited about something that is going to happen.",
+"bn": "অর্থাৎ, আগ্রহ নিয়ে অপেক্ষা করা — সামনের কোনো ঘটনার জন্য আনন্দের সাথে প্রতীক্ষা।"
+},
+"ctx": [
+{
+"ic": "✉️",
+"t": "Letters and emails",
+"tb": "চিঠি ও ইমেইল",
+"ex": [
+"I am looking forward to meeting you.",
+"I look forward to hearing from you."
+],
+"bn": "আপনার উত্তরের অপেক্ষায় রইলাম।"
+},
+{
+"ic": "🎉",
+"t": "Events",
+"tb": "অনুষ্ঠান",
+"ex": [
+"Children look forward to Eid.",
+"We're looking forward to the holidays."
+],
+"bn": "শিশুরা ঈদের জন্য অধীর আগ্রহে অপেক্ষা করে।"
+},
+{
+"ic": "🎓",
+"t": "Future",
+"tb": "ভবিষ্যৎ",
+"ex": [
+"She is looking forward to starting university.",
+"I look forward to working with you."
+],
+"bn": "সে বিশ্ববিদ্যালয় শুরু করার অপেক্ষায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"look forward to",
+"আগ্রহে অপেক্ষা",
+"meeting, Eid"
+],
+[
+"await",
+"অপেক্ষা করা (formal)",
+"result"
+],
+[
+"long for",
+"আকুলভাবে চাওয়া",
+"home"
+],
+[
+"dread",
+"ভয়ে অপেক্ষা করা (বিপরীত)",
+"exam"
+]
+],
+"ex": [
+[
+"I dread the exam.",
+"পরীক্ষার কথা ভাবলে ভয় লাগে।"
+]
+],
+"note": "এখানে to = preposition, তাই পরে V-ing: look forward to meeting (✗ to meet)।"
+},
+"pat": {
+"rows": [
+[
+"look forward to + noun",
+"look forward to the trip"
+],
+[
+"look forward to + V-ing",
+"look forward to seeing you"
+]
+],
+"tip": "BCS-এর সবচেয়ে প্রিয় ভুল: to + V-ing।",
+"forms": [
+[
+"Present",
+"look forward to"
+],
+[
+"Past",
+"looked forward to"
+]
+]
+},
+"err": [
+[
+"I look forward to meet you.",
+"I look forward to meeting you.",
+"to-এর পরে V-ing।"
+],
+[
+"I look forward for your reply.",
+"I look forward to your reply.",
+"to।"
+]
+],
+"acad": [
+[
+"Bangladesh looks forward to graduating from LDC status.",
+"বাংলাদেশ স্বল্পোন্নত দেশের তালিকা থেকে উত্তরণের অপেক্ষায়।"
+],
+[
+"Farmers look forward to fair prices after a good harvest.",
+"ভালো ফলনের পর কৃষকেরা ন্যায্য দামের প্রত্যাশায় থাকেন।"
+]
+],
+"test": [
+{
+"q": "I look forward to _____ from you.",
+"o": [
+"hearing",
+"hear",
+"heard"
+],
+"a": 0
+},
+{
+"q": "‘To’ in ‘look forward to’ is a —",
+"o": [
+"preposition",
+"infinitive marker",
+"conjunction"
+],
+"a": 0
+},
+{
+"q": "Opposite feeling:",
+"o": [
+"dread",
+"await eagerly",
+"long for"
+],
+"a": 0
+}
+],
+"mem": "সামনে (FORWARD) তাকিয়ে খুশিতে অপেক্ষা — TO-এর পরে সবসময় -ING!"
+},
+"g-look-for": {
+"core": {
+"en": "To try to find someone or something.",
+"bn": "অর্থাৎ, খোঁজা — হারানো বা দরকারি কিছু বা কাউকে খুঁজে পাওয়ার চেষ্টা করা।"
+},
+"ctx": [
+{
+"ic": "📕",
+"t": "Lost things",
+"tb": "হারানো জিনিস",
+"ex": [
+"The boy is looking for his lost book.",
+"I'm looking for my keys."
+],
+"bn": "ছেলেটি তার হারানো বই খুঁজছে।"
+},
+{
+"ic": "💼",
+"t": "Jobs",
+"tb": "চাকরি",
+"ex": [
+"She is looking for a job.",
+"Companies look for skilled workers."
+],
+"bn": "সে চাকরি খুঁজছে।"
+},
+{
+"ic": "🏠",
+"t": "Places",
+"tb": "জায়গা",
+"ex": [
+"We are looking for a flat near Mirpur.",
+"Tourists look for cheap hotels."
+],
+"bn": "আমরা মিরপুরের কাছে ফ্ল্যাট খুঁজছি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"look for",
+"খোঁজা",
+"keys, job"
+],
+[
+"search for",
+"তল্লাশি করা",
+"survivors"
+],
+[
+"seek",
+"অন্বেষণ করা (formal)",
+"advice"
+],
+[
+"find",
+"খুঁজে পাওয়া (ফল)",
+"keys"
+]
+],
+"ex": [
+[
+"I looked for it but couldn't find it.",
+"খুঁজলাম কিন্তু পেলাম না।"
+]
+],
+"note": "look for (প্রক্রিয়া) vs find (ফল) — I looked for… and found…"
+},
+"pat": {
+"rows": [
+[
+"look for + someone/something",
+"look for work"
+]
+],
+"tip": "Inseparable: look for it ✓।",
+"forms": [
+[
+"Present",
+"look for"
+],
+[
+"Past",
+"looked for"
+]
+]
+},
+"err": [
+[
+"I am looking my book.",
+"I am looking for my book.",
+"for লাগবে।"
+],
+[
+"I found it for an hour but couldn't.",
+"I looked for it for an hour but couldn't find it.",
+"প্রক্রিয়া = look for।"
+]
+],
+"acad": [
+[
+"Many graduates spend years looking for suitable employment.",
+"অনেক স্নাতক উপযুক্ত চাকরি খুঁজতে বছরের পর বছর কাটান।"
+],
+[
+"Investors look for political stability and clear regulations.",
+"বিনিয়োগকারীরা রাজনৈতিক স্থিতিশীলতা ও স্পষ্ট বিধিমালা খোঁজেন।"
+]
+],
+"test": [
+{
+"q": "She is _____ a new job.",
+"o": [
+"looking for",
+"looking up",
+"looking at"
+],
+"a": 0
+},
+{
+"q": "I looked for my pen but couldn't _____ it.",
+"o": [
+"find",
+"look for",
+"search"
+],
+"a": 0
+},
+{
+"q": "Synonym (formal):",
+"o": [
+"seek",
+"find",
+"lose"
+],
+"a": 0
+}
+],
+"mem": "LOOK FOR → কিছুর জন্য (FOR) চারদিকে তাকানো 👀।"
+},
+"g-make-out": {
+"core": {
+"en": "To see, hear or understand something with difficulty; to write out (a cheque or list).",
+"bn": "অর্থাৎ, কষ্ট করে দেখতে, শুনতে বা বুঝতে পারা; (চেক, তালিকা) লেখা।"
+},
+"ctx": [
+{
+"ic": "🌫️",
+"t": "Seeing",
+"tb": "দেখা",
+"ex": [
+"I could barely make out the signs through the rain.",
+"Can you make out that figure?"
+],
+"bn": "বৃষ্টির মধ্যে সাইনবোর্ড প্রায় দেখতেই পাচ্ছিলাম না।"
+},
+{
+"ic": "🤔",
+"t": "Understanding",
+"tb": "বোঝা",
+"ex": [
+"I can't make out what he means.",
+"Nobody could make out his handwriting."
+],
+"bn": "সে কী বলতে চায় বুঝতে পারছি না।"
+},
+{
+"ic": "🧾",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"Make out the cheque to the school.",
+"She made out a list of guests."
+],
+"bn": "স্কুলের নামে চেক লেখো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"make out",
+"কষ্টে বোঝা/দেখা",
+"sign, meaning"
+],
+[
+"figure out",
+"বুঝে বের করা",
+"problem"
+],
+[
+"decipher",
+"পাঠোদ্ধার করা",
+"handwriting"
+],
+[
+"misunderstand",
+"ভুল বোঝা (বিপরীত)",
+"message"
+]
+],
+"ex": [
+[
+"Scholars deciphered the ancient script.",
+"পণ্ডিতেরা প্রাচীন লিপির পাঠোদ্ধার করলেন।"
+]
+],
+"note": "make out / up / up for / off — পরীক্ষার পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"make out + something",
+"make out the words"
+],
+[
+"make out + wh-clause",
+"make out what he said"
+],
+[
+"make out a cheque to + someone",
+"make out a cheque to him"
+]
+],
+"tip": "প্রায়ই can/could-এর সাথে।",
+"forms": [
+[
+"Present",
+"make out"
+],
+[
+"Past",
+"made out"
+]
+]
+},
+"err": [
+[
+"I couldn't make up what he said.",
+"I couldn't make out what he said.",
+"বোঝা = make out।"
+],
+[
+"I maked out the sign.",
+"I made out the sign.",
+"past form।"
+]
+],
+"acad": [
+[
+"Historians could barely make out the faded inscriptions on the terracotta plaques.",
+"ইতিহাসবিদেরা পোড়ামাটির ফলকের মলিন লিপি কষ্টে পড়তে পারছিলেন।"
+],
+[
+"Many citizens cannot make out the complex language of official forms.",
+"অনেক নাগরিক সরকারি ফরমের জটিল ভাষা বুঝতে পারেন না।"
+]
+],
+"test": [
+{
+"q": "I can't _____ his handwriting.",
+"o": [
+"make out",
+"make up",
+"make off"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"decipher",
+"invent",
+"compensate"
+],
+"a": 0
+},
+{
+"q": "_____ the cheque to the hospital.",
+"o": [
+"Make out",
+"Make up",
+"Make for"
+],
+"a": 0
+}
+],
+"mem": "কুয়াশা থেকে আকৃতিটাকে বের করে (OUT) আনা — এবার বোঝা গেল!"
+},
+"g-pass-away": {
+"core": {
+"en": "To die (a polite, gentle way of saying it).",
+"bn": "অর্থাৎ, মারা যাওয়া, পরলোকগমন করা — মৃত্যুর ভদ্র ও কোমল প্রকাশ।"
+},
+"ctx": [
+{
+"ic": "🕊️",
+"t": "Family",
+"tb": "পরিবার",
+"ex": [
+"His grandfather passed away last year.",
+"She passed away peacefully in her sleep."
+],
+"bn": "গত বছর তার দাদা পরলোকগমন করেছেন।"
+},
+{
+"ic": "📰",
+"t": "News",
+"tb": "খবর",
+"ex": [
+"The famous singer passed away at 80.",
+"The poet passed away in 1976."
+],
+"bn": "বিখ্যাত শিল্পী ৮০ বছর বয়সে মারা গেছেন।"
+},
+{
+"ic": "💐",
+"t": "Condolence",
+"tb": "শোকবার্তা",
+"ex": [
+"I'm sorry to hear your father passed away.",
+"We pray for those who passed away."
+],
+"bn": "আপনার বাবার মৃত্যুসংবাদে আমি দুঃখিত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pass away",
+"মারা যাওয়া (ভদ্র)",
+"person"
+],
+[
+"die",
+"মারা যাওয়া (সাধারণ)",
+"person, plant"
+],
+[
+"breathe one's last",
+"শেষ নিঃশ্বাস ত্যাগ করা",
+"person"
+],
+[
+"be born",
+"জন্মগ্রহণ করা (বিপরীত)",
+"baby"
+]
+],
+"ex": [
+[
+"He breathed his last at dawn.",
+"ভোরে তিনি শেষ নিঃশ্বাস ত্যাগ করলেন।"
+]
+],
+"note": "pass away (মৃত্যু) ≠ pass out (অজ্ঞান হওয়া; পাস করে বের হওয়া)।"
+},
+"pat": {
+"rows": [
+[
+"someone + pass away",
+"He passed away."
+]
+],
+"tip": "Intransitive; passive হয় না।",
+"forms": [
+[
+"Present",
+"pass away"
+],
+[
+"Past",
+"passed away"
+]
+]
+},
+"err": [
+[
+"He was passed away.",
+"He passed away.",
+"passive নয়।"
+],
+[
+"He passed away from the heat and woke later.",
+"He passed out from the heat and woke later.",
+"অজ্ঞান = pass out।"
+]
+],
+"acad": [
+[
+"Many freedom fighters have passed away without receiving due recognition.",
+"অনেক মুক্তিযোদ্ধা যথাযথ স্বীকৃতি না পেয়েই পরলোকগমন করেছেন।"
+],
+[
+"When an earning member passes away, families often fall into poverty.",
+"উপার্জনক্ষম সদস্য মারা গেলে পরিবার প্রায়ই দারিদ্র্যে পড়ে।"
+]
+],
+"test": [
+{
+"q": "His uncle _____ last night.",
+"o": [
+"passed away",
+"passed out",
+"passed for"
+],
+"a": 0
+},
+{
+"q": "He _____ in the heat (fainted).",
+"o": [
+"passed out",
+"passed away",
+"passed by"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"She passed away.",
+"She was passed away.",
+"She passed away by."
+],
+"a": 0
+}
+],
+"mem": "PASS AWAY → দূরে (AWAY) চলে যাওয়া, আর ফেরে না 🕊️।"
+},
+"g-pass-for": {
+"core": {
+"en": "To be accepted or mistaken as someone or something else (often wrongly).",
+"bn": "অর্থাৎ, (ভুলভাবে) কিছু বা কেউ বলে গণ্য হওয়া — দেখতে বা শুনতে অন্য কিছুর মতো মনে হওয়া।"
+},
+"ctx": [
+{
+"ic": "🧔",
+"t": "Appearance",
+"tb": "চেহারা",
+"ex": [
+"With his beard, he could pass for a professor.",
+"She could pass for twenty."
+],
+"bn": "দাড়িতে তাকে অধ্যাপক বলে মনে হতে পারে।"
+},
+{
+"ic": "💎",
+"t": "Fakes",
+"tb": "নকল",
+"ex": [
+"The fake diamond could pass for a real one.",
+"His Bengali could pass for a native speaker's."
+],
+"bn": "নকল হীরাটা আসল বলে চালিয়ে দেওয়া যায়।"
+},
+{
+"ic": "📝",
+"t": "Quality",
+"tb": "মান",
+"ex": [
+"What passes for news today is often gossip.",
+"His rudeness passes for honesty."
+],
+"bn": "আজকাল যা খবর বলে চলে, তা প্রায়ই গুজব।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pass for",
+"অন্য কিছু বলে গণ্য হওয়া",
+"age, real"
+],
+[
+"pass off as",
+"(প্রতারণা করে) চালিয়ে দেওয়া",
+"fake"
+],
+[
+"be taken for",
+"বলে ভুল হওয়া",
+"brother"
+],
+[
+"be recognised as",
+"আসল হিসেবে চেনা (বিপরীত ভাব)",
+"fake"
+]
+],
+"ex": [
+[
+"He passed the fake note off as real.",
+"সে জাল নোটটা আসল বলে চালিয়ে দিল।"
+]
+],
+"note": "pass for (নিজে গণ্য হয়) vs pass off as (কেউ চালিয়ে দেয়)।"
+},
+"pat": {
+"rows": [
+[
+"pass for + noun/age",
+"pass for a native"
+],
+[
+"what passes for + noun",
+"what passes for justice"
+]
+],
+"tip": "প্রায়ই could-এর সাথে।",
+"forms": [
+[
+"Present",
+"pass for"
+],
+[
+"Past",
+"passed for"
+]
+]
+},
+"err": [
+[
+"He could pass as for a doctor.",
+"He could pass for a doctor.",
+"গঠন।"
+],
+[
+"He passed for the fake note as real.",
+"He passed the fake note off as real.",
+"কেউ চালালে pass off as।"
+]
+],
+"acad": [
+[
+"Much of what passes for development in cities ignores environmental costs.",
+"শহরে উন্নয়ন বলে যা চলে, তার অনেকটাই পরিবেশগত ক্ষতি উপেক্ষা করে।"
+],
+[
+"Counterfeit medicines that pass for genuine ones endanger patients.",
+"আসল বলে চলে যাওয়া নকল ওষুধ রোগীদের ঝুঁকিতে ফেলে।"
+]
+],
+"test": [
+{
+"q": "She looks so young she could _____ a student.",
+"o": [
+"pass for",
+"pass away",
+"pass out"
+],
+"a": 0
+},
+{
+"q": "He tried to _____ the copy _____ as original.",
+"o": [
+"pass / off",
+"pass / for",
+"pass / away"
+],
+"a": 0
+},
+{
+"q": "‘Pass for’ means —",
+"o": [
+"be accepted as",
+"die",
+"succeed"
+],
+"a": 0
+}
+],
+"mem": "নকল জিনিস ‘আসলের জন্য’ (FOR) পাস হয়ে গেল!"
+},
+"g-pull-through": {
+"core": {
+"en": "To recover from a serious illness or survive a very difficult situation.",
+"bn": "অর্থাৎ, (গুরুতর অসুখ বা সংকট) কাটিয়ে বেঁচে ওঠা — কঠিন অবস্থা থেকে উতরে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Illness",
+"tb": "অসুখ",
+"ex": [
+"The patient is seriously ill, but I am sure he will pull through.",
+"Doctors hope she will pull through."
+],
+"bn": "রোগী গুরুতর অসুস্থ, তবে আমি নিশ্চিত সে সেরে উঠবে।"
+},
+{
+"ic": "🏭",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"The company pulled through the crisis.",
+"Small shops struggled to pull through."
+],
+"bn": "কোম্পানিটি সংকট কাটিয়ে উঠল।"
+},
+{
+"ic": "🤝",
+"t": "Helping",
+"tb": "সাহায্য",
+"ex": [
+"Good care pulled him through.",
+"Friends pulled her through hard times."
+],
+"bn": "বন্ধুরা তাকে কঠিন সময় পার করিয়ে দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pull through",
+"গুরুতর অবস্থা থেকে বেঁচে ওঠা",
+"patient, firm"
+],
+[
+"get over",
+"কাটিয়ে ওঠা",
+"flu, shock"
+],
+[
+"survive",
+"টিকে থাকা",
+"accident"
+],
+[
+"succumb / pass away",
+"হার মানা/মারা যাওয়া (বিপরীত)",
+"patient"
+]
+],
+"ex": [
+[
+"He succumbed to his injuries.",
+"আঘাতের কাছে সে হার মানল।"
+]
+],
+"note": "pull through বেশি গুরুতর অবস্থায়; get over সাধারণ অসুখে।"
+},
+"pat": {
+"rows": [
+[
+"someone + pull through",
+"He will pull through."
+],
+[
+"pull + someone + through",
+"The doctors pulled him through."
+]
+],
+"tip": "Transitive হলে object মাঝখানে।",
+"forms": [
+[
+"Present",
+"pull through"
+],
+[
+"Past",
+"pulled through"
+]
+]
+},
+"err": [
+[
+"He pulled through and died the next day.",
+"He pulled through and recovered fully.",
+"বিরোধ।"
+],
+[
+"pull over through",
+"pull through",
+"শব্দ।"
+]
+],
+"acad": [
+[
+"Timely treatment helped thousands of dengue patients pull through.",
+"সময়মতো চিকিৎসা হাজারো ডেঙ্গুরোগীকে সেরে উঠতে সাহায্য করেছে।"
+],
+[
+"Stimulus packages helped many small firms pull through the pandemic.",
+"প্রণোদনা প্যাকেজ অনেক ছোট প্রতিষ্ঠানকে মহামারি পার হতে সাহায্য করেছে।"
+]
+],
+"test": [
+{
+"q": "The patient is critical but will _____.",
+"o": [
+"pull through",
+"pull down",
+"pull up"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"succumb",
+"survive",
+"recover"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"survive",
+"collapse",
+"give in"
+],
+"a": 0
+}
+],
+"mem": "দড়ি ধরে টেনে (PULL) বিপদের ভেতর দিয়ে (THROUGH) পার করে আনা।"
+},
+"g-put-up": {
+"core": {
+"en": "To stay somewhere temporarily; to give someone a place to stay; also to build, raise, or display.",
+"bn": "অর্থাৎ, (কোথাও) সাময়িকভাবে থাকা; কাউকে থাকতে দেওয়া; আবার নির্মাণ করা, টাঙানো বা তুলে ধরা।"
+},
+"ctx": [
+{
+"ic": "🏨",
+"t": "Staying",
+"tb": "অবস্থান",
+"ex": [
+"Where do you put up in Dhaka?",
+"We put up at a hotel in Sylhet."
+],
+"bn": "ঢাকায় আপনি কোথায় ওঠেন?"
+},
+{
+"ic": "🏠",
+"t": "Hosting",
+"tb": "থাকতে দেওয়া",
+"ex": [
+"My uncle put us up for a week.",
+"Can you put me up tonight?"
+],
+"bn": "চাচা আমাদের এক সপ্তাহ থাকতে দিলেন।"
+},
+{
+"ic": "📌",
+"t": "Building / displaying",
+"tb": "নির্মাণ / টাঙানো",
+"ex": [
+"They put up a new building.",
+"Put up the notice on the board."
+],
+"bn": "নোটিশটা বোর্ডে টাঙিয়ে দাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"put up (at)",
+"(হোটেল/বাড়িতে) ওঠা",
+"hotel"
+],
+[
+"put up with",
+"সহ্য করা",
+"noise"
+],
+[
+"put off",
+"স্থগিত করা",
+"meeting"
+],
+[
+"check out / pull down",
+"ছেড়ে যাওয়া / ভেঙে ফেলা (বিপরীত)",
+"hotel, building"
+]
+],
+"ex": [
+[
+"I can't put up with this heat.",
+"এই গরম সহ্য করতে পারছি না।"
+],
+[
+"The meeting was put off.",
+"সভা স্থগিত হলো।"
+]
+],
+"note": "put up (থাকা) vs put up with (সহ্য করা) — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"put up at + place",
+"put up at a hotel"
+],
+[
+"put + someone + up",
+"put us up"
+],
+[
+"put up + building/notice",
+"put up a poster"
+]
+],
+"tip": "Past: put up।",
+"forms": [
+[
+"Present",
+"put up"
+],
+[
+"Past",
+"put up"
+],
+[
+"Past participle",
+"put up"
+]
+]
+},
+"err": [
+[
+"I can't put up this noise.",
+"I can't put up with this noise.",
+"সহ্য = put up with।"
+],
+[
+"We put up in a hotel at Cox's Bazar.",
+"We put up at a hotel in Cox's Bazar.",
+"hotel-এর আগে at বেশি প্রচলিত।"
+]
+],
+"acad": [
+[
+"Rural students who come to Dhaka for exams often put up with relatives.",
+"পরীক্ষা দিতে ঢাকায় আসা গ্রামের শিক্ষার্থীরা প্রায়ই আত্মীয়ের বাসায় ওঠে।"
+],
+[
+"Unauthorised structures put up on riverbanks block natural water flow.",
+"নদীতীরে নির্মিত অবৈধ স্থাপনা প্রাকৃতিক পানিপ্রবাহ আটকে দেয়।"
+]
+],
+"test": [
+{
+"q": "Where will you _____ in Chattogram?",
+"o": [
+"put up",
+"put up with",
+"put off"
+],
+"a": 0
+},
+{
+"q": "I can't _____ his rudeness.",
+"o": [
+"put up with",
+"put up",
+"put on"
+],
+"a": 0
+},
+{
+"q": "The meeting was _____ till Monday.",
+"o": [
+"put off",
+"put up",
+"put out"
+],
+"a": 0
+}
+],
+"mem": "PUT UP → হোটেলে ব্যাগ তুলে (UP) রাখা মানে সেখানে উঠেছ।"
+},
+"g-run-out-of": {
+"core": {
+"en": "To use all of something so that none is left.",
+"bn": "অর্থাৎ, ফুরিয়ে যাওয়া — কোনো কিছু সব খরচ হয়ে আর অবশিষ্ট না থাকা।"
+},
+"ctx": [
+{
+"ic": "⛽",
+"t": "Fuel",
+"tb": "জ্বালানি",
+"ex": [
+"We ran out of fuel near Cumilla.",
+"The car ran out of petrol."
+],
+"bn": "কুমিল্লার কাছে আমাদের তেল ফুরিয়ে গেল।"
+},
+{
+"ic": "⏰",
+"t": "Time",
+"tb": "সময়",
+"ex": [
+"I ran out of time in the exam.",
+"We're running out of time."
+],
+"bn": "পরীক্ষায় আমার সময় ফুরিয়ে গেল।"
+},
+{
+"ic": "🛒",
+"t": "Supplies",
+"tb": "সরবরাহ",
+"ex": [
+"The shop ran out of rice.",
+"Hospitals ran out of oxygen."
+],
+"bn": "দোকানে চাল ফুরিয়ে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"run out of + noun",
+"(কারও) ফুরিয়ে যাওয়া",
+"fuel, time"
+],
+[
+"run out",
+"(জিনিস) নিজে ফুরানো",
+"Time ran out."
+],
+[
+"use up",
+"সব খরচ করে ফেলা",
+"savings"
+],
+[
+"stock up on / have plenty of",
+"মজুত করা / প্রচুর থাকা (বিপরীত)",
+"food"
+]
+],
+"ex": [
+[
+"Time ran out.",
+"সময় ফুরিয়ে গেল।"
+],
+[
+"Stock up on rice before the flood.",
+"বন্যার আগে চাল মজুত করো।"
+]
+],
+"note": "We ran out of milk (মানুষ subject) = Milk ran out (জিনিস subject)।"
+},
+"pat": {
+"rows": [
+[
+"subject (person) + run out of + noun",
+"We ran out of milk."
+]
+],
+"tip": "Three-word, inseparable।",
+"forms": [
+[
+"Present",
+"run out of"
+],
+[
+"Past",
+"ran out of"
+],
+[
+"Past participle",
+"run out of"
+]
+]
+},
+"err": [
+[
+"We runned out of fuel.",
+"We ran out of fuel.",
+"past form।"
+],
+[
+"We ran out fuel.",
+"We ran out of fuel.",
+"of লাগবে।"
+]
+],
+"acad": [
+[
+"Some upazila hospitals run out of essential medicines before the year ends.",
+"কিছু উপজেলা হাসপাতালে বছর শেষের আগেই প্রয়োজনীয় ওষুধ ফুরিয়ে যায়।"
+],
+[
+"The world is running out of time to limit global warming.",
+"বৈশ্বিক উষ্ণতা সীমিত করার সময় পৃথিবীর হাতে ফুরিয়ে আসছে।"
+]
+],
+"test": [
+{
+"q": "We _____ petrol on the highway.",
+"o": [
+"ran out of",
+"ran into",
+"ran over"
+],
+"a": 0
+},
+{
+"q": "‘Run out of’ means —",
+"o": [
+"have none left",
+"run outside",
+"escape"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"have plenty of",
+"use up",
+"exhaust"
+],
+"a": 0
+}
+],
+"mem": "বোতল থেকে শেষ ফোঁটাও বাইরে (OUT) দৌড়ে (RUN) গেল!"
+},
+"g-run-into": {
+"core": {
+"en": "To meet someone by chance; to crash into something; to encounter problems.",
+"bn": "অর্থাৎ, হঠাৎ দেখা হওয়া; কিছুর সাথে ধাক্কা খাওয়া; সমস্যার মুখে পড়া।"
+},
+"ctx": [
+{
+"ic": "👋",
+"t": "Meeting by chance",
+"tb": "হঠাৎ দেখা",
+"ex": [
+"I ran into my school friend at Farmgate.",
+"Guess who I ran into today!"
+],
+"bn": "ফার্মগেটে স্কুলবন্ধুর সাথে হঠাৎ দেখা।"
+},
+{
+"ic": "🚗",
+"t": "Crashing",
+"tb": "ধাক্কা",
+"ex": [
+"The bus ran into a tree.",
+"He ran into a lamp post."
+],
+"bn": "বাসটি একটি গাছে ধাক্কা খেল।"
+},
+{
+"ic": "⚠️",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"The project ran into financial trouble.",
+"We ran into heavy traffic."
+],
+"bn": "প্রকল্পটি আর্থিক সংকটে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"run into",
+"হঠাৎ দেখা; ধাক্কা",
+"friend, tree"
+],
+[
+"come across",
+"হঠাৎ পাওয়া/দেখা",
+"friend, book"
+],
+[
+"bump into",
+"হঠাৎ দেখা",
+"friend"
+],
+[
+"avoid / steer clear of",
+"এড়িয়ে চলা (বিপরীত)",
+"trouble"
+]
+],
+"ex": [
+[
+"I bumped into my teacher.",
+"শিক্ষকের সাথে হঠাৎ দেখা হলো।"
+]
+],
+"note": "run into = come across = bump into (হঠাৎ দেখা)।"
+},
+"pat": {
+"rows": [
+[
+"run into + someone",
+"ran into an old friend"
+],
+[
+"run into + trouble/difficulties",
+"run into trouble"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"run into"
+],
+[
+"Past",
+"ran into"
+]
+]
+},
+"err": [
+[
+"I ran my friend into.",
+"I ran into my friend.",
+"inseparable।"
+],
+[
+"The project ran into success.",
+"The project ran into difficulties.",
+"সাধারণত সমস্যা।"
+]
+],
+"acad": [
+[
+"Many development projects run into delays because of poor planning.",
+"দুর্বল পরিকল্পনার কারণে অনেক উন্নয়ন প্রকল্প বিলম্বে পড়ে।"
+],
+[
+"Exporters ran into difficulties when shipping costs soared.",
+"জাহাজভাড়া বেড়ে যাওয়ায় রপ্তানিকারকেরা সমস্যায় পড়েন।"
+]
+],
+"test": [
+{
+"q": "I _____ an old classmate at the mall.",
+"o": [
+"ran into",
+"ran out of",
+"ran over"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"bump into",
+"run out",
+"run away"
+],
+"a": 0
+},
+{
+"q": "The firm _____ financial trouble.",
+"o": [
+"ran into",
+"ran off",
+"ran out"
+],
+"a": 0
+}
+],
+"mem": "দৌড়াতে গিয়ে কারও ভেতরে (INTO) ধাক্কা — আরে, তুমি!"
+},
+"g-set-in": {
+"core": {
+"en": "(Of a season, weather, illness or unpleasant condition) to begin and seem likely to continue.",
+"bn": "অর্থাৎ, (ঋতু, আবহাওয়া, রোগ বা খারাপ অবস্থা) শুরু হওয়া এবং চলতে থাকা।"
+},
+"ctx": [
+{
+"ic": "❄️",
+"t": "Seasons",
+"tb": "ঋতু",
+"ex": [
+"Winter has set in early this year.",
+"The monsoon set in late."
+],
+"bn": "এ বছর শীত আগেভাগে পড়েছে।"
+},
+{
+"ic": "🦠",
+"t": "Illness",
+"tb": "রোগ",
+"ex": [
+"Infection set in after the injury.",
+"Weakness set in after the fever."
+],
+"bn": "আঘাতের পর সংক্রমণ দেখা দিল।"
+},
+{
+"ic": "😟",
+"t": "Feelings",
+"tb": "অনুভূতি",
+"ex": [
+"Panic set in when the lights went out.",
+"Boredom set in after an hour."
+],
+"bn": "বাতি চলে গেলে আতঙ্ক ছড়িয়ে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"set in",
+"(ঋতু/রোগ) শুরু হওয়া",
+"winter, infection"
+],
+[
+"set off",
+"যাত্রা শুরু করা",
+"journey"
+],
+[
+"set up",
+"প্রতিষ্ঠা করা",
+"school"
+],
+[
+"end / wear off",
+"শেষ হওয়া/কেটে যাওয়া (বিপরীত)",
+"effect"
+]
+],
+"ex": [
+[
+"The pain wore off.",
+"ব্যথা কমে গেল।"
+]
+],
+"note": "set in / off / up / out / about — পরীক্ষার প্রিয় পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"season/illness/feeling + set in",
+"The rains set in."
+]
+],
+"tip": "Intransitive; object নেয় না।",
+"forms": [
+[
+"Present",
+"set in"
+],
+[
+"Past",
+"set in"
+],
+[
+"Past participle",
+"set in"
+]
+]
+},
+"err": [
+[
+"Winter has setted in.",
+"Winter has set in.",
+"set-এর রূপ বদলায় না।"
+],
+[
+"We set in for Sylhet at dawn.",
+"We set off for Sylhet at dawn.",
+"যাত্রা = set off।"
+]
+],
+"acad": [
+[
+"When the monsoon sets in, low-lying areas face waterlogging.",
+"বর্ষা শুরু হলে নিচু এলাকায় জলাবদ্ধতা দেখা দেয়।"
+],
+[
+"If treatment is delayed, complications may set in.",
+"চিকিৎসা দেরি হলে জটিলতা দেখা দিতে পারে।"
+]
+],
+"test": [
+{
+"q": "Winter has _____ early.",
+"o": [
+"set in",
+"set off",
+"set up"
+],
+"a": 0
+},
+{
+"q": "We _____ for Khulna at 6 a.m.",
+"o": [
+"set off",
+"set in",
+"set up"
+],
+"a": 0
+},
+{
+"q": "‘Set in’ is mostly used for —",
+"o": [
+"seasons and illness",
+"businesses",
+"journeys"
+],
+"a": 0
+}
+],
+"mem": "শীত ঢুকে (IN) বসে গেল — সহজে যাবে না ❄️।"
+},
+"g-set-off": {
+"core": {
+"en": "To start a journey; to cause something to explode or start (an alarm, a reaction).",
+"bn": "অর্থাৎ, যাত্রা শুরু করা; বিস্ফোরণ ঘটানো বা কোনো প্রতিক্রিয়া/অ্যালার্ম চালু করে দেওয়া।"
+},
+"ctx": [
+{
+"ic": "🚌",
+"t": "Journeys",
+"tb": "যাত্রা",
+"ex": [
+"We set off for Cox's Bazar at dawn.",
+"They set off on foot."
+],
+"bn": "ভোরে আমরা কক্সবাজারের উদ্দেশে রওনা দিলাম।"
+},
+{
+"ic": "🎆",
+"t": "Explosions and alarms",
+"tb": "বিস্ফোরণ ও অ্যালার্ম",
+"ex": [
+"Children set off fireworks.",
+"Smoke set off the fire alarm."
+],
+"bn": "ধোঁয়ায় ফায়ার অ্যালার্ম বেজে উঠল।"
+},
+{
+"ic": "⚡",
+"t": "Triggering",
+"tb": "সূত্রপাত",
+"ex": [
+"The price hike set off protests.",
+"His remark set off a debate."
+],
+"bn": "দাম বাড়ায় বিক্ষোভ শুরু হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"set off",
+"রওনা দেওয়া; ঘটিয়ে দেওয়া",
+"journey, alarm"
+],
+[
+"set out",
+"(লক্ষ্য নিয়ে) যাত্রা শুরু",
+"journey, task"
+],
+[
+"start off",
+"শুরু করা",
+"race"
+],
+[
+"arrive / reach",
+"পৌঁছানো (বিপরীত)",
+"destination"
+]
+],
+"ex": [
+[
+"They set out to climb the hill.",
+"তারা পাহাড়ে ওঠার লক্ষ্যে রওনা দিল।"
+]
+],
+"note": "set off FOR + destination।"
+},
+"pat": {
+"rows": [
+[
+"set off (for + place)",
+"set off for Sylhet"
+],
+[
+"set off + alarm/fireworks/protests",
+"set off a chain reaction"
+]
+],
+"tip": "Past: set off।",
+"forms": [
+[
+"Present",
+"set off"
+],
+[
+"Past",
+"set off"
+]
+]
+},
+"err": [
+[
+"We set off to Cox's Bazar.",
+"We set off for Cox's Bazar.",
+"for + গন্তব্য।"
+],
+[
+"We set in for Sylhet.",
+"We set off for Sylhet.",
+"যাত্রা = set off।"
+]
+],
+"acad": [
+[
+"Fuel price hikes can set off a chain of price increases across the economy.",
+"জ্বালানির দাম বাড়লে পুরো অর্থনীতিতে মূল্যবৃদ্ধির শিকল শুরু হতে পারে।"
+],
+[
+"Millions set off for their villages before Eid, straining transport.",
+"ঈদের আগে লাখো মানুষ গ্রামের পথে রওনা দেন, পরিবহনে চাপ বাড়ে।"
+]
+],
+"test": [
+{
+"q": "We _____ for Rangamati early.",
+"o": [
+"set off",
+"set in",
+"set up"
+],
+"a": 0
+},
+{
+"q": "The smoke _____ the alarm.",
+"o": [
+"set off",
+"set in",
+"set by"
+],
+"a": 0
+},
+{
+"q": "They set off _____ Dhaka.",
+"o": [
+"for",
+"to",
+"at"
+],
+"a": 0
+}
+],
+"mem": "SET OFF → জায়গা ছেড়ে (OFF) রওনা 🚌।"
+},
+"g-set-up": {
+"core": {
+"en": "To establish or start an organisation or business; to arrange or prepare equipment.",
+"bn": "অর্থাৎ, প্রতিষ্ঠা করা, স্থাপন করা — প্রতিষ্ঠান বা ব্যবসা শুরু করা; যন্ত্রপাতি বসানো বা ব্যবস্থা করা।"
+},
+"ctx": [
+{
+"ic": "🏫",
+"t": "Institutions",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"They set up a school for street children.",
+"A committee was set up to investigate."
+],
+"bn": "তারা পথশিশুদের জন্য একটি স্কুল প্রতিষ্ঠা করল।"
+},
+{
+"ic": "🏭",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"He set up his own business.",
+"Foreign firms set up factories in EPZs."
+],
+"bn": "বিদেশি প্রতিষ্ঠান ইপিজেডে কারখানা স্থাপন করল।"
+},
+{
+"ic": "💻",
+"t": "Equipment",
+"tb": "যন্ত্র",
+"ex": [
+"Set up the projector before the class.",
+"He set up a new computer."
+],
+"bn": "ক্লাসের আগে প্রজেক্টর বসাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"set up",
+"প্রতিষ্ঠা করা",
+"school, business"
+],
+[
+"establish / found",
+"প্রতিষ্ঠা করা (formal)",
+"university"
+],
+[
+"start up",
+"(নতুন ব্যবসা) শুরু করা",
+"company"
+],
+[
+"shut down / close down",
+"বন্ধ করে দেওয়া (বিপরীত)",
+"factory"
+]
+],
+"ex": [
+[
+"Dhaka University was established in 1921.",
+"ঢাকা বিশ্ববিদ্যালয় ১৯২১ সালে প্রতিষ্ঠিত হয়।"
+],
+[
+"The mill was shut down.",
+"মিলটি বন্ধ করে দেওয়া হলো।"
+]
+],
+"note": "Noun: setup / set-up (ব্যবস্থা)।"
+},
+"pat": {
+"rows": [
+[
+"set up + organisation/business",
+"set up a trust"
+],
+[
+"be set up (to + verb)",
+"set up to investigate"
+]
+],
+"tip": "Separable: set it up।",
+"forms": [
+[
+"Present",
+"set up"
+],
+[
+"Past",
+"set up"
+],
+[
+"Noun",
+"setup"
+]
+]
+},
+"err": [
+[
+"They set off a school.",
+"They set up a school.",
+"প্রতিষ্ঠা = set up।"
+],
+[
+"The factory was setted up.",
+"The factory was set up.",
+"past participle = set।"
+]
+],
+"acad": [
+[
+"Export processing zones were set up to attract foreign investment.",
+"বিদেশি বিনিয়োগ আকর্ষণে রপ্তানি প্রক্রিয়াকরণ অঞ্চল স্থাপন করা হয়।"
+],
+[
+"The government set up a commission to recommend reforms.",
+"সংস্কারের সুপারিশ করতে সরকার একটি কমিশন গঠন করে।"
+]
+],
+"test": [
+{
+"q": "They _____ a hospital in the village.",
+"o": [
+"set up",
+"set in",
+"set off"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"establish",
+"shut down",
+"close"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"shut down",
+"found",
+"start up"
+],
+"a": 0
+}
+],
+"mem": "খুঁটি পুঁতে ওপরে (UP) দাঁড় করানো — নতুন প্রতিষ্ঠান!"
+},
+"g-see-off": {
+"core": {
+"en": "To go to the station, airport etc. to say goodbye to someone who is leaving.",
+"bn": "অর্থাৎ, বিদায় জানাতে যাওয়া — কেউ যাত্রা করলে স্টেশন বা বিমানবন্দরে গিয়ে বিদায় দেওয়া।"
+},
+"ctx": [
+{
+"ic": "✈️",
+"t": "Airport",
+"tb": "বিমানবন্দর",
+"ex": [
+"We went to the airport to see her off.",
+"The whole family saw him off."
+],
+"bn": "আমরা তাকে বিদায় জানাতে বিমানবন্দরে গেলাম।"
+},
+{
+"ic": "🚉",
+"t": "Station",
+"tb": "স্টেশন",
+"ex": [
+"My father saw me off at Kamalapur.",
+"Friends came to see us off."
+],
+"bn": "বাবা কমলাপুরে আমাকে বিদায় দিলেন।"
+},
+{
+"ic": "🛡️",
+"t": "Defeating (informal)",
+"tb": "হারিয়ে দেওয়া",
+"ex": [
+"The team saw off their rivals.",
+"The guard saw off the intruders."
+],
+"bn": "দলটি প্রতিদ্বন্দ্বীদের হারিয়ে দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"see off",
+"বিদায় জানাতে যাওয়া",
+"friend, guest"
+],
+[
+"see through",
+"শেষ পর্যন্ত সম্পন্ন করা",
+"project"
+],
+[
+"see to",
+"দেখভাল করা",
+"arrangements"
+],
+[
+"receive / welcome",
+"অভ্যর্থনা জানানো (বিপরীত)",
+"guest"
+]
+],
+"ex": [
+[
+"We went to the airport to receive him.",
+"আমরা তাকে আনতে বিমানবন্দরে গেলাম।"
+]
+],
+"note": "pronoun মাঝখানে: see her off (✗ see off her)।"
+},
+"pat": {
+"rows": [
+[
+"see + someone + off (at + place)",
+"see him off at the station"
+]
+],
+"tip": "Separable; pronoun মাঝখানে বাধ্যতামূলক।",
+"forms": [
+[
+"Present",
+"see off"
+],
+[
+"Past",
+"saw off"
+],
+[
+"Past participle",
+"seen off"
+]
+]
+},
+"err": [
+[
+"We went to see off her.",
+"We went to see her off.",
+"pronoun মাঝখানে।"
+],
+[
+"We went to see her off and welcomed her home.",
+"We went to receive her and welcomed her home.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Families crowd airports to see off migrant workers bound for the Gulf.",
+"উপসাগরীয় দেশগামী প্রবাসী শ্রমিকদের বিদায় জানাতে পরিবারগুলো বিমানবন্দরে ভিড় করে।"
+],
+[
+"The nation saw off its peacekeepers with pride.",
+"জাতি গর্বের সাথে শান্তিরক্ষীদের বিদায় জানাল।"
+]
+],
+"test": [
+{
+"q": "We went to the station to _____.",
+"o": [
+"see him off",
+"see off him",
+"see him through"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"receive",
+"say goodbye",
+"farewell"
+],
+"a": 0
+},
+{
+"q": "Past form:",
+"o": [
+"saw off",
+"seed off",
+"seen off him"
+],
+"a": 0
+}
+],
+"mem": "হাত নেড়ে দূরে (OFF) চলে যেতে দেখা 👋✈️।"
+},
+"g-take-off": {
+"core": {
+"en": "(Of a plane) to leave the ground; to remove clothing; to become suddenly successful; to take time off work.",
+"bn": "অর্থাৎ, (বিমান) উড্ডয়ন করা; (পোশাক) খুলে ফেলা; হঠাৎ জনপ্রিয়/সফল হওয়া; ছুটি নেওয়া।"
+},
+"ctx": [
+{
+"ic": "✈️",
+"t": "Planes",
+"tb": "বিমান",
+"ex": [
+"The plane could not take off because of dense fog.",
+"Our flight took off on time."
+],
+"bn": "ঘন কুয়াশায় বিমানটি উড্ডয়ন করতে পারল না।"
+},
+{
+"ic": "👞",
+"t": "Clothes",
+"tb": "পোশাক",
+"ex": [
+"Take off your shoes before entering.",
+"He took off his coat."
+],
+"bn": "ঢোকার আগে জুতা খুলে নাও।"
+},
+{
+"ic": "📈",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"Her career took off after the film.",
+"Online shopping took off during the pandemic."
+],
+"bn": "মহামারিতে অনলাইন কেনাকাটা হঠাৎ জনপ্রিয় হয়ে উঠল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"take off",
+"উড্ডয়ন; খুলে ফেলা",
+"plane, shoes"
+],
+[
+"put on",
+"পরা (বিপরীত — পোশাক)",
+"shirt"
+],
+[
+"land / touch down",
+"অবতরণ করা (বিপরীত — বিমান)",
+"plane"
+],
+[
+"take up",
+"শুরু করা; দখল করা",
+"hobby, space"
+]
+],
+"ex": [
+[
+"Put on your helmet.",
+"হেলমেট পরো।"
+],
+[
+"The plane landed safely.",
+"বিমানটি নিরাপদে অবতরণ করল।"
+]
+],
+"note": "take off ↔ land (বিমান); take off ↔ put on (পোশাক)। Noun: take-off।"
+},
+"pat": {
+"rows": [
+[
+"plane + take off",
+"The plane took off."
+],
+[
+"take off + clothes / take it off",
+"take off your cap"
+],
+[
+"take + time + off",
+"take a day off"
+]
+],
+"tip": "পোশাক অর্থে separable।",
+"forms": [
+[
+"Present",
+"take off"
+],
+[
+"Past",
+"took off"
+],
+[
+"Past participle",
+"taken off"
+]
+]
+},
+"err": [
+[
+"Take off your shoes on (to wear them).",
+"Put on your shoes.",
+"পরা = put on।"
+],
+[
+"The plane took off at the runway and landed in the sky.",
+"The plane took off from the runway.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"E-commerce took off in Bangladesh as mobile internet spread.",
+"মোবাইল ইন্টারনেট ছড়ানোর সাথে বাংলাদেশে ই-কমার্স হঠাৎ বেড়ে যায়।"
+],
+[
+"Dense winter fog often prevents flights from taking off on time.",
+"শীতের ঘন কুয়াশা প্রায়ই সময়মতো বিমান উড্ডয়নে বাধা দেয়।"
+]
+],
+"test": [
+{
+"q": "The plane _____ at 9 a.m.",
+"o": [
+"took off",
+"took up",
+"took in"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘take off your shoes’:",
+"o": [
+"put on your shoes",
+"take up your shoes",
+"put off your shoes"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘the plane took off’:",
+"o": [
+"the plane landed",
+"the plane flew",
+"the plane rose"
+],
+"a": 0
+}
+],
+"mem": "বিমান মাটি ছেড়ে (OFF) উড়ে গেল 🛫; জুতাও পা ছেড়ে (OFF)!"
+},
+"g-take-up": {
+"core": {
+"en": "To fill or use time or space; to start a new hobby or job; to accept an offer; to deal with a matter.",
+"bn": "অর্থাৎ, (সময়/জায়গা) দখল করা; নতুন শখ বা কাজ শুরু করা; প্রস্তাব গ্রহণ করা; কোনো বিষয় হাতে নেওয়া।"
+},
+"ctx": [
+{
+"ic": "⏳",
+"t": "Time and space",
+"tb": "সময় ও জায়গা",
+"ex": [
+"Extra-curricular activities have taken up a lot of my time.",
+"The sofa takes up too much space."
+],
+"bn": "সহপাঠ কার্যক্রম আমার অনেক সময় নিয়েছে।"
+},
+{
+"ic": "🎸",
+"t": "New hobbies",
+"tb": "নতুন শখ",
+"ex": [
+"She took up painting after retirement.",
+"He took up gardening."
+],
+"bn": "অবসরের পর তিনি ছবি আঁকা শুরু করলেন।"
+},
+{
+"ic": "📋",
+"t": "Issues and offers",
+"tb": "বিষয় ও প্রস্তাব",
+"ex": [
+"The committee will take up the matter next week.",
+"He took up the job offer."
+],
+"bn": "কমিটি আগামী সপ্তাহে বিষয়টি নিয়ে আলোচনা করবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"take up",
+"দখল করা; শুরু করা",
+"time, hobby"
+],
+[
+"occupy",
+"দখল করা",
+"seat, space"
+],
+[
+"begin / start",
+"শুরু করা",
+"course"
+],
+[
+"give up",
+"ছেড়ে দেওয়া (বিপরীত)",
+"hobby"
+]
+],
+"ex": [
+[
+"He gave up smoking.",
+"সে ধূমপান ছেড়ে দিল।"
+]
+],
+"note": "take up (শুরু) ↔ give up (ছাড়া) — পরীক্ষার জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"take up + time/space",
+"take up room"
+],
+[
+"take up + hobby/job",
+"take up yoga"
+],
+[
+"take up + issue (with + someone)",
+"take it up with the manager"
+]
+],
+"tip": "Separable: take it up।",
+"forms": [
+[
+"Present",
+"take up"
+],
+[
+"Past",
+"took up"
+],
+[
+"Past participle",
+"taken up"
+]
+]
+},
+"err": [
+[
+"He took off painting as a hobby.",
+"He took up painting as a hobby.",
+"শুরু = take up।"
+],
+[
+"The table takes up much spaces.",
+"The table takes up a lot of space.",
+"uncountable।"
+]
+],
+"acad": [
+[
+"Long commutes in Dhaka take up hours of productive time every day.",
+"ঢাকায় দীর্ঘ যাতায়াত প্রতিদিন কয়েক ঘণ্টা কর্মঘণ্টা কেড়ে নেয়।"
+],
+[
+"Parliament should take up the issue of road safety seriously.",
+"সংসদের উচিত সড়ক নিরাপত্তার বিষয়টি গুরুত্বের সাথে হাতে নেওয়া।"
+]
+],
+"test": [
+{
+"q": "Homework _____ most of my evening.",
+"o": [
+"takes up",
+"takes off",
+"takes in"
+],
+"a": 0
+},
+{
+"q": "She _____ swimming last year.",
+"o": [
+"took up",
+"took off",
+"took after"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘take up a hobby’:",
+"o": [
+"give up a hobby",
+"start a hobby",
+"enjoy a hobby"
+],
+"a": 0
+}
+],
+"mem": "নতুন শখ হাতে তুলে (UP) নেওয়া 🎨; সময়ও তুলে নেয়।"
+},
+"g-turn-down": {
+"core": {
+"en": "To refuse or reject an offer, request or person; to reduce the volume, heat or power.",
+"bn": "অর্থাৎ, প্রত্যাখ্যান করা (প্রস্তাব, অনুরোধ); (আওয়াজ, তাপ) কমানো।"
+},
+"ctx": [
+{
+"ic": "📄",
+"t": "Proposals",
+"tb": "প্রস্তাব",
+"ex": [
+"The director turned down the proposal.",
+"She turned down the job offer."
+],
+"bn": "পরিচালক প্রস্তাবটি প্রত্যাখ্যান করলেন।"
+},
+{
+"ic": "🙅",
+"t": "Requests",
+"tb": "অনুরোধ",
+"ex": [
+"The bank turned down his loan application.",
+"They turned down our invitation."
+],
+"bn": "ব্যাংক তার ঋণের আবেদন নাকচ করল।"
+},
+{
+"ic": "🔉",
+"t": "Volume",
+"tb": "আওয়াজ",
+"ex": [
+"Please turn down the music.",
+"Turn down the gas."
+],
+"bn": "গানের আওয়াজটা একটু কমাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"turn down",
+"প্রত্যাখ্যান; কমানো",
+"offer, volume"
+],
+[
+"reject",
+"প্রত্যাখ্যান করা",
+"application"
+],
+[
+"decline",
+"বিনয়ের সাথে প্রত্যাখ্যান",
+"invitation"
+],
+[
+"accept / turn up (volume)",
+"গ্রহণ করা / বাড়ানো (বিপরীত)",
+"offer, music"
+]
+],
+"ex": [
+[
+"She declined the invitation politely.",
+"সে বিনয়ের সাথে আমন্ত্রণ ফিরিয়ে দিল।"
+]
+],
+"note": "turn down ↔ turn up (আওয়াজ); turn down ↔ accept (প্রস্তাব)।"
+},
+"pat": {
+"rows": [
+[
+"turn down + offer/request",
+"turn down the offer"
+],
+[
+"turn + it + down",
+"turn it down"
+]
+],
+"tip": "Separable।",
+"forms": [
+[
+"Present",
+"turn down"
+],
+[
+"Past",
+"turned down"
+]
+]
+},
+"err": [
+[
+"Turn down it.",
+"Turn it down.",
+"pronoun মাঝখানে।"
+],
+[
+"He turned down the offer happily and joined the next day.",
+"He accepted the offer happily and joined the next day.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Banks often turn down loan applications from women entrepreneurs lacking collateral.",
+"জামানত না থাকায় ব্যাংক প্রায়ই নারী উদ্যোক্তাদের ঋণ আবেদন নাকচ করে।"
+],
+[
+"The government turned down proposals that threatened forest land.",
+"বনভূমির জন্য হুমকিস্বরূপ প্রস্তাবগুলো সরকার প্রত্যাখ্যান করে।"
+]
+],
+"test": [
+{
+"q": "He _____ the job offer.",
+"o": [
+"turned down",
+"turned up",
+"turned on"
+],
+"a": 0
+},
+{
+"q": "Please _____ the volume; it's too loud.",
+"o": [
+"turn down",
+"turn up",
+"turn in"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"reject",
+"accept",
+"welcome"
+],
+"a": 0
+}
+],
+"mem": "বুড়ো আঙুল নিচে (DOWN) 👎 — ‘না!’"
+},
+"g-turn-up": {
+"core": {
+"en": "To arrive or appear, often unexpectedly; to be found; to increase volume or heat.",
+"bn": "অর্থাৎ, উপস্থিত হওয়া (প্রায়ই হঠাৎ); হারানো জিনিস খুঁজে পাওয়া; (আওয়াজ/তাপ) বাড়ানো।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Attendance",
+"tb": "উপস্থিতি",
+"ex": [
+"Only half the candidates turned up for the viva.",
+"He turned up late as usual."
+],
+"bn": "ভাইভায় মাত্র অর্ধেক প্রার্থী উপস্থিত হলো।"
+},
+{
+"ic": "🔑",
+"t": "Lost things",
+"tb": "হারানো জিনিস",
+"ex": [
+"My lost wallet turned up in the car.",
+"Don't worry; it will turn up."
+],
+"bn": "হারানো মানিব্যাগটা গাড়িতে পাওয়া গেল।"
+},
+{
+"ic": "🔊",
+"t": "Volume",
+"tb": "আওয়াজ",
+"ex": [
+"Turn up the radio for the news.",
+"Turn up the heat."
+],
+"bn": "খবরের জন্য রেডিওর আওয়াজ বাড়াও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"turn up",
+"উপস্থিত হওয়া; বাড়ানো",
+"guest, volume"
+],
+[
+"show up",
+"হাজির হওয়া",
+"meeting"
+],
+[
+"appear",
+"হাজির হওয়া",
+"witness"
+],
+[
+"stay away / turn down",
+"অনুপস্থিত থাকা / কমানো (বিপরীত)",
+"meeting, volume"
+]
+],
+"ex": [
+[
+"He didn't show up for work.",
+"সে কাজে আসেনি।"
+]
+],
+"note": "Noun: turnout (উপস্থিতির হার — voter turnout)।"
+},
+"pat": {
+"rows": [
+[
+"turn up (for/at + event)",
+"turn up for the exam"
+],
+[
+"turn up + volume / turn it up",
+"turn it up"
+]
+],
+"tip": "উপস্থিত অর্থে intransitive।",
+"forms": [
+[
+"Present",
+"turn up"
+],
+[
+"Past",
+"turned up"
+],
+[
+"Noun",
+"turnout"
+]
+]
+},
+"err": [
+[
+"Few people turned on for the meeting.",
+"Few people turned up for the meeting.",
+"উপস্থিত = turn up।"
+],
+[
+"He turned up absent.",
+"He didn't turn up.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Voter turnout drops when people lose faith in the electoral process.",
+"নির্বাচনী প্রক্রিয়ায় আস্থা হারালে ভোটার উপস্থিতি কমে যায়।"
+],
+[
+"Thousands turned up to donate blood after the accident.",
+"দুর্ঘটনার পর হাজারো মানুষ রক্ত দিতে হাজির হলো।"
+]
+],
+"test": [
+{
+"q": "Only ten students _____ for the class.",
+"o": [
+"turned up",
+"turned down",
+"turned off"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"show up",
+"stay away",
+"leave"
+],
+"a": 0
+},
+{
+"q": "The noun ‘turnout’ means —",
+"o": [
+"number attending",
+"a road turn",
+"a refusal"
+],
+"a": 0
+}
+],
+"mem": "দরজায় হঠাৎ মুখ দেখা গেল (UP) — ‘এই যে আমি!’"
+},
+"g-turn-on": {
+"core": {
+"en": "To start a machine or light by pressing a switch; also, to suddenly attack someone.",
+"bn": "অর্থাৎ, (সুইচ) চালু করা — যন্ত্র বা বাতি চালানো; আবার হঠাৎ কারও ওপর চড়াও হওয়া।"
+},
+"ctx": [
+{
+"ic": "🌀",
+"t": "Machines",
+"tb": "যন্ত্র",
+"ex": [
+"Turn on the fan; it is very hot.",
+"She turned on the computer."
+],
+"bn": "ফ্যানটা চালু করো, খুব গরম।"
+},
+{
+"ic": "💡",
+"t": "Lights and taps",
+"tb": "বাতি ও কল",
+"ex": [
+"Turn on the light.",
+"Who turned on the tap?"
+],
+"bn": "বাতিটা জ্বালাও।"
+},
+{
+"ic": "🐕",
+"t": "Attack",
+"tb": "আক্রমণ",
+"ex": [
+"The dog suddenly turned on its owner.",
+"The crowd turned on the speaker."
+],
+"bn": "কুকুরটা হঠাৎ মালিকের ওপর চড়াও হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"turn on",
+"চালু করা",
+"fan, light"
+],
+[
+"switch on",
+"চালু করা",
+"TV"
+],
+[
+"turn off / switch off",
+"বন্ধ করা (বিপরীত)",
+"fan"
+],
+[
+"go on / come on",
+"(নিজে) জ্বলে ওঠা",
+"lights"
+]
+],
+"ex": [
+[
+"Turn off the lights when you leave.",
+"বের হওয়ার সময় বাতি নিভিয়ে যাও।"
+]
+],
+"note": "turn on ↔ turn off — খুব সহজ কিন্তু পরীক্ষায় আসে।"
+},
+"pat": {
+"rows": [
+[
+"turn on + device / turn it on",
+"turn on the TV"
+],
+[
+"turn on + someone (attack)",
+"turned on him"
+]
+],
+"tip": "চালু অর্থে separable; আক্রমণ অর্থে inseparable।",
+"forms": [
+[
+"Present",
+"turn on"
+],
+[
+"Past",
+"turned on"
+]
+]
+},
+"err": [
+[
+"Turn on it.",
+"Turn it on.",
+"pronoun মাঝখানে।"
+],
+[
+"Turn on the fan to stop it.",
+"Turn off the fan to stop it.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Smart meters encourage households to turn on appliances only when needed.",
+"স্মার্ট মিটার পরিবারকে শুধু প্রয়োজনে যন্ত্র চালু করতে উৎসাহিত করে।"
+],
+[
+"Citizens were asked not to turn on air conditioners below 25°C.",
+"নাগরিকদের ২৫ ডিগ্রির নিচে এসি না চালানোর অনুরোধ করা হয়।"
+]
+],
+"test": [
+{
+"q": "_____ the light; it's dark.",
+"o": [
+"Turn on",
+"Turn off",
+"Turn down"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"turn off",
+"switch on",
+"put on"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"Turn it on.",
+"Turn on it.",
+"Turn it to on."
+],
+"a": 0
+}
+],
+"mem": "সুইচ ON 🔛 — ফ্যান ঘোরে।"
+},
+"g-cast-off": {
+"core": {
+"en": "To get rid of or abandon something or someone no longer wanted; (of a boat) to untie and set off.",
+"bn": "অর্থাৎ, পরিত্যাগ করা, ঝেড়ে ফেলা — অপ্রয়োজনীয় কিছু বা কাউকে ত্যাগ করা; নৌকার দড়ি খুলে যাত্রা শুরু করা।"
+},
+"ctx": [
+{
+"ic": "👥",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"After becoming rich he cast off his old friends.",
+"She cast off those who had helped her."
+],
+"bn": "ধনী হয়ে সে পুরোনো বন্ধুদের ত্যাগ করল।"
+},
+{
+"ic": "🧥",
+"t": "Things and habits",
+"tb": "জিনিস ও অভ্যাস",
+"ex": [
+"Cast off old clothes for the poor.",
+"The nation cast off colonial rule."
+],
+"bn": "জাতি ঔপনিবেশিক শাসন ঝেড়ে ফেলল।"
+},
+{
+"ic": "⛵",
+"t": "Boats",
+"tb": "নৌকা",
+"ex": [
+"The boatmen cast off at dawn.",
+"Cast off the ropes!"
+],
+"bn": "মাঝিরা ভোরে নৌকা ছাড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cast off",
+"পরিত্যাগ করা",
+"friends, rule"
+],
+[
+"throw away",
+"ফেলে দেওয়া",
+"rubbish"
+],
+[
+"abandon",
+"পরিত্যাগ করা",
+"car, child"
+],
+[
+"keep / retain / cherish",
+"রেখে দেওয়া, লালন করা (বিপরীত)",
+"friendship"
+]
+],
+"ex": [
+[
+"We cherish old friendships.",
+"আমরা পুরোনো বন্ধুত্ব লালন করি।"
+]
+],
+"note": "Noun/adj: cast-offs (পুরোনো ফেলে দেওয়া পোশাক)।"
+},
+"pat": {
+"rows": [
+[
+"cast off + someone/something",
+"cast off old habits"
+]
+],
+"tip": "cast-এর তিন রূপই cast।",
+"forms": [
+[
+"Present",
+"cast off"
+],
+[
+"Past",
+"cast off"
+],
+[
+"Past participle",
+"cast off"
+]
+]
+},
+"err": [
+[
+"He casted off his friends.",
+"He cast off his friends.",
+"past = cast।"
+],
+[
+"She cast off her friends and kept them close.",
+"She cast off her friends and ignored them.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Bangladesh cast off decades of exploitation to emerge as an independent nation.",
+"বাংলাদেশ কয়েক দশকের শোষণ ঝেড়ে ফেলে স্বাধীন জাতি হিসেবে আত্মপ্রকাশ করে।"
+],
+[
+"Societies must cast off harmful practices like child marriage.",
+"সমাজকে বাল্যবিবাহের মতো ক্ষতিকর প্রথা ঝেড়ে ফেলতে হবে।"
+]
+],
+"test": [
+{
+"q": "He _____ his old friends after becoming famous.",
+"o": [
+"cast off",
+"cast in",
+"cast up"
+],
+"a": 0
+},
+{
+"q": "Past form of ‘cast’:",
+"o": [
+"cast",
+"casted",
+"custed"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"cherish",
+"abandon",
+"discard"
+],
+"a": 0
+}
+],
+"mem": "সাপের খোলস খসে পড়া (CAST OFF) — পুরোনো সব ঝেড়ে ফেলা।"
+},
+"g-bounce-back": {
+"core": {
+"en": "To recover quickly after a difficulty, failure or illness.",
+"bn": "অর্থাৎ, (ব্যর্থতা বা সংকট থেকে) দ্রুত ঘুরে দাঁড়ানো।"
+},
+"ctx": [
+{
+"ic": "🏏",
+"t": "Sports",
+"tb": "খেলা",
+"ex": [
+"The team bounced back with a big victory.",
+"She bounced back after losing the first set."
+],
+"bn": "দলটি বড় জয় দিয়ে ঘুরে দাঁড়াল।"
+},
+{
+"ic": "📈",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"The economy bounced back after the pandemic.",
+"Exports bounced back strongly."
+],
+"bn": "মহামারির পর অর্থনীতি ঘুরে দাঁড়াল।"
+},
+{
+"ic": "💪",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"He bounced back from failure.",
+"Children bounce back quickly from illness."
+],
+"bn": "শিশুরা অসুখ থেকে দ্রুত সেরে ওঠে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bounce back",
+"দ্রুত ঘুরে দাঁড়ানো",
+"team, economy"
+],
+[
+"recover",
+"সেরে ওঠা",
+"patient, market"
+],
+[
+"rebound",
+"ঘুরে দাঁড়ানো",
+"prices"
+],
+[
+"collapse / slump",
+"ভেঙে পড়া (বিপরীত)",
+"market"
+]
+],
+"ex": [
+[
+"Prices rebounded last month.",
+"গত মাসে দাম আবার বাড়ল।"
+]
+],
+"note": "adjective: resilient (দ্রুত ঘুরে দাঁড়াতে পারে এমন)।"
+},
+"pat": {
+"rows": [
+[
+"bounce back (from + noun)",
+"bounce back from defeat"
+]
+],
+"tip": "Intransitive।",
+"forms": [
+[
+"Present",
+"bounce back"
+],
+[
+"Past",
+"bounced back"
+]
+]
+},
+"err": [
+[
+"They bounced back and lost even worse.",
+"They bounced back and won.",
+"বিরোধ।"
+],
+[
+"bounce back of the defeat",
+"bounce back from the defeat",
+"from।"
+]
+],
+"acad": [
+[
+"Resilient communities bounce back faster after cyclones.",
+"সহনশীল জনগোষ্ঠী ঘূর্ণিঝড়ের পর দ্রুত ঘুরে দাঁড়ায়।"
+],
+[
+"Remittance inflows helped the economy bounce back from the downturn.",
+"রেমিট্যান্স প্রবাহ অর্থনীতিকে মন্দা থেকে ঘুরে দাঁড়াতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "After the loss, the team _____ strongly.",
+"o": [
+"bounced back",
+"bounced off",
+"broke down"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"rebound",
+"collapse",
+"slump"
+],
+"a": 0
+},
+{
+"q": "He bounced back _____ his illness.",
+"o": [
+"from",
+"of",
+"with"
+],
+"a": 0
+}
+],
+"mem": "বল মাটিতে পড়ে আবার লাফিয়ে ফিরে আসে (BOUNCE BACK) 🏀।"
+},
+"g-see-through": {
+"core": {
+"en": "To continue with a task until it is finished; to recognise that someone is lying or trying to deceive.",
+"bn": "অর্থাৎ, শেষ পর্যন্ত সম্পন্ন করা (see something through); কারও ছলনা ধরে ফেলা (see through someone)।"
+},
+"ctx": [
+{
+"ic": "🏗️",
+"t": "Finishing",
+"tb": "শেষ করা",
+"ex": [
+"The manager promised to see the project through.",
+"She saw the reform through despite opposition."
+],
+"bn": "ব্যবস্থাপক প্রকল্পটি শেষ পর্যন্ত সম্পন্ন করার প্রতিশ্রুতি দিলেন।"
+},
+{
+"ic": "🕵️",
+"t": "Detecting lies",
+"tb": "ছলনা ধরা",
+"ex": [
+"I saw through his excuse at once.",
+"Voters can see through false promises."
+],
+"bn": "তার অজুহাত আমি সঙ্গে সঙ্গে ধরে ফেললাম।"
+},
+{
+"ic": "🤝",
+"t": "Support",
+"tb": "পাশে থাকা",
+"ex": [
+"His savings saw him through the crisis.",
+"Friends saw her through hard times."
+],
+"bn": "সঞ্চয় তাকে সংকট পার করাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"see through (a lie)",
+"ছলনা ধরে ফেলা",
+"excuse, trick"
+],
+[
+"see something through",
+"শেষ পর্যন্ত চালানো",
+"project"
+],
+[
+"see off",
+"বিদায় দেওয়া",
+"friend"
+],
+[
+"be taken in / abandon",
+"প্রতারিত হওয়া / মাঝপথে ছেড়ে দেওয়া (বিপরীত)",
+"trick, project"
+]
+],
+"ex": [
+[
+"Many were taken in by the scam.",
+"অনেকে প্রতারণার ফাঁদে পড়ল।"
+]
+],
+"note": "see through him (ধরে ফেলা) vs see it through (শেষ করা) — object-এর অবস্থান অর্থ বদলায়।"
+},
+"pat": {
+"rows": [
+[
+"see through + someone/lie",
+"see through the trick"
+],
+[
+"see + task + through",
+"see the plan through"
+]
+],
+"tip": "শেষ করা অর্থে object মাঝখানে।",
+"forms": [
+[
+"Present",
+"see through"
+],
+[
+"Past",
+"saw through"
+],
+[
+"Past participle",
+"seen through"
+]
+]
+},
+"err": [
+[
+"He saw through the project and abandoned it halfway.",
+"He saw the project through to the end.",
+"বিরোধ।"
+],
+[
+"I seed through his lie.",
+"I saw through his lie.",
+"past form।"
+]
+],
+"acad": [
+[
+"Reforms succeed only when leaders have the will to see them through.",
+"নেতাদের শেষ পর্যন্ত চালিয়ে নেওয়ার সদিচ্ছা থাকলেই সংস্কার সফল হয়।"
+],
+[
+"Informed citizens can see through propaganda.",
+"সচেতন নাগরিকেরা প্রোপাগান্ডা ধরে ফেলতে পারেন।"
+]
+],
+"test": [
+{
+"q": "I _____ his lies immediately.",
+"o": [
+"saw through",
+"saw off",
+"saw to"
+],
+"a": 0
+},
+{
+"q": "She promised to see the project _____.",
+"o": [
+"through",
+"off",
+"out of"
+],
+"a": 0
+},
+{
+"q": "Opposite of ‘see through a trick’:",
+"o": [
+"be taken in",
+"detect",
+"expose"
+],
+"a": 0
+}
+],
+"mem": "কাচের মতো স্বচ্ছ — মিথ্যার ভেতর দিয়ে (THROUGH) দেখে ফেলা 🔍।"
+},
+"g-deal-in": {
+"core": {
+"en": "To buy and sell a particular type of goods as a business.",
+"bn": "অর্থাৎ, (কোনো পণ্যের) ব্যবসা করা।"
+},
+"ctx": [
+{
+"ic": "💎",
+"t": "Trade",
+"tb": "ব্যবসা",
+"ex": [
+"Mr. Akash deals in pearls.",
+"The shop deals in electronic goods."
+],
+"bn": "আকাশ সাহেব মুক্তার ব্যবসা করেন।"
+},
+{
+"ic": "🌾",
+"t": "Agriculture",
+"tb": "কৃষিপণ্য",
+"ex": [
+"He deals in rice and jute.",
+"Many traders deal in fertiliser."
+],
+"bn": "তিনি চাল ও পাটের ব্যবসা করেন।"
+},
+{
+"ic": "🚫",
+"t": "Illegal trade",
+"tb": "অবৈধ ব্যবসা",
+"ex": [
+"The gang dealt in smuggled goods.",
+"Dealing in endangered wildlife is illegal."
+],
+"bn": "বিপন্ন বন্যপ্রাণীর ব্যবসা অবৈধ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deal in",
+"(পণ্যের) ব্যবসা করা",
+"pearls, rice"
+],
+[
+"deal with",
+"মোকাবিলা করা; আলোচনা করা",
+"problem, topic"
+],
+[
+"trade in",
+"ব্যবসা করা",
+"goods"
+],
+[
+"deal out",
+"বণ্টন করা",
+"cards, punishment"
+]
+],
+"ex": [
+[
+"The book deals with poverty.",
+"বইটি দারিদ্র্য নিয়ে আলোচনা করে।"
+]
+],
+"note": "deal IN (ব্যবসা) vs deal WITH (মোকাবিলা/আলোচনা) — BCS-এর ক্লাসিক প্রশ্ন।"
+},
+"pat": {
+"rows": [
+[
+"deal in + goods",
+"deal in timber"
+]
+],
+"tip": "Past: dealt in (উচ্চারণ ‘ডেল্ট’)।",
+"forms": [
+[
+"Present",
+"deal in"
+],
+[
+"Past",
+"dealt in"
+]
+]
+},
+"err": [
+[
+"He deals with jute (meaning trades).",
+"He deals in jute.",
+"ব্যবসা = deal in।"
+],
+[
+"He dealed in rice.",
+"He dealt in rice.",
+"past form।"
+]
+],
+"acad": [
+[
+"Traders who deal in essential goods should not be allowed to form syndicates.",
+"নিত্যপণ্যের ব্যবসায়ীদের সিন্ডিকেট গড়তে দেওয়া উচিত নয়।"
+],
+[
+"Strict laws punish those who deal in counterfeit medicines.",
+"নকল ওষুধের ব্যবসায়ীদের কঠোর আইনে শাস্তি দেওয়া হয়।"
+]
+],
+"test": [
+{
+"q": "He _____ garments.",
+"o": [
+"deals in",
+"deals with",
+"deals out"
+],
+"a": 0
+},
+{
+"q": "The chapter _____ the Mughal period.",
+"o": [
+"deals with",
+"deals in",
+"deals at"
+],
+"a": 0
+},
+{
+"q": "Past form:",
+"o": [
+"dealt in",
+"dealed in",
+"dealing in"
+],
+"a": 0
+}
+],
+"mem": "দোকানের ভেতরে (IN) পণ্য — ব্যবসা = DEAL IN 🏪।"
+},
+"g-deal-with": {
+"core": {
+"en": "To take action to solve a problem; to handle someone; (of a book, film) to be about a subject.",
+"bn": "অর্থাৎ, (সমস্যা) মোকাবিলা করা; কারও সাথে আচরণ বা লেনদেন করা; (বই/চলচ্চিত্র) কোনো বিষয় নিয়ে আলোচনা করা।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Topics",
+"tb": "বিষয়বস্তু",
+"ex": [
+"The book deals with the history of Bengal.",
+"The film deals with child labour."
+],
+"bn": "বইটি বাংলার ইতিহাস নিয়ে আলোচনা করে।"
+},
+{
+"ic": "🛠️",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"The government must deal with inflation.",
+"How do you deal with stress?"
+],
+"bn": "সরকারকে মূল্যস্ফীতি মোকাবিলা করতে হবে।"
+},
+{
+"ic": "👥",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"She deals with customers every day.",
+"He is difficult to deal with."
+],
+"bn": "সে প্রতিদিন গ্রাহকদের সামলায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deal with",
+"মোকাবিলা; আলোচনা করা",
+"problem, topic"
+],
+[
+"cope with",
+"সামলে নেওয়া",
+"pressure"
+],
+[
+"tackle",
+"সমাধানে হাত দেওয়া",
+"corruption"
+],
+[
+"ignore / neglect",
+"উপেক্ষা করা (বিপরীত)",
+"problem"
+]
+],
+"ex": [
+[
+"We must tackle corruption.",
+"আমাদের দুর্নীতি মোকাবিলা করতে হবে।"
+]
+],
+"note": "deal with (মোকাবিলা) vs deal in (ব্যবসা)।"
+},
+"pat": {
+"rows": [
+[
+"deal with + problem/person/topic",
+"deal with complaints"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"deal with"
+],
+[
+"Past",
+"dealt with"
+]
+]
+},
+"err": [
+[
+"The book deals in history.",
+"The book deals with history.",
+"বিষয় = deal with।"
+],
+[
+"We must deal the problem.",
+"We must deal with the problem.",
+"with লাগবে।"
+]
+],
+"acad": [
+[
+"Local governments need more resources to deal with urban waste.",
+"শহুরে বর্জ্য মোকাবিলায় স্থানীয় সরকারের আরও সম্পদ দরকার।"
+],
+[
+"This essay deals with the causes and effects of climate migration.",
+"এই রচনাটি জলবায়ু-অভিবাসনের কারণ ও প্রভাব নিয়ে আলোচনা করে।"
+]
+],
+"test": [
+{
+"q": "The novel _____ rural poverty.",
+"o": [
+"deals with",
+"deals in",
+"deals out"
+],
+"a": 0
+},
+{
+"q": "We must _____ this problem quickly.",
+"o": [
+"deal with",
+"deal in",
+"deal at"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"tackle",
+"ignore",
+"neglect"
+],
+"a": 0
+}
+],
+"mem": "সমস্যার সাথে (WITH) হাতাহাতি — মোকাবিলা!"
+},
+"g-get-rid-of": {
+"core": {
+"en": "To make yourself free of something or someone unwanted; to remove or throw away.",
+"bn": "অর্থাৎ, রেহাই পাওয়া, মুক্ত হওয়া — অবাঞ্ছিত কিছু বা কাউকে দূর করা বা ফেলে দেওয়া।"
+},
+"ctx": [
+{
+"ic": "🚭",
+"t": "Habits",
+"tb": "অভ্যাস",
+"ex": [
+"It is hard to get rid of a bad habit.",
+"He got rid of his smoking habit."
+],
+"bn": "খারাপ অভ্যাস থেকে মুক্তি পাওয়া কঠিন।"
+},
+{
+"ic": "🦟",
+"t": "Pests and problems",
+"tb": "উপদ্রব ও সমস্যা",
+"ex": [
+"How can we get rid of mosquitoes?",
+"We must get rid of corruption."
+],
+"bn": "মশা থেকে কীভাবে রেহাই পাব?"
+},
+{
+"ic": "🗑️",
+"t": "Things",
+"tb": "জিনিস",
+"ex": [
+"Get rid of old newspapers.",
+"They got rid of the broken furniture."
+],
+"bn": "পুরোনো খবরের কাগজগুলো ফেলে দাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"get rid of",
+"রেহাই পাওয়া",
+"habit, pest"
+],
+[
+"dispose of",
+"নিষ্পত্তি/ফেলে দেওয়া",
+"waste"
+],
+[
+"eliminate",
+"নির্মূল করা",
+"disease"
+],
+[
+"keep / retain",
+"রেখে দেওয়া (বিপরীত)",
+"habit"
+]
+],
+"ex": [
+[
+"Dispose of waste properly.",
+"বর্জ্য সঠিকভাবে ফেলো।"
+]
+],
+"note": "rid হলো past participle-এর মতো স্থির — got rid of, getting rid of।"
+},
+"pat": {
+"rows": [
+[
+"get rid of + noun/someone",
+"get rid of fear"
+],
+[
+"be rid of + noun",
+"I'm glad to be rid of him."
+]
+],
+"tip": "of বাদ দেওয়া যাবে না।",
+"forms": [
+[
+"Present",
+"get rid of"
+],
+[
+"Past",
+"got rid of"
+]
+]
+},
+"err": [
+[
+"I want to get rid from this habit.",
+"I want to get rid of this habit.",
+"of।"
+],
+[
+"He got ridded of it.",
+"He got rid of it.",
+"rid বদলায় না।"
+]
+],
+"acad": [
+[
+"Bangladesh needs a sustainable strategy to get rid of plastic waste.",
+"প্লাস্টিক বর্জ্য থেকে মুক্তি পেতে বাংলাদেশের টেকসই কৌশল দরকার।"
+],
+[
+"Digitalisation can help get rid of middlemen in public services.",
+"ডিজিটালাইজেশন সরকারি সেবায় দালালদের দৌরাত্ম্য দূর করতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "It's hard to get rid _____ bad habits.",
+"o": [
+"of",
+"from",
+"off"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"eliminate",
+"keep",
+"retain"
+],
+"a": 0
+},
+{
+"q": "Past form:",
+"o": [
+"got rid of",
+"got ridded of",
+"get rided of"
+],
+"a": 0
+}
+],
+"mem": "RID = মুক্ত → ‘বোঝা থেকে মুক্ত (OF)’।"
+},
+"g-make-up-for": {
+"core": {
+"en": "To compensate for something bad, lost or missing; to make a situation better after a loss.",
+"bn": "অর্থাৎ, ক্ষতিপূরণ করা, পুষিয়ে নেওয়া — হারানো বা ঘাটতি কিছু পূরণ করা।"
+},
+"ctx": [
+{
+"ic": "⏰",
+"t": "Lost time",
+"tb": "হারানো সময়",
+"ex": [
+"He worked late to make up for the lost time.",
+"We must make up for the classes missed."
+],
+"bn": "হারানো সময় পুষিয়ে নিতে সে দেরি পর্যন্ত কাজ করল।"
+},
+{
+"ic": "🙏",
+"t": "Mistakes",
+"tb": "ভুল",
+"ex": [
+"How can I make up for my mistake?",
+"He bought flowers to make up for forgetting her birthday."
+],
+"bn": "আমার ভুলের ক্ষতিপূরণ কীভাবে করব?"
+},
+{
+"ic": "⚖️",
+"t": "Balancing",
+"tb": "ভারসাম্য",
+"ex": [
+"Hard work can make up for lack of talent.",
+"Nothing can make up for the loss of a life."
+],
+"bn": "পরিশ্রম প্রতিভার ঘাটতি পূরণ করতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"make up for",
+"পুষিয়ে নেওয়া",
+"lost time, mistake"
+],
+[
+"compensate for",
+"ক্ষতিপূরণ দেওয়া",
+"loss"
+],
+[
+"make up",
+"বানিয়ে বলা; গঠন করা; মিটমাট",
+"story, quarrel"
+],
+[
+"make out",
+"বুঝতে পারা",
+"meaning"
+]
+],
+"ex": [
+[
+"He made up an excuse.",
+"সে একটা অজুহাত বানাল।"
+],
+[
+"Women make up half the population.",
+"নারীরা জনসংখ্যার অর্ধেক।"
+]
+],
+"note": "make up / make up for / make out — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"make up for + noun/-ing",
+"make up for lost time"
+]
+],
+"tip": "Three-word, inseparable।",
+"forms": [
+[
+"Present",
+"make up for"
+],
+[
+"Past",
+"made up for"
+]
+]
+},
+"err": [
+[
+"He worked late to make up the lost time.",
+"He worked late to make up for the lost time.",
+"for লাগবে।"
+],
+[
+"He made out for his mistake.",
+"He made up for his mistake.",
+"শব্দ।"
+]
+],
+"acad": [
+[
+"Remedial classes help students make up for learning losses during school closures.",
+"প্রতিকারমূলক ক্লাস স্কুল বন্ধের সময়ের শিখন ঘাটতি পুষিয়ে নিতে সাহায্য করে।"
+],
+[
+"No amount of compensation can make up for lives lost in factory accidents.",
+"কোনো ক্ষতিপূরণই কারখানা দুর্ঘটনায় হারানো প্রাণের অভাব পূরণ করতে পারে না।"
+]
+],
+"test": [
+{
+"q": "She studied hard to _____ lost time.",
+"o": [
+"make up for",
+"make out",
+"make off"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"compensate for",
+"make out",
+"make off"
+],
+"a": 0
+},
+{
+"q": "He _____ a story to explain his absence (invented).",
+"o": [
+"made up",
+"made up for",
+"made out"
+],
+"a": 0
+}
+],
+"mem": "ঘাটতির গর্ত ভরাট করে ওপরে (UP) তোলা — কিছুর জন্য (FOR)।"
+},
+"g-stand-for": {
+"core": {
+"en": "To represent or mean (an abbreviation or symbol); to support a principle; (with negative) to tolerate.",
+"bn": "অর্থাৎ, (সংক্ষেপ বা প্রতীকের) পূর্ণরূপ বা অর্থ বোঝানো; কোনো আদর্শের পক্ষে দাঁড়ানো; (negative-এ) সহ্য করা।"
+},
+"ctx": [
+{
+"ic": "🔤",
+"t": "Abbreviations",
+"tb": "সংক্ষেপ",
+"ex": [
+"BCS stands for Bangladesh Civil Service.",
+"What does UNO stand for?"
+],
+"bn": "BCS মানে বাংলাদেশ সিভিল সার্ভিস।"
+},
+{
+"ic": "🏳️",
+"t": "Symbols and values",
+"tb": "প্রতীক ও আদর্শ",
+"ex": [
+"The red circle in our flag stands for the blood of martyrs.",
+"The party stands for democracy."
+],
+"bn": "পতাকার লাল বৃত্ত শহীদদের রক্তের প্রতীক।"
+},
+{
+"ic": "🙅",
+"t": "Tolerate (negative)",
+"tb": "সহ্য করা",
+"ex": [
+"I won't stand for such rudeness.",
+"The teacher won't stand for cheating."
+],
+"bn": "এমন বেয়াদবি আমি সহ্য করব না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"stand for",
+"অর্থ বোঝানো; পক্ষে থাকা",
+"BCS, democracy"
+],
+[
+"stand by",
+"পাশে থাকা",
+"friend"
+],
+[
+"stand against",
+"বিরোধিতা করা",
+"injustice"
+],
+[
+"stand up for",
+"পক্ষে রুখে দাঁড়ানো",
+"rights"
+]
+],
+"ex": [
+[
+"Stand by your friends.",
+"বন্ধুদের পাশে থাকো।"
+],
+[
+"Stand up for your rights.",
+"নিজের অধিকারের পক্ষে রুখে দাঁড়াও।"
+]
+],
+"note": "stand for / by / against / up for — পরীক্ষার পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"abbreviation + stand for + full form",
+"NGO stands for Non-Governmental Organisation."
+],
+[
+"won't stand for + noun",
+"won't stand for lies"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"stand for"
+],
+[
+"Past",
+"stood for"
+]
+]
+},
+"err": [
+[
+"BCS is stand for Bangladesh Civil Service.",
+"BCS stands for Bangladesh Civil Service.",
+"গঠন।"
+],
+[
+"What does BCS stands for?",
+"What does BCS stand for?",
+"does-এর পরে base form।"
+]
+],
+"acad": [
+[
+"The green in the national flag stands for the lush land of Bengal.",
+"জাতীয় পতাকার সবুজ বাংলার সবুজ প্রকৃতির প্রতীক।"
+],
+[
+"Citizens should support leaders who stand for transparency.",
+"নাগরিকদের স্বচ্ছতার পক্ষে থাকা নেতাদের সমর্থন করা উচিত।"
+]
+],
+"test": [
+{
+"q": "‘UN’ _____ United Nations.",
+"o": [
+"stands for",
+"stands by",
+"stands up"
+],
+"a": 0
+},
+{
+"q": "What does PDF _____?",
+"o": [
+"stand for",
+"stands for",
+"standing for"
+],
+"a": 0
+},
+{
+"q": "I won't _____ such behaviour (tolerate).",
+"o": [
+"stand for",
+"stand by",
+"stand out"
+],
+"a": 0
+}
+],
+"mem": "অক্ষরগুলো কোনো কিছুর জন্য (FOR) দাঁড়িয়ে আছে — পূর্ণরূপ!"
+},
+"g-stand-against": {
+"core": {
+"en": "To oppose or resist something; to compete against someone in an election.",
+"bn": "অর্থাৎ, বিরোধিতা করা, প্রতিরোধ করা; নির্বাচনে কারও বিরুদ্ধে প্রার্থী হওয়া।"
+},
+"ctx": [
+{
+"ic": "⏳",
+"t": "Resisting",
+"tb": "প্রতিরোধ",
+"ex": [
+"Nothing can stand against the force of time.",
+"No army could stand against them."
+],
+"bn": "সময়ের শক্তির বিরুদ্ধে কিছুই টিকতে পারে না।"
+},
+{
+"ic": "✊",
+"t": "Opposing injustice",
+"tb": "অন্যায়ের বিরোধিতা",
+"ex": [
+"Students stood against the unjust law.",
+"We must stand against corruption."
+],
+"bn": "ছাত্ররা অন্যায় আইনের বিরুদ্ধে দাঁড়াল।"
+},
+{
+"ic": "🗳️",
+"t": "Elections",
+"tb": "নির্বাচন",
+"ex": [
+"She will stand against the sitting MP.",
+"Three candidates stood against him."
+],
+"bn": "তিনি বর্তমান সংসদ সদস্যের বিরুদ্ধে প্রার্থী হবেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"stand against",
+"বিরোধিতা/প্রতিরোধ করা",
+"injustice, time"
+],
+[
+"oppose",
+"বিরোধিতা করা",
+"plan"
+],
+[
+"stand up to",
+"সাহসের সাথে মোকাবিলা করা",
+"bully"
+],
+[
+"stand by / support",
+"পাশে থাকা, সমর্থন (বিপরীত)",
+"friend"
+]
+],
+"ex": [
+[
+"She stood up to the bully.",
+"সে মাস্তানের মুখোমুখি দাঁড়াল।"
+]
+],
+"note": "stand against (বিরুদ্ধে) ↔ stand for / by (পক্ষে)।"
+},
+"pat": {
+"rows": [
+[
+"stand against + noun",
+"stand against injustice"
+],
+[
+"stand against + candidate",
+"stand against the minister"
+]
+],
+"tip": "Inseparable।",
+"forms": [
+[
+"Present",
+"stand against"
+],
+[
+"Past",
+"stood against"
+]
+]
+},
+"err": [
+[
+"We stand against our friends in need (meaning support).",
+"We stand by our friends in need.",
+"পাশে থাকা = stand by।"
+],
+[
+"stand opposite to injustice",
+"stand against injustice",
+"শব্দ।"
+]
+],
+"acad": [
+[
+"The Language Movement showed how students could stand against injustice.",
+"ভাষা আন্দোলন দেখিয়েছে, ছাত্ররা কীভাবে অন্যায়ের বিরুদ্ধে দাঁড়াতে পারে।"
+],
+[
+"A free press must stand against attempts to hide the truth.",
+"মুক্ত গণমাধ্যমকে সত্য গোপনের প্রচেষ্টার বিরুদ্ধে দাঁড়াতে হবে।"
+]
+],
+"test": [
+{
+"q": "We must _____ injustice.",
+"o": [
+"stand against",
+"stand by",
+"stand for"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"stand by",
+"oppose",
+"resist"
+],
+"a": 0
+},
+{
+"q": "Nothing can _____ the force of nature.",
+"o": [
+"stand against",
+"stand for",
+"stand up"
+],
+"a": 0
+}
+],
+"mem": "বিপরীতে (AGAINST) বুক চিতিয়ে দাঁড়ানো ✊।"
 }
 }
