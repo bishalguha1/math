@@ -16352,5 +16352,3627 @@
 }
 ],
 "mem": "OB-DURA-TE → DURABLE (টেকসই/শক্ত) → মন পাথরের মতো শক্ত।"
+},
+"w-obese": {
+"core": {
+"en": "Very overweight, in a way that is unhealthy.",
+"bn": "অর্থাৎ, অতিস্থূল — স্বাস্থ্যের জন্য ক্ষতিকর মাত্রায় অতিরিক্ত ওজনবিশিষ্ট (চিকিৎসা-পরিভাষা)।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Obese people face higher risk of diabetes.",
+"Doctors classify him as obese."
+],
+"bn": "অতিস্থূল মানুষের ডায়াবেটিসের ঝুঁকি বেশি।"
+},
+{
+"ic": "🍔",
+"t": "Lifestyle",
+"tb": "জীবনযাপন",
+"ex": [
+"Fast food is making children obese.",
+"Lack of exercise can make people obese."
+],
+"bn": "ফাস্টফুড শিশুদের অতিস্থূল করে তুলছে।"
+},
+{
+"ic": "📊",
+"t": "Statistics",
+"tb": "পরিসংখ্যান",
+"ex": [
+"The number of obese adults has doubled.",
+"Obesity is rising in cities."
+],
+"bn": "শহরে স্থূলতা বাড়ছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"obese",
+"অতিস্থূল (চিকিৎসাগত)",
+"patient, child"
+],
+[
+"overweight",
+"ওজন বেশি",
+"person"
+],
+[
+"corpulent",
+"মোটাসোটা (formal)",
+"man"
+],
+[
+"thin / slim / lean",
+"রোগা, ছিপছিপে (বিপরীত)",
+"body"
+]
+],
+"ex": [
+[
+"He is tall and lean.",
+"সে লম্বা ও ছিপছিপে।"
+]
+],
+"note": "Noun obesity। কাউকে সরাসরি ‘obese’ বলা অভদ্র — চিকিৎসা/পরিসংখ্যানে ব্যবহার করো।"
+},
+"pat": {
+"rows": [
+[
+"be/become obese",
+"become obese"
+],
+[
+"obese + children/adults",
+"obese adults"
+]
+],
+"tip": "Noun obesity (স্থূলতা)।",
+"forms": [
+[
+"Adjective",
+"obese"
+],
+[
+"Noun",
+"obesity"
+]
+]
+},
+"fam": [
+[
+"obesity",
+"noun",
+"স্থূলতা",
+"Childhood obesity is a growing concern."
+]
+],
+"err": [
+[
+"The obese runner was very thin.",
+"The lean runner was very thin.",
+"বিপরীত।"
+],
+[
+"obeseity",
+"obesity",
+"বানান।"
+]
+],
+"acad": [
+[
+"Urban lifestyles have contributed to a sharp rise in childhood obesity.",
+"শহুরে জীবনযাত্রা শিশুদের স্থূলতা দ্রুত বাড়িয়েছে।"
+],
+[
+"Playgrounds and physical education can reduce the number of obese children.",
+"খেলার মাঠ ও শারীরিক শিক্ষা অতিস্থূল শিশুর সংখ্যা কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘obese’ is —",
+"o": [
+"corpulent",
+"lean",
+"slim"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘obese’ is —",
+"o": [
+"fat",
+"thin",
+"overweight"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘obese’ is —",
+"o": [
+"obesity",
+"obeseness only",
+"obesion"
+],
+"a": 0
+}
+],
+"mem": "OBESE → ‘ও-বিশ’ — ওজন ‘বিশাল’!"
+},
+"w-obscure": {
+"core": {
+"en": "Not well known; not clearly expressed or easy to understand; (verb) to hide or make unclear.",
+"bn": "অর্থাৎ, অস্পষ্ট, দুর্বোধ্য; অখ্যাত (an obscure poet)। Verb হিসেবে — ঢেকে দেওয়া, অস্পষ্ট করা।"
+},
+"ctx": [
+{
+"ic": "❓",
+"t": "Unclear",
+"tb": "অস্পষ্ট",
+"ex": [
+"The meaning of the poem is obscure.",
+"For obscure reasons, he left the job."
+],
+"bn": "কবিতাটির অর্থ অস্পষ্ট।"
+},
+{
+"ic": "👤",
+"t": "Unknown",
+"tb": "অখ্যাত",
+"ex": [
+"He was an obscure poet until his death.",
+"The film was made by an obscure director."
+],
+"bn": "মৃত্যুর আগ পর্যন্ত তিনি অখ্যাত কবি ছিলেন।"
+},
+{
+"ic": "☁️",
+"t": "Hide (verb)",
+"tb": "ঢেকে দেওয়া",
+"ex": [
+"Clouds obscured the moon.",
+"Don't let details obscure the main point."
+],
+"bn": "মেঘ চাঁদকে ঢেকে দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"obscure",
+"অস্পষ্ট; অখ্যাত",
+"meaning, poet"
+],
+[
+"vague",
+"ঝাপসা, অনির্দিষ্ট",
+"answer, idea"
+],
+[
+"ambiguous",
+"দ্ব্যর্থক",
+"sentence"
+],
+[
+"clear / famous / obvious",
+"স্পষ্ট, বিখ্যাত (বিপরীত)",
+"meaning, writer"
+]
+],
+"ex": [
+[
+"The sentence is ambiguous.",
+"বাক্যটি দ্ব্যর্থক।"
+]
+],
+"note": "Noun obscurity (অখ্যাতি; অস্পষ্টতা): die in obscurity।"
+},
+"pat": {
+"rows": [
+[
+"obscure + poet/village/reason",
+"an obscure village"
+],
+[
+"obscure + the view/truth (verb)",
+"obscure the truth"
+]
+],
+"tip": "Adjective ও verb দুটোই।",
+"forms": [
+[
+"Adjective / Verb",
+"obscure"
+],
+[
+"Noun",
+"obscurity"
+]
+]
+},
+"fam": [
+[
+"obscurity",
+"noun",
+"অখ্যাতি; অস্পষ্টতা",
+"He died in obscurity."
+]
+],
+"err": [
+[
+"The answer was obscure, so everyone understood it.",
+"The answer was clear, so everyone understood it.",
+"বিপরীত।"
+],
+[
+"He died in obscure.",
+"He died in obscurity.",
+"noun।"
+]
+],
+"acad": [
+[
+"Laws written in obscure language are difficult for citizens to follow.",
+"দুর্বোধ্য ভাষায় লেখা আইন নাগরিকদের পক্ষে মানা কঠিন।"
+],
+[
+"Short-term gains should not obscure long-term environmental costs.",
+"স্বল্পমেয়াদি লাভ যেন দীর্ঘমেয়াদি পরিবেশগত ক্ষতিকে আড়াল না করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘obscure’ is —",
+"o": [
+"vague",
+"clear",
+"lucid"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘obscure’ is —",
+"o": [
+"unknown",
+"famous",
+"hidden"
+],
+"a": 1
+},
+{
+"q": "He died in _____.",
+"o": [
+"obscurity",
+"obscure",
+"obscured"
+],
+"a": 0
+}
+],
+"mem": "OBSCURE → OB + SCURE (ঢাকা) → মেঘে ঢাকা চাঁদ — ঝাপসা, দেখা যায় না।"
+},
+"w-obsolete": {
+"core": {
+"en": "No longer in use or no longer useful because something newer has replaced it.",
+"bn": "অর্থাৎ, অপ্রচলিত, সেকেলে — নতুন কিছু এসে যাওয়ায় আর ব্যবহার হয় না বা কাজের নয়।"
+},
+"ctx": [
+{
+"ic": "📟",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"Typewriters are now obsolete.",
+"Floppy disks became obsolete long ago."
+],
+"bn": "টাইপরাইটার এখন অপ্রচলিত।"
+},
+{
+"ic": "📜",
+"t": "Laws and words",
+"tb": "আইন ও শব্দ",
+"ex": [
+"Many colonial laws are obsolete.",
+"‘Thou’ is an obsolete word."
+],
+"bn": "অনেক ঔপনিবেশিক আইন সেকেলে।"
+},
+{
+"ic": "🏭",
+"t": "Industry",
+"tb": "শিল্প",
+"ex": [
+"Automation may make some jobs obsolete.",
+"Old machines were declared obsolete."
+],
+"bn": "স্বয়ংক্রিয়তা কিছু চাকরিকে অপ্রয়োজনীয় করে দিতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"obsolete",
+"অপ্রচলিত (আর ব্যবহার নেই)",
+"technology, law"
+],
+[
+"outdated",
+"পুরোনো ধাঁচের",
+"method, idea"
+],
+[
+"archaic",
+"প্রাচীন, আর্কাইক",
+"word, custom"
+],
+[
+"modern / current / up-to-date",
+"আধুনিক, প্রচলিত (বিপরীত)",
+"technology"
+]
+],
+"ex": [
+[
+"‘Thee’ is an archaic word.",
+"‘Thee’ একটি প্রাচীন শব্দ।"
+]
+],
+"note": "become / render something obsolete — খুব প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"become obsolete",
+"Cassettes became obsolete."
+],
+[
+"render/make + something + obsolete",
+"render old laws obsolete"
+]
+],
+"tip": "Noun obsolescence (অপ্রচলন)।",
+"forms": [
+[
+"Adjective",
+"obsolete"
+],
+[
+"Noun",
+"obsolescence"
+]
+]
+},
+"fam": [
+[
+"obsolescence",
+"noun",
+"অপ্রচলন",
+"planned obsolescence"
+]
+],
+"err": [
+[
+"Smartphones are obsolete; everyone uses them now.",
+"Smartphones are modern; everyone uses them now.",
+"বিপরীত।"
+],
+[
+"obsolute",
+"obsolete",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rapid technological change can make workers' skills obsolete.",
+"দ্রুত প্রযুক্তিগত পরিবর্তন শ্রমিকদের দক্ষতাকে অপ্রচলিত করে দিতে পারে।"
+],
+[
+"Obsolete colonial-era laws should be reviewed and repealed.",
+"ঔপনিবেশিক যুগের সেকেলে আইন পর্যালোচনা করে বাতিল করা উচিত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘obsolete’ is —",
+"o": [
+"outdated",
+"modern",
+"current"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘obsolete’ is —",
+"o": [
+"archaic",
+"up-to-date",
+"old"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘obsolete’ is —",
+"o": [
+"obsolescence",
+"obsoletion",
+"obsoleteness only"
+],
+"a": 0
+}
+],
+"mem": "OBSOLETE → ‘অবশ-লিট’ — অবশ হয়ে পড়ে থাকা পুরোনো যন্ত্র।"
+},
+"w-optimism": {
+"core": {
+"en": "A tendency to be hopeful and to expect good things to happen.",
+"bn": "অর্থাৎ, আশাবাদ — ভবিষ্যতে ভালো কিছু ঘটবে এমন আশা ও বিশ্বাস রাখার মনোভাব।"
+},
+"ctx": [
+{
+"ic": "🌅",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"She faced the illness with optimism.",
+"His optimism inspired the team."
+],
+"bn": "তার আশাবাদ দলকে অনুপ্রাণিত করল।"
+},
+{
+"ic": "📈",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"There is growing optimism about exports.",
+"Investors showed cautious optimism."
+],
+"bn": "রপ্তানি নিয়ে আশাবাদ বাড়ছে।"
+},
+{
+"ic": "🤝",
+"t": "Talks",
+"tb": "আলোচনা",
+"ex": [
+"Both sides expressed optimism after the meeting.",
+"There is little room for optimism."
+],
+"bn": "বৈঠকের পর দুই পক্ষই আশাবাদ ব্যক্ত করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"optimism",
+"আশাবাদ",
+"future, economy"
+],
+[
+"hope",
+"আশা",
+"sign"
+],
+[
+"confidence",
+"আত্মবিশ্বাস",
+"market"
+],
+[
+"pessimism / despair",
+"নৈরাশ্যবাদ, হতাশা (বিপরীত)",
+"mood"
+]
+],
+"ex": [
+[
+"A mood of pessimism spread.",
+"নৈরাশ্যের মনোভাব ছড়িয়ে পড়ল।"
+]
+],
+"note": "Person = optimist; adjective = optimistic।"
+},
+"pat": {
+"rows": [
+[
+"optimism about/over + noun",
+"optimism about the future"
+],
+[
+"cautious optimism",
+"cautious optimism"
+],
+[
+"a sense/mood of optimism",
+"a mood of optimism"
+]
+],
+"tip": "about বা over।",
+"forms": [
+[
+"Noun",
+"optimism"
+],
+[
+"Person",
+"optimist"
+],
+[
+"Adjective",
+"optimistic"
+]
+]
+},
+"fam": [
+[
+"optimist",
+"noun",
+"আশাবাদী ব্যক্তি",
+"He is a born optimist."
+],
+[
+"optimistic",
+"adjective",
+"আশাবাদী",
+"optimistic about results"
+]
+],
+"err": [
+[
+"Full of optimism, he expected the worst.",
+"Full of optimism, he expected the best.",
+"বিরোধ।"
+],
+[
+"optimism for the future",
+"optimism about the future",
+"about।"
+]
+],
+"acad": [
+[
+"Despite global uncertainty, there is optimism about Bangladesh's growth prospects.",
+"বৈশ্বিক অনিশ্চয়তা সত্ত্বেও বাংলাদেশের প্রবৃদ্ধি নিয়ে আশাবাদ রয়েছে।"
+],
+[
+"Optimism must be matched by realistic planning.",
+"আশাবাদের সঙ্গে বাস্তবসম্মত পরিকল্পনাও থাকতে হবে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘optimism’ is —",
+"o": [
+"hope",
+"pessimism",
+"confidence"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘optimism’ is —",
+"o": [
+"hopefulness",
+"despair",
+"gloom"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘optimism’ is —",
+"o": [
+"optimistic",
+"optimal",
+"optimist"
+],
+"a": 0
+}
+],
+"mem": "OPTIMUM (সর্বোত্তম) → সবসময় সবচেয়ে ভালোটা আশা করা।"
+},
+"w-optimist": {
+"core": {
+"en": "A person who always expects good things to happen and sees the positive side.",
+"bn": "অর্থাৎ, আশাবাদী ব্যক্তি — যে সবসময় ভালো কিছু আশা করে ও ইতিবাচক দিকটা দেখে।"
+},
+"ctx": [
+{
+"ic": "🙂",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is an incurable optimist.",
+"Optimists see the glass as half full."
+],
+"bn": "আশাবাদীরা গ্লাসকে অর্ধেক ভরা দেখেন।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Entrepreneurs are usually optimists.",
+"Even the optimists doubted the plan."
+],
+"bn": "উদ্যোক্তারা সাধারণত আশাবাদী হন।"
+},
+{
+"ic": "💬",
+"t": "Self-description",
+"tb": "নিজের কথা",
+"ex": [
+"I'm an optimist by nature.",
+"Call me an optimist, but I think we'll win."
+],
+"bn": "আমি স্বভাবতই আশাবাদী।"
+}
+],
+"cmp": {
+"rows": [
+[
+"optimist",
+"আশাবাদী (ব্যক্তি)",
+"person"
+],
+[
+"idealist",
+"আদর্শবাদী",
+"thinker"
+],
+[
+"realist",
+"বাস্তববাদী",
+"planner"
+],
+[
+"pessimist / cynic",
+"নৈরাশ্যবাদী (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"A pessimist sees the glass as half empty.",
+"নৈরাশ্যবাদী গ্লাসকে অর্ধেক খালি দেখেন।"
+]
+],
+"note": "optimist = ব্যক্তি (noun), optimistic = বিশেষণ — গুলিয়ো না।"
+},
+"pat": {
+"rows": [
+[
+"an optimist",
+"She is an optimist."
+],
+[
+"an incurable/eternal optimist",
+"an eternal optimist"
+]
+],
+"tip": "He is optimistic ✓ / He is an optimist ✓ / He is optimist ✗",
+"forms": [
+[
+"Noun (person)",
+"optimist"
+],
+[
+"Adjective",
+"optimistic"
+]
+]
+},
+"err": [
+[
+"He is very optimist.",
+"He is very optimistic.",
+"বিশেষণ লাগবে।"
+],
+[
+"An optimist always expects the worst.",
+"A pessimist always expects the worst.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Optimists tend to cope better with stress and setbacks.",
+"আশাবাদীরা মানসিক চাপ ও ব্যর্থতা ভালোভাবে সামলাতে পারেন।"
+],
+[
+"Leaders must be optimists without ignoring hard realities.",
+"নেতাদের আশাবাদী হতে হবে, তবে কঠিন বাস্তবতা উপেক্ষা না করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘optimist’ is —",
+"o": [
+"idealist",
+"pessimist",
+"dreamer"
+],
+"a": 1
+},
+{
+"q": "Choose the correct sentence:",
+"o": [
+"He is an optimist.",
+"He is very optimist.",
+"He is optimism."
+],
+"a": 0
+},
+{
+"q": "One who sees the glass half full is —",
+"o": [
+"an optimist",
+"a pessimist",
+"a cynic"
+],
+"a": 0
+}
+],
+"mem": "OPTIMIST = গ্লাস অর্ধেক ভরা 🥛; PESSIMIST = অর্ধেক খালি।"
+},
+"w-outset": {
+"core": {
+"en": "The start or beginning of something.",
+"bn": "অর্থাৎ, শুরু, সূচনা — কোনো কিছুর একেবারে প্রারম্ভ। প্রায় সবসময় at/from the outset।"
+},
+"ctx": [
+{
+"ic": "🚩",
+"t": "At the outset",
+"tb": "শুরুতেই",
+"ex": [
+"At the outset, let me thank you all.",
+"I made it clear at the outset."
+],
+"bn": "শুরুতেই আমি বিষয়টা পরিষ্কার করেছিলাম।"
+},
+{
+"ic": "🏁",
+"t": "From the outset",
+"tb": "শুরু থেকেই",
+"ex": [
+"The project was doomed from the outset.",
+"She supported us from the outset."
+],
+"bn": "প্রকল্পটি শুরু থেকেই ব্যর্থতার পথে ছিল।"
+},
+{
+"ic": "🎤",
+"t": "Speeches and essays",
+"tb": "বক্তৃতা ও রচনা",
+"ex": [
+"At the outset of the speech, he greeted the guests.",
+"It should be noted at the outset that…"
+],
+"bn": "বক্তৃতার শুরুতে তিনি অতিথিদের শুভেচ্ছা জানালেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"outset",
+"শুরু (at/from the outset)",
+"project, speech"
+],
+[
+"inception",
+"প্রতিষ্ঠার শুরু",
+"organisation"
+],
+[
+"onset",
+"(খারাপ কিছুর) শুরু",
+"winter, disease"
+],
+[
+"end / conclusion",
+"শেষ (বিপরীত)",
+"speech"
+]
+],
+"ex": [
+[
+"The onset of winter brings fog.",
+"শীতের শুরুতে কুয়াশা আসে।"
+]
+],
+"note": "outset (সাধারণ শুরু) ≠ onset (রোগ/খারাপ কিছুর আগমন)।"
+},
+"pat": {
+"rows": [
+[
+"at the outset (of)",
+"at the outset of the war"
+],
+[
+"from the outset",
+"from the outset"
+]
+],
+"tip": "the ছাড়া প্রায় কখনো বসে না।",
+"forms": [
+[
+"Noun",
+"outset"
+]
+]
+},
+"err": [
+[
+"at the onset of the meeting",
+"at the outset of the meeting",
+"সভার শুরু = outset।"
+],
+[
+"in outset",
+"at the outset",
+"প্রিপোজিশন + the।"
+]
+],
+"acad": [
+[
+"It must be acknowledged at the outset that the problem has no simple solution.",
+"শুরুতেই স্বীকার করতে হবে যে সমস্যাটির কোনো সহজ সমাধান নেই।"
+],
+[
+"Clear goals set from the outset make projects more successful.",
+"শুরু থেকে নির্ধারিত স্পষ্ট লক্ষ্য প্রকল্পকে বেশি সফল করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘outset’ is —",
+"o": [
+"beginning",
+"end",
+"finale"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘outset’ is —",
+"o": [
+"start",
+"conclusion",
+"inception"
+],
+"a": 1
+},
+{
+"q": "He made it clear _____ the outset.",
+"o": [
+"at",
+"in",
+"on"
+],
+"a": 0
+}
+],
+"mem": "OUT + SET → ‘set out’ (যাত্রা শুরু করা) উল্টে দিলেই OUTSET = শুরু।"
+},
+"w-perfunctory": {
+"core": {
+"en": "Done quickly and without care or interest, only as a duty.",
+"bn": "অর্থাৎ, দায়সারা, যেনতেন — আন্তরিকতা বা মনোযোগ ছাড়া শুধু নিয়মরক্ষার জন্য তাড়াহুড়ো করে করা।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"He gave the report a perfunctory glance.",
+"The inspection was perfunctory."
+],
+"bn": "পরিদর্শনটি ছিল দায়সারা।"
+},
+{
+"ic": "🙂",
+"t": "Greetings",
+"tb": "শুভেচ্ছা",
+"ex": [
+"She gave a perfunctory smile.",
+"He offered a perfunctory apology."
+],
+"bn": "সে দায়সারা ক্ষমা চাইল।"
+},
+{
+"ic": "🏛️",
+"t": "Official",
+"tb": "সরকারি",
+"ex": [
+"The inquiry was perfunctory and found nothing.",
+"Public hearings were perfunctory."
+],
+"bn": "তদন্তটি ছিল দায়সারা, কিছুই পাওয়া গেল না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"perfunctory",
+"দায়সারা",
+"glance, inquiry"
+],
+[
+"cursory",
+"ভাসাভাসা, তাড়াহুড়ো",
+"look, reading"
+],
+[
+"superficial",
+"অগভীর",
+"knowledge"
+],
+[
+"thorough / careful / meticulous",
+"পুঙ্খানুপুঙ্খ, যত্নশীল (বিপরীত)",
+"inspection"
+]
+],
+"ex": [
+[
+"A thorough investigation is needed.",
+"একটি পূর্ণাঙ্গ তদন্ত দরকার।"
+]
+],
+"note": "পরীক্ষায় antonym হিসেবে thorough / careful খুব আসে।"
+},
+"pat": {
+"rows": [
+[
+"a perfunctory + glance/nod/smile/inquiry",
+"a perfunctory nod"
+]
+],
+"tip": "Adverb perfunctorily।",
+"forms": [
+[
+"Adjective",
+"perfunctory"
+],
+[
+"Adverb",
+"perfunctorily"
+]
+]
+},
+"err": [
+[
+"His perfunctory work was careful and detailed.",
+"His thorough work was careful and detailed.",
+"বিপরীত।"
+],
+[
+"perfanctory",
+"perfunctory",
+"বানান।"
+]
+],
+"acad": [
+[
+"Perfunctory inspections of factories can have deadly consequences.",
+"কারখানার দায়সারা পরিদর্শন প্রাণঘাতী পরিণতি ডেকে আনতে পারে।"
+],
+[
+"Public consultation must be genuine, not perfunctory.",
+"জনমত গ্রহণ হতে হবে আন্তরিক, দায়সারা নয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘perfunctory’ is —",
+"o": [
+"cursory",
+"thorough",
+"careful"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘perfunctory’ is —",
+"o": [
+"superficial",
+"thorough",
+"hasty"
+],
+"a": 1
+},
+{
+"q": "A ‘perfunctory smile’ is —",
+"o": [
+"without real feeling",
+"very warm",
+"very wide"
+],
+"a": 0
+}
+],
+"mem": "PER-FUNCTION → শুধু ‘ফাংশন’ (আনুষ্ঠানিকতা) রক্ষা, মন নেই।"
+},
+"w-posterity": {
+"core": {
+"en": "All the people who will live in the future; future generations.",
+"bn": "অর্থাৎ, উত্তরপুরুষ, ভবিষ্যৎ প্রজন্ম — যারা ভবিষ্যতে পৃথিবীতে আসবে।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Preserving",
+"tb": "সংরক্ষণ",
+"ex": [
+"The letters were saved for posterity.",
+"Record the speech for posterity."
+],
+"bn": "চিঠিগুলো ভবিষ্যৎ প্রজন্মের জন্য সংরক্ষণ করা হলো।"
+},
+{
+"ic": "⚖️",
+"t": "Judgement of history",
+"tb": "ইতিহাসের বিচার",
+"ex": [
+"Posterity will judge our actions.",
+"History and posterity will remember him."
+],
+"bn": "ভবিষ্যৎ প্রজন্ম আমাদের কাজের বিচার করবে।"
+},
+{
+"ic": "🌳",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"We must protect forests for posterity.",
+"Our duty to posterity is clear."
+],
+"bn": "উত্তরপুরুষের জন্য বন রক্ষা করতে হবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"posterity",
+"ভবিষ্যৎ প্রজন্ম",
+"for posterity"
+],
+[
+"descendants",
+"বংশধর",
+"family"
+],
+[
+"progeny",
+"সন্তানসন্ততি",
+"animal, person"
+],
+[
+"ancestors / ancestry / forefathers",
+"পূর্বপুরুষ (বিপরীত)",
+"history"
+]
+],
+"ex": [
+[
+"Our ancestors were farmers.",
+"আমাদের পূর্বপুরুষেরা কৃষক ছিলেন।"
+]
+],
+"note": "posterity ↔ ancestry / ancestors।"
+},
+"pat": {
+"rows": [
+[
+"for posterity",
+"preserved for posterity"
+],
+[
+"posterity will + verb",
+"posterity will judge"
+]
+],
+"tip": "Uncountable; article ছাড়াই বসে।",
+"forms": [
+[
+"Noun",
+"posterity"
+]
+]
+},
+"err": [
+[
+"We should respect our posterity who built this land.",
+"We should respect our ancestors who built this land.",
+"বিপরীত।"
+],
+[
+"for the posterities",
+"for posterity",
+"uncountable।"
+]
+],
+"acad": [
+[
+"Sustainable development means meeting present needs without harming posterity.",
+"টেকসই উন্নয়ন মানে উত্তরপুরুষের ক্ষতি না করে বর্তমানের চাহিদা পূরণ।"
+],
+[
+"Archives preserve the documents of the Liberation War for posterity.",
+"আর্কাইভ মুক্তিযুদ্ধের দলিল ভবিষ্যৎ প্রজন্মের জন্য সংরক্ষণ করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘posterity’ is —",
+"o": [
+"descendants",
+"ancestors",
+"forefathers"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘posterity’ is —",
+"o": [
+"progeny",
+"ancestry",
+"offspring"
+],
+"a": 1
+},
+{
+"q": "The photos were kept _____ posterity.",
+"o": [
+"for",
+"to",
+"with"
+],
+"a": 0
+}
+],
+"mem": "POST (পরে) → পরে যারা আসবে = POSTERITY।"
+},
+"w-praise": {
+"core": {
+"en": "To express warm approval or admiration of someone or something; (noun) words of approval.",
+"bn": "অর্থাৎ, প্রশংসা করা, গুণগান করা — কারও কাজ বা গুণের প্রতি আন্তরিক সমর্থন ও শ্রদ্ধা প্রকাশ। Noun হিসেবে প্রশংসা।"
+},
+"ctx": [
+{
+"ic": "👏",
+"t": "Achievements",
+"tb": "অর্জন",
+"ex": [
+"The teacher praised her for her hard work.",
+"The rescue team won praise from all."
+],
+"bn": "শিক্ষক তার পরিশ্রমের প্রশংসা করলেন।"
+},
+{
+"ic": "🙏",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"Praise be to God.",
+"They sang songs in praise of the Lord."
+],
+"bn": "তারা স্রষ্টার প্রশংসায় গান গাইল।"
+},
+{
+"ic": "📰",
+"t": "Reviews",
+"tb": "পর্যালোচনা",
+"ex": [
+"The film received high praise from critics.",
+"His novel was praised as a masterpiece."
+],
+"bn": "সমালোচকেরা চলচ্চিত্রটির উচ্চ প্রশংসা করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"praise",
+"প্রশংসা",
+"work, effort"
+],
+[
+"commend",
+"আনুষ্ঠানিক প্রশংসা",
+"bravery"
+],
+[
+"extol / laud",
+"উচ্ছ্বসিত প্রশংসা",
+"virtues"
+],
+[
+"criticise / condemn / censure",
+"সমালোচনা/নিন্দা (বিপরীত)",
+"policy"
+]
+],
+"ex": [
+[
+"The officer was commended for bravery.",
+"সাহসিকতার জন্য কর্মকর্তাকে প্রশংসিত করা হলো।"
+]
+],
+"note": "praise someone FOR something; in praise of। Uncountable noun: much praise (✗ a praise)।"
+},
+"pat": {
+"rows": [
+[
+"praise + someone + for + noun/-ing",
+"praise him for helping"
+],
+[
+"in praise of + noun",
+"a poem in praise of nature"
+],
+[
+"win/receive/earn praise",
+"won high praise"
+]
+],
+"tip": "Adjective praiseworthy (প্রশংসনীয়)।",
+"forms": [
+[
+"Verb / Noun",
+"praise"
+],
+[
+"Adjective",
+"praiseworthy"
+]
+]
+},
+"fam": [
+[
+"praiseworthy",
+"adjective",
+"প্রশংসনীয়",
+"a praiseworthy effort"
+]
+],
+"err": [
+[
+"He got a praise from the teacher.",
+"He got praise from the teacher.",
+"uncountable।"
+],
+[
+"They praised him about his courage.",
+"They praised him for his courage.",
+"for।"
+]
+],
+"acad": [
+[
+"Bangladesh has won international praise for its disaster preparedness.",
+"দুর্যোগ প্রস্তুতির জন্য বাংলাদেশ আন্তর্জাতিক প্রশংসা পেয়েছে।"
+],
+[
+"Constructive criticism is often more useful than empty praise.",
+"গঠনমূলক সমালোচনা প্রায়ই ফাঁকা প্রশংসার চেয়ে বেশি উপকারী।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘praise’ is —",
+"o": [
+"commend",
+"censure",
+"extol"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘praise’ is —",
+"o": [
+"laud",
+"blame",
+"condemn"
+],
+"a": 0
+},
+{
+"q": "They praised him _____ his honesty.",
+"o": [
+"for",
+"about",
+"of"
+],
+"a": 0
+}
+],
+"mem": "PRAISE ≈ ‘PRIZE’ — প্রশংসা মানেই মুখের পুরস্কার।"
+},
+"w-precedence": {
+"core": {
+"en": "The condition of being more important than someone or something else and so coming first.",
+"bn": "অর্থাৎ, অগ্রাধিকার, প্রাধান্য — গুরুত্ব বা মর্যাদায় আগে আসার অধিকার।"
+},
+"ctx": [
+{
+"ic": "🥇",
+"t": "Priority",
+"tb": "অগ্রাধিকার",
+"ex": [
+"Safety takes precedence over speed.",
+"Family takes precedence over work for her."
+],
+"bn": "গতির চেয়ে নিরাপত্তা অগ্রাধিকার পায়।"
+},
+{
+"ic": "🏛️",
+"t": "Protocol",
+"tb": "প্রটোকল",
+"ex": [
+"The warrant of precedence ranks officials.",
+"Ministers are seated in order of precedence."
+],
+"bn": "মন্ত্রীদের মর্যাদাক্রম অনুযায়ী বসানো হয়।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"The Constitution takes precedence over other laws.",
+"Which rule has precedence here?"
+],
+"bn": "অন্যান্য আইনের ওপর সংবিধান প্রাধান্য পায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"precedence",
+"অগ্রাধিকার",
+"take precedence over"
+],
+[
+"priority",
+"অগ্রাধিকার (সাধারণ)",
+"top priority"
+],
+[
+"precedent",
+"নজির, দৃষ্টান্ত",
+"legal precedent"
+],
+[
+"inferiority / subordination",
+"গৌণতা (বিপরীত)",
+"rank"
+]
+],
+"ex": [
+[
+"The verdict set a precedent.",
+"রায়টি একটি নজির স্থাপন করল।"
+]
+],
+"note": "precedence (অগ্রাধিকার) ≠ precedent (নজির) — পরীক্ষায় ফাঁদ!"
+},
+"pat": {
+"rows": [
+[
+"take/have precedence over + noun",
+"take precedence over profit"
+],
+[
+"in order of precedence",
+"in order of precedence"
+]
+],
+"tip": "Verb precede (আগে আসা)।",
+"forms": [
+[
+"Noun",
+"precedence"
+],
+[
+"Verb",
+"precede"
+]
+]
+},
+"fam": [
+[
+"precede",
+"verb",
+"আগে আসা",
+"Lightning precedes thunder."
+],
+[
+"precedent",
+"noun",
+"নজির",
+"without precedent"
+]
+],
+"err": [
+[
+"The court's decision set a precedence.",
+"The court's decision set a precedent.",
+"নজির = precedent।"
+],
+[
+"Safety takes precedence than speed.",
+"Safety takes precedence over speed.",
+"over।"
+]
+],
+"acad": [
+[
+"Public health must take precedence over commercial interests.",
+"বাণিজ্যিক স্বার্থের চেয়ে জনস্বাস্থ্যকে অগ্রাধিকার দিতে হবে।"
+],
+[
+"Under the Constitution, fundamental rights take precedence over ordinary laws.",
+"সংবিধান অনুযায়ী সাধারণ আইনের ওপর মৌলিক অধিকার প্রাধান্য পায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘precedence’ is —",
+"o": [
+"priority",
+"inferiority",
+"subordination"
+],
+"a": 0
+},
+{
+"q": "Safety takes precedence _____ speed.",
+"o": [
+"over",
+"than",
+"to"
+],
+"a": 0
+},
+{
+"q": "The ruling set a legal _____.",
+"o": [
+"precedent",
+"precedence",
+"precession"
+],
+"a": 0
+}
+],
+"mem": "PRE (আগে) + CEDE (যাওয়া) → যে আগে যাওয়ার অধিকার পায়।"
+},
+"w-procrastinate": {
+"core": {
+"en": "To keep delaying something that you should do, usually because it is boring or unpleasant.",
+"bn": "অর্থাৎ, দীর্ঘসূত্রতা করা, গড়িমসি করা — যে কাজ করা উচিত তা বারবার পিছিয়ে দেওয়া, সাধারণত অনিচ্ছা বা আলস্যে।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Study",
+"tb": "পড়াশোনা",
+"ex": [
+"Stop procrastinating and start revising.",
+"Students often procrastinate before exams."
+],
+"bn": "গড়িমসি বাদ দিয়ে পড়া শুরু করো।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"He procrastinated until the deadline.",
+"Procrastination reduces productivity."
+],
+"bn": "সে শেষ সময় পর্যন্ত কাজ ফেলে রাখল।"
+},
+{
+"ic": "🏛️",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"The government cannot procrastinate on reforms.",
+"Don't procrastinate on important decisions."
+],
+"bn": "সরকার সংস্কারে দীর্ঘসূত্রতা করতে পারে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"procrastinate",
+"বারবার পিছিয়ে দেওয়া (অভ্যাস)",
+"study, work"
+],
+[
+"delay",
+"দেরি করা",
+"flight"
+],
+[
+"postpone",
+"স্থগিত করা (নির্দিষ্ট সময়ে)",
+"meeting"
+],
+[
+"expedite / act promptly",
+"দ্রুত সম্পন্ন করা (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"The meeting was postponed till Monday.",
+"সভা সোমবার পর্যন্ত স্থগিত করা হলো।"
+]
+],
+"note": "প্রবাদ: Procrastination is the thief of time।"
+},
+"pat": {
+"rows": [
+[
+"procrastinate (intransitive)",
+"Don't procrastinate."
+],
+[
+"procrastinate on/over + noun",
+"procrastinate on the decision"
+]
+],
+"tip": "Noun procrastination; person procrastinator।",
+"forms": [
+[
+"Verb",
+"procrastinate / procrastinated"
+],
+[
+"Noun",
+"procrastination"
+],
+[
+"Person",
+"procrastinator"
+]
+]
+},
+"fam": [
+[
+"procrastination",
+"noun",
+"দীর্ঘসূত্রতা",
+"Procrastination is the thief of time."
+]
+],
+"err": [
+[
+"He procrastinated the work.",
+"He kept putting off the work. / He procrastinated on the work.",
+"সাধারণত intransitive।"
+],
+[
+"procastinate",
+"procrastinate",
+"বানান (r দুটো)।"
+]
+],
+"acad": [
+[
+"Bureaucratic procrastination delays the implementation of development projects.",
+"আমলাতান্ত্রিক দীর্ঘসূত্রতা উন্নয়ন প্রকল্প বাস্তবায়ন বিলম্বিত করে।"
+],
+[
+"Students who procrastinate often suffer from exam stress.",
+"যারা পড়া ফেলে রাখে, তারা প্রায়ই পরীক্ষার চাপে ভোগে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘procrastinate’ is —",
+"o": [
+"delay",
+"hasten",
+"expedite"
+],
+"a": 0
+},
+{
+"q": "‘_____ is the thief of time.’",
+"o": [
+"Procrastination",
+"Punctuality",
+"Patience"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘procrastinate’ is —",
+"o": [
+"postpone",
+"act promptly",
+"defer"
+],
+"a": 1
+}
+],
+"mem": "PRO (সামনে) + CRAS (আগামীকাল) → সব কাজ ‘কাল করব’ বলে ঠেলে দেওয়া।"
+},
+"w-prohibit": {
+"core": {
+"en": "To officially forbid something by law or rule.",
+"bn": "অর্থাৎ, নিষিদ্ধ করা — আইন বা নিয়মের মাধ্যমে আনুষ্ঠানিকভাবে কোনো কিছু করতে বারণ করা।"
+},
+"ctx": [
+{
+"ic": "🚭",
+"t": "Laws",
+"tb": "আইন",
+"ex": [
+"Smoking is prohibited in public places.",
+"The law prohibits child labour."
+],
+"bn": "জনসমাগমস্থলে ধূমপান নিষিদ্ধ।"
+},
+{
+"ic": "🛍️",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Polythene bags are prohibited in Bangladesh.",
+"Mobile phones are prohibited in the exam hall."
+],
+"bn": "পরীক্ষার হলে মোবাইল ফোন নিষিদ্ধ।"
+},
+{
+"ic": "🚫",
+"t": "Preventing",
+"tb": "বাধা দেওয়া",
+"ex": [
+"High fees prohibit many from studying.",
+"He was prohibited from leaving the country."
+],
+"bn": "তাকে দেশত্যাগে নিষেধাজ্ঞা দেওয়া হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prohibit",
+"(আইনে) নিষিদ্ধ করা",
+"smoking, labour"
+],
+[
+"forbid",
+"নিষেধ করা",
+"parent, religion"
+],
+[
+"ban",
+"নিষেধাজ্ঞা দেওয়া",
+"plastic, book"
+],
+[
+"permit / allow / sanction",
+"অনুমতি দেওয়া (বিপরীত)",
+"entry"
+]
+],
+"ex": [
+[
+"My father forbade me to go.",
+"বাবা আমাকে যেতে নিষেধ করলেন।"
+]
+],
+"note": "prohibit someone FROM doing (✗ to do); কিন্তু forbid someone TO do।"
+},
+"pat": {
+"rows": [
+[
+"prohibit + noun",
+"prohibit smoking"
+],
+[
+"prohibit + someone + from + -ing",
+"prohibited from entering"
+]
+],
+"tip": "Noun prohibition; adjective prohibitive (অতিরিক্ত — prohibitive cost)।",
+"forms": [
+[
+"Verb",
+"prohibit / prohibited"
+],
+[
+"Noun",
+"prohibition"
+],
+[
+"Adjective",
+"prohibitive"
+]
+]
+},
+"fam": [
+[
+"prohibition",
+"noun",
+"নিষেধাজ্ঞা",
+"a prohibition on alcohol"
+],
+[
+"prohibitive",
+"adjective",
+"(দাম) নাগালের বাইরে",
+"prohibitive costs"
+]
+],
+"err": [
+[
+"He was prohibited to enter.",
+"He was prohibited from entering.",
+"from + -ing।"
+],
+[
+"Smoking is prohibited, so you may smoke here.",
+"Smoking is permitted, so you may smoke here.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"The Constitution prohibits discrimination on grounds of religion, race or sex.",
+"সংবিধান ধর্ম, বর্ণ বা লিঙ্গের ভিত্তিতে বৈষম্য নিষিদ্ধ করে।"
+],
+[
+"Laws that prohibit polythene must be enforced strictly to be effective.",
+"পলিথিন নিষিদ্ধকরণ আইন কার্যকর হতে হলে কঠোরভাবে প্রয়োগ করতে হবে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘prohibit’ is —",
+"o": [
+"ban",
+"permit",
+"forbid"
+],
+"a": 1
+},
+{
+"q": "He was prohibited _____ the building.",
+"o": [
+"from entering",
+"to enter",
+"for entering"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘prohibit’ is —",
+"o": [
+"ban",
+"allow",
+"sanction"
+],
+"a": 0
+}
+],
+"mem": "PRO-HIBIT → ‘HABIT’ ধরতে মানা — আইনের লাল সিল 🚫।"
+},
+"w-prolific": {
+"core": {
+"en": "Producing a great amount of work, fruit, offspring etc.; very productive.",
+"bn": "অর্থাৎ, প্রচুর সৃষ্টিশীল, উর্বর — বিপুল পরিমাণ লেখা, কাজ, ফল বা সন্তান উৎপাদনকারী।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Writers and artists",
+"tb": "লেখক ও শিল্পী",
+"ex": [
+"Humayun Ahmed was a prolific writer.",
+"Picasso was a prolific artist."
+],
+"bn": "হুমায়ূন আহমেদ ছিলেন প্রচুর লেখা লেখক।"
+},
+{
+"ic": "⚽",
+"t": "Sports",
+"tb": "খেলা",
+"ex": [
+"He is the team's most prolific scorer.",
+"A prolific batsman scores runs regularly."
+],
+"bn": "সে দলের সবচেয়ে বেশি গোলদাতা।"
+},
+{
+"ic": "🌱",
+"t": "Nature",
+"tb": "প্রকৃতি",
+"ex": [
+"Rabbits are prolific breeders.",
+"This tree is a prolific bearer of fruit."
+],
+"bn": "খরগোশ খুব দ্রুত বংশবৃদ্ধি করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prolific",
+"বিপুল সৃষ্টিশীল",
+"writer, scorer"
+],
+[
+"productive",
+"উৎপাদনশীল",
+"worker, land"
+],
+[
+"fertile",
+"উর্বর",
+"soil, imagination"
+],
+[
+"unproductive / barren / sterile",
+"অনুৎপাদনশীল, বন্ধ্যা (বিপরীত)",
+"land, writer"
+]
+],
+"ex": [
+[
+"The land became barren.",
+"জমিটি অনুর্বর হয়ে গেল।"
+]
+],
+"note": "PROLI (বংশ) + FIC (তৈরি করা)।"
+},
+"pat": {
+"rows": [
+[
+"a prolific + writer/scorer/breeder",
+"a prolific author"
+]
+],
+"tip": "Adverb prolifically।",
+"forms": [
+[
+"Adjective",
+"prolific"
+],
+[
+"Adverb",
+"prolifically"
+]
+]
+},
+"err": [
+[
+"He is a prolific writer; he has written only one poem.",
+"He is a prolific writer; he has written hundreds of books.",
+"বিরোধ।"
+],
+[
+"prolefic",
+"prolific",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rabindranath Tagore was remarkably prolific, writing poems, songs, novels and plays.",
+"রবীন্দ্রনাথ ঠাকুর ছিলেন অসাধারণ সৃষ্টিশীল — কবিতা, গান, উপন্যাস ও নাটক লিখেছেন।"
+],
+[
+"Prolific weeds like water hyacinth can choke rivers.",
+"কচুরিপানার মতো দ্রুত বংশবিস্তারকারী আগাছা নদী আটকে দিতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘prolific’ is —",
+"o": [
+"productive",
+"barren",
+"sterile"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘prolific’ is —",
+"o": [
+"fertile",
+"unproductive",
+"fruitful"
+],
+"a": 1
+},
+{
+"q": "A writer who writes many books is —",
+"o": [
+"prolific",
+"prolix",
+"prodigal"
+],
+"a": 0
+}
+],
+"mem": "PRO-LIFIC → ‘প্রো’ লেভেলের ফ্যাক্টরি — অবিরাম উৎপাদন!"
+},
+"w-propel": {
+"core": {
+"en": "To drive or push something forward; to cause someone to move into a new situation.",
+"bn": "অর্থাৎ, সামনের দিকে চালিত করা, ঠেলে এগিয়ে নেওয়া; কাউকে নতুন অবস্থানে পৌঁছে দেওয়া।"
+},
+"ctx": [
+{
+"ic": "🚀",
+"t": "Machines",
+"tb": "যন্ত্র",
+"ex": [
+"The rocket is propelled by liquid fuel.",
+"Steam engines propelled early ships."
+],
+"bn": "রকেটটি তরল জ্বালানিতে চালিত।"
+},
+{
+"ic": "🌟",
+"t": "Success",
+"tb": "সাফল্য",
+"ex": [
+"The film propelled her to stardom.",
+"One goal propelled the team into the final."
+],
+"bn": "চলচ্চিত্রটি তাকে তারকাখ্যাতিতে পৌঁছে দিল।"
+},
+{
+"ic": "📈",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"Exports propelled economic growth.",
+"Remittance propels the rural economy."
+],
+"bn": "রপ্তানি অর্থনৈতিক প্রবৃদ্ধিকে এগিয়ে নিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"propel",
+"সামনে চালিত করা",
+"rocket, growth"
+],
+[
+"drive",
+"চালানো; চালিকাশক্তি হওয়া",
+"car, growth"
+],
+[
+"thrust",
+"জোরে ঠেলা",
+"sword, force"
+],
+[
+"halt / stop / impede",
+"থামানো, বাধা দেওয়া (বিপরীত)",
+"progress"
+]
+],
+"ex": [
+[
+"Workers halted production.",
+"শ্রমিকেরা উৎপাদন বন্ধ করে দিল।"
+]
+],
+"note": "বানান: propelled, propelling (l দ্বিত্ব)। Noun propeller, propulsion।"
+},
+"pat": {
+"rows": [
+[
+"propel + someone + to/into + noun",
+"propel him to fame"
+],
+[
+"be propelled by + noun",
+"propelled by wind"
+]
+],
+"tip": "Noun propulsion (চালনশক্তি), propeller (প্রপেলার)।",
+"forms": [
+[
+"Verb",
+"propel / propelled / propelling"
+],
+[
+"Noun",
+"propulsion, propeller"
+]
+]
+},
+"fam": [
+[
+"propeller",
+"noun",
+"প্রপেলার",
+"the ship's propeller"
+],
+[
+"propulsion",
+"noun",
+"চালনশক্তি",
+"jet propulsion"
+]
+],
+"err": [
+[
+"The boat was propeled by wind.",
+"The boat was propelled by wind.",
+"l দ্বিত্ব।"
+],
+[
+"The victory propelled them out of the final.",
+"The victory propelled them into the final.",
+"into।"
+]
+],
+"acad": [
+[
+"Garment exports have propelled Bangladesh into the ranks of fast-growing economies.",
+"পোশাক রপ্তানি বাংলাদেশকে দ্রুত বর্ধনশীল অর্থনীতির কাতারে পৌঁছে দিয়েছে।"
+],
+[
+"Innovation and skills propel long-term development.",
+"উদ্ভাবন ও দক্ষতা দীর্ঘমেয়াদি উন্নয়নকে এগিয়ে নেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘propel’ is —",
+"o": [
+"drive",
+"halt",
+"stop"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘propel’ is —",
+"o": [
+"push",
+"halt",
+"thrust"
+],
+"a": 1
+},
+{
+"q": "The correct past form of ‘propel’ is —",
+"o": [
+"propelled",
+"propeled",
+"propeld"
+],
+"a": 0
+}
+],
+"mem": "PROPEL → PROPELLER — জাহাজের পাখা ঘুরে সামনে ঠেলে।"
+},
+"w-proviso": {
+"core": {
+"en": "A condition attached to an agreement or statement.",
+"bn": "অর্থাৎ, শর্ত, শর্তাংশ — কোনো চুক্তি, আইন বা বক্তব্যের সাথে জুড়ে দেওয়া শর্ত।"
+},
+"ctx": [
+{
+"ic": "📄",
+"t": "Agreements",
+"tb": "চুক্তি",
+"ex": [
+"He agreed, with the proviso that he be paid in advance.",
+"The deal includes several provisos."
+],
+"bn": "অগ্রিম টাকা দেওয়ার শর্তে সে রাজি হলো।"
+},
+{
+"ic": "⚖️",
+"t": "Laws",
+"tb": "আইন",
+"ex": [
+"The Act contains a proviso on exceptions.",
+"A proviso protects existing rights."
+],
+"bn": "আইনটিতে ব্যতিক্রম সম্পর্কিত একটি শর্তাংশ আছে।"
+},
+{
+"ic": "💬",
+"t": "Everyday",
+"tb": "দৈনন্দিন",
+"ex": [
+"You can go, with one proviso: be home by nine.",
+"We accept, but with a proviso."
+],
+"bn": "যেতে পারো, তবে এক শর্তে — নয়টার মধ্যে ফিরবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"proviso",
+"শর্ত (formal)",
+"agreement, law"
+],
+[
+"condition",
+"শর্ত (সাধারণ)",
+"on condition that"
+],
+[
+"stipulation",
+"বিধিবদ্ধ শর্ত",
+"contract"
+],
+[
+"unconditional",
+"শর্তহীন (বিপরীত ভাব)",
+"surrender"
+]
+],
+"ex": [
+[
+"The army surrendered unconditionally.",
+"সেনাবাহিনী নিঃশর্ত আত্মসমর্পণ করল।"
+]
+],
+"note": "with the proviso that + clause। বহুবচন provisos।"
+},
+"pat": {
+"rows": [
+[
+"with the proviso that + clause",
+"with the proviso that he returns"
+],
+[
+"with one proviso",
+"with one proviso"
+]
+],
+"tip": "সংশ্লিষ্ট শব্দ: provided that (শর্তে যে)।",
+"forms": [
+[
+"Noun",
+"proviso"
+],
+[
+"Plural",
+"provisos"
+]
+]
+},
+"err": [
+[
+"with the proviso of he pays",
+"with the proviso that he pays",
+"that-clause।"
+],
+[
+"He agreed without any proviso, on condition that…",
+"He agreed with the proviso that…",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Aid was granted with the proviso that funds be used only for education.",
+"তহবিল শুধু শিক্ষায় ব্যবহারের শর্তে সাহায্য দেওয়া হয়েছিল।"
+],
+[
+"The constitutional right to assembly carries a proviso concerning public order.",
+"সমাবেশের সাংবিধানিক অধিকারের সঙ্গে জনশৃঙ্খলা বিষয়ক শর্ত যুক্ত আছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘proviso’ is —",
+"o": [
+"condition",
+"guarantee",
+"reward"
+],
+"a": 0
+},
+{
+"q": "He agreed, with the proviso _____ he be paid first.",
+"o": [
+"that",
+"of",
+"for"
+],
+"a": 0
+},
+{
+"q": "The plural of ‘proviso’ is —",
+"o": [
+"provisos",
+"provisi",
+"provisoes only"
+],
+"a": 0
+}
+],
+"mem": "PROVISO ≈ PROVIDED (that) → ‘যদি…হয় তবেই’।"
+},
+"w-prudent": {
+"core": {
+"en": "Acting with care and good judgement, especially to avoid risks in the future.",
+"bn": "অর্থাৎ, বিচক্ষণ, দূরদর্শী — ভবিষ্যতের ঝুঁকি এড়াতে সতর্কতা ও সুবিবেচনার সাথে কাজ করে এমন।"
+},
+"ctx": [
+{
+"ic": "💰",
+"t": "Money",
+"tb": "অর্থ",
+"ex": [
+"It's prudent to save for emergencies.",
+"Prudent spending kept the company afloat."
+],
+"bn": "জরুরি প্রয়োজনের জন্য সঞ্চয় করা বিচক্ষণতা।"
+},
+{
+"ic": "🏛️",
+"t": "Policy",
+"tb": "নীতি",
+"ex": [
+"The central bank followed a prudent monetary policy.",
+"A prudent government avoids excessive debt."
+],
+"bn": "কেন্দ্রীয় ব্যাংক বিচক্ষণ মুদ্রানীতি অনুসরণ করল।"
+},
+{
+"ic": "🧭",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"It would be prudent to wait.",
+"He made a prudent choice."
+],
+"bn": "অপেক্ষা করাটাই বিচক্ষণ হবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prudent",
+"বিচক্ষণ, দূরদর্শী",
+"policy, saving"
+],
+[
+"judicious",
+"সুবিবেচিত",
+"use, choice"
+],
+[
+"cautious",
+"সতর্ক",
+"driver"
+],
+[
+"imprudent / rash / reckless",
+"অবিবেচক, হঠকারী (বিপরীত)",
+"decision"
+]
+],
+"ex": [
+[
+"It was a rash decision.",
+"এটা ছিল হঠকারী সিদ্ধান্ত।"
+]
+],
+"note": "It is prudent to + verb — খুব প্রচলিত গঠন। Noun prudence।"
+},
+"pat": {
+"rows": [
+[
+"it is prudent to + verb",
+"It is prudent to check."
+],
+[
+"prudent + policy/management/use",
+"prudent use of resources"
+]
+],
+"tip": "Noun prudence; adverb prudently।",
+"forms": [
+[
+"Adjective",
+"prudent"
+],
+[
+"Noun",
+"prudence"
+],
+[
+"Adverb",
+"prudently"
+]
+]
+},
+"fam": [
+[
+"prudence",
+"noun",
+"বিচক্ষণতা",
+"financial prudence"
+]
+],
+"err": [
+[
+"It was prudent to spend all savings on lottery tickets.",
+"It was reckless to spend all savings on lottery tickets.",
+"বিপরীত।"
+],
+[
+"prudent for saving",
+"prudent to save",
+"to + verb।"
+]
+],
+"acad": [
+[
+"Prudent management of foreign reserves is vital during a global crisis.",
+"বৈশ্বিক সংকটে বৈদেশিক মুদ্রার রিজার্ভের বিচক্ষণ ব্যবস্থাপনা অপরিহার্য।"
+],
+[
+"It would be prudent to invest in flood defences before disaster strikes.",
+"দুর্যোগ আসার আগে বন্যা প্রতিরোধে বিনিয়োগ করাই বিচক্ষণ।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘prudent’ is —",
+"o": [
+"judicious",
+"rash",
+"reckless"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘prudent’ is —",
+"o": [
+"wise",
+"imprudent",
+"cautious"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘prudent’ is —",
+"o": [
+"prudence",
+"prudency only",
+"prudentness"
+],
+"a": 0
+}
+],
+"mem": "PRUDENT ≈ PROVIDENT (ভবিষ্যৎ ভেবে চলা) → বৃষ্টির দিনের জন্য সঞ্চয়।"
+},
+"w-purchase": {
+"core": {
+"en": "To buy something, especially something large or for official use; (noun) the act of buying or the thing bought.",
+"bn": "অর্থাৎ, ক্রয় করা — বিশেষত আনুষ্ঠানিক বা বড় পরিসরে কেনা। Noun হিসেবে ক্রয় বা কেনা জিনিস।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Government",
+"tb": "সরকারি",
+"ex": [
+"The ministry will purchase new buses.",
+"Public purchase must follow procurement rules."
+],
+"bn": "মন্ত্রণালয় নতুন বাস কিনবে।"
+},
+{
+"ic": "🛒",
+"t": "Shopping",
+"tb": "কেনাকাটা",
+"ex": [
+"Keep the receipt as proof of purchase.",
+"She made a few purchases online."
+],
+"bn": "ক্রয়ের প্রমাণ হিসেবে রসিদ রাখো।"
+},
+{
+"ic": "🏠",
+"t": "Property",
+"tb": "সম্পত্তি",
+"ex": [
+"They purchased a plot of land.",
+"The purchase of the flat took months."
+],
+"bn": "তারা এক খণ্ড জমি কিনল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"purchase",
+"ক্রয় (formal)",
+"land, equipment"
+],
+[
+"buy",
+"কেনা (সাধারণ)",
+"food, book"
+],
+[
+"procure",
+"সংগ্রহ করা (সরকারি)",
+"medicine, arms"
+],
+[
+"sell / dispose of",
+"বিক্রি করা (বিপরীত)",
+"property"
+]
+],
+"ex": [
+[
+"The government will procure rice from farmers.",
+"সরকার কৃষকদের কাছ থেকে ধান সংগ্রহ করবে।"
+]
+],
+"note": "purchasing power = ক্রয়ক্ষমতা — অর্থনীতিতে খুব প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"purchase + noun",
+"purchase a car"
+],
+[
+"make a purchase",
+"make a purchase"
+],
+[
+"purchasing power",
+"purchasing power of people"
+]
+],
+"tip": "Verb ও noun একই রূপ। Person purchaser।",
+"forms": [
+[
+"Verb / Noun",
+"purchase"
+],
+[
+"Person",
+"purchaser"
+]
+]
+},
+"fam": [
+[
+"purchaser",
+"noun",
+"ক্রেতা",
+"the purchaser of the land"
+]
+],
+"err": [
+[
+"He purchased his old car to a dealer.",
+"He sold his old car to a dealer.",
+"বিক্রি = sell।"
+],
+[
+"purchage",
+"purchase",
+"বানান।"
+]
+],
+"acad": [
+[
+"Inflation reduces the purchasing power of low-income families.",
+"মূল্যস্ফীতি নিম্ন আয়ের পরিবারের ক্রয়ক্ষমতা কমিয়ে দেয়।"
+],
+[
+"Transparent e-procurement can stop corruption in public purchase.",
+"স্বচ্ছ ই-প্রকিউরমেন্ট সরকারি ক্রয়ে দুর্নীতি রোধ করতে পারে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘purchase’ is —",
+"o": [
+"buy",
+"sell",
+"acquire"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘purchase’ is —",
+"o": [
+"procure",
+"dispose of",
+"sell"
+],
+"a": 0
+},
+{
+"q": "Inflation reduces _____ power.",
+"o": [
+"purchasing",
+"purchased",
+"purchase"
+],
+"a": 0
+}
+],
+"mem": "PURSE (টাকার থলি) খুলে যা করো — PURCHASE।"
+},
+"w-pusillanimous": {
+"core": {
+"en": "Lacking courage or determination; cowardly.",
+"bn": "অর্থাৎ, ভীরু, কাপুরুষ — সাহস ও দৃঢ়তার অভাব; ঝুঁকি নিতে ভয় পায় এমন।"
+},
+"ctx": [
+{
+"ic": "🙈",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"His pusillanimous attitude disappointed us.",
+"Only a pusillanimous person would flee."
+],
+"bn": "তার ভীরু মনোভাব আমাদের হতাশ করল।"
+},
+{
+"ic": "🏛️",
+"t": "Leadership",
+"tb": "নেতৃত্ব",
+"ex": [
+"The pusillanimous leader avoided hard decisions.",
+"Critics called the policy pusillanimous."
+],
+"bn": "ভীরু নেতা কঠিন সিদ্ধান্ত এড়িয়ে চললেন।"
+},
+{
+"ic": "⚔️",
+"t": "Conflict",
+"tb": "সংঘাত",
+"ex": [
+"The pusillanimous soldiers surrendered without a fight.",
+"No pusillanimous retreat this time!"
+],
+"bn": "ভীরু সৈন্যরা যুদ্ধ ছাড়াই আত্মসমর্পণ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"pusillanimous",
+"ভীরু (formal)",
+"leader, attitude"
+],
+[
+"cowardly",
+"কাপুরুষোচিত",
+"act"
+],
+[
+"timid",
+"লাজুক-ভীতু",
+"child"
+],
+[
+"courageous / brave / bold",
+"সাহসী (বিপরীত)",
+"soldier"
+]
+],
+"ex": [
+[
+"It was a courageous decision.",
+"এটা ছিল একটি সাহসী সিদ্ধান্ত।"
+]
+],
+"note": "PUSILLUS (ক্ষুদ্র) + ANIMUS (মন) → ছোট মন = ভীরু। বিপরীত magnanimous (বড় মনের, উদার)।"
+},
+"pat": {
+"rows": [
+[
+"a pusillanimous + leader/response/attitude",
+"a pusillanimous response"
+]
+],
+"tip": "Noun pusillanimity। উচ্চারণ ‘পিউ-সি-ল্যা-নি-মাস’।",
+"forms": [
+[
+"Adjective",
+"pusillanimous"
+],
+[
+"Noun",
+"pusillanimity"
+]
+]
+},
+"err": [
+[
+"The pusillanimous hero fought the tiger bravely.",
+"The courageous hero fought the tiger bravely.",
+"বিপরীত।"
+],
+[
+"pusilanimous",
+"pusillanimous",
+"বানান (ll)।"
+]
+],
+"acad": [
+[
+"A pusillanimous response to corruption only encourages more wrongdoing.",
+"দুর্নীতির বিরুদ্ধে ভীরু প্রতিক্রিয়া আরও অন্যায়কে উৎসাহিত করে।"
+],
+[
+"Reform requires courage, not pusillanimous compromise.",
+"সংস্কারের জন্য দরকার সাহস, ভীরু আপস নয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘pusillanimous’ is —",
+"o": [
+"cowardly",
+"brave",
+"bold"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘pusillanimous’ is —",
+"o": [
+"timid",
+"courageous",
+"fearful"
+],
+"a": 1
+},
+{
+"q": "‘Pusillanimous’ literally means having a —",
+"o": [
+"small mind",
+"great mind",
+"kind heart"
+],
+"a": 0
+}
+],
+"mem": "PUSSY-cat-এর মতো ভীতু → PUSILLanimous; বড় মন = MAGNAnimous।"
+},
+"w-queer": {
+"core": {
+"en": "(Traditional meaning, used in exams) strange or odd. In modern usage it is also a word some LGBTQ+ people use to describe their identity.",
+"bn": "অর্থাৎ, অদ্ভুত, উদ্ভট (পুরোনো ইংরেজি অর্থ — পরীক্ষায় এই অর্থেই আসে)। আধুনিক ইংরেজিতে এটি একটি পরিচয়সূচক শব্দও — কিছু LGBTQ+ মানুষ নিজেদের পরিচয় বোঝাতে ব্যবহার করেন; তাই মানুষের বর্ণনায় ‘অদ্ভুত’ অর্থে এড়িয়ে চলাই ভালো।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Old literature",
+"tb": "পুরোনো সাহিত্য",
+"ex": [
+"He has a queer habit of talking to himself.",
+"There was a queer silence in the house."
+],
+"bn": "বাড়িতে এক অদ্ভুত নীরবতা ছিল।"
+},
+{
+"ic": "🤔",
+"t": "Idiom",
+"tb": "বাগধারা",
+"ex": [
+"He felt rather queer after the long journey.",
+"There's something queer about this letter."
+],
+"bn": "চিঠিটায় কেমন যেন অদ্ভুত কিছু আছে।"
+},
+{
+"ic": "🏳️‍🌈",
+"t": "Modern usage",
+"tb": "আধুনিক ব্যবহার",
+"ex": [
+"Queer studies is an academic field.",
+"Some people identify as queer."
+],
+"bn": "আধুনিক ইংরেজিতে এটি পরিচয়সূচক শব্দ — অপমানের অর্থে ব্যবহার করা উচিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"queer (old)",
+"অদ্ভুত",
+"habit, feeling"
+],
+[
+"strange",
+"অদ্ভুত (নিরাপদ বিকল্প)",
+"noise, man"
+],
+[
+"peculiar",
+"বিচিত্র",
+"smell"
+],
+[
+"ordinary / normal",
+"সাধারণ, স্বাভাবিক (বিপরীত)",
+"day"
+]
+],
+"ex": [
+[
+"What a strange noise!",
+"কী অদ্ভুত শব্দ!"
+]
+],
+"note": "রচনা/কথায় ‘অদ্ভুত’ বোঝাতে strange / odd / peculiar ব্যবহার করো; queer কেবল পরীক্ষার synonym/antonym প্রশ্নের জন্য মনে রাখো।"
+},
+"pat": {
+"rows": [
+[
+"a queer + habit/feeling/sound (old use)",
+"a queer feeling"
+]
+],
+"tip": "পুরোনো idiom: in Queer Street = আর্থিক সংকটে (বিরল)।",
+"forms": [
+[
+"Adjective",
+"queer"
+]
+]
+},
+"err": [
+[
+"The queer day was completely ordinary.",
+"The day was completely ordinary.",
+"বিপরীত।"
+],
+[
+"Calling a person ‘queer’ to mean ‘weird’.",
+"Use ‘strange’ or ‘odd’ for unusual behaviour.",
+"আধুনিক ইংরেজিতে ভুল বার্তা দিতে পারে।"
+]
+],
+"acad": [
+[
+"Nineteenth-century writers often used ‘queer’ simply to mean strange.",
+"উনিশ শতকের লেখকেরা প্রায়ই ‘queer’ শব্দটি কেবল ‘অদ্ভুত’ অর্থে ব্যবহার করতেন।"
+],
+[
+"Word meanings shift over time, as the history of ‘queer’ shows.",
+"‘queer’ শব্দের ইতিহাস দেখায়, সময়ের সাথে শব্দের অর্থ বদলায়।"
+]
+],
+"test": [
+{
+"q": "In exam English, the synonym of ‘queer’ is —",
+"o": [
+"odd",
+"normal",
+"ordinary"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘queer’ is —",
+"o": [
+"peculiar",
+"ordinary",
+"strange"
+],
+"a": 1
+},
+{
+"q": "For ‘unusual’ in your own essay, the safest word is —",
+"o": [
+"strange",
+"queer",
+"quaint"
+],
+"a": 0
+}
+],
+"mem": "পরীক্ষায় QUEER = STRANGE; নিজের লেখায় STRANGE লেখো।"
+},
+"w-rebellious": {
+"core": {
+"en": "Opposing or fighting against authority or control; difficult to control.",
+"bn": "অর্থাৎ, বিদ্রোহী, অবাধ্য — কর্তৃপক্ষ বা নিয়ন্ত্রণের বিরুদ্ধে দাঁড়ায় এমন; সহজে বশ মানে না।"
+},
+"ctx": [
+{
+"ic": "🧑",
+"t": "Youth",
+"tb": "তারুণ্য",
+"ex": [
+"Teenagers can be rebellious.",
+"He was a rebellious student."
+],
+"bn": "কিশোর-কিশোরীরা অবাধ্য হতে পারে।"
+},
+{
+"ic": "✊",
+"t": "Politics and history",
+"tb": "রাজনীতি ও ইতিহাস",
+"ex": [
+"Rebellious peasants refused to pay tax.",
+"Nazrul is called the Rebel Poet for his rebellious spirit."
+],
+"bn": "বিদ্রোহী চেতনার জন্য নজরুলকে বিদ্রোহী কবি বলা হয়।"
+},
+{
+"ic": "💇",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"She tried to tame her rebellious hair.",
+"A rebellious cough kept him awake."
+],
+"bn": "অবাধ্য চুল সামলাতে সে চেষ্টা করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"rebellious",
+"বিদ্রোহী, অবাধ্য",
+"youth, spirit"
+],
+[
+"defiant",
+"অগ্রাহ্যকারী",
+"tone"
+],
+[
+"insubordinate",
+"আদেশ অমান্যকারী",
+"soldier, staff"
+],
+[
+"obedient / docile / submissive",
+"বাধ্য, অনুগত (বিপরীত)",
+"child"
+]
+],
+"ex": [
+[
+"The dog is very obedient.",
+"কুকুরটি খুব বাধ্য।"
+]
+],
+"note": "Noun rebel / rebellion; verb rebel (উচ্চারণভেদ: RE-bel noun, re-BEL verb)।"
+},
+"pat": {
+"rows": [
+[
+"a rebellious + teenager/spirit/streak",
+"a rebellious streak"
+]
+],
+"tip": "Noun rebellion; verb rebel (rebelled)।",
+"forms": [
+[
+"Adjective",
+"rebellious"
+],
+[
+"Noun",
+"rebel, rebellion"
+],
+[
+"Verb",
+"rebel"
+]
+]
+},
+"fam": [
+[
+"rebellion",
+"noun",
+"বিদ্রোহ",
+"the 1857 rebellion"
+],
+[
+"rebel",
+"verb/noun",
+"বিদ্রোহ করা; বিদ্রোহী",
+"rebel against injustice"
+]
+],
+"err": [
+[
+"The rebellious child always obeyed his parents.",
+"The obedient child always obeyed his parents.",
+"বিপরীত।"
+],
+[
+"rebelious",
+"rebellious",
+"বানান (ll)।"
+]
+],
+"acad": [
+[
+"Kazi Nazrul Islam's rebellious poetry inspired resistance against colonial rule.",
+"কাজী নজরুল ইসলামের বিদ্রোহী কবিতা ঔপনিবেশিক শাসনের বিরুদ্ধে প্রতিরোধে অনুপ্রেরণা জুগিয়েছিল।"
+],
+[
+"A rebellious streak in youth can be channelled into creativity.",
+"তারুণ্যের বিদ্রোহী মনোভাবকে সৃজনশীলতায় রূপ দেওয়া যায়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘rebellious’ is —",
+"o": [
+"defiant",
+"obedient",
+"unruly"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘rebellious’ is —",
+"o": [
+"insubordinate",
+"docile",
+"submissive"
+],
+"a": 0
+},
+{
+"q": "The ‘Rebel Poet’ of Bengali literature is —",
+"o": [
+"Kazi Nazrul Islam",
+"Jibanananda Das",
+"Michael Madhusudan"
+],
+"a": 0
+}
+],
+"mem": "REBEL → ‘বিদ্রোহী’ নজরুল — ‘বল বীর, চির উন্নত মম শির’-এর চেতনা।"
+},
+"w-repudiate": {
+"core": {
+"en": "To refuse to accept or be connected with something; to reject or deny strongly.",
+"bn": "অর্থাৎ, প্রত্যাখ্যান করা, অস্বীকার করা — কোনো কিছু মানতে বা তার সাথে সম্পর্ক রাখতে দৃঢ়ভাবে অস্বীকৃতি জানানো।"
+},
+"ctx": [
+{
+"ic": "📢",
+"t": "Claims",
+"tb": "দাবি",
+"ex": [
+"The minister repudiated the allegations.",
+"She repudiated the rumours as baseless."
+],
+"bn": "মন্ত্রী অভিযোগগুলো প্রত্যাখ্যান করলেন।"
+},
+{
+"ic": "📄",
+"t": "Agreements and debts",
+"tb": "চুক্তি ও ঋণ",
+"ex": [
+"The new government repudiated the treaty.",
+"They repudiated the foreign debt."
+],
+"bn": "নতুন সরকার চুক্তিটি অস্বীকার করল।"
+},
+{
+"ic": "🤚",
+"t": "Ideas",
+"tb": "মতাদর্শ",
+"ex": [
+"He repudiated violence.",
+"The party repudiated extremism."
+],
+"bn": "দলটি উগ্রবাদ প্রত্যাখ্যান করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"repudiate",
+"দৃঢ়ভাবে প্রত্যাখ্যান/অস্বীকার",
+"claim, treaty"
+],
+[
+"reject",
+"প্রত্যাখ্যান",
+"offer"
+],
+[
+"disown",
+"সম্পর্ক অস্বীকার",
+"son, statement"
+],
+[
+"accept / acknowledge / embrace",
+"গ্রহণ, স্বীকার (বিপরীত)",
+"responsibility"
+]
+],
+"ex": [
+[
+"He acknowledged his mistake.",
+"সে ভুল স্বীকার করল।"
+]
+],
+"note": "Noun repudiation।"
+},
+"pat": {
+"rows": [
+[
+"repudiate + claim/allegation/treaty",
+"repudiate the claim"
+]
+],
+"tip": "Transitive verb।",
+"forms": [
+[
+"Verb",
+"repudiate / repudiated"
+],
+[
+"Noun",
+"repudiation"
+]
+]
+},
+"err": [
+[
+"He repudiated the charges and admitted his guilt.",
+"He repudiated the charges and denied his guilt.",
+"বিরোধ।"
+],
+[
+"repudiate to the allegation",
+"repudiate the allegation",
+"to লাগে না।"
+]
+],
+"acad": [
+[
+"Bangladesh has consistently repudiated terrorism in all its forms.",
+"বাংলাদেশ সব ধরনের সন্ত্রাসবাদকে ধারাবাহিকভাবে প্রত্যাখ্যান করে আসছে।"
+],
+[
+"Citizens should repudiate hate speech, online and offline.",
+"নাগরিকদের উচিত অনলাইন ও অফলাইনে ঘৃণাভাষণ প্রত্যাখ্যান করা।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘repudiate’ is —",
+"o": [
+"reject",
+"accept",
+"embrace"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘repudiate’ is —",
+"o": [
+"disown",
+"acknowledge",
+"deny"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘repudiate’ is —",
+"o": [
+"repudiation",
+"repudiance",
+"repudiment"
+],
+"a": 0
+}
+],
+"mem": "RE (ফিরিয়ে) + PUDIATE → ‘পা দিয়ে ঠেলে’ ফিরিয়ে দেওয়া।"
+},
+"w-repulsion": {
+"core": {
+"en": "A force that pushes things away from each other; also a strong feeling of disgust.",
+"bn": "অর্থাৎ, বিকর্ষণ — যে শক্তি বস্তুকে পরস্পর থেকে দূরে ঠেলে দেয়; আবার তীব্র বিতৃষ্ণা বা ঘৃণার অনুভূতি।"
+},
+"ctx": [
+{
+"ic": "🧲",
+"t": "Physics",
+"tb": "পদার্থবিদ্যা",
+"ex": [
+"Like poles of magnets show repulsion.",
+"Electric charges of the same sign cause repulsion."
+],
+"bn": "চুম্বকের সমমেরু বিকর্ষণ করে।"
+},
+{
+"ic": "🤢",
+"t": "Disgust",
+"tb": "বিতৃষ্ণা",
+"ex": [
+"She felt repulsion at the sight of the rotting food.",
+"The crime filled people with repulsion."
+],
+"bn": "অপরাধটি মানুষের মনে তীব্র ঘৃণা জাগাল।"
+},
+{
+"ic": "🛡️",
+"t": "Military (rare)",
+"tb": "সামরিক",
+"ex": [
+"The repulsion of the attack took hours.",
+"Soldiers prepared for the repulsion of enemy forces."
+],
+"bn": "হামলা প্রতিহত করতে কয়েক ঘণ্টা লাগল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"repulsion",
+"বিকর্ষণ; বিতৃষ্ণা",
+"magnets, disgust"
+],
+[
+"aversion",
+"অপছন্দ, বিরাগ",
+"to work"
+],
+[
+"disgust",
+"ঘৃণা",
+"feeling"
+],
+[
+"attraction / liking",
+"আকর্ষণ, পছন্দ (বিপরীত)",
+"magnets, person"
+]
+],
+"ex": [
+[
+"Unlike poles show attraction.",
+"বিপরীত মেরু আকর্ষণ করে।"
+]
+],
+"note": "Verb repel; adjective repulsive (জঘন্য)।"
+},
+"pat": {
+"rows": [
+[
+"repulsion between + nouns",
+"repulsion between charges"
+],
+[
+"feel repulsion at/for + noun",
+"repulsion at the cruelty"
+]
+],
+"tip": "repel → repulsion → repulsive।",
+"forms": [
+[
+"Noun",
+"repulsion"
+],
+[
+"Verb",
+"repel"
+],
+[
+"Adjective",
+"repulsive"
+]
+]
+},
+"fam": [
+[
+"repel",
+"verb",
+"বিকর্ষণ করা; প্রতিহত করা",
+"Like poles repel."
+],
+[
+"repulsive",
+"adjective",
+"জঘন্য",
+"a repulsive smell"
+]
+],
+"err": [
+[
+"Unlike poles show repulsion.",
+"Like poles show repulsion.",
+"সমমেরুতে বিকর্ষণ।"
+],
+[
+"repultion",
+"repulsion",
+"বানান।"
+]
+],
+"acad": [
+[
+"Public repulsion at the crime led to demands for swift justice.",
+"অপরাধটির প্রতি জনগণের ঘৃণা দ্রুত বিচারের দাবিতে রূপ নিল।"
+],
+[
+"Magnetic attraction and repulsion are used in maglev trains.",
+"চৌম্বক আকর্ষণ ও বিকর্ষণ ম্যাগলেভ ট্রেনে ব্যবহৃত হয়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘repulsion’ is —",
+"o": [
+"aversion",
+"attraction",
+"disgust"
+],
+"a": 1
+},
+{
+"q": "Like poles of magnets show —",
+"o": [
+"repulsion",
+"attraction",
+"neutrality"
+],
+"a": 0
+},
+{
+"q": "The verb form of ‘repulsion’ is —",
+"o": [
+"repel",
+"repulse only",
+"repulsate"
+],
+"a": 0
+}
+],
+"mem": "RE (পেছনে) + PULSE (ঠেলা) → ঠেলে সরিয়ে দেওয়া — চুম্বকের সমমেরু।"
+},
+"w-resentment": {
+"core": {
+"en": "A feeling of anger or bitterness about being treated unfairly.",
+"bn": "অর্থাৎ, ক্ষোভ, অসন্তোষ — অন্যায় আচরণের শিকার হলে মনে জমে থাকা রাগ ও তিক্ততা।"
+},
+"ctx": [
+{
+"ic": "😤",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"He felt resentment at being ignored.",
+"She harboured resentment against her boss."
+],
+"bn": "উপেক্ষিত হওয়ায় তার মনে ক্ষোভ জন্মাল।"
+},
+{
+"ic": "🏭",
+"t": "Society and work",
+"tb": "সমাজ ও কর্মক্ষেত্র",
+"ex": [
+"Low wages caused resentment among workers.",
+"Inequality breeds resentment."
+],
+"bn": "কম মজুরি শ্রমিকদের মধ্যে অসন্তোষ সৃষ্টি করল।"
+},
+{
+"ic": "🏛️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Economic discrimination fuelled Bengali resentment in the 1960s.",
+"Resentment grew against the unfair policy."
+],
+"bn": "ষাটের দশকে অর্থনৈতিক বৈষম্য বাঙালির ক্ষোভ উসকে দেয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"resentment",
+"(অন্যায়ের কারণে) ক্ষোভ",
+"workers, policy"
+],
+[
+"grudge",
+"পুষে রাখা আক্রোশ",
+"bear a grudge"
+],
+[
+"bitterness",
+"তিক্ততা",
+"feeling"
+],
+[
+"contentment / goodwill",
+"সন্তুষ্টি, শুভেচ্ছা (বিপরীত)",
+"mood"
+]
+],
+"ex": [
+[
+"He bears a grudge against me.",
+"সে আমার ওপর আক্রোশ পুষে রাখে।"
+]
+],
+"note": "Verb resent + -ing: I resent being treated like a child।"
+},
+"pat": {
+"rows": [
+[
+"resentment at/over/about + noun",
+"resentment at the decision"
+],
+[
+"resentment against/towards + someone",
+"resentment towards the rulers"
+],
+[
+"harbour/feel resentment",
+"harbour resentment"
+]
+],
+"tip": "Verb resent; adjective resentful।",
+"forms": [
+[
+"Noun",
+"resentment"
+],
+[
+"Verb",
+"resent"
+],
+[
+"Adjective",
+"resentful"
+]
+]
+},
+"fam": [
+[
+"resent",
+"verb",
+"ক্ষুব্ধ হওয়া",
+"She resents being ignored."
+],
+[
+"resentful",
+"adjective",
+"ক্ষুব্ধ",
+"resentful workers"
+]
+],
+"err": [
+[
+"I resent to be treated unfairly.",
+"I resent being treated unfairly.",
+"resent + -ing।"
+],
+[
+"Full of resentment, he thanked them happily.",
+"Full of gratitude, he thanked them happily.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Persistent disparity between the two wings of Pakistan deepened Bengali resentment.",
+"পাকিস্তানের দুই অংশের মধ্যে স্থায়ী বৈষম্য বাঙালির ক্ষোভকে গভীর করেছিল।"
+],
+[
+"Fair wages and dialogue can reduce resentment in the workplace.",
+"ন্যায্য মজুরি ও সংলাপ কর্মক্ষেত্রে অসন্তোষ কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘resentment’ is —",
+"o": [
+"bitterness",
+"contentment",
+"goodwill"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘resentment’ is —",
+"o": [
+"grudge",
+"contentment",
+"anger"
+],
+"a": 1
+},
+{
+"q": "I resent _____ like a child.",
+"o": [
+"being treated",
+"to be treated",
+"be treated"
+],
+"a": 0
+}
+],
+"mem": "RE-SENT → বারবার (RE) মনে পাঠানো (SENT) সেই অপমান — জমে ক্ষোভ।"
+},
+"w-sagacious": {
+"core": {
+"en": "Having or showing good judgement and deep understanding; wise.",
+"bn": "অর্থাৎ, বিজ্ঞ, প্রাজ্ঞ, দূরদর্শী — গভীর উপলব্ধি ও সুবিবেচনার অধিকারী।"
+},
+"ctx": [
+{
+"ic": "🧓",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"The sagacious elder settled the dispute.",
+"She is a sagacious leader."
+],
+"bn": "বিজ্ঞ মুরুব্বি বিরোধটি মিটিয়ে দিলেন।"
+},
+{
+"ic": "💡",
+"t": "Advice and decisions",
+"tb": "পরামর্শ ও সিদ্ধান্ত",
+"ex": [
+"He gave sagacious advice.",
+"It was a sagacious investment."
+],
+"bn": "তিনি বিজ্ঞ পরামর্শ দিলেন।"
+},
+{
+"ic": "🐘",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Elephants are sagacious animals.",
+"The sagacious dog found its way home."
+],
+"bn": "হাতি বুদ্ধিমান প্রাণী।"
+}
+],
+"cmp": {
+"rows": [
+[
+"sagacious",
+"প্রাজ্ঞ, দূরদর্শী",
+"leader, advice"
+],
+[
+"wise",
+"জ্ঞানী",
+"man, decision"
+],
+[
+"shrewd",
+"চতুর, বিচক্ষণ",
+"businessman"
+],
+[
+"foolish / stupid / obtuse",
+"বোকা, নির্বোধ (বিপরীত)",
+"decision"
+]
+],
+"ex": [
+[
+"That was a foolish mistake.",
+"সেটা ছিল বোকামির ভুল।"
+]
+],
+"note": "SAGE (ঋষি, জ্ঞানী) একই ভাব। Noun sagacity।"
+},
+"pat": {
+"rows": [
+[
+"a sagacious + leader/advice/decision",
+"sagacious advice"
+]
+],
+"tip": "Noun sagacity (প্রজ্ঞা)।",
+"forms": [
+[
+"Adjective",
+"sagacious"
+],
+[
+"Noun",
+"sagacity"
+]
+]
+},
+"fam": [
+[
+"sagacity",
+"noun",
+"প্রজ্ঞা",
+"a man of great sagacity"
+]
+],
+"err": [
+[
+"The sagacious man made a very foolish decision.",
+"The foolish man made a very foolish decision.",
+"বিরোধ।"
+],
+[
+"sagasious",
+"sagacious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Sagacious leadership is essential to navigate economic crises.",
+"অর্থনৈতিক সংকট মোকাবিলায় প্রাজ্ঞ নেতৃত্ব অপরিহার্য।"
+],
+[
+"The sagacity of village elders often resolved disputes without courts.",
+"গ্রামের মুরুব্বিদের প্রজ্ঞা প্রায়ই আদালত ছাড়াই বিরোধ নিষ্পত্তি করত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘sagacious’ is —",
+"o": [
+"wise",
+"foolish",
+"stupid"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘sagacious’ is —",
+"o": [
+"shrewd",
+"foolish",
+"astute"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘sagacious’ is —",
+"o": [
+"sagacity",
+"sagaciousness only",
+"sagation"
+],
+"a": 0
+}
+],
+"mem": "SAGE (ঋষি) → ঋষির মতো জ্ঞানী = SAGAcious।"
 }
 }
