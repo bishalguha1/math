@@ -30848,5 +30848,4285 @@
 }
 ],
 "mem": "CON-JUG → একই জগ (JUG) থেকে দুজনে পানি খায় — দাম্পত্য 💑।"
+},
+"w-conspicuous": {
+"core": {
+"en": "Easily seen or noticed; attracting attention.",
+"bn": "অর্থাৎ, সুস্পষ্ট, সহজে চোখে পড়ে এমন — দৃষ্টি আকর্ষণ করে।"
+},
+"ctx": [
+{
+"ic": "👀",
+"t": "Visibility",
+"tb": "দৃশ্যমানতা",
+"ex": [
+"The sign was placed in a conspicuous spot.",
+"She felt conspicuous in her bright dress."
+],
+"bn": "সাইনবোর্ডটি সহজে চোখে পড়ে এমন জায়গায় রাখা হলো।"
+},
+{
+"ic": "🏆",
+"t": "Achievement",
+"tb": "অর্জন",
+"ex": [
+"He made a conspicuous contribution.",
+"The plan was a conspicuous success."
+],
+"bn": "তিনি উল্লেখযোগ্য অবদান রাখলেন।"
+},
+{
+"ic": "🚫",
+"t": "Absence",
+"tb": "অনুপস্থিতি",
+"ex": [
+"The minister was conspicuous by his absence.",
+"Safety measures were conspicuous by their absence."
+],
+"bn": "মন্ত্রীর অনুপস্থিতি সবার চোখে পড়ল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"conspicuous",
+"সহজে চোখে পড়ে",
+"spot, success"
+],
+[
+"prominent",
+"বিশিষ্ট, সুস্পষ্ট",
+"place"
+],
+[
+"noticeable",
+"লক্ষণীয়",
+"change"
+],
+[
+"inconspicuous / hidden",
+"অদৃশ্যপ্রায়, লুকানো (বিপরীত)",
+"corner"
+]
+],
+"ex": [
+[
+"He sat in an inconspicuous corner.",
+"সে এক অলক্ষ্য কোণে বসল।"
+]
+],
+"note": "conspicuous by one's absence — প্রচলিত idiom। conspicuous consumption = দেখানোর জন্য খরচ।"
+},
+"pat": {
+"rows": [
+[
+"a conspicuous + place/success",
+"a conspicuous position"
+],
+[
+"conspicuous by + absence",
+"conspicuous by his absence"
+]
+],
+"tip": "Adverb: conspicuously।",
+"forms": [
+[
+"Adjective",
+"conspicuous"
+],
+[
+"Adverb",
+"conspicuously"
+]
+]
+},
+"err": [
+[
+"The hidden, conspicuous treasure was never seen.",
+"The hidden treasure was never seen.",
+"বিরোধ।"
+],
+[
+"conspicious",
+"conspicuous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Conspicuous consumption by the rich widens social inequality.",
+"ধনীদের প্রদর্শনমূলক ভোগ সামাজিক বৈষম্য বাড়ায়।"
+],
+[
+"Fire exits must be clearly marked in conspicuous places.",
+"অগ্নিনির্গমন পথ সহজে চোখে পড়ে এমন স্থানে চিহ্নিত থাকতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘conspicuous’ is —",
+"o": [
+"noticeable",
+"hidden",
+"obscure"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘conspicuous’ is —",
+"o": [
+"prominent",
+"inconspicuous",
+"visible"
+],
+"a": 1
+},
+{
+"q": "He was conspicuous _____ his absence.",
+"o": [
+"by",
+"for",
+"with"
+],
+"a": 0
+}
+],
+"mem": "CON-SPIC(SPECT) → সবার চোখে (spect = দেখা) পড়ে 👁️।"
+},
+"w-contaminate": {
+"core": {
+"en": "To make something impure or poisonous by adding a harmful substance.",
+"bn": "অর্থাৎ, দূষিত করা — ক্ষতিকর পদার্থ মিশিয়ে অশুদ্ধ বা বিষাক্ত করা।"
+},
+"ctx": [
+{
+"ic": "💧",
+"t": "Water",
+"tb": "পানি",
+"ex": [
+"Arsenic has contaminated groundwater.",
+"Industrial waste contaminates rivers."
+],
+"bn": "আর্সেনিক ভূগর্ভস্থ পানি দূষিত করেছে।"
+},
+{
+"ic": "🍲",
+"t": "Food",
+"tb": "খাদ্য",
+"ex": [
+"Flies contaminate food.",
+"Contaminated food causes diarrhoea."
+],
+"bn": "দূষিত খাবারে ডায়রিয়া হয়।"
+},
+{
+"ic": "☢️",
+"t": "Radiation",
+"tb": "বিকিরণ",
+"ex": [
+"The leak contaminated the area.",
+"Workers wore suits to avoid contamination."
+],
+"bn": "ফাঁস হওয়া পদার্থ এলাকাটি দূষিত করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"contaminate",
+"দূষিত করা",
+"water, food"
+],
+[
+"pollute",
+"দূষণ করা",
+"air, river"
+],
+[
+"adulterate",
+"ভেজাল মেশানো",
+"milk"
+],
+[
+"purify / cleanse",
+"বিশুদ্ধ করা (বিপরীত)",
+"water"
+]
+],
+"ex": [
+[
+"Boil water to purify it.",
+"পানি বিশুদ্ধ করতে ফুটিয়ে নাও।"
+]
+],
+"note": "Noun: contamination।"
+},
+"pat": {
+"rows": [
+[
+"contaminate + water/food/soil",
+"contaminate the soil"
+],
+[
+"be contaminated with + substance",
+"contaminated with arsenic"
+]
+],
+"tip": "with + দূষক।",
+"forms": [
+[
+"Verb",
+"contaminate / contaminated"
+],
+[
+"Noun",
+"contamination"
+]
+]
+},
+"err": [
+[
+"contaminated by arsenic in water (prefer)",
+"contaminated with arsenic",
+"with বেশি প্রচলিত।"
+],
+[
+"Filters contaminate water and make it pure.",
+"Filters purify water.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Arsenic-contaminated tube wells remain a public health challenge in Bangladesh.",
+"আর্সেনিকদূষিত নলকূপ বাংলাদেশে জনস্বাস্থ্যের এক চ্যালেঞ্জ।"
+],
+[
+"Untreated tannery waste contaminated the Buriganga for decades.",
+"অপরিশোধিত ট্যানারি বর্জ্য দশকের পর দশক বুড়িগঙ্গা দূষিত করেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘contaminate’ is —",
+"o": [
+"pollute",
+"purify",
+"cleanse"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘contaminate’ is —",
+"o": [
+"taint",
+"purify",
+"poison"
+],
+"a": 1
+},
+{
+"q": "The water is contaminated _____ arsenic.",
+"o": [
+"with",
+"of",
+"from"
+],
+"a": 0
+}
+],
+"mem": "CON-TAMIN ≈ ‘টক্সিন’ মেশানো → দূষিত ☠️💧।"
+},
+"w-contemporary": {
+"core": {
+"en": "Living or happening at the same time; belonging to the present time; (noun) a person of the same time.",
+"bn": "অর্থাৎ, সমসাময়িক — একই সময়ের; বর্তমান কালের, আধুনিক; (বিশেষ্য) একই যুগের মানুষ।"
+},
+"ctx": [
+{
+"ic": "✍️",
+"t": "Same period",
+"tb": "একই সময়",
+"ex": [
+"Nazrul was a contemporary of Jibanananda.",
+"Contemporary accounts describe the famine."
+],
+"bn": "নজরুল ছিলেন জীবনানন্দের সমসাময়িক।"
+},
+{
+"ic": "🎨",
+"t": "Modern",
+"tb": "আধুনিক",
+"ex": [
+"She loves contemporary art.",
+"Contemporary Bangladeshi literature is rich."
+],
+"bn": "সে সমকালীন শিল্প ভালোবাসে।"
+},
+{
+"ic": "📰",
+"t": "Current affairs",
+"tb": "সাম্প্রতিক বিষয়",
+"ex": [
+"The book deals with contemporary issues.",
+"Contemporary politics is complex."
+],
+"bn": "বইটি সমকালীন বিষয় নিয়ে লেখা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"contemporary",
+"সমসাময়িক; আধুনিক",
+"writer, art"
+],
+[
+"coeval",
+"সমবয়সী, একই যুগের",
+"civilisations"
+],
+[
+"modern",
+"আধুনিক",
+"technology"
+],
+[
+"ancient / old-fashioned",
+"প্রাচীন, সেকেলে (বিপরীত)",
+"art"
+]
+],
+"ex": [
+[
+"The two cities are coeval.",
+"দুই শহর একই যুগের।"
+]
+],
+"note": "contemporary OF / WITH someone। CON (সাথে) + TEMPOR (সময়)।"
+},
+"pat": {
+"rows": [
+[
+"a contemporary of + someone",
+"a contemporary of Tagore"
+],
+[
+"contemporary + art/issues/literature",
+"contemporary issues"
+]
+],
+"tip": "বিশেষ্য ও বিশেষণ।",
+"forms": [
+[
+"Adjective / Noun",
+"contemporary"
+]
+]
+},
+"err": [
+[
+"contemporary to Tagore",
+"contemporary of Tagore",
+"of।"
+],
+[
+"contemporay",
+"contemporary",
+"বানান।"
+]
+],
+"acad": [
+[
+"Contemporary Bangladeshi novels often explore urban migration and identity.",
+"সমকালীন বাংলাদেশি উপন্যাস প্রায়ই শহুরে অভিবাসন ও পরিচয় নিয়ে কাজ করে।"
+],
+[
+"Historians compare contemporary sources to reconstruct events.",
+"ইতিহাসবিদেরা ঘটনা পুনর্গঠনে সমসাময়িক উৎস তুলনা করেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘contemporary’ is —",
+"o": [
+"modern",
+"ancient",
+"old-fashioned"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘contemporary’ is —",
+"o": [
+"coeval",
+"ancient",
+"current"
+],
+"a": 1
+},
+{
+"q": "Nazrul was a contemporary _____ Jasimuddin.",
+"o": [
+"of",
+"to",
+"by"
+],
+"a": 0
+}
+],
+"mem": "CON (একসাথে) + TEMPO (সময়) = একই সময়ের ⏳👥।"
+},
+"w-contraction": {
+"core": {
+"en": "The process of becoming smaller; a shortened form of a word; (economy) a decline.",
+"bn": "অর্থাৎ, সংকোচন — ছোট হয়ে যাওয়া; শব্দের সংক্ষিপ্ত রূপ (don't); অর্থনীতির সংকোচন।"
+},
+"ctx": [
+{
+"ic": "🌡️",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"Cold causes the contraction of metals.",
+"Heat causes expansion, cold causes contraction."
+],
+"bn": "ঠান্ডায় ধাতুর সংকোচন হয়।"
+},
+{
+"ic": "📉",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"The economy faced a sharp contraction.",
+"Industrial output showed contraction."
+],
+"bn": "অর্থনীতি তীব্র সংকোচনের মুখে পড়ল।"
+},
+{
+"ic": "📝",
+"t": "Grammar",
+"tb": "ব্যাকরণ",
+"ex": [
+"‘Can't’ is a contraction of ‘cannot’.",
+"Avoid contractions in formal writing."
+],
+"bn": "আনুষ্ঠানিক লেখায় সংক্ষিপ্ত রূপ এড়িয়ে চলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"contraction",
+"সংকোচন",
+"metal, economy"
+],
+[
+"shrinkage",
+"কমে যাওয়া",
+"cloth"
+],
+[
+"compression",
+"সংকোচন (চাপে)",
+"air"
+],
+[
+"expansion / enlargement",
+"প্রসারণ (বিপরীত)",
+"metal, business"
+]
+],
+"ex": [
+[
+"Metals show expansion on heating.",
+"তাপে ধাতুর প্রসারণ হয়।"
+]
+],
+"note": "Verb: contract (সংকুচিত হওয়া; চুক্তি করা)।"
+},
+"pat": {
+"rows": [
+[
+"contraction of + noun",
+"contraction of the economy"
+]
+],
+"tip": "Verb: contract।",
+"forms": [
+[
+"Noun",
+"contraction"
+],
+[
+"Verb",
+"contract"
+]
+]
+},
+"err": [
+[
+"Heat causes contraction of metals.",
+"Heat causes expansion of metals.",
+"বিপরীত।"
+],
+[
+"contruction",
+"contraction",
+"বানান।"
+]
+],
+"acad": [
+[
+"The pandemic caused a contraction in global trade.",
+"মহামারি বৈশ্বিক বাণিজ্যে সংকোচন ঘটায়।"
+],
+[
+"Monetary contraction can control inflation but may slow growth.",
+"মুদ্রা সংকোচন মূল্যস্ফীতি নিয়ন্ত্রণ করতে পারে, তবে প্রবৃদ্ধি ধীর হতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘contraction’ is —",
+"o": [
+"shrinkage",
+"expansion",
+"enlargement"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘contraction’ is —",
+"o": [
+"compression",
+"expansion",
+"reduction"
+],
+"a": 1
+},
+{
+"q": "‘Won't’ is a contraction of —",
+"o": [
+"will not",
+"would not",
+"want not"
+],
+"a": 0
+}
+],
+"mem": "CON-TRACT → ভেতরের দিকে টেনে (tract = টানা) ছোট করা 🗜️।"
+},
+"w-copious": {
+"core": {
+"en": "Abundant in supply or quantity; plentiful.",
+"bn": "অর্থাৎ, প্রচুর, বিপুল পরিমাণ।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Notes",
+"tb": "নোট",
+"ex": [
+"She took copious notes in class.",
+"He wrote copious comments."
+],
+"bn": "সে ক্লাসে প্রচুর নোট নিল।"
+},
+{
+"ic": "🌧️",
+"t": "Rain and water",
+"tb": "বৃষ্টি ও পানি",
+"ex": [
+"Copious rain fell in July.",
+"Drink copious amounts of water."
+],
+"bn": "জুলাইয়ে প্রচুর বৃষ্টি হলো।"
+},
+{
+"ic": "😭",
+"t": "Tears",
+"tb": "অশ্রু",
+"ex": [
+"She shed copious tears.",
+"Copious praise was showered on him."
+],
+"bn": "সে অঝোরে কাঁদল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"copious",
+"প্রচুর",
+"notes, rain"
+],
+[
+"abundant",
+"প্রাচুর্যপূর্ণ",
+"resources"
+],
+[
+"profuse",
+"অঝোর, প্রচুর",
+"sweat, apologies"
+],
+[
+"scanty / sparse / meagre",
+"অপ্রতুল (বিপরীত)",
+"rain"
+]
+],
+"ex": [
+[
+"Scanty rainfall hit farmers.",
+"স্বল্প বৃষ্টিতে কৃষকেরা ক্ষতিগ্রস্ত হলেন।"
+]
+],
+"note": "copious ↔ scanty — পরীক্ষার জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"copious + notes/amounts/tears",
+"copious amounts"
+]
+],
+"tip": "Adverb: copiously।",
+"forms": [
+[
+"Adjective",
+"copious"
+],
+[
+"Adverb",
+"copiously"
+]
+]
+},
+"err": [
+[
+"copious but very little rain",
+"copious rain",
+"বিরোধ।"
+],
+[
+"copius",
+"copious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Copious monsoon rains replenish groundwater in Bangladesh.",
+"প্রচুর বর্ষার বৃষ্টি বাংলাদেশে ভূগর্ভস্থ পানি পুনর্ভরণ করে।"
+],
+[
+"Copious data now allow better policy analysis.",
+"প্রচুর তথ্য এখন উন্নত নীতি বিশ্লেষণ সম্ভব করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘copious’ is —",
+"o": [
+"abundant",
+"scanty",
+"sparse"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘copious’ is —",
+"o": [
+"plentiful",
+"scanty",
+"profuse"
+],
+"a": 1
+},
+{
+"q": "She took _____ notes.",
+"o": [
+"copious",
+"copying",
+"copied"
+],
+"a": 0
+}
+],
+"mem": "COPY-OUS → অনেক কপি (COPY) — প্রচুর 📄📄📄।"
+},
+"w-corrective": {
+"core": {
+"en": "Designed to correct or put right something wrong.",
+"bn": "অর্থাৎ, সংশোধনমূলক — ভুল বা ত্রুটি ঠিক করার উদ্দেশ্যে।"
+},
+"ctx": [
+{
+"ic": "🛠️",
+"t": "Actions",
+"tb": "পদক্ষেপ",
+"ex": [
+"The company took corrective action.",
+"Corrective measures were introduced."
+],
+"bn": "কোম্পানি সংশোধনমূলক পদক্ষেপ নিল।"
+},
+{
+"ic": "👓",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"He wears corrective lenses.",
+"Corrective surgery fixed her eyesight."
+],
+"bn": "সে সংশোধনী লেন্স পরে।"
+},
+{
+"ic": "⚖️",
+"t": "Justice",
+"tb": "বিচার",
+"ex": [
+"Corrective centres rehabilitate young offenders.",
+"Punishment should be corrective, not just punitive."
+],
+"bn": "শাস্তি শুধু দণ্ডমূলক নয়, সংশোধনমূলক হওয়া উচিত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"corrective",
+"সংশোধনমূলক",
+"action, lens"
+],
+[
+"remedial",
+"প্রতিকারমূলক",
+"class"
+],
+[
+"reformatory",
+"সংস্কারমূলক",
+"institution"
+],
+[
+"harmful / damaging / punitive",
+"ক্ষতিকর / শুধু শাস্তিমূলক (বিপরীত ভাব)",
+"measure"
+]
+],
+"ex": [
+[
+"Remedial classes help weak students.",
+"প্রতিকারমূলক ক্লাস দুর্বল শিক্ষার্থীদের সাহায্য করে।"
+]
+],
+"note": "take corrective action/measures — প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"corrective + action/measures/lenses",
+"take corrective measures"
+]
+],
+"tip": "Verb: correct; noun: correction।",
+"forms": [
+[
+"Adjective",
+"corrective"
+],
+[
+"Verb",
+"correct"
+],
+[
+"Noun",
+"correction"
+]
+]
+},
+"err": [
+[
+"corrective action that made the problem worse",
+"corrective action that fixed the problem",
+"বিরোধ।"
+],
+[
+"correctional action",
+"corrective action",
+"প্রচলিত রূপ।"
+]
+],
+"acad": [
+[
+"Audit findings should lead to timely corrective action.",
+"নিরীক্ষার ফলাফলের ভিত্তিতে দ্রুত সংশোধনমূলক ব্যবস্থা নেওয়া উচিত।"
+],
+[
+"Juvenile justice emphasises corrective rather than punitive measures.",
+"কিশোর বিচারব্যবস্থা দণ্ডমূলক নয়, সংশোধনমূলক ব্যবস্থায় জোর দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘corrective’ is —",
+"o": [
+"remedial",
+"harmful",
+"damaging"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘corrective’ is —",
+"o": [
+"curative",
+"harmful",
+"reformatory"
+],
+"a": 1
+},
+{
+"q": "The firm took _____ action.",
+"o": [
+"corrective",
+"corrupt",
+"correctly"
+],
+"a": 0
+}
+],
+"mem": "CORRECT + IVE → ঠিক করার ঔষধ 🛠️✅।"
+},
+"w-credentials": {
+"core": {
+"en": "Qualifications, achievements or documents that prove someone's identity or suitability.",
+"bn": "অর্থাৎ, পরিচয়পত্র; যোগ্যতার প্রমাণ — কারও পরিচয় বা উপযুক্ততা প্রমাণকারী সনদ ও অর্জন।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Qualifications",
+"tb": "যোগ্যতা",
+"ex": [
+"She has excellent academic credentials.",
+"Check the candidate's credentials."
+],
+"bn": "তার শিক্ষাগত যোগ্যতা চমৎকার।"
+},
+{
+"ic": "🏛️",
+"t": "Diplomacy",
+"tb": "কূটনীতি",
+"ex": [
+"The new ambassador presented his credentials to the President.",
+"Credentials are presented at Bangabhaban."
+],
+"bn": "নতুন রাষ্ট্রদূত রাষ্ট্রপতির কাছে পরিচয়পত্র পেশ করলেন।"
+},
+{
+"ic": "💻",
+"t": "Online",
+"tb": "অনলাইন",
+"ex": [
+"Never share your login credentials.",
+"Enter your credentials to log in."
+],
+"bn": "লগইন তথ্য কারও সাথে শেয়ার কোরো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"credentials",
+"যোগ্যতার প্রমাণ; পরিচয়পত্র",
+"academic, diplomatic"
+],
+[
+"qualifications",
+"যোগ্যতা",
+"job"
+],
+[
+"certificates",
+"সনদপত্র",
+"degree"
+],
+[
+"testimonial",
+"প্রশংসাপত্র",
+"character"
+]
+],
+"ex": [
+[
+"Attach copies of your certificates.",
+"সনদপত্রের অনুলিপি সংযুক্ত করো।"
+]
+],
+"note": "সাধারণত বহুবচন। CREDENCE (বিশ্বাস) থেকে।"
+},
+"pat": {
+"rows": [
+[
+"present (one's) credentials",
+"present credentials"
+],
+[
+"academic/professional credentials",
+"professional credentials"
+]
+],
+"tip": "বহুবচনেই বেশি।",
+"forms": [
+[
+"Noun (plural)",
+"credentials"
+]
+]
+},
+"err": [
+[
+"He presented his credential to the President.",
+"He presented his credentials to the President.",
+"বহুবচন।"
+],
+[
+"credencials",
+"credentials",
+"বানান।"
+]
+],
+"acad": [
+[
+"Verifying credentials prevents fake certificate holders from getting jobs.",
+"যোগ্যতা যাচাই ভুয়া সনদধারীদের চাকরি পাওয়া ঠেকায়।"
+],
+[
+"Users must protect their login credentials from phishing attacks.",
+"ফিশিং আক্রমণ থেকে ব্যবহারকারীদের লগইন তথ্য রক্ষা করতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘credentials’ is —",
+"o": [
+"qualifications",
+"debts",
+"excuses"
+],
+"a": 0
+},
+{
+"q": "An ambassador presents his _____.",
+"o": [
+"credentials",
+"credits",
+"credence"
+],
+"a": 0
+},
+{
+"q": "‘Credentials’ is usually —",
+"o": [
+"plural",
+"singular only",
+"a verb"
+],
+"a": 0
+}
+],
+"mem": "CRED (বিশ্বাস — credit) → বিশ্বাস করানোর কাগজ 📜✅।"
+},
+"w-credible": {
+"core": {
+"en": "Able to be believed; convincing; trustworthy.",
+"bn": "অর্থাৎ, বিশ্বাসযোগ্য — বিশ্বাস করা যায় এমন; আস্থাভাজন।"
+},
+"ctx": [
+{
+"ic": "📰",
+"t": "Sources",
+"tb": "সূত্র",
+"ex": [
+"The news came from a credible source.",
+"Only share credible information."
+],
+"bn": "খবরটি বিশ্বাসযোগ্য সূত্র থেকে এসেছে।"
+},
+{
+"ic": "🗳️",
+"t": "Elections",
+"tb": "নির্বাচন",
+"ex": [
+"The election must be free and credible.",
+"A credible opposition strengthens democracy."
+],
+"bn": "নির্বাচন অবাধ ও বিশ্বাসযোগ্য হতে হবে।"
+},
+{
+"ic": "⚖️",
+"t": "Evidence",
+"tb": "প্রমাণ",
+"ex": [
+"The witness was not credible.",
+"There is no credible evidence."
+],
+"bn": "কোনো বিশ্বাসযোগ্য প্রমাণ নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"credible",
+"বিশ্বাসযোগ্য",
+"source, election"
+],
+[
+"plausible",
+"যুক্তিসংগত মনে হয়",
+"excuse"
+],
+[
+"reliable",
+"নির্ভরযোগ্য",
+"data"
+],
+[
+"incredible / implausible / doubtful",
+"অবিশ্বাস্য, সন্দেহজনক (বিপরীত)",
+"story"
+]
+],
+"ex": [
+[
+"His excuse was implausible.",
+"তার অজুহাত অবিশ্বাস্য ছিল।"
+]
+],
+"note": "credible (বিশ্বাসযোগ্য) ≠ credulous (সহজে বিশ্বাস করে)। Noun: credibility।"
+},
+"pat": {
+"rows": [
+[
+"a credible + source/witness/election",
+"a credible witness"
+]
+],
+"tip": "Noun: credibility।",
+"forms": [
+[
+"Adjective",
+"credible"
+],
+[
+"Noun",
+"credibility"
+]
+]
+},
+"err": [
+[
+"He is credible; he believes every rumour.",
+"He is credulous; he believes every rumour.",
+"ভিন্ন শব্দ।"
+],
+[
+"credable",
+"credible",
+"বানান।"
+]
+],
+"acad": [
+[
+"A credible electoral process is essential for political stability.",
+"রাজনৈতিক স্থিতিশীলতার জন্য বিশ্বাসযোগ্য নির্বাচনী প্রক্রিয়া অপরিহার্য।"
+],
+[
+"Journalists must verify facts from credible sources.",
+"সাংবাদিকদের বিশ্বাসযোগ্য সূত্র থেকে তথ্য যাচাই করতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘credible’ is —",
+"o": [
+"believable",
+"implausible",
+"doubtful"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘credible’ is —",
+"o": [
+"reliable",
+"implausible",
+"plausible"
+],
+"a": 1
+},
+{
+"q": "One who believes everything easily is —",
+"o": [
+"credulous",
+"credible",
+"creditable"
+],
+"a": 0
+}
+],
+"mem": "CRED (বিশ্বাস) + IBLE (যোগ্য) = বিশ্বাসযোগ্য ✅।"
+},
+"w-curtail": {
+"core": {
+"en": "To reduce or limit something, especially rights, spending or time.",
+"bn": "অর্থাৎ, কমানো, সংক্ষিপ্ত করা — বিশেষত অধিকার, ব্যয় বা সময় সীমিত করা।"
+},
+"ctx": [
+{
+"ic": "💸",
+"t": "Spending",
+"tb": "ব্যয়",
+"ex": [
+"The government curtailed unnecessary spending.",
+"Families curtailed expenses due to inflation."
+],
+"bn": "সরকার অপ্রয়োজনীয় ব্যয় কমাল।"
+},
+{
+"ic": "🗣️",
+"t": "Rights",
+"tb": "অধিকার",
+"ex": [
+"The law curtailed press freedom.",
+"Rights should not be curtailed arbitrarily."
+],
+"bn": "আইনটি সংবাদপত্রের স্বাধীনতা খর্ব করল।"
+},
+{
+"ic": "⏳",
+"t": "Time",
+"tb": "সময়",
+"ex": [
+"The trip was curtailed by bad weather.",
+"He curtailed his speech."
+],
+"bn": "খারাপ আবহাওয়ায় ভ্রমণ সংক্ষিপ্ত করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"curtail",
+"কমানো, খর্ব করা",
+"spending, rights"
+],
+[
+"reduce",
+"হ্রাস করা",
+"cost"
+],
+[
+"restrict",
+"সীমিত করা",
+"movement"
+],
+[
+"extend / expand / increase",
+"বাড়ানো (বিপরীত)",
+"time, rights"
+]
+],
+"ex": [
+[
+"The deadline was extended.",
+"শেষ সময় বাড়ানো হলো।"
+]
+],
+"note": "CUR(T) + TAIL — লেজ কেটে ছোট করা। Noun: curtailment।"
+},
+"pat": {
+"rows": [
+[
+"curtail + spending/rights/freedom",
+"curtail imports"
+]
+],
+"tip": "Noun: curtailment।",
+"forms": [
+[
+"Verb",
+"curtail / curtailed"
+],
+[
+"Noun",
+"curtailment"
+]
+]
+},
+"err": [
+[
+"They curtailed the holiday by adding two weeks.",
+"They extended the holiday by two weeks.",
+"বিপরীত।"
+],
+[
+"curtale",
+"curtail",
+"বানান।"
+]
+],
+"acad": [
+[
+"Austerity measures curtailed imports of luxury goods.",
+"কৃচ্ছ্রসাধন নীতি বিলাসপণ্যের আমদানি কমিয়েছে।"
+],
+[
+"Fundamental rights may only be curtailed by law for reasonable causes.",
+"মৌলিক অধিকার কেবল যুক্তিসংগত কারণে আইনের মাধ্যমে সীমিত করা যায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘curtail’ is —",
+"o": [
+"reduce",
+"extend",
+"expand"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘curtail’ is —",
+"o": [
+"shorten",
+"extend",
+"cut"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"curtailment",
+"curtailage",
+"curtailing only"
+],
+"a": 0
+}
+],
+"mem": "CUR-TAIL → কুকুরের লেজ (TAIL) কেটে ছোট করা ✂️🐕।"
+},
+"w-debacle": {
+"core": {
+"en": "A sudden and complete failure; a fiasco.",
+"bn": "অর্থাৎ, চরম ব্যর্থতা, বিপর্যয় — হঠাৎ ও পুরোপুরি ভেস্তে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "⚽",
+"t": "Sports",
+"tb": "খেলা",
+"ex": [
+"The 7–1 defeat was a debacle.",
+"After the debacle, the coach resigned."
+],
+"bn": "৭–১ গোলের হার ছিল এক চরম বিপর্যয়।"
+},
+{
+"ic": "📉",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"The share market debacle ruined investors.",
+"The project ended in a debacle."
+],
+"bn": "শেয়ারবাজার ধস বিনিয়োগকারীদের সর্বস্বান্ত করল।"
+},
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The election was a debacle for the party.",
+"The policy turned into a debacle."
+],
+"bn": "নির্বাচনটি দলের জন্য চরম বিপর্যয় ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"debacle",
+"চরম বিপর্যয়",
+"defeat, market"
+],
+[
+"fiasco",
+"হাস্যকর ব্যর্থতা",
+"event"
+],
+[
+"disaster",
+"বিপর্যয়",
+"flood"
+],
+[
+"success / triumph / victory",
+"সাফল্য, বিজয় (বিপরীত)",
+"team"
+]
+],
+"ex": [
+[
+"The concert was a fiasco.",
+"কনসার্টটি হাস্যকরভাবে ব্যর্থ হলো।"
+]
+],
+"note": "উচ্চারণ: ‘ডিবাকল’। ফরাসি শব্দ।"
+},
+"pat": {
+"rows": [
+[
+"end in a debacle",
+"ended in a debacle"
+],
+[
+"a debacle for + someone",
+"a debacle for the government"
+]
+],
+"tip": "বহুবচন: debacles।",
+"forms": [
+[
+"Noun",
+"debacle"
+]
+]
+},
+"err": [
+[
+"The debacle was their greatest success.",
+"The triumph was their greatest success.",
+"বিপরীত।"
+],
+[
+"debackle",
+"debacle",
+"বানান।"
+]
+],
+"acad": [
+[
+"The 2010 share market debacle exposed weak regulation.",
+"২০১০ সালের শেয়ারবাজার ধস দুর্বল নিয়ন্ত্রণব্যবস্থা উন্মোচন করেছিল।"
+],
+[
+"Poor planning turned the project into a debacle.",
+"দুর্বল পরিকল্পনা প্রকল্পটিকে চরম ব্যর্থতায় পরিণত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘debacle’ is —",
+"o": [
+"fiasco",
+"triumph",
+"victory"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘debacle’ is —",
+"o": [
+"disaster",
+"triumph",
+"failure"
+],
+"a": 1
+},
+{
+"q": "The project ended in a _____.",
+"o": [
+"debacle",
+"debate",
+"debut"
+],
+"a": 0
+}
+],
+"mem": "DE-BACLE → ‘ডি-বাক্কা’ — সব ভেঙেচুরে পড়ে গেল 💥📉।"
+},
+"w-deformed": {
+"core": {
+"en": "Having an unnatural or distorted shape. (For people, use respectful terms like ‘person with a physical disability’.)",
+"bn": "অর্থাৎ, বিকৃত — স্বাভাবিক আকৃতি নষ্ট হয়ে বাঁকাচোরা হয়েছে এমন। (মানুষের ক্ষেত্রে শ্রদ্ধাশীল শব্দ ব্যবহার করো — ‘শারীরিক প্রতিবন্ধিতাসম্পন্ন ব্যক্তি’।)"
+},
+"ctx": [
+{
+"ic": "🔩",
+"t": "Objects",
+"tb": "বস্তু",
+"ex": [
+"The heat deformed the plastic pipe.",
+"The car door was deformed in the crash."
+],
+"bn": "তাপে প্লাস্টিকের পাইপ বিকৃত হয়ে গেল।"
+},
+{
+"ic": "🌳",
+"t": "Nature",
+"tb": "প্রকৃতি",
+"ex": [
+"Strong winds left the trees deformed.",
+"Pollution caused deformed fish."
+],
+"bn": "দূষণে মাছের দেহ বিকৃত হলো।"
+},
+{
+"ic": "🩺",
+"t": "Medical (respectful use)",
+"tb": "চিকিৎসা (শ্রদ্ধাশীল ব্যবহার)",
+"ex": [
+"Surgery corrected the deformed bone.",
+"Doctors use ‘deformity’ for body parts, not for describing people."
+],
+"bn": "অস্ত্রোপচারে বিকৃত হাড় ঠিক করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deformed",
+"বিকৃত আকৃতির",
+"pipe, bone"
+],
+[
+"distorted",
+"বাঁকানো, বিকৃত",
+"image, sound"
+],
+[
+"misshapen",
+"অসমান আকৃতির",
+"fruit"
+],
+[
+"well-formed / normal / shapely",
+"সুগঠিত (বিপরীত)",
+"body"
+]
+],
+"ex": [
+[
+"The mirror gave a distorted image.",
+"আয়নায় বিকৃত প্রতিবিম্ব দেখা গেল।"
+]
+],
+"note": "Noun: deformity। মানুষকে ‘deformed’ বলা অসম্মানজনক।"
+},
+"pat": {
+"rows": [
+[
+"be deformed (by + cause)",
+"deformed by heat"
+]
+],
+"tip": "Verb: deform; noun: deformation / deformity।",
+"forms": [
+[
+"Adjective",
+"deformed"
+],
+[
+"Verb",
+"deform"
+],
+[
+"Noun",
+"deformity"
+]
+]
+},
+"err": [
+[
+"calling a person ‘a deformed man’",
+"a man with a physical disability",
+"শ্রদ্ধাশীল ভাষা।"
+],
+[
+"The well-formed, deformed pipe was perfect.",
+"The pipe was well-formed.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Industrial pollution can produce deformed fish in rivers.",
+"শিল্পদূষণ নদীর মাছে বিকৃতি ঘটাতে পারে।"
+],
+[
+"Inclusive language promotes dignity for persons with disabilities.",
+"অন্তর্ভুক্তিমূলক ভাষা প্রতিবন্ধী ব্যক্তিদের মর্যাদা বাড়ায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘deformed’ is —",
+"o": [
+"misshapen",
+"shapely",
+"normal"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘deformed’ is —",
+"o": [
+"distorted",
+"well-formed",
+"crippled"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"deformity",
+"deformance",
+"deformness"
+],
+"a": 0
+}
+],
+"mem": "DE (নষ্ট) + FORM (আকার) = আকার নষ্ট 🫠।"
+},
+"w-defy": {
+"core": {
+"en": "To openly refuse to obey a rule, person or authority; to challenge.",
+"bn": "অর্থাৎ, অমান্য করা, চ্যালেঞ্জ করা — প্রকাশ্যে আদেশ বা কর্তৃত্ব না মানা।"
+},
+"ctx": [
+{
+"ic": "✊",
+"t": "Resistance",
+"tb": "প্রতিরোধ",
+"ex": [
+"Students defied Section 144 on 21 February 1952.",
+"They defied the curfew."
+],
+"bn": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছাত্ররা ১৪৪ ধারা ভঙ্গ করে।"
+},
+{
+"ic": "🚦",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"Drivers defy traffic rules daily.",
+"He defied his parents' wishes."
+],
+"bn": "চালকেরা প্রতিদিন ট্রাফিক আইন অমান্য করে।"
+},
+{
+"ic": "🤯",
+"t": "Beyond explanation",
+"tb": "ব্যাখ্যাতীত",
+"ex": [
+"The beauty of the Sundarbans defies description.",
+"The result defied expectations."
+],
+"bn": "সুন্দরবনের সৌন্দর্য বর্ণনাতীত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"defy",
+"অমান্য/চ্যালেঞ্জ করা",
+"law, order"
+],
+[
+"disobey",
+"অবাধ্য হওয়া",
+"parents"
+],
+[
+"flout",
+"তোয়াক্কা না করা",
+"rules"
+],
+[
+"obey / comply / submit",
+"মেনে চলা (বিপরীত)",
+"law"
+]
+],
+"ex": [
+[
+"Citizens must obey the law.",
+"নাগরিকদের আইন মানতে হবে।"
+]
+],
+"note": "defy description/belief = বর্ণনা/বিশ্বাসের বাইরে। Noun: defiance; adjective: defiant।"
+},
+"pat": {
+"rows": [
+[
+"defy + law/order/authority",
+"defy the ban"
+],
+[
+"defy description/belief/logic",
+"defies belief"
+]
+],
+"tip": "Past: defied।",
+"forms": [
+[
+"Verb",
+"defy / defied"
+],
+[
+"Noun",
+"defiance"
+],
+[
+"Adjective",
+"defiant"
+]
+]
+},
+"err": [
+[
+"They defied the order by obeying it.",
+"They obeyed the order.",
+"বিরোধ।"
+],
+[
+"defyed",
+"defied",
+"বানান।"
+]
+],
+"acad": [
+[
+"On 21 February 1952, students defied Section 144 to demand Bangla as a state language.",
+"১৯৫২ সালের ২১ ফেব্রুয়ারি রাষ্ট্রভাষা বাংলার দাবিতে ছাত্ররা ১৪৪ ধারা অমান্য করে।"
+],
+[
+"Vehicles that defy fitness rules endanger passengers.",
+"ফিটনেস নিয়ম অমান্যকারী যানবাহন যাত্রীদের ঝুঁকিতে ফেলে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘defy’ is —",
+"o": [
+"disobey",
+"obey",
+"comply"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘defy’ is —",
+"o": [
+"resist",
+"obey",
+"challenge"
+],
+"a": 1
+},
+{
+"q": "Students _____ Section 144 in 1952.",
+"o": [
+"defied",
+"defined",
+"deified"
+],
+"a": 0
+}
+],
+"mem": "DEFY → ‘ডিফাই’ — বুক চিতিয়ে বলা ‘মানব না!’ ✊।"
+},
+"w-delude": {
+"core": {
+"en": "To make someone believe something that is not true; to deceive.",
+"bn": "অর্থাৎ, প্রতারিত করা, বিভ্রান্ত করা — মিথ্যাকে সত্য বলে বিশ্বাস করানো।"
+},
+"ctx": [
+{
+"ic": "🙈",
+"t": "Self-deception",
+"tb": "আত্মপ্রবঞ্চনা",
+"ex": [
+"Don't delude yourself into thinking it's easy.",
+"He deluded himself that he would win."
+],
+"bn": "এটা সহজ ভেবে নিজেকে প্রতারিত কোরো না।"
+},
+{
+"ic": "📢",
+"t": "Propaganda",
+"tb": "প্রোপাগান্ডা",
+"ex": [
+"False advertising deludes customers.",
+"The leader deluded the masses with promises."
+],
+"bn": "মিথ্যা বিজ্ঞাপন ক্রেতাদের বিভ্রান্ত করে।"
+},
+{
+"ic": "💸",
+"t": "Fraud",
+"tb": "প্রতারণা",
+"ex": [
+"The scammers deluded investors.",
+"Victims were deluded by fake profits."
+],
+"bn": "প্রতারকেরা বিনিয়োগকারীদের ঠকাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"delude",
+"বিভ্রান্ত করা",
+"oneself, public"
+],
+[
+"deceive",
+"প্রতারণা করা",
+"customer"
+],
+[
+"mislead",
+"ভুল পথে চালানো",
+"reader"
+],
+[
+"enlighten / guide",
+"আলোকিত করা, পথ দেখানো (বিপরীত)",
+"student"
+]
+],
+"ex": [
+[
+"The lecture enlightened us.",
+"বক্তৃতাটি আমাদের আলোকিত করল।"
+]
+],
+"note": "Noun: delusion (মিথ্যা বিশ্বাস) ≠ illusion (দৃষ্টিভ্রম)।"
+},
+"pat": {
+"rows": [
+[
+"delude + oneself + into + V-ing",
+"delude himself into believing"
+],
+[
+"delude + someone + with + noun",
+"deluded them with lies"
+]
+],
+"tip": "Noun: delusion।",
+"forms": [
+[
+"Verb",
+"delude / deluded"
+],
+[
+"Noun",
+"delusion"
+]
+]
+},
+"err": [
+[
+"He deluded himself to believe it.",
+"He deluded himself into believing it.",
+"into + V-ing।"
+],
+[
+"The teacher deluded us by explaining the truth clearly.",
+"The teacher enlightened us.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Ponzi schemes delude investors with promises of quick profit.",
+"পঞ্জি স্কিম দ্রুত লাভের প্রতিশ্রুতিতে বিনিয়োগকারীদের প্রতারিত করে।"
+],
+[
+"Media literacy helps citizens avoid being deluded by propaganda.",
+"গণমাধ্যম সাক্ষরতা নাগরিকদের প্রোপাগান্ডায় বিভ্রান্ত হওয়া থেকে রক্ষা করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘delude’ is —",
+"o": [
+"deceive",
+"enlighten",
+"guide"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘delude’ is —",
+"o": [
+"mislead",
+"enlighten",
+"fool"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"delusion",
+"deludement",
+"delusive"
+],
+"a": 0
+}
+],
+"mem": "DE-LUDE → LUDO খেলায় ঠকানো 🎲🙃।"
+},
+"w-deplete": {
+"core": {
+"en": "To use up or reduce the amount of something greatly.",
+"bn": "অর্থাৎ, নিঃশেষ করা, ফুরিয়ে ফেলা — কোনো কিছুর পরিমাণ অনেক কমিয়ে ফেলা।"
+},
+"ctx": [
+{
+"ic": "💧",
+"t": "Natural resources",
+"tb": "প্রাকৃতিক সম্পদ",
+"ex": [
+"Overuse has depleted groundwater.",
+"Overfishing depletes fish stocks."
+],
+"bn": "অতিরিক্ত ব্যবহারে ভূগর্ভস্থ পানি কমে গেছে।"
+},
+{
+"ic": "💰",
+"t": "Money",
+"tb": "অর্থ",
+"ex": [
+"The war depleted the treasury.",
+"Foreign reserves were depleted."
+],
+"bn": "বৈদেশিক মুদ্রার রিজার্ভ কমে গেল।"
+},
+{
+"ic": "🌍",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"CFCs deplete the ozone layer.",
+"Intensive farming depletes soil nutrients."
+],
+"bn": "সিএফসি ওজোন স্তর ক্ষয় করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deplete",
+"নিঃশেষ করা",
+"groundwater, reserves"
+],
+[
+"exhaust",
+"ফুরিয়ে ফেলা",
+"supply"
+],
+[
+"drain",
+"শুষে নেওয়া",
+"resources"
+],
+[
+"replenish / restore",
+"পূরণ করা, ফিরিয়ে আনা (বিপরীত)",
+"stock"
+]
+],
+"ex": [
+[
+"Rain replenishes groundwater.",
+"বৃষ্টি ভূগর্ভস্থ পানি পূরণ করে।"
+]
+],
+"note": "Noun: depletion (ozone depletion)।"
+},
+"pat": {
+"rows": [
+[
+"deplete + resources/reserves",
+"deplete the reserves"
+]
+],
+"tip": "Noun: depletion।",
+"forms": [
+[
+"Verb",
+"deplete / depleted"
+],
+[
+"Noun",
+"depletion"
+]
+]
+},
+"err": [
+[
+"Rain depletes groundwater and fills it up.",
+"Rain replenishes groundwater.",
+"বিরোধ।"
+],
+[
+"depleat",
+"deplete",
+"বানান।"
+]
+],
+"acad": [
+[
+"Excessive irrigation has depleted groundwater in north-western Bangladesh.",
+"অতিরিক্ত সেচে উত্তর-পশ্চিম বাংলাদেশে ভূগর্ভস্থ পানি কমে গেছে।"
+],
+[
+"Import bills can deplete foreign currency reserves quickly.",
+"আমদানি ব্যয় দ্রুত বৈদেশিক মুদ্রার রিজার্ভ কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘deplete’ is —",
+"o": [
+"exhaust",
+"replenish",
+"fill"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘deplete’ is —",
+"o": [
+"drain",
+"replenish",
+"use up"
+],
+"a": 1
+},
+{
+"q": "CFCs cause ozone _____.",
+"o": [
+"depletion",
+"deplete",
+"depleting"
+],
+"a": 0
+}
+],
+"mem": "DE (নিচে) + PLETE (পূর্ণ — complete) = পূর্ণতা থেকে নিচে নামানো 📉🛢️।"
+},
+"w-deride": {
+"core": {
+"en": "To laugh at or speak about someone or something in a way that shows contempt; to mock.",
+"bn": "অর্থাৎ, উপহাস করা — অবজ্ঞাভরে কাউকে নিয়ে হাসাহাসি বা বিদ্রূপ করা।"
+},
+"ctx": [
+{
+"ic": "😏",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"Critics derided the plan as unrealistic.",
+"His idea was derided at first."
+],
+"bn": "সমালোচকেরা পরিকল্পনাটিকে অবাস্তব বলে উপহাস করল।"
+},
+{
+"ic": "👥",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"Don't deride people for their accent.",
+"The boy was derided by classmates."
+],
+"bn": "উচ্চারণের জন্য কাউকে বিদ্রূপ কোরো না।"
+},
+{
+"ic": "🎭",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Begum Rokeya was derided for promoting girls' education.",
+"Great reformers were often derided."
+],
+"bn": "নারীশিক্ষার পক্ষে কাজ করায় বেগম রোকেয়াকে উপহাস সইতে হয়েছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"deride",
+"অবজ্ঞাভরে উপহাস",
+"idea, person"
+],
+[
+"mock",
+"বিদ্রূপ করা",
+"accent"
+],
+[
+"ridicule",
+"হাস্যকর বানানো",
+"plan"
+],
+[
+"praise / respect / applaud",
+"প্রশংসা, শ্রদ্ধা (বিপরীত)",
+"effort"
+]
+],
+"ex": [
+[
+"Everyone applauded her speech.",
+"সবাই তার বক্তৃতায় হাততালি দিল।"
+]
+],
+"note": "Noun: derision; adjective: derisive (উপহাসপূর্ণ)।"
+},
+"pat": {
+"rows": [
+[
+"deride + someone/something + as + adjective",
+"derided as foolish"
+]
+],
+"tip": "Noun: derision।",
+"forms": [
+[
+"Verb",
+"deride / derided"
+],
+[
+"Noun",
+"derision"
+],
+[
+"Adjective",
+"derisive"
+]
+]
+},
+"err": [
+[
+"They derided her achievement with warm applause.",
+"They applauded her achievement.",
+"বিরোধ।"
+],
+[
+"deridde",
+"deride",
+"বানান।"
+]
+],
+"acad": [
+[
+"Pioneers like Begum Rokeya were derided before society recognised their vision.",
+"বেগম রোকেয়ার মতো পথিকৃৎদের ভাবনা সমাজ স্বীকৃতি দেওয়ার আগে উপহাসের শিকার হয়েছিল।"
+],
+[
+"Healthy debate criticises ideas without deriding individuals.",
+"সুস্থ বিতর্কে ব্যক্তিকে উপহাস না করে ধারণার সমালোচনা করা হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘deride’ is —",
+"o": [
+"mock",
+"praise",
+"respect"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘deride’ is —",
+"o": [
+"ridicule",
+"applaud",
+"jeer"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"derision",
+"deridement",
+"derival"
+],
+"a": 0
+}
+],
+"mem": "DE-RIDE → কাউকে নিয়ে ‘রাইড’ দেওয়া, ঠাট্টা করা 😏।"
+},
+"w-despise": {
+"core": {
+"en": "To feel strong dislike and contempt for someone or something.",
+"bn": "অর্থাৎ, ঘৃণা বা অবজ্ঞা করা — তীব্র অপছন্দ ও তাচ্ছিল্য।"
+},
+"ctx": [
+{
+"ic": "🚫",
+"t": "Wrongdoing",
+"tb": "অন্যায়",
+"ex": [
+"People despise traitors.",
+"I despise dishonesty."
+],
+"bn": "মানুষ বিশ্বাসঘাতকদের ঘৃণা করে।"
+},
+{
+"ic": "👥",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"Never despise the poor.",
+"He despised flatterers."
+],
+"bn": "দরিদ্রদের কখনো অবজ্ঞা কোরো না।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Don't despise manual labour.",
+"She despised her boring job."
+],
+"bn": "শারীরিক শ্রমকে তুচ্ছ কোরো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"despise",
+"ঘৃণা/অবজ্ঞা",
+"traitor, lie"
+],
+[
+"scorn",
+"তাচ্ছিল্য",
+"offer"
+],
+[
+"look down upon",
+"হেয় চোখে দেখা",
+"poor"
+],
+[
+"admire / respect / esteem",
+"শ্রদ্ধা করা (বিপরীত)",
+"teacher"
+]
+],
+"ex": [
+[
+"We hold our teachers in high esteem.",
+"আমরা শিক্ষকদের গভীর শ্রদ্ধা করি।"
+]
+],
+"note": "Adjective: despicable (ঘৃণ্য)।"
+},
+"pat": {
+"rows": [
+[
+"despise + someone/something",
+"despise injustice"
+],
+[
+"despise + someone + for + noun/V-ing",
+"despised him for lying"
+]
+],
+"tip": "Continuous-এ সাধারণত হয় না।",
+"forms": [
+[
+"Verb",
+"despise / despised"
+],
+[
+"Adjective",
+"despicable"
+]
+]
+},
+"err": [
+[
+"I am despising him.",
+"I despise him.",
+"stative verb।"
+],
+[
+"despice",
+"despise",
+"বানান।"
+]
+],
+"acad": [
+[
+"A just society must not despise those who do manual work.",
+"ন্যায্য সমাজ শারীরিক শ্রমিকদের অবজ্ঞা করতে পারে না।"
+],
+[
+"Citizens despise leaders who betray public trust.",
+"নাগরিকেরা জনআস্থা ভঙ্গকারী নেতাদের ঘৃণা করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘despise’ is —",
+"o": [
+"scorn",
+"admire",
+"respect"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘despise’ is —",
+"o": [
+"detest",
+"esteem",
+"disdain"
+],
+"a": 1
+},
+{
+"q": "The adjective is —",
+"o": [
+"despicable",
+"despisable only",
+"despiseful"
+],
+"a": 0
+}
+],
+"mem": "DE (নিচে) + SPISE (দেখা — spectacle) = নিচু চোখে দেখা 👇😒।"
+},
+"w-destitute": {
+"core": {
+"en": "Extremely poor and lacking the basic necessities of life.",
+"bn": "অর্থাৎ, নিঃস্ব, সহায়সম্বলহীন — জীবনের ন্যূনতম প্রয়োজন মেটানোর মতোও কিছু নেই।"
+},
+"ctx": [
+{
+"ic": "🏚️",
+"t": "Poverty",
+"tb": "দারিদ্র্য",
+"ex": [
+"The flood left thousands destitute.",
+"Destitute families need shelter."
+],
+"bn": "বন্যা হাজারো মানুষকে নিঃস্ব করে দিল।"
+},
+{
+"ic": "🤲",
+"t": "Welfare",
+"tb": "কল্যাণ",
+"ex": [
+"The scheme supports destitute women.",
+"Old-age allowance helps the destitute elderly."
+],
+"bn": "বয়স্ক ভাতা নিঃস্ব প্রবীণদের সাহায্য করে।"
+},
+{
+"ic": "🔍",
+"t": "Lacking (formal)",
+"tb": "বর্জিত (formal)",
+"ex": [
+"The land was destitute of trees.",
+"He was destitute of hope."
+],
+"bn": "জমিটি বৃক্ষশূন্য ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"destitute",
+"নিঃস্ব",
+"families, elderly"
+],
+[
+"penniless",
+"কপর্দকহীন",
+"student"
+],
+[
+"impoverished",
+"দরিদ্রদশাগ্রস্ত",
+"region"
+],
+[
+"affluent / wealthy / rich",
+"ধনী (বিপরীত)",
+"family"
+]
+],
+"ex": [
+[
+"The region is impoverished.",
+"অঞ্চলটি দারিদ্র্যপীড়িত।"
+]
+],
+"note": "the destitute = নিঃস্ব মানুষেরা। destitute of = (কিছু থেকে) বঞ্চিত। Noun: destitution।"
+},
+"pat": {
+"rows": [
+[
+"leave + someone + destitute",
+"left them destitute"
+],
+[
+"destitute of + noun",
+"destitute of food"
+]
+],
+"tip": "Noun: destitution।",
+"forms": [
+[
+"Adjective",
+"destitute"
+],
+[
+"Noun",
+"destitution"
+]
+]
+},
+"err": [
+[
+"The destitute family lived in luxury.",
+"The affluent family lived in luxury.",
+"বিপরীত।"
+],
+[
+"destitude",
+"destitute",
+"বানান।"
+]
+],
+"acad": [
+[
+"River erosion leaves many char families destitute every year.",
+"নদীভাঙন প্রতিবছর বহু চরের পরিবারকে নিঃস্ব করে।"
+],
+[
+"Social safety nets must reach the most destitute first.",
+"সামাজিক সুরক্ষা সবার আগে সবচেয়ে নিঃস্বদের কাছে পৌঁছাতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘destitute’ is —",
+"o": [
+"penniless",
+"wealthy",
+"affluent"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘destitute’ is —",
+"o": [
+"needy",
+"affluent",
+"poor"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"destitution",
+"destituteness",
+"destitude"
+],
+"a": 0
+}
+],
+"mem": "DESTITUTE → ‘দেস্তি-টুট’ — সব টুটে (ভেঙে) গেছে, কিছু নেই 🏚️।"
+},
+"w-detrimental": {
+"core": {
+"en": "Causing harm or damage.",
+"bn": "অর্থাৎ, ক্ষতিকর — ক্ষতি বা অনিষ্ট ঘটায় এমন।"
+},
+"ctx": [
+{
+"ic": "🚬",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Smoking is detrimental to health.",
+"Too much screen time is detrimental to children."
+],
+"bn": "ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।"
+},
+{
+"ic": "🌍",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"Plastic is detrimental to marine life.",
+"Deforestation has detrimental effects."
+],
+"bn": "প্লাস্টিক সামুদ্রিক প্রাণীর জন্য ক্ষতিকর।"
+},
+{
+"ic": "📉",
+"t": "Economy",
+"tb": "অর্থনীতি",
+"ex": [
+"Political unrest is detrimental to investment.",
+"Corruption is detrimental to growth."
+],
+"bn": "রাজনৈতিক অস্থিরতা বিনিয়োগের জন্য ক্ষতিকর।"
+}
+],
+"cmp": {
+"rows": [
+[
+"detrimental (to)",
+"ক্ষতিকর",
+"health, growth"
+],
+[
+"harmful",
+"ক্ষতিকর",
+"chemical"
+],
+[
+"injurious",
+"অনিষ্টকর",
+"health"
+],
+[
+"beneficial / advantageous",
+"উপকারী (বিপরীত)",
+"exercise"
+]
+],
+"ex": [
+[
+"Exercise is beneficial to health.",
+"ব্যায়াম স্বাস্থ্যের জন্য উপকারী।"
+]
+],
+"note": "detrimental TO (✗ for)। Noun: detriment।"
+},
+"pat": {
+"rows": [
+[
+"be detrimental to + noun",
+"detrimental to the economy"
+],
+[
+"detrimental + effect/impact",
+"detrimental effects"
+]
+],
+"tip": "Noun: detriment (to the detriment of = ক্ষতি করে)।",
+"forms": [
+[
+"Adjective",
+"detrimental"
+],
+[
+"Noun",
+"detriment"
+]
+]
+},
+"err": [
+[
+"Smoking is detrimental for health.",
+"Smoking is detrimental to health.",
+"to।"
+],
+[
+"Exercise is detrimental to health, so do it daily.",
+"Exercise is beneficial to health.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Air pollution is detrimental to the health of millions in Dhaka.",
+"বায়ুদূষণ ঢাকার লাখো মানুষের স্বাস্থ্যের জন্য ক্ষতিকর।"
+],
+[
+"Frequent strikes are detrimental to the export sector.",
+"ঘন ঘন হরতাল রপ্তানি খাতের জন্য ক্ষতিকর।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘detrimental’ is —",
+"o": [
+"harmful",
+"beneficial",
+"helpful"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘detrimental’ is —",
+"o": [
+"injurious",
+"beneficial",
+"damaging"
+],
+"a": 1
+},
+{
+"q": "Smoking is detrimental _____ health.",
+"o": [
+"to",
+"for",
+"of"
+],
+"a": 0
+}
+],
+"mem": "DETRI-MENTAL → মনের (MENTAL) ও শরীরের ক্ষতি ⚠️।"
+},
+"w-dexterous": {
+"core": {
+"en": "Skilful, especially with the hands; mentally quick.",
+"bn": "অর্থাৎ, দক্ষ, নিপুণ — বিশেষত হাতের কাজে; বুদ্ধিতে চটপটে।"
+},
+"ctx": [
+{
+"ic": "🧵",
+"t": "Crafts",
+"tb": "হস্তশিল্প",
+"ex": [
+"Dexterous weavers make jamdani saris.",
+"The potter has dexterous hands."
+],
+"bn": "দক্ষ তাঁতিরা জামদানি শাড়ি বোনেন।"
+},
+{
+"ic": "🩺",
+"t": "Surgery",
+"tb": "শল্যচিকিৎসা",
+"ex": [
+"A surgeon must be dexterous.",
+"Her dexterous fingers worked quickly."
+],
+"bn": "শল্যচিকিৎসককে নিপুণ হতে হয়।"
+},
+{
+"ic": "🧠",
+"t": "Mental skill",
+"tb": "বুদ্ধি",
+"ex": [
+"He is a dexterous negotiator.",
+"She gave a dexterous reply."
+],
+"bn": "সে একজন চতুর আলোচক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dexterous",
+"নিপুণ (হাতে)",
+"weaver, surgeon"
+],
+[
+"adroit",
+"চতুর, দক্ষ",
+"negotiator"
+],
+[
+"nimble",
+"চটপটে",
+"fingers"
+],
+[
+"clumsy / awkward / inept",
+"আনাড়ি (বিপরীত)",
+"worker"
+]
+],
+"ex": [
+[
+"He is clumsy with tools.",
+"যন্ত্রপাতিতে সে আনাড়ি।"
+]
+],
+"note": "বানানভেদ: dextrous। Noun: dexterity।"
+},
+"pat": {
+"rows": [
+[
+"dexterous + hands/fingers/weaver",
+"dexterous fingers"
+],
+[
+"dexterous at/in + V-ing",
+"dexterous at weaving"
+]
+],
+"tip": "Noun: dexterity।",
+"forms": [
+[
+"Adjective",
+"dexterous / dextrous"
+],
+[
+"Noun",
+"dexterity"
+]
+]
+},
+"err": [
+[
+"The dexterous worker kept dropping everything.",
+"The clumsy worker kept dropping everything.",
+"বিপরীত।"
+],
+[
+"dexteruos",
+"dexterous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Dexterous artisans keep Bangladesh's handloom heritage alive.",
+"দক্ষ কারিগরেরা বাংলাদেশের তাঁত ঐতিহ্য টিকিয়ে রেখেছেন।"
+],
+[
+"Garment work requires dexterous and fast hands.",
+"পোশাক তৈরির কাজে দক্ষ ও দ্রুত হাত দরকার।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘dexterous’ is —",
+"o": [
+"adroit",
+"clumsy",
+"awkward"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘dexterous’ is —",
+"o": [
+"nimble",
+"clumsy",
+"skilful"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"dexterity",
+"dexterousness only",
+"dextrality"
+],
+"a": 0
+}
+],
+"mem": "DEXTER = ডান হাত (ল্যাটিন) → ডান হাতের মতো দক্ষ ✋✨।"
+},
+"w-diligent": {
+"core": {
+"en": "Showing careful and steady effort in one's work or duties; hard-working.",
+"bn": "অর্থাৎ, পরিশ্রমী, অধ্যবসায়ী — কাজে মনোযোগী ও যত্নশীল।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Students",
+"tb": "শিক্ষার্থী",
+"ex": [
+"Diligent students succeed in the BCS.",
+"She is a diligent learner."
+],
+"bn": "পরিশ্রমী শিক্ষার্থীরা বিসিএসে সফল হয়।"
+},
+{
+"ic": "💼",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"He is a diligent worker.",
+"Thanks for your diligent efforts."
+],
+"bn": "তোমার নিষ্ঠাবান প্রচেষ্টার জন্য ধন্যবাদ।"
+},
+{
+"ic": "🔍",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"After diligent research, he found the answer.",
+"Diligent checking prevents errors."
+],
+"bn": "নিষ্ঠার সাথে যাচাই ভুল ঠেকায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"diligent",
+"পরিশ্রমী ও যত্নশীল",
+"student, worker"
+],
+[
+"industrious",
+"কর্মঠ",
+"people"
+],
+[
+"assiduous",
+"নিরলস",
+"research"
+],
+[
+"lazy / indolent / negligent",
+"অলস, অবহেলাকারী (বিপরীত)",
+"student"
+]
+],
+"ex": [
+[
+"The lazy boy failed.",
+"অলস ছেলেটি ফেল করল।"
+]
+],
+"note": "Noun: diligence।"
+},
+"pat": {
+"rows": [
+[
+"a diligent + student/worker",
+"a diligent officer"
+],
+[
+"diligent in + V-ing",
+"diligent in studying"
+]
+],
+"tip": "Noun: diligence।",
+"forms": [
+[
+"Adjective",
+"diligent"
+],
+[
+"Noun",
+"diligence"
+]
+]
+},
+"err": [
+[
+"The diligent student never studied.",
+"The lazy student never studied.",
+"বিপরীত।"
+],
+[
+"diligant",
+"diligent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Diligent preparation, not luck, is the key to success in competitive exams.",
+"প্রতিযোগিতামূলক পরীক্ষায় সাফল্যের চাবিকাঠি ভাগ্য নয়, নিষ্ঠাবান প্রস্তুতি।"
+],
+[
+"Diligent monitoring improves the quality of public projects.",
+"নিষ্ঠাবান তদারকি সরকারি প্রকল্পের মান উন্নত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘diligent’ is —",
+"o": [
+"industrious",
+"lazy",
+"indolent"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘diligent’ is —",
+"o": [
+"assiduous",
+"negligent",
+"hard-working"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"diligence",
+"diligency",
+"diligentness"
+],
+"a": 0
+}
+],
+"mem": "DILIGENT → ‘দিল লাগিয়ে’ (মন দিয়ে) কাজ করে যে 💪📚।"
+},
+"w-diminish": {
+"core": {
+"en": "To become or make something smaller, less or weaker.",
+"bn": "অর্থাৎ, হ্রাস পাওয়া বা কমানো — আকার, পরিমাণ বা শক্তি কমে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "📉",
+"t": "Amount",
+"tb": "পরিমাণ",
+"ex": [
+"Our savings diminished during the crisis.",
+"Fish stocks are diminishing."
+],
+"bn": "সংকটে আমাদের সঞ্চয় কমে গেল।"
+},
+{
+"ic": "💪",
+"t": "Strength",
+"tb": "শক্তি",
+"ex": [
+"His strength diminished with age.",
+"The storm diminished by night."
+],
+"bn": "বয়সের সাথে তার শক্তি কমল।"
+},
+{
+"ic": "🏆",
+"t": "Value",
+"tb": "মূল্য",
+"ex": [
+"Nothing can diminish her achievement.",
+"Don't diminish others' efforts."
+],
+"bn": "কোনো কিছুই তার অর্জনকে ছোট করতে পারবে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"diminish",
+"হ্রাস পাওয়া",
+"strength, value"
+],
+[
+"dwindle",
+"ক্রমশ কমে যাওয়া",
+"population"
+],
+[
+"reduce",
+"কমানো",
+"cost"
+],
+[
+"increase / augment / enlarge",
+"বাড়ানো (বিপরীত)",
+"income"
+]
+],
+"ex": [
+[
+"The village population dwindled.",
+"গ্রামের জনসংখ্যা ক্রমে কমল।"
+]
+],
+"note": "the law of diminishing returns — অর্থনীতির ক্রমহ্রাসমান প্রান্তিক উৎপাদন বিধি।"
+},
+"pat": {
+"rows": [
+[
+"diminish (intransitive)",
+"His fame diminished."
+],
+[
+"diminish + noun (transitive)",
+"diminish the risk"
+]
+],
+"tip": "Noun: diminution।",
+"forms": [
+[
+"Verb",
+"diminish / diminished"
+],
+[
+"Noun",
+"diminution"
+]
+]
+},
+"err": [
+[
+"Prices diminished and rose sharply.",
+"Prices diminished sharply.",
+"বিরোধ।"
+],
+[
+"diminsh",
+"diminish",
+"বানান।"
+]
+],
+"acad": [
+[
+"Wetland loss has diminished the habitat of migratory birds.",
+"জলাভূমি হ্রাস অতিথি পাখির আবাসস্থল কমিয়েছে।"
+],
+[
+"Inflation diminishes the real value of wages.",
+"মূল্যস্ফীতি মজুরির প্রকৃত মূল্য কমায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘diminish’ is —",
+"o": [
+"lessen",
+"increase",
+"augment"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘diminish’ is —",
+"o": [
+"reduce",
+"augment",
+"decrease"
+],
+"a": 1
+},
+{
+"q": "‘The law of _____ returns’",
+"o": [
+"diminishing",
+"dwindling",
+"deplete"
+],
+"a": 0
+}
+],
+"mem": "DIMINISH → ‘মিনি’ (mini) হয়ে যাওয়া 📉।"
+},
+"w-discreet": {
+"core": {
+"en": "Careful in what one says or does, especially to keep something private or avoid embarrassment.",
+"bn": "অর্থাৎ, বিচক্ষণ, সংযত — কথায়-কাজে সতর্ক, গোপনীয়তা রক্ষা করে ও বিব্রতকর অবস্থা এড়ায়।"
+},
+"ctx": [
+{
+"ic": "🤐",
+"t": "Privacy",
+"tb": "গোপনীয়তা",
+"ex": [
+"Please be discreet about this matter.",
+"A good secretary is discreet."
+],
+"bn": "বিষয়টি নিয়ে দয়া করে সংযত থাকো।"
+},
+{
+"ic": "🕵️",
+"t": "Actions",
+"tb": "কাজ",
+"ex": [
+"They made discreet enquiries.",
+"She gave him a discreet signal."
+],
+"bn": "তারা গোপনে খোঁজখবর নিল।"
+},
+{
+"ic": "🎨",
+"t": "Style",
+"tb": "ধরন",
+"ex": [
+"The hotel has discreet lighting.",
+"He wore a discreet tie."
+],
+"bn": "হোটেলের আলো সংযত ও মার্জিত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"discreet",
+"বিচক্ষণ, সংযত",
+"person, enquiry"
+],
+[
+"discrete",
+"আলাদা, পৃথক (ভিন্ন শব্দ)",
+"parts"
+],
+[
+"tactful",
+"কৌশলী",
+"reply"
+],
+[
+"indiscreet / tactless / careless",
+"বেফাঁস, অসতর্ক (বিপরীত)",
+"remark"
+]
+],
+"ex": [
+[
+"The data has discrete categories.",
+"তথ্যে পৃথক শ্রেণি আছে।"
+]
+],
+"note": "discreet (সংযত) ≠ discrete (পৃথক) — উচ্চারণ এক, বানান ভিন্ন! Noun: discretion।"
+},
+"pat": {
+"rows": [
+[
+"be discreet about + noun",
+"discreet about her life"
+],
+[
+"a discreet + enquiry/signal",
+"a discreet enquiry"
+]
+],
+"tip": "Noun: discretion (বিবেচনা; স্বেচ্ছাধিকার)।",
+"forms": [
+[
+"Adjective",
+"discreet"
+],
+[
+"Noun",
+"discretion"
+]
+]
+},
+"err": [
+[
+"The machine has discreet parts.",
+"The machine has discrete parts.",
+"পৃথক = discrete।"
+],
+[
+"Being discreet, he told everyone the secret.",
+"Being indiscreet, he told everyone the secret.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Officials handling sensitive data must be discreet and trustworthy.",
+"সংবেদনশীল তথ্য সামলানো কর্মকর্তাদের সংযত ও বিশ্বস্ত হতে হয়।"
+],
+[
+"Diplomats often prefer discreet negotiations to public statements.",
+"কূটনীতিকেরা প্রায়ই প্রকাশ্য বিবৃতির চেয়ে নীরব আলোচনা পছন্দ করেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘discreet’ is —",
+"o": [
+"tactful",
+"indiscreet",
+"careless"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘discreet’ is —",
+"o": [
+"prudent",
+"indiscreet",
+"careful"
+],
+"a": 1
+},
+{
+"q": "‘Separate, distinct’ is —",
+"o": [
+"discrete",
+"discreet",
+"discreetly"
+],
+"a": 0
+}
+],
+"mem": "DISCREET-এ দুই E পাশাপাশি — চুপচাপ একসাথে, গোপন রাখে 🤫; DISCRETE-এ E আলাদা = পৃথক।"
+},
+"w-disdain": {
+"core": {
+"en": "The feeling that someone or something is not worth respect; contempt; (verb) to regard with contempt.",
+"bn": "অর্থাৎ, অবজ্ঞা, তাচ্ছিল্য — কাউকে বা কিছুকে সম্মানের অযোগ্য মনে করা।"
+},
+"ctx": [
+{
+"ic": "😒",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"She looked at him with disdain.",
+"He treats the poor with disdain."
+],
+"bn": "সে তার দিকে তাচ্ছিল্যভরে তাকাল।"
+},
+{
+"ic": "🙅",
+"t": "Refusal",
+"tb": "প্রত্যাখ্যান",
+"ex": [
+"He disdained to answer the question.",
+"She disdained the offer."
+],
+"bn": "সে প্রশ্নের উত্তর দেওয়াও অবজ্ঞাভরে এড়িয়ে গেল।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"Officials should not show disdain for citizens.",
+"Disdain for rules causes accidents."
+],
+"bn": "নিয়মের প্রতি অবজ্ঞা দুর্ঘটনা ঘটায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"disdain",
+"অবজ্ঞা",
+"look, poor"
+],
+[
+"contempt",
+"ঘৃণামিশ্রিত অবজ্ঞা",
+"court"
+],
+[
+"scorn",
+"তাচ্ছিল্য",
+"idea"
+],
+[
+"respect / admiration / esteem",
+"শ্রদ্ধা (বিপরীত)",
+"elders"
+]
+],
+"ex": [
+[
+"Contempt of court is an offence.",
+"আদালত অবমাননা একটি অপরাধ।"
+]
+],
+"note": "disdain FOR + noun; verb: disdain to do। Adjective: disdainful।"
+},
+"pat": {
+"rows": [
+[
+"with disdain",
+"looked with disdain"
+],
+[
+"disdain for + noun",
+"disdain for rules"
+],
+[
+"disdain to + verb",
+"disdained to reply"
+]
+],
+"tip": "Adjective: disdainful।",
+"forms": [
+[
+"Noun / Verb",
+"disdain"
+],
+[
+"Adjective",
+"disdainful"
+]
+]
+},
+"err": [
+[
+"disdain on the poor",
+"disdain for the poor",
+"for।"
+],
+[
+"She looked at her teacher with disdain and deep respect.",
+"She looked at her teacher with deep respect.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Disdain for traffic rules contributes to Bangladesh's high accident rate.",
+"ট্রাফিক আইনের প্রতি অবজ্ঞা বাংলাদেশের উচ্চ দুর্ঘটনার হারে ভূমিকা রাখে।"
+],
+[
+"Public servants must never treat citizens with disdain.",
+"সরকারি কর্মচারীদের কখনো নাগরিকদের প্রতি তাচ্ছিল্য দেখানো উচিত নয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘disdain’ is —",
+"o": [
+"contempt",
+"respect",
+"esteem"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘disdain’ is —",
+"o": [
+"scorn",
+"admiration",
+"derision"
+],
+"a": 1
+},
+{
+"q": "He showed disdain _____ the rules.",
+"o": [
+"for",
+"to",
+"on"
+],
+"a": 0
+}
+],
+"mem": "DIS-DAIN → ‘ডিসডেইন’ — নাক সিঁটকানো 😒👃।"
+},
+"w-dismay": {
+"core": {
+"en": "A feeling of shock, worry and disappointment; (verb) to make someone feel this.",
+"bn": "অর্থাৎ, হতাশা, আতঙ্ক — হঠাৎ খারাপ কিছুতে ধাক্কা ও দুশ্চিন্তা; (ক্রিয়া) হতাশ করা।"
+},
+"ctx": [
+{
+"ic": "😟",
+"t": "Bad news",
+"tb": "দুঃসংবাদ",
+"ex": [
+"To my dismay, the shop was closed.",
+"She heard the news with dismay."
+],
+"bn": "হতাশ হয়ে দেখলাম দোকান বন্ধ।"
+},
+{
+"ic": "📉",
+"t": "Results",
+"tb": "ফলাফল",
+"ex": [
+"The poor result dismayed the teachers.",
+"Fans were dismayed by the defeat."
+],
+"bn": "খারাপ ফলে শিক্ষকেরা হতাশ হলেন।"
+},
+{
+"ic": "🏛️",
+"t": "Public reaction",
+"tb": "জনপ্রতিক্রিয়া",
+"ex": [
+"The decision caused widespread dismay.",
+"Citizens expressed dismay at the price hike."
+],
+"bn": "সিদ্ধান্তটি ব্যাপক হতাশা সৃষ্টি করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dismay",
+"হতাশা ও উদ্বেগ",
+"news, result"
+],
+[
+"distress",
+"মানসিক কষ্ট",
+"victim"
+],
+[
+"consternation",
+"আতঙ্কিত বিস্ময়",
+"crowd"
+],
+[
+"joy / delight / satisfaction",
+"আনন্দ, সন্তুষ্টি (বিপরীত)",
+"result"
+]
+],
+"ex": [
+[
+"To our delight, we won.",
+"আনন্দের বিষয়, আমরা জিতলাম।"
+]
+],
+"note": "to one's dismay — প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"to + someone's + dismay",
+"to my dismay"
+],
+[
+"be dismayed at/by + noun",
+"dismayed by the news"
+],
+[
+"express dismay at + noun",
+"expressed dismay at the decision"
+]
+],
+"tip": "Noun ও verb একই রূপ।",
+"forms": [
+[
+"Noun / Verb",
+"dismay"
+]
+]
+},
+"err": [
+[
+"To my dismay, I won the prize happily.",
+"To my delight, I won the prize.",
+"বিরোধ।"
+],
+[
+"dismayed with the news",
+"dismayed by/at the news",
+"by/at।"
+]
+],
+"acad": [
+[
+"Environmentalists expressed dismay at the felling of trees for road expansion.",
+"সড়ক সম্প্রসারণে গাছ কাটায় পরিবেশবাদীরা হতাশা প্রকাশ করেন।"
+],
+[
+"To the dismay of farmers, prices fell after a bumper harvest.",
+"কৃষকদের হতাশ করে বাম্পার ফলনের পর দাম পড়ে গেল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘dismay’ is —",
+"o": [
+"distress",
+"joy",
+"delight"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘dismay’ is —",
+"o": [
+"alarm",
+"delight",
+"disappointment"
+],
+"a": 1
+},
+{
+"q": "_____ my dismay, the train had left.",
+"o": [
+"To",
+"In",
+"At"
+],
+"a": 0
+}
+],
+"mem": "DIS-MAY → MAY (সম্ভাবনা) হারিয়ে গেল — হতাশা 😟।"
+},
+"w-divulge": {
+"core": {
+"en": "To make known private or secret information.",
+"bn": "অর্থাৎ, (গোপন কথা) ফাঁস করা, প্রকাশ করা।"
+},
+"ctx": [
+{
+"ic": "🤫",
+"t": "Secrets",
+"tb": "গোপন কথা",
+"ex": [
+"He refused to divulge the secret.",
+"Never divulge your password."
+],
+"bn": "সে গোপন কথা ফাঁস করতে অস্বীকার করল।"
+},
+{
+"ic": "📰",
+"t": "Sources",
+"tb": "সূত্র",
+"ex": [
+"Journalists don't divulge their sources.",
+"The official divulged confidential data."
+],
+"bn": "সাংবাদিকেরা সূত্র প্রকাশ করেন না।"
+},
+{
+"ic": "🏛️",
+"t": "Official",
+"tb": "সরকারি",
+"ex": [
+"Civil servants must not divulge classified information.",
+"Details were not divulged."
+],
+"bn": "বিস্তারিত প্রকাশ করা হয়নি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"divulge",
+"(গোপন) ফাঁস করা",
+"secret, source"
+],
+[
+"disclose",
+"প্রকাশ করা",
+"information"
+],
+[
+"leak",
+"ফাঁস হওয়া/করা",
+"question paper"
+],
+[
+"conceal / hide / withhold",
+"গোপন রাখা (বিপরীত)",
+"truth"
+]
+],
+"ex": [
+[
+"The question paper was leaked.",
+"প্রশ্নপত্র ফাঁস হলো।"
+]
+],
+"note": "divulge something TO someone।"
+},
+"pat": {
+"rows": [
+[
+"divulge + secret/information (to + someone)",
+"divulge it to the press"
+]
+],
+"tip": "formal শব্দ।",
+"forms": [
+[
+"Verb",
+"divulge / divulged"
+]
+]
+},
+"err": [
+[
+"He divulged the secret by keeping it hidden.",
+"He concealed the secret.",
+"বিরোধ।"
+],
+[
+"divulge about the secret",
+"divulge the secret",
+"about লাগে না।"
+]
+],
+"acad": [
+[
+"Officials who divulge exam questions must face strict punishment.",
+"পরীক্ষার প্রশ্ন ফাঁসকারী কর্মকর্তাদের কঠোর শাস্তি পেতে হবে।"
+],
+[
+"Banks must not divulge customers' data without consent.",
+"সম্মতি ছাড়া ব্যাংক গ্রাহকের তথ্য প্রকাশ করতে পারে না।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘divulge’ is —",
+"o": [
+"disclose",
+"conceal",
+"withhold"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘divulge’ is —",
+"o": [
+"reveal",
+"conceal",
+"leak"
+],
+"a": 1
+},
+{
+"q": "Correct:",
+"o": [
+"He divulged the secret.",
+"He divulged about the secret.",
+"He divulged to the secret."
+],
+"a": 0
+}
+],
+"mem": "DI-VULGE ≈ VULGAR (সাধারণ মানুষ) → গোপন কথা সবার কাছে বলে দেওয়া 📢।"
+},
+"w-doctrine": {
+"core": {
+"en": "A set of beliefs or principles taught by a religion, political party or school of thought.",
+"bn": "অর্থাৎ, মতবাদ, নীতি — কোনো ধর্ম, দল বা চিন্তাধারার শিক্ষা বা বিশ্বাসসমষ্টি।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The Monroe Doctrine shaped US foreign policy.",
+"The party follows a socialist doctrine."
+],
+"bn": "মনরো নীতি মার্কিন পররাষ্ট্রনীতি গঠন করেছিল।"
+},
+{
+"ic": "📜",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"Lord Dalhousie's Doctrine of Lapse annexed Indian states.",
+"The two-nation theory became a political doctrine."
+],
+"bn": "ডালহৌসির স্বত্ববিলোপ নীতি দেশীয় রাজ্য দখলে নেয়।"
+},
+{
+"ic": "⚖️",
+"t": "Law and religion",
+"tb": "আইন ও ধর্ম",
+"ex": [
+"The doctrine of necessity was used to justify martial law.",
+"Religious doctrines guide believers."
+],
+"bn": "প্রয়োজনের মতবাদ দিয়ে সামরিক শাসনকে বৈধতা দেওয়া হয়েছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"doctrine",
+"মতবাদ, নীতি",
+"political, legal"
+],
+[
+"dogma",
+"অন্ধ মতবাদ",
+"religious"
+],
+[
+"creed",
+"ধর্মমত, বিশ্বাস",
+"faith"
+],
+[
+"heresy",
+"ধর্মমতবিরোধিতা (বিপরীত ভাব)",
+"church"
+]
+],
+"ex": [
+[
+"Science rejects blind dogma.",
+"বিজ্ঞান অন্ধ মতবাদ প্রত্যাখ্যান করে।"
+]
+],
+"note": "Doctrine of Lapse (1848) — BCS-এর ইতিহাস প্রশ্নে বারবার আসে। Adjective: doctrinal।"
+},
+"pat": {
+"rows": [
+[
+"the doctrine of + noun",
+"the doctrine of necessity"
+]
+],
+"tip": "Adjective: doctrinal; doctrinaire (অনমনীয় মতবাদী)।",
+"forms": [
+[
+"Noun",
+"doctrine"
+],
+[
+"Adjective",
+"doctrinal"
+]
+]
+},
+"err": [
+[
+"doctorine",
+"doctrine",
+"বানান।"
+],
+[
+"The doctrine was a single random opinion.",
+"The doctrine was a set of principles.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"The Doctrine of Lapse was one of the causes of the 1857 rebellion.",
+"স্বত্ববিলোপ নীতি ১৮৫৭ সালের বিদ্রোহের অন্যতম কারণ।"
+],
+[
+"Courts have rejected the doctrine of necessity as a basis for unconstitutional rule.",
+"আদালত অসাংবিধানিক শাসনের ভিত্তি হিসেবে প্রয়োজনের মতবাদ প্রত্যাখ্যান করেছেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘doctrine’ is —",
+"o": [
+"principle",
+"heresy",
+"error"
+],
+"a": 0
+},
+{
+"q": "The ‘Doctrine of Lapse’ was introduced by —",
+"o": [
+"Lord Dalhousie",
+"Lord Curzon",
+"Lord Clive"
+],
+"a": 0
+},
+{
+"q": "The antonym (idea) of ‘doctrine’ is —",
+"o": [
+"creed",
+"heresy",
+"dogma"
+],
+"a": 1
+}
+],
+"mem": "DOCTR ≈ DOCTOR (শিক্ষক — ল্যাটিন docere) → গুরুর শেখানো নীতি 📜।"
+},
+"w-drastic": {
+"core": {
+"en": "Likely to have a strong or far-reaching effect; extreme.",
+"bn": "অর্থাৎ, কঠোর, আমূল — প্রবল বা সুদূরপ্রসারী প্রভাব ফেলে এমন; চরম।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Measures",
+"tb": "পদক্ষেপ",
+"ex": [
+"The government took drastic measures to control prices.",
+"Drastic action is needed."
+],
+"bn": "দাম নিয়ন্ত্রণে সরকার কঠোর পদক্ষেপ নিল।"
+},
+{
+"ic": "📉",
+"t": "Change",
+"tb": "পরিবর্তন",
+"ex": [
+"There was a drastic fall in exports.",
+"Prices rose drastically."
+],
+"bn": "রপ্তানিতে ব্যাপক পতন হলো।"
+},
+{
+"ic": "✂️",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"She made a drastic change to her hairstyle.",
+"Don't do anything drastic."
+],
+"bn": "হঠাৎ চরম কিছু করে বোসো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"drastic",
+"কঠোর, আমূল",
+"measures, fall"
+],
+[
+"radical",
+"মৌলিক, আমূল",
+"reform"
+],
+[
+"severe",
+"তীব্র",
+"shortage"
+],
+[
+"mild / moderate / gentle",
+"মৃদু, পরিমিত (বিপরীত)",
+"change"
+]
+],
+"ex": [
+[
+"A moderate increase is expected.",
+"পরিমিত বৃদ্ধি প্রত্যাশিত।"
+]
+],
+"note": "drastic measures/action/cuts — প্রচলিত সংযোগ। Adverb: drastically।"
+},
+"pat": {
+"rows": [
+[
+"drastic + measures/action/change",
+"drastic cuts"
+]
+],
+"tip": "Adverb: drastically।",
+"forms": [
+[
+"Adjective",
+"drastic"
+],
+[
+"Adverb",
+"drastically"
+]
+]
+},
+"err": [
+[
+"a drastic but tiny change",
+"a mild change",
+"বিরোধ।"
+],
+[
+"drastik",
+"drastic",
+"বানান।"
+]
+],
+"acad": [
+[
+"Drastic action is needed to stop the encroachment of rivers.",
+"নদী দখল রোধে কঠোর পদক্ষেপ প্রয়োজন।"
+],
+[
+"A drastic fall in remittance would hurt rural households.",
+"রেমিট্যান্সের ব্যাপক পতন গ্রামীণ পরিবারগুলোর ক্ষতি করবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘drastic’ is —",
+"o": [
+"extreme",
+"mild",
+"moderate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘drastic’ is —",
+"o": [
+"radical",
+"mild",
+"severe"
+],
+"a": 1
+},
+{
+"q": "Prices rose _____.",
+"o": [
+"drastically",
+"drastic",
+"drasticity"
+],
+"a": 0
+}
+],
+"mem": "DRASTIC → ‘ড্রাম’ বাজিয়ে বড় ধাক্কা — চরম পরিবর্তন 🥁⚡।"
+},
+"w-dubious": {
+"core": {
+"en": "Hesitating or doubting; not to be relied on; possibly dishonest.",
+"bn": "অর্থাৎ, সন্দেহজনক, অনিশ্চিত — ভরসাযোগ্য নয়; অসৎ হওয়ার সম্ভাবনা আছে।"
+},
+"ctx": [
+{
+"ic": "🤨",
+"t": "Doubt",
+"tb": "সন্দেহ",
+"ex": [
+"I am dubious about his claims.",
+"She looked dubious."
+],
+"bn": "তার দাবি নিয়ে আমি সন্দিহান।"
+},
+{
+"ic": "💸",
+"t": "Dishonesty",
+"tb": "অসততা",
+"ex": [
+"He made money by dubious means.",
+"The company has a dubious record."
+],
+"bn": "সে সন্দেহজনক উপায়ে টাকা কামিয়েছে।"
+},
+{
+"ic": "📰",
+"t": "Information",
+"tb": "তথ্য",
+"ex": [
+"The report came from a dubious source.",
+"The results are of dubious value."
+],
+"bn": "প্রতিবেদনটি সন্দেহজনক সূত্র থেকে এসেছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dubious",
+"সন্দেহজনক",
+"source, means"
+],
+[
+"doubtful",
+"সন্দিহান; অনিশ্চিত",
+"result"
+],
+[
+"questionable",
+"প্রশ্নসাপেক্ষ",
+"decision"
+],
+[
+"certain / reliable / trustworthy",
+"নিশ্চিত, নির্ভরযোগ্য (বিপরীত)",
+"source"
+]
+],
+"ex": [
+[
+"Use reliable sources.",
+"নির্ভরযোগ্য সূত্র ব্যবহার করো।"
+]
+],
+"note": "dubious ABOUT something; have the dubious honour/distinction of = লজ্জাজনক ‘সম্মান’।"
+},
+"pat": {
+"rows": [
+[
+"be dubious about + noun",
+"dubious about the plan"
+],
+[
+"a dubious + source/record/means",
+"a dubious record"
+]
+],
+"tip": "Noun: dubiety (বিরল)।",
+"forms": [
+[
+"Adjective",
+"dubious"
+],
+[
+"Adverb",
+"dubiously"
+]
+]
+},
+"err": [
+[
+"a dubious and completely reliable source",
+"a reliable source",
+"বিরোধ।"
+],
+[
+"dubius",
+"dubious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Loans granted to firms with dubious records weaken the banking sector.",
+"সন্দেহজনক রেকর্ডধারী প্রতিষ্ঠানকে দেওয়া ঋণ ব্যাংকখাত দুর্বল করে।"
+],
+[
+"Students should verify claims from dubious websites.",
+"সন্দেহজনক ওয়েবসাইটের দাবি শিক্ষার্থীদের যাচাই করা উচিত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘dubious’ is —",
+"o": [
+"questionable",
+"reliable",
+"certain"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘dubious’ is —",
+"o": [
+"suspicious",
+"trustworthy",
+"doubtful"
+],
+"a": 1
+},
+{
+"q": "I am dubious _____ his story.",
+"o": [
+"about",
+"with",
+"on"
+],
+"a": 0
+}
+],
+"mem": "DUB-IOUS ≈ DOUBT → দুই (du) দিকে মন দোলে 🤨।"
+},
+"w-dwindle": {
+"core": {
+"en": "To gradually become smaller or fewer.",
+"bn": "অর্থাৎ, ক্রমশ কমে যাওয়া — ধীরে ধীরে সংখ্যা বা পরিমাণ হ্রাস পাওয়া।"
+},
+"ctx": [
+{
+"ic": "🐟",
+"t": "Natural resources",
+"tb": "প্রাকৃতিক সম্পদ",
+"ex": [
+"Hilsa stocks dwindled due to overfishing.",
+"Forests are dwindling fast."
+],
+"bn": "অতিরিক্ত আহরণে ইলিশের মজুত কমে গেল।"
+},
+{
+"ic": "👥",
+"t": "Numbers",
+"tb": "সংখ্যা",
+"ex": [
+"The crowd dwindled after midnight.",
+"Membership has dwindled to fifty."
+],
+"bn": "মধ্যরাতের পর ভিড় ক্রমে কমল।"
+},
+{
+"ic": "💰",
+"t": "Money",
+"tb": "টাকা",
+"ex": [
+"Our savings dwindled during unemployment.",
+"Funds are dwindling."
+],
+"bn": "বেকারত্বে সঞ্চয় ক্রমে ফুরিয়ে এল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dwindle",
+"ক্রমশ কমা",
+"stocks, crowd"
+],
+[
+"diminish",
+"হ্রাস পাওয়া",
+"strength"
+],
+[
+"shrink",
+"সংকুচিত হওয়া",
+"cloth, market"
+],
+[
+"increase / grow / expand",
+"বাড়া (বিপরীত)",
+"population"
+]
+],
+"ex": [
+[
+"The market expanded quickly.",
+"বাজার দ্রুত প্রসারিত হলো।"
+]
+],
+"note": "dwindle TO + number; dwindle AWAY।"
+},
+"pat": {
+"rows": [
+[
+"dwindle (to + number)",
+"dwindled to ten"
+],
+[
+"dwindling + resources/numbers",
+"dwindling resources"
+]
+],
+"tip": "Intransitive।",
+"forms": [
+[
+"Verb",
+"dwindle / dwindled"
+],
+[
+"Adjective",
+"dwindling"
+]
+]
+},
+"err": [
+[
+"The government dwindled the budget.",
+"The government cut the budget.",
+"intransitive।"
+],
+[
+"The crowd dwindled and grew larger.",
+"The crowd dwindled.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Dwindling groundwater threatens irrigation in the Barind region.",
+"কমতে থাকা ভূগর্ভস্থ পানি বরেন্দ্র অঞ্চলের সেচের জন্য হুমকি।"
+],
+[
+"Native fish species are dwindling because of habitat loss.",
+"আবাসস্থল হারানোয় দেশি মাছের প্রজাতি ক্রমশ কমছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘dwindle’ is —",
+"o": [
+"shrink",
+"grow",
+"expand"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘dwindle’ is —",
+"o": [
+"decline",
+"increase",
+"diminish"
+],
+"a": 1
+},
+{
+"q": "_____ resources must be protected.",
+"o": [
+"Dwindling",
+"Dwindled by",
+"Dwindle"
+],
+"a": 0
+}
+],
+"mem": "DWINDLE → মোমবাতি (candle) ধীরে ধীরে ছোট হয় 🕯️↘️।"
+},
+"w-effigy": {
+"core": {
+"en": "A model or figure of a person, often made to be damaged or burned in protest.",
+"bn": "অর্থাৎ, কুশপুত্তলিকা — কোনো ব্যক্তির প্রতিকৃতি, প্রায়ই প্রতিবাদে পোড়ানো হয়।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Protests",
+"tb": "প্রতিবাদ",
+"ex": [
+"Protesters burned an effigy of the minister.",
+"The effigy was paraded through the streets."
+],
+"bn": "বিক্ষোভকারীরা মন্ত্রীর কুশপুত্তলিকা পোড়াল।"
+},
+{
+"ic": "🗿",
+"t": "Statues",
+"tb": "মূর্তি",
+"ex": [
+"Stone effigies lie on the old tombs.",
+"An effigy of the king stands in the hall."
+],
+"bn": "পুরোনো সমাধির ওপর পাথরের প্রতিকৃতি আছে।"
+},
+{
+"ic": "🎭",
+"t": "Festivals",
+"tb": "উৎসব",
+"ex": [
+"Effigies of Ravana are burned during Dussehra.",
+"Giant effigies are made for the festival."
+],
+"bn": "দশেরায় রাবণের কুশপুত্তলিকা দাহ করা হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"effigy",
+"কুশপুত্তলিকা, প্রতিকৃতি",
+"protest"
+],
+[
+"dummy",
+"নকল মানুষ, ডামি",
+"shop"
+],
+[
+"statue",
+"মূর্তি",
+"park"
+],
+[
+"image / figure",
+"প্রতিমা, আকৃতি",
+"art"
+]
+],
+"ex": [
+[
+"A dummy was used in the crash test.",
+"দুর্ঘটনা পরীক্ষায় ডামি ব্যবহার করা হলো।"
+]
+],
+"note": "burn someone in effigy — কারও কুশপুত্তলিকা দাহ করা।"
+},
+"pat": {
+"rows": [
+[
+"burn an effigy of + someone",
+"burned an effigy of him"
+],
+[
+"burn + someone + in effigy",
+"burned him in effigy"
+]
+],
+"tip": "বহুবচন: effigies।",
+"forms": [
+[
+"Noun",
+"effigy"
+],
+[
+"Plural",
+"effigies"
+]
+]
+},
+"err": [
+[
+"effigy (meaning efficiency)",
+"efficiency",
+"ভিন্ন শব্দ।"
+],
+[
+"efigy",
+"effigy",
+"ff।"
+]
+],
+"acad": [
+[
+"Burning effigies is a common but symbolic form of political protest.",
+"কুশপুত্তলিকা দাহ রাজনৈতিক প্রতিবাদের প্রচলিত প্রতীকী রূপ।"
+],
+[
+"Medieval tombs often carry stone effigies of the deceased.",
+"মধ্যযুগীয় সমাধিতে প্রায়ই মৃত ব্যক্তির পাথরের প্রতিকৃতি থাকে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘effigy’ is —",
+"o": [
+"dummy",
+"efficiency",
+"effort"
+],
+"a": 0
+},
+{
+"q": "Protesters burned an _____ of the leader.",
+"o": [
+"effigy",
+"effect",
+"ego"
+],
+"a": 0
+},
+{
+"q": "Plural of ‘effigy’:",
+"o": [
+"effigies",
+"effigys",
+"effigyes"
+],
+"a": 0
+}
+],
+"mem": "EFFIGY → ‘এফি-জি’ — খড়ের মানুষ বানিয়ে আগুন 🔥🧍।"
 }
 }
