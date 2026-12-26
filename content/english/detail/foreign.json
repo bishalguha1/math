@@ -2009,5 +2009,3345 @@
 }
 ],
 "mem": "GRATIS ≈ ‘গ্রাহকের টাকা ছাড়া’ — দোকানদার হেসে বলল, ‘এটা ফ্রি!’"
+},
+"f-ad-hoc": {
+"core": {
+"en": "(Latin) Formed or done for a particular purpose only, often temporary and not planned in advance.",
+"bn": "অর্থাৎ, বিশেষ উদ্দেশ্যে গঠিত, অস্থায়ী — নির্দিষ্ট একটি কাজের জন্য তাৎক্ষণিকভাবে করা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Committees",
+"tb": "কমিটি",
+"ex": [
+"An ad hoc committee was formed to probe the fire.",
+"The university set up an ad hoc committee."
+],
+"bn": "অগ্নিকাণ্ড তদন্তে একটি অ্যাডহক কমিটি গঠিত হলো।"
+},
+{
+"ic": "💼",
+"t": "Jobs",
+"tb": "চাকরি",
+"ex": [
+"Teachers were appointed on an ad hoc basis.",
+"Ad hoc staff lack job security."
+],
+"bn": "শিক্ষকদের অস্থায়ী ভিত্তিতে নিয়োগ দেওয়া হলো।"
+},
+{
+"ic": "🧩",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"Policy should not be made on an ad hoc basis.",
+"Ad hoc solutions rarely last."
+],
+"bn": "তাৎক্ষণিক সমাধান সাধারণত টেকে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ad hoc",
+"নির্দিষ্ট উদ্দেশ্যে, অস্থায়ী",
+"committee, basis"
+],
+[
+"interim",
+"অন্তর্বর্তী",
+"government"
+],
+[
+"makeshift",
+"জোড়াতালির",
+"shelter"
+],
+[
+"permanent / standing",
+"স্থায়ী (বিপরীত)",
+"committee"
+]
+],
+"ex": [
+[
+"Parliament has several standing committees.",
+"সংসদে কয়েকটি স্থায়ী কমিটি আছে।"
+]
+],
+"note": "ad hoc committee ↔ standing committee — সংসদীয় প্রসঙ্গে প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"an ad hoc + committee/body",
+"an ad hoc body"
+],
+[
+"on an ad hoc basis",
+"appointed on an ad hoc basis"
+]
+],
+"tip": "লাতিন অর্থ: ‘এর জন্য’ (for this)।",
+"forms": [
+[
+"Adjective / Adverb",
+"ad hoc"
+]
+]
+},
+"err": [
+[
+"A permanent ad hoc committee",
+"An ad hoc committee",
+"বিরোধ।"
+],
+[
+"on adhoc basis",
+"on an ad hoc basis",
+"দুই শব্দ + an।"
+]
+],
+"acad": [
+[
+"Ad hoc responses to floods must give way to long-term planning.",
+"বন্যায় তাৎক্ষণিক পদক্ষেপের বদলে দীর্ঘমেয়াদি পরিকল্পনা প্রয়োজন।"
+],
+[
+"Recruiting teachers on an ad hoc basis affects the quality of education.",
+"অস্থায়ী ভিত্তিতে শিক্ষক নিয়োগ শিক্ষার মান ক্ষতিগ্রস্ত করে।"
+]
+],
+"test": [
+{
+"q": "‘Ad hoc’ means —",
+"o": [
+"for a particular purpose",
+"permanent",
+"illegal"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"permanent",
+"temporary",
+"interim"
+],
+"a": 0
+},
+{
+"q": "‘Ad hoc’ comes from —",
+"o": [
+"Latin",
+"French",
+"Greek"
+],
+"a": 0
+}
+],
+"mem": "AD HOC → ‘এই কাজের জন্যই’ — কাজ শেষ, কমিটিও শেষ।"
+},
+"f-bona-fide": {
+"core": {
+"en": "(Latin: ‘in good faith’) Genuine, real; done honestly without intention to deceive.",
+"bn": "অর্থাৎ, প্রকৃত, খাঁটি; সরল বিশ্বাসে করা — প্রতারণার উদ্দেশ্য নেই।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Genuine status",
+"tb": "প্রকৃত পরিচয়",
+"ex": [
+"Only bona fide students can get the hall seat.",
+"Is he a bona fide resident?"
+],
+"bn": "শুধু প্রকৃত ছাত্ররাই হলে আসন পাবে।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"He was a bona fide purchaser of the land.",
+"The mistake was made in bona fide."
+],
+"bn": "তিনি জমির সরল বিশ্বাসী ক্রেতা ছিলেন।"
+},
+{
+"ic": "💼",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"Only bona fide traders get licences.",
+"Check that the company is bona fide."
+],
+"bn": "প্রতিষ্ঠানটি আসল কি না যাচাই করো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bona fide",
+"প্রকৃত; সরল বিশ্বাসে",
+"student, buyer"
+],
+[
+"genuine",
+"খাঁটি",
+"leather"
+],
+[
+"authentic",
+"প্রামাণ্য",
+"document"
+],
+[
+"mala fide / fake",
+"অসৎ উদ্দেশ্যে / ভুয়া (বিপরীত)",
+"intention"
+]
+],
+"ex": [
+[
+"The order was passed mala fide.",
+"আদেশটি অসৎ উদ্দেশ্যে দেওয়া হয়েছিল।"
+]
+],
+"note": "bona fide ↔ mala fide — পরীক্ষার জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"a bona fide + noun",
+"a bona fide citizen"
+],
+[
+"in bona fide (adverb)",
+"acted in bona fide"
+]
+],
+"tip": "উচ্চারণ: ‘বোনা ফাইডি’।",
+"forms": [
+[
+"Adjective / Adverb",
+"bona fide"
+]
+]
+},
+"err": [
+[
+"a bona fide fake certificate",
+"a fake certificate",
+"বিরোধ।"
+],
+[
+"bonafide",
+"bona fide",
+"সাধারণত দুই শব্দ।"
+]
+],
+"acad": [
+[
+"Land registration must protect bona fide buyers from fraud.",
+"ভূমি নিবন্ধনে সরল বিশ্বাসী ক্রেতাদের প্রতারণা থেকে রক্ষা করতে হবে।"
+],
+[
+"Safety-net benefits should reach only bona fide recipients.",
+"সামাজিক সুরক্ষার সুবিধা কেবল প্রকৃত উপকারভোগীদের কাছে পৌঁছানো উচিত।"
+]
+],
+"test": [
+{
+"q": "‘Bona fide’ means —",
+"o": [
+"genuine",
+"false",
+"temporary"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"mala fide",
+"genuine",
+"authentic"
+],
+"a": 0
+},
+{
+"q": "Literal meaning:",
+"o": [
+"in good faith",
+"in bad faith",
+"for this purpose"
+],
+"a": 0
+}
+],
+"mem": "BONA (ভালো — bonus) + FIDE (বিশ্বাস — fidelity) = সরল বিশ্বাস।"
+},
+"f-status-quo": {
+"core": {
+"en": "(Latin) The existing state of affairs; the situation as it is now.",
+"bn": "অর্থাৎ, বর্তমান অবস্থা, যথাস্থিতি — যেমন আছে তেমন অবস্থা।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Court orders",
+"tb": "আদালতের আদেশ",
+"ex": [
+"The court ordered both parties to maintain the status quo.",
+"Status quo on the land was ordered."
+],
+"bn": "আদালত দুই পক্ষকে স্থিতাবস্থা বজায় রাখার আদেশ দিলেন।"
+},
+{
+"ic": "🔄",
+"t": "Change",
+"tb": "পরিবর্তন",
+"ex": [
+"Reformers challenge the status quo.",
+"Some people prefer the status quo."
+],
+"bn": "সংস্কারকেরা প্রচলিত অবস্থাকে চ্যালেঞ্জ করেন।"
+},
+{
+"ic": "🌍",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The talks aimed to preserve the status quo.",
+"Neither side wanted to change the status quo."
+],
+"bn": "কোনো পক্ষই বর্তমান অবস্থা বদলাতে চায়নি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"status quo",
+"বর্তমান অবস্থা",
+"maintain"
+],
+[
+"status quo ante",
+"আগের অবস্থা",
+"restore"
+],
+[
+"the existing order",
+"প্রচলিত ব্যবস্থা",
+"society"
+],
+[
+"change / reform",
+"পরিবর্তন (বিপরীত)",
+"system"
+]
+],
+"ex": [
+[
+"The court restored the status quo ante.",
+"আদালত আগের অবস্থা ফিরিয়ে দিলেন।"
+]
+],
+"note": "maintain / challenge / preserve the status quo — প্রচলিত ক্রিয়া।"
+},
+"pat": {
+"rows": [
+[
+"maintain/preserve the status quo",
+"maintain the status quo"
+],
+[
+"challenge/upset the status quo",
+"challenge the status quo"
+]
+],
+"tip": "the লাগে।",
+"forms": [
+[
+"Noun",
+"status quo"
+]
+]
+},
+"err": [
+[
+"maintain a status quo",
+"maintain the status quo",
+"the।"
+],
+[
+"status-co",
+"status quo",
+"বানান।"
+]
+],
+"acad": [
+[
+"Vested interests often resist reforms that threaten the status quo.",
+"স্বার্থান্বেষী মহল প্রায়ই বর্তমান অবস্থার জন্য হুমকি এমন সংস্কারের বিরোধিতা করে।"
+],
+[
+"Innovation requires a willingness to challenge the status quo.",
+"উদ্ভাবনের জন্য প্রচলিত অবস্থাকে চ্যালেঞ্জ করার মানসিকতা দরকার।"
+]
+],
+"test": [
+{
+"q": "‘Status quo’ means —",
+"o": [
+"the existing state",
+"a high status",
+"a new law"
+],
+"a": 0
+},
+{
+"q": "The court ordered them to maintain _____ status quo.",
+"o": [
+"the",
+"a",
+"an"
+],
+"a": 0
+},
+{
+"q": "‘Status quo ante’ means —",
+"o": [
+"the previous state",
+"the future state",
+"the present state"
+],
+"a": 0
+}
+],
+"mem": "STATUS (অবস্থা) QUO (যেখানে আছে) = যেমন আছে তেমন।"
+},
+"f-per-capita": {
+"core": {
+"en": "(Latin: ‘by heads’) For each person; on average per person.",
+"bn": "অর্থাৎ, মাথাপিছু — প্রতি ব্যক্তির হিসাবে।"
+},
+"ctx": [
+{
+"ic": "💰",
+"t": "Income",
+"tb": "আয়",
+"ex": [
+"Per capita income of Bangladesh has increased.",
+"Per capita GDP is a key indicator."
+],
+"bn": "বাংলাদেশের মাথাপিছু আয় বেড়েছে।"
+},
+{
+"ic": "⚡",
+"t": "Consumption",
+"tb": "ভোগ",
+"ex": [
+"Per capita electricity use is still low.",
+"Rice consumption per capita is high."
+],
+"bn": "মাথাপিছু বিদ্যুৎ ব্যবহার এখনো কম।"
+},
+{
+"ic": "🏥",
+"t": "Spending",
+"tb": "ব্যয়",
+"ex": [
+"Per capita health spending must rise.",
+"The cost per capita was 500 taka."
+],
+"bn": "মাথাপিছু স্বাস্থ্যব্যয় বাড়াতে হবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"per capita",
+"মাথাপিছু",
+"income, GDP"
+],
+[
+"per head",
+"মাথাপিছু (informal)",
+"cost"
+],
+[
+"per annum",
+"বার্ষিক",
+"salary"
+],
+[
+"in total / aggregate",
+"মোট (বিপরীত ভাব)",
+"income"
+]
+],
+"ex": [
+[
+"The salary is 5 lakh taka per annum.",
+"বেতন বছরে ৫ লাখ টাকা।"
+]
+],
+"note": "per annum (বার্ষিক), per diem (দৈনিক), per se (স্বয়ং) — পরিবার।"
+},
+"pat": {
+"rows": [
+[
+"per capita + income/GDP/consumption",
+"per capita income"
+],
+[
+"noun + per capita",
+"income per capita"
+]
+],
+"tip": "বিশেষণ বা ক্রিয়াবিশেষণ দুইভাবেই।",
+"forms": [
+[
+"Adjective / Adverb",
+"per capita"
+]
+]
+},
+"err": [
+[
+"per capital income",
+"per capita income",
+"বানান।"
+],
+[
+"Total income per capita means income of the whole country.",
+"Per capita income means average income per person.",
+"অর্থ।"
+]
+],
+"acad": [
+[
+"Rising per capita income does not always mean reduced inequality.",
+"মাথাপিছু আয় বাড়লেই বৈষম্য কমে না।"
+],
+[
+"Bangladesh's per capita income crossed 2,000 US dollars in the early 2020s.",
+"২০২০-এর দশকের শুরুতে বাংলাদেশের মাথাপিছু আয় ২,০০০ মার্কিন ডলার ছাড়ায়।"
+]
+],
+"test": [
+{
+"q": "‘Per capita’ means —",
+"o": [
+"per person",
+"per year",
+"per day"
+],
+"a": 0
+},
+{
+"q": "‘Per annum’ means —",
+"o": [
+"per year",
+"per head",
+"per month"
+],
+"a": 0
+},
+{
+"q": "Correct:",
+"o": [
+"per capita income",
+"per capital income",
+"per capitas income"
+],
+"a": 0
+}
+],
+"mem": "CAPITA = মাথা (capital = প্রধান) → মাথাপিছু।"
+},
+"f-prima-facie": {
+"core": {
+"en": "(Latin: ‘at first face’) Based on first impression; accepted as correct until proved otherwise.",
+"bn": "অর্থাৎ, প্রাথমিক দৃষ্টিতে — প্রথম দেখায় যা সত্য মনে হয়, যতক্ষণ না উল্টো প্রমাণ হয়।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Evidence",
+"tb": "প্রমাণ",
+"ex": [
+"There is prima facie evidence of fraud.",
+"The court found a prima facie case."
+],
+"bn": "প্রতারণার প্রাথমিক প্রমাণ আছে।"
+},
+{
+"ic": "🔍",
+"t": "Investigation",
+"tb": "তদন্ত",
+"ex": [
+"Prima facie, the fire was an accident.",
+"The claim seems true prima facie."
+],
+"bn": "প্রাথমিকভাবে আগুনটি দুর্ঘটনা মনে হচ্ছে।"
+},
+{
+"ic": "🏛️",
+"t": "Anti-corruption",
+"tb": "দুর্নীতি দমন",
+"ex": [
+"The commission found prima facie proof of graft.",
+"A case was filed on prima facie evidence."
+],
+"bn": "কমিশন দুর্নীতির প্রাথমিক প্রমাণ পেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"prima facie",
+"প্রাথমিক দৃষ্টিতে",
+"evidence, case"
+],
+[
+"on the face of it",
+"বাহ্যত",
+"claim"
+],
+[
+"apparent",
+"আপাত",
+"cause"
+],
+[
+"conclusive / proven",
+"চূড়ান্ত, প্রমাণিত (বিপরীত)",
+"evidence"
+]
+],
+"ex": [
+[
+"The evidence was conclusive.",
+"প্রমাণ ছিল চূড়ান্ত।"
+]
+],
+"note": "উচ্চারণ: ‘প্রাইমা ফেশি’।"
+},
+"pat": {
+"rows": [
+[
+"prima facie + evidence/case",
+"a prima facie case"
+],
+[
+"Prima facie, + clause",
+"Prima facie, he is guilty."
+]
+],
+"tip": "বিশেষণ ও ক্রিয়াবিশেষণ।",
+"forms": [
+[
+"Adjective / Adverb",
+"prima facie"
+]
+]
+},
+"err": [
+[
+"prima facie final proof",
+"conclusive proof",
+"বিরোধ।"
+],
+[
+"prime facie",
+"prima facie",
+"বানান।"
+]
+],
+"acad": [
+[
+"A case can proceed only if there is prima facie evidence against the accused.",
+"অভিযুক্তের বিরুদ্ধে প্রাথমিক প্রমাণ থাকলেই মামলা এগোতে পারে।"
+],
+[
+"Prima facie, the collapse resulted from poor construction.",
+"প্রাথমিকভাবে ধসটি নিম্নমানের নির্মাণের ফল বলে মনে হয়।"
+]
+],
+"test": [
+{
+"q": "‘Prima facie’ means —",
+"o": [
+"at first sight",
+"finally",
+"secretly"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"on the face of it",
+"conclusively",
+"beyond doubt"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"conclusive",
+"apparent",
+"seeming"
+],
+"a": 0
+}
+],
+"mem": "PRIMA (প্রথম — primary) + FACIE (মুখ — face) = প্রথম দেখায়।"
+},
+"f-laissez-faire": {
+"core": {
+"en": "(French: ‘let do’) A policy of minimal government interference in the economy or in people's affairs.",
+"bn": "অর্থাৎ, অবাধ নীতি — অর্থনীতি বা ব্যক্তিগত বিষয়ে সরকারের হস্তক্ষেপ না করার নীতি।"
+},
+"ctx": [
+{
+"ic": "🏭",
+"t": "Economics",
+"tb": "অর্থনীতি",
+"ex": [
+"The government followed a laissez-faire policy in trade.",
+"Adam Smith is linked with laissez-faire economics."
+],
+"bn": "সরকার বাণিজ্যে অবাধ নীতি অনুসরণ করল।"
+},
+{
+"ic": "👨‍💼",
+"t": "Management",
+"tb": "ব্যবস্থাপনা",
+"ex": [
+"The boss has a laissez-faire style.",
+"Laissez-faire parenting gives children freedom."
+],
+"bn": "বসের ব্যবস্থাপনা ধরন হস্তক্ষেপহীন।"
+},
+{
+"ic": "⚠️",
+"t": "Criticism",
+"tb": "সমালোচনা",
+"ex": [
+"A laissez-faire approach to pollution failed.",
+"Markets need rules, not pure laissez-faire."
+],
+"bn": "দূষণে হস্তক্ষেপহীন নীতি ব্যর্থ হয়েছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"laissez-faire",
+"হস্তক্ষেপহীন নীতি",
+"economy"
+],
+[
+"free market",
+"মুক্তবাজার",
+"trade"
+],
+[
+"non-interference",
+"হস্তক্ষেপ না করা",
+"policy"
+],
+[
+"state control / regulation",
+"রাষ্ট্রীয় নিয়ন্ত্রণ (বিপরীত)",
+"economy"
+]
+],
+"ex": [
+[
+"Banks need strong regulation.",
+"ব্যাংকের জন্য কঠোর নিয়ন্ত্রণ দরকার।"
+]
+],
+"note": "উচ্চারণ: ‘লেসে-ফেয়ার’।"
+},
+"pat": {
+"rows": [
+[
+"a laissez-faire + policy/approach/style",
+"a laissez-faire approach"
+]
+],
+"tip": "হাইফেনসহ লেখা হয়।",
+"forms": [
+[
+"Noun / Adjective",
+"laissez-faire"
+]
+]
+},
+"err": [
+[
+"laissez-faire means strict state control",
+"laissez-faire means minimal state interference",
+"অর্থ।"
+],
+[
+"lasse fare",
+"laissez-faire",
+"বানান।"
+]
+],
+"acad": [
+[
+"A purely laissez-faire approach cannot protect workers' rights.",
+"সম্পূর্ণ হস্তক্ষেপহীন নীতি শ্রমিকের অধিকার রক্ষা করতে পারে না।"
+],
+[
+"The 2008 financial crisis challenged faith in laissez-faire economics.",
+"২০০৮ সালের আর্থিক সংকট অবাধ অর্থনীতির ওপর আস্থাকে প্রশ্নবিদ্ধ করে।"
+]
+],
+"test": [
+{
+"q": "‘Laissez-faire’ means —",
+"o": [
+"non-interference",
+"strict control",
+"nationalisation"
+],
+"a": 0
+},
+{
+"q": "It comes from —",
+"o": [
+"French",
+"Latin",
+"German"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"state control",
+"free market",
+"non-interference"
+],
+"a": 0
+}
+],
+"mem": "LAISSEZ (করতে দাও) FAIRE (কাজ) → ‘যা খুশি করতে দাও!’"
+},
+"f-inter-alia": {
+"core": {
+"en": "(Latin) Among other things.",
+"bn": "অর্থাৎ, অন্যান্য বিষয়ের মধ্যে — আরও অনেক কিছুর সাথে।"
+},
+"ctx": [
+{
+"ic": "📑",
+"t": "Reports",
+"tb": "প্রতিবেদন",
+"ex": [
+"The report discussed, inter alia, the rise in prices.",
+"The law covers, inter alia, child labour."
+],
+"bn": "প্রতিবেদনে অন্যান্য বিষয়ের মধ্যে দাম বৃদ্ধি নিয়ে আলোচনা হয়েছে।"
+},
+{
+"ic": "⚖️",
+"t": "Legal writing",
+"tb": "আইনি লেখা",
+"ex": [
+"The court held, inter alia, that the order was illegal.",
+"The contract provides, inter alia, for arbitration."
+],
+"bn": "আদালত অন্যান্য বিষয়ের সাথে আদেশটিকে বেআইনি বললেন।"
+},
+{
+"ic": "🏛️",
+"t": "Official speech",
+"tb": "সরকারি ভাষা",
+"ex": [
+"The minister spoke, inter alia, about roads.",
+"The agenda includes, inter alia, the budget."
+],
+"bn": "মন্ত্রী অন্যান্য বিষয়ের পাশাপাশি সড়ক নিয়ে বললেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"inter alia",
+"অন্যান্য বিষয়ের মধ্যে",
+"report, law"
+],
+[
+"among other things",
+"অন্যান্য বিষয়ের মধ্যে",
+"plain English"
+],
+[
+"e.g.",
+"উদাহরণস্বরূপ",
+"list"
+],
+[
+"solely / exclusively",
+"একমাত্র (বিপরীত ভাব)",
+"topic"
+]
+],
+"ex": [
+[
+"Bring fruits, e.g. bananas.",
+"ফল আনো, যেমন কলা।"
+]
+],
+"note": "inter alia সাধারণত কমা দিয়ে আলাদা করা হয়।"
+},
+"pat": {
+"rows": [
+[
+"verb + , inter alia, + object",
+"discussed, inter alia, prices"
+]
+],
+"tip": "আনুষ্ঠানিক/আইনি লেখায়।",
+"forms": [
+[
+"Adverb",
+"inter alia"
+]
+]
+},
+"err": [
+[
+"The report discussed inter alia only one topic.",
+"The report discussed only one topic.",
+"বিরোধ।"
+],
+[
+"inter-alia",
+"inter alia",
+"হাইফেন নেই।"
+]
+],
+"acad": [
+[
+"The Constitution guarantees, inter alia, freedom of thought and conscience.",
+"সংবিধান অন্যান্য অধিকারের পাশাপাশি চিন্তা ও বিবেকের স্বাধীনতা নিশ্চিত করে।"
+],
+[
+"The budget focuses, inter alia, on social safety nets.",
+"বাজেট অন্যান্য বিষয়ের মধ্যে সামাজিক নিরাপত্তা বেষ্টনীতে জোর দেয়।"
+]
+],
+"test": [
+{
+"q": "‘Inter alia’ means —",
+"o": [
+"among other things",
+"only",
+"in short"
+],
+"a": 0
+},
+{
+"q": "It is mostly used in —",
+"o": [
+"formal/legal writing",
+"text messages",
+"poetry"
+],
+"a": 0
+},
+{
+"q": "Plain-English equivalent:",
+"o": [
+"among other things",
+"for example only",
+"in total"
+],
+"a": 0
+}
+],
+"mem": "INTER (মধ্যে) + ALIA (অন্য — alias) = অন্যান্যের মধ্যে।"
+},
+"f-fait-accompli": {
+"core": {
+"en": "(French: ‘accomplished fact’) Something already done or decided that cannot now be changed.",
+"bn": "অর্থাৎ, সম্পন্ন ঘটনা — যা আগেই করা হয়ে গেছে, এখন আর বদলানো যায় না।"
+},
+"ctx": [
+{
+"ic": "🏢",
+"t": "Decisions",
+"tb": "সিদ্ধান্ত",
+"ex": [
+"The merger was presented to the staff as a fait accompli.",
+"The decision was a fait accompli."
+],
+"bn": "কর্মীদের সামনে একীভূতকরণকে সম্পন্ন ঘটনা হিসেবে হাজির করা হলো।"
+},
+{
+"ic": "🗺️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The occupation was a fait accompli.",
+"They faced a fait accompli at the border."
+],
+"bn": "দখলটা ছিল এক সম্পন্ন বাস্তবতা।"
+},
+{
+"ic": "👨‍👩‍👧",
+"t": "Family",
+"tb": "পরিবার",
+"ex": [
+"The marriage was a fait accompli before parents knew.",
+"She presented her parents with a fait accompli."
+],
+"bn": "বাবা-মা জানার আগেই বিয়েটা হয়ে গিয়েছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fait accompli",
+"সম্পন্ন অপরিবর্তনীয় ঘটনা",
+"decision"
+],
+[
+"done deal",
+"পাকা কাজ",
+"agreement"
+],
+[
+"foregone conclusion",
+"আগেই জানা ফল",
+"result"
+],
+[
+"open question",
+"অমীমাংসিত প্রশ্ন (বিপরীত)",
+"plan"
+]
+],
+"ex": [
+[
+"The contract is a done deal.",
+"চুক্তিটা পাকা।"
+]
+],
+"note": "present someone with a fait accompli — প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"a fait accompli",
+"It was a fait accompli."
+],
+[
+"present + someone + with a fait accompli",
+"presented us with a fait accompli"
+]
+],
+"tip": "উচ্চারণ: ‘ফেত আকম্প্লি’।",
+"forms": [
+[
+"Noun",
+"fait accompli"
+],
+[
+"Plural",
+"faits accomplis"
+]
+]
+},
+"err": [
+[
+"a fait accompli that we can still change",
+"a decision that we can still change",
+"বিরোধ।"
+],
+[
+"fete accompli",
+"fait accompli",
+"বানান।"
+]
+],
+"acad": [
+[
+"Citizens object when major projects are presented as a fait accompli without consultation.",
+"পরামর্শ ছাড়াই বড় প্রকল্পকে সম্পন্ন ঘটনা হিসেবে হাজির করলে নাগরিকেরা আপত্তি তোলেন।"
+],
+[
+"Diplomacy aims to prevent unilateral faits accomplis on disputed borders.",
+"কূটনীতির লক্ষ্য বিতর্কিত সীমান্তে একতরফা সম্পন্ন ঘটনা ঠেকানো।"
+]
+],
+"test": [
+{
+"q": "‘Fait accompli’ means —",
+"o": [
+"a thing already done",
+"a new plan",
+"a festival"
+],
+"a": 0
+},
+{
+"q": "It comes from —",
+"o": [
+"French",
+"Latin",
+"Arabic"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"done deal",
+"open question",
+"proposal"
+],
+"a": 0
+}
+],
+"mem": "FAIT (কাজ — fact) ACCOMPLI (সম্পন্ন — accomplished) = হয়ে গেছে!"
+},
+"f-amicus-curiae": {
+"core": {
+"en": "(Latin: ‘friend of the court’) An expert, often a senior lawyer, who advises the court in a case though not a party to it.",
+"bn": "অর্থাৎ, আদালতের বন্ধু — মামলার পক্ষ নন এমন বিশেষজ্ঞ (সাধারণত জ্যেষ্ঠ আইনজীবী), যিনি আদালতকে পরামর্শ দেন।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"Senior lawyers were appointed as amicus curiae in the case.",
+"The High Court sought opinions from amici curiae."
+],
+"bn": "মামলায় জ্যেষ্ঠ আইনজীবীদের অ্যামিকাস কিউরি নিয়োগ করা হলো।"
+},
+{
+"ic": "📜",
+"t": "Constitutional cases",
+"tb": "সাংবিধানিক মামলা",
+"ex": [
+"Amici curiae gave opinions on the amendment.",
+"The court heard eight amici curiae."
+],
+"bn": "সংশোধনী নিয়ে অ্যামিকাস কিউরিরা মত দিলেন।"
+},
+{
+"ic": "🎓",
+"t": "Experts",
+"tb": "বিশেষজ্ঞ",
+"ex": [
+"An environmental expert acted as amicus curiae.",
+"The amicus curiae explained technical issues."
+],
+"bn": "একজন পরিবেশ বিশেষজ্ঞ আদালতকে পরামর্শ দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"amicus curiae",
+"আদালতের পরামর্শদাতা",
+"senior lawyer"
+],
+[
+"counsel",
+"আইনজীবী (পক্ষের)",
+"defence"
+],
+[
+"expert witness",
+"বিশেষজ্ঞ সাক্ষী",
+"doctor"
+],
+[
+"party to the case",
+"মামলার পক্ষ (ভিন্ন ভূমিকা)",
+"plaintiff"
+]
+],
+"ex": [
+[
+"The defence counsel argued strongly.",
+"আসামিপক্ষের আইনজীবী জোরালো যুক্তি দিলেন।"
+]
+],
+"note": "বহুবচন: amici curiae। উচ্চারণ: ‘অ্যামিকাস কিউরিআই’।"
+},
+"pat": {
+"rows": [
+[
+"appoint + someone + as amicus curiae",
+"appointed as amicus curiae"
+]
+],
+"tip": "বাংলাদেশের উচ্চ আদালতে বহুল প্রচলিত।",
+"forms": [
+[
+"Noun",
+"amicus curiae"
+],
+[
+"Plural",
+"amici curiae"
+]
+]
+},
+"err": [
+[
+"The amicus curiae is the accused person.",
+"The amicus curiae advises the court.",
+"ভূমিকা।"
+],
+[
+"amicus curies",
+"amici curiae",
+"বহুবচন।"
+]
+],
+"acad": [
+[
+"Amici curiae help courts decide complex constitutional questions.",
+"অ্যামিকাস কিউরি জটিল সাংবিধানিক প্রশ্নে আদালতকে সিদ্ধান্তে সাহায্য করেন।"
+],
+[
+"Independent amici curiae strengthen the quality of judicial reasoning.",
+"স্বাধীন অ্যামিকাস কিউরি বিচারিক যুক্তির মান শক্তিশালী করেন।"
+]
+],
+"test": [
+{
+"q": "‘Amicus curiae’ means —",
+"o": [
+"friend of the court",
+"enemy of the state",
+"court clerk"
+],
+"a": 0
+},
+{
+"q": "Plural:",
+"o": [
+"amici curiae",
+"amicus curiaes",
+"amicuses"
+],
+"a": 0
+},
+{
+"q": "An amicus curiae is usually —",
+"o": [
+"not a party to the case",
+"the accused",
+"the judge"
+],
+"a": 0
+}
+],
+"mem": "AMICUS (বন্ধু — amicable) + CURIAE (আদালতের) = আদালতের বন্ধু 🤝⚖️।"
+},
+"f-sub-judice": {
+"core": {
+"en": "(Latin: ‘under a judge’) Under judicial consideration and therefore not to be publicly discussed elsewhere.",
+"bn": "অর্থাৎ, বিচারাধীন — আদালতে বিবেচনাধীন, তাই বাইরে প্রকাশ্যে মন্তব্য করা অনুচিত।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The minister refused to comment as the matter is sub judice.",
+"Parliament cannot discuss sub judice matters."
+],
+"bn": "বিষয়টি বিচারাধীন বলে মন্ত্রী মন্তব্য করলেন না।"
+},
+{
+"ic": "📰",
+"t": "Media",
+"tb": "গণমাধ্যম",
+"ex": [
+"Newspapers must be careful with sub judice cases.",
+"Reporting on sub judice matters is restricted."
+],
+"bn": "বিচারাধীন মামলা নিয়ে সংবাদপত্রকে সতর্ক থাকতে হয়।"
+},
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The land dispute is still sub judice.",
+"Since the case is sub judice, no decision can be made."
+],
+"bn": "জমির বিরোধটি এখনো বিচারাধীন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"sub judice",
+"বিচারাধীন",
+"case, matter"
+],
+[
+"pending",
+"অনিষ্পন্ন",
+"case"
+],
+[
+"under trial",
+"বিচারাধীন (আসামি)",
+"prisoner"
+],
+[
+"decided / disposed of",
+"নিষ্পত্তি হয়েছে (বিপরীত)",
+"case"
+]
+],
+"ex": [
+[
+"Many cases are pending in court.",
+"অনেক মামলা আদালতে অনিষ্পন্ন।"
+]
+],
+"note": "উচ্চারণ: ‘সাব জুডিসি’।"
+},
+"pat": {
+"rows": [
+[
+"be sub judice",
+"The matter is sub judice."
+],
+[
+"a sub judice + matter/case",
+"a sub judice matter"
+]
+],
+"tip": "আদালত অবমাননার ঝুঁকি থেকে মন্তব্য এড়াতে ব্যবহৃত।",
+"forms": [
+[
+"Adjective",
+"sub judice"
+]
+]
+},
+"err": [
+[
+"The case is sub judice, so it was decided last year.",
+"The case was decided last year.",
+"বিরোধ।"
+],
+[
+"sub judiciary",
+"sub judice",
+"শব্দ।"
+]
+],
+"acad": [
+[
+"Public comments on sub judice matters may prejudice a fair trial.",
+"বিচারাধীন বিষয়ে প্রকাশ্য মন্তব্য ন্যায্য বিচারকে প্রভাবিত করতে পারে।"
+],
+[
+"Parliamentary rules restrict debate on sub judice issues.",
+"সংসদীয় কার্যপ্রণালী বিচারাধীন বিষয়ে বিতর্ক সীমিত করে।"
+]
+],
+"test": [
+{
+"q": "‘Sub judice’ means —",
+"o": [
+"under judicial consideration",
+"decided",
+"illegal"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"pending in court",
+"settled",
+"closed"
+],
+"a": 0
+},
+{
+"q": "Why avoid comments on sub judice cases?",
+"o": [
+"to protect a fair trial",
+"because they are secret laws",
+"because they are old"
+],
+"a": 0
+}
+],
+"mem": "SUB (নিচে) + JUDICE (বিচারক — judge) = বিচারকের টেবিলের নিচে রাখা ফাইল।"
+},
+"f-ultra-vires": {
+"core": {
+"en": "(Latin: ‘beyond the powers’) Beyond one's legal power or authority; therefore invalid.",
+"bn": "অর্থাৎ, এখতিয়ারবহির্ভূত — আইনি ক্ষমতার বাইরে, তাই অবৈধ।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Court rulings",
+"tb": "আদালতের রায়",
+"ex": [
+"The order was declared ultra vires by the High Court.",
+"The rule is ultra vires the Constitution."
+],
+"bn": "হাইকোর্ট আদেশটিকে এখতিয়ারবহির্ভূত ঘোষণা করলেন।"
+},
+{
+"ic": "🏢",
+"t": "Companies",
+"tb": "কোম্পানি",
+"ex": [
+"The contract was ultra vires the company's charter.",
+"Directors cannot act ultra vires."
+],
+"bn": "পরিচালকেরা এখতিয়ারের বাইরে কাজ করতে পারেন না।"
+},
+{
+"ic": "🏛️",
+"t": "Local bodies",
+"tb": "স্থানীয় সংস্থা",
+"ex": [
+"The municipality's tax was ultra vires.",
+"Such action is ultra vires the Act."
+],
+"bn": "পৌরসভার করটি এখতিয়ারবহির্ভূত ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ultra vires",
+"এখতিয়ারবহির্ভূত",
+"order, rule"
+],
+[
+"unconstitutional",
+"অসাংবিধানিক",
+"law"
+],
+[
+"void",
+"বাতিল",
+"contract"
+],
+[
+"intra vires",
+"এখতিয়ারভুক্ত (বিপরীত)",
+"act"
+]
+],
+"ex": [
+[
+"The act was intra vires.",
+"কাজটি এখতিয়ারের মধ্যে ছিল।"
+]
+],
+"note": "ultra vires ↔ intra vires — পরীক্ষার জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"be ultra vires (+ the Act/Constitution)",
+"ultra vires the Constitution"
+],
+[
+"declare + something + ultra vires",
+"declared it ultra vires"
+]
+],
+"tip": "উচ্চারণ: ‘আলট্রা ভাইরিজ’।",
+"forms": [
+[
+"Adjective / Adverb",
+"ultra vires"
+]
+]
+},
+"err": [
+[
+"The order was ultra vires, so it was perfectly within power.",
+"The order was ultra vires, so it was invalid.",
+"বিরোধ।"
+],
+[
+"ultra virus",
+"ultra vires",
+"বানান।"
+]
+],
+"acad": [
+[
+"Courts can strike down executive orders that are ultra vires the Constitution.",
+"সংবিধানের এখতিয়ারবহির্ভূত নির্বাহী আদেশ আদালত বাতিল করতে পারেন।"
+],
+[
+"Judicial review protects citizens from ultra vires actions by authorities.",
+"বিচারিক পর্যালোচনা নাগরিকদের কর্তৃপক্ষের এখতিয়ারবহির্ভূত কাজ থেকে রক্ষা করে।"
+]
+],
+"test": [
+{
+"q": "‘Ultra vires’ means —",
+"o": [
+"beyond legal power",
+"within power",
+"very strong"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"intra vires",
+"void",
+"unlawful"
+],
+"a": 0
+},
+{
+"q": "An ultra vires order is —",
+"o": [
+"invalid",
+"compulsory",
+"popular"
+],
+"a": 0
+}
+],
+"mem": "ULTRA (বাইরে) + VIRES (ক্ষমতা) = ক্ষমতার সীমা পেরিয়ে।"
+},
+"f-ex-parte": {
+"core": {
+"en": "(Latin: ‘from one side’) Done or decided on behalf of one side only, without the other side being present.",
+"bn": "অর্থাৎ, একতরফা — অপর পক্ষের অনুপস্থিতিতে শুধু এক পক্ষের বক্তব্য শুনে করা।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Court decrees",
+"tb": "আদালতের ডিক্রি",
+"ex": [
+"The court passed an ex parte decree.",
+"An ex parte order was issued."
+],
+"bn": "আদালত একতরফা ডিক্রি দিলেন।"
+},
+{
+"ic": "🚪",
+"t": "Absence",
+"tb": "অনুপস্থিতি",
+"ex": [
+"The defendant did not appear, so the case was heard ex parte.",
+"The hearing proceeded ex parte."
+],
+"bn": "বিবাদী হাজির না হওয়ায় মামলাটি একতরফা শুনানি হলো।"
+},
+{
+"ic": "🛡️",
+"t": "Urgent relief",
+"tb": "জরুরি প্রতিকার",
+"ex": [
+"She obtained an ex parte injunction.",
+"Ex parte orders are temporary."
+],
+"bn": "সে একতরফা নিষেধাজ্ঞা পেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ex parte",
+"একতরফা",
+"decree, hearing"
+],
+[
+"one-sided",
+"একপেশে",
+"report"
+],
+[
+"in absentia",
+"অনুপস্থিতিতে",
+"trial"
+],
+[
+"inter partes / bilateral",
+"উভয় পক্ষের উপস্থিতিতে (বিপরীত)",
+"hearing"
+]
+],
+"ex": [
+[
+"He was tried in absentia.",
+"তার অনুপস্থিতিতে বিচার হলো।"
+]
+],
+"note": "উচ্চারণ: ‘এক্স পার্টি’।"
+},
+"pat": {
+"rows": [
+[
+"an ex parte + decree/order/injunction",
+"an ex parte injunction"
+],
+[
+"hear a case ex parte",
+"heard ex parte"
+]
+],
+"tip": "বিশেষণ ও ক্রিয়াবিশেষণ।",
+"forms": [
+[
+"Adjective / Adverb",
+"ex parte"
+]
+]
+},
+"err": [
+[
+"The ex parte hearing had both sides present.",
+"The ex parte hearing had only one side present.",
+"বিরোধ।"
+],
+[
+"ex-party",
+"ex parte",
+"বানান।"
+]
+],
+"acad": [
+[
+"Ex parte decrees can be set aside if the absent party shows sufficient cause.",
+"অনুপস্থিত পক্ষ যথেষ্ট কারণ দেখালে একতরফা ডিক্রি বাতিল হতে পারে।"
+],
+[
+"Natural justice requires that ex parte orders be used sparingly.",
+"প্রাকৃতিক ন্যায়বিচার অনুযায়ী একতরফা আদেশ সীমিতভাবে দেওয়া উচিত।"
+]
+],
+"test": [
+{
+"q": "‘Ex parte’ means —",
+"o": [
+"on behalf of one side only",
+"by both sides",
+"illegally"
+],
+"a": 0
+},
+{
+"q": "Synonym (trial):",
+"o": [
+"in absentia",
+"in toto",
+"inter alia"
+],
+"a": 0
+},
+{
+"q": "An ex parte decree is passed when —",
+"o": [
+"the other party is absent",
+"both parties agree",
+"the judge is absent"
+],
+"a": 0
+}
+],
+"mem": "EX (থেকে) PARTE (পক্ষ) → শুধু এক পক্ষ থেকে।"
+},
+"f-functus-officio": {
+"core": {
+"en": "(Latin: ‘having performed his office’) Having completed one's duty and therefore having no further authority in the matter.",
+"bn": "অর্থাৎ, দায়িত্ব শেষ হওয়ায় আর ক্ষমতা নেই — কাজ সম্পন্ন করার পর সংশ্লিষ্ট বিষয়ে আর এখতিয়ার থাকে না।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Arbitration",
+"tb": "সালিশ",
+"ex": [
+"Once the award was given, the arbitrator became functus officio.",
+"The tribunal is now functus officio."
+],
+"bn": "রায় দেওয়ার পর সালিশকারীর আর কোনো এখতিয়ার রইল না।"
+},
+{
+"ic": "🏛️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"After delivering judgment, the judge is functus officio.",
+"A functus officio court cannot reopen the case."
+],
+"bn": "রায় দেওয়ার পর বিচারক আর ওই মামলায় ক্ষমতাহীন।"
+},
+{
+"ic": "🗂️",
+"t": "Committees",
+"tb": "কমিটি",
+"ex": [
+"The committee became functus officio after submitting its report.",
+"An officer who has retired is functus officio."
+],
+"bn": "প্রতিবেদন জমার পর কমিটির কার্যকারিতা শেষ হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"functus officio",
+"দায়িত্ব শেষে ক্ষমতাহীন",
+"arbitrator, committee"
+],
+[
+"defunct",
+"অচল, বিলুপ্ত",
+"company"
+],
+[
+"lapsed",
+"মেয়াদোত্তীর্ণ",
+"licence"
+],
+[
+"in office / empowered",
+"দায়িত্বে / ক্ষমতাপ্রাপ্ত (বিপরীত)",
+"officer"
+]
+],
+"ex": [
+[
+"The company is now defunct.",
+"কোম্পানিটি এখন বিলুপ্ত।"
+]
+],
+"note": "উচ্চারণ: ‘ফাংকটাস অফিশিও’।"
+},
+"pat": {
+"rows": [
+[
+"become/be functus officio",
+"became functus officio"
+]
+],
+"tip": "আইনি পরিভাষা।",
+"forms": [
+[
+"Adjective phrase",
+"functus officio"
+]
+]
+},
+"err": [
+[
+"The functus officio judge can still change the verdict.",
+"The judge, being functus officio, cannot change the verdict.",
+"অর্থ।"
+],
+[
+"functus official",
+"functus officio",
+"বানান।"
+]
+],
+"acad": [
+[
+"A commission becomes functus officio once its mandate ends.",
+"ম্যান্ডেট শেষ হলে একটি কমিশন কার্যকারিতা হারায়।"
+],
+[
+"The doctrine of functus officio ensures finality in legal decisions.",
+"ফাংকটাস অফিশিও নীতি আইনি সিদ্ধান্তে চূড়ান্ততা নিশ্চিত করে।"
+]
+],
+"test": [
+{
+"q": "‘Functus officio’ means —",
+"o": [
+"having no further authority",
+"fully empowered",
+"newly appointed"
+],
+"a": 0
+},
+{
+"q": "After giving the award, the arbitrator is —",
+"o": [
+"functus officio",
+"ultra vires",
+"ad hoc"
+],
+"a": 0
+},
+{
+"q": "Language of origin:",
+"o": [
+"Latin",
+"French",
+"Persian"
+],
+"a": 0
+}
+],
+"mem": "FUNCTION শেষ (FUNCTUS) + OFFICE → অফিসের কাজ শেষ, ক্ষমতাও শেষ।"
+},
+"f-exempli-gratia-e-g": {
+"core": {
+"en": "(Latin: ‘for the sake of example’) Abbreviated e.g.; used to introduce one or more examples.",
+"bn": "অর্থাৎ, উদাহরণস্বরূপ — সংক্ষেপে e.g.; এক বা একাধিক উদাহরণ দেওয়ার আগে বসে।"
+},
+"ctx": [
+{
+"ic": "🍉",
+"t": "Lists",
+"tb": "তালিকা",
+"ex": [
+"Eat seasonal fruits, e.g. mangoes and jackfruits.",
+"Bring documents, e.g. NID and photos."
+],
+"bn": "মৌসুমি ফল খাও, যেমন আম ও কাঁঠাল।"
+},
+{
+"ic": "📝",
+"t": "Academic writing",
+"tb": "একাডেমিক লেখা",
+"ex": [
+"Renewable sources, e.g. solar and wind, are growing.",
+"Use linking words, e.g. however, moreover."
+],
+"bn": "নবায়নযোগ্য উৎস, যেমন সৌর ও বায়ু, বাড়ছে।"
+},
+{
+"ic": "📋",
+"t": "Forms",
+"tb": "ফরম",
+"ex": [
+"Write your title (e.g. Mr, Ms).",
+"Give a phone number, e.g. 017XXXXXXXX."
+],
+"bn": "পদবি লেখো (যেমন জনাব, বেগম)।"
+}
+],
+"cmp": {
+"rows": [
+[
+"e.g. (exempli gratia)",
+"উদাহরণস্বরূপ",
+"examples"
+],
+[
+"i.e. (id est)",
+"অর্থাৎ (ব্যাখ্যা)",
+"explanation"
+],
+[
+"etc. (et cetera)",
+"ইত্যাদি",
+"list end"
+],
+[
+"viz. (videlicet)",
+"যথা (পূর্ণ তালিকা)",
+"full list"
+]
+],
+"ex": [
+[
+"He arrived on the 21st, i.e. Monday.",
+"সে ২১ তারিখে, অর্থাৎ সোমবার এল।"
+]
+],
+"note": "e.g. (উদাহরণ — অসম্পূর্ণ তালিকা) vs i.e. (অর্থাৎ — ব্যাখ্যা) — BCS-এ বারবার।"
+},
+"pat": {
+"rows": [
+[
+"noun, e.g. example(s)",
+"fruits, e.g. mangoes"
+]
+],
+"tip": "e.g. দিলে শেষে etc. লাগে না।",
+"forms": [
+[
+"Abbreviation",
+"e.g."
+],
+[
+"Full form",
+"exempli gratia"
+]
+]
+},
+"err": [
+[
+"Fruits, e.g. mangoes, bananas, etc.",
+"Fruits, e.g. mangoes and bananas.",
+"e.g.-এর পর etc. বাহুল্য।"
+],
+[
+"He came on Friday, e.g. the weekend.",
+"He came on Friday, i.e. the weekend.",
+"ব্যাখ্যা = i.e.।"
+]
+],
+"acad": [
+[
+"Climate-resilient crops, e.g. saline-tolerant rice, help coastal farmers.",
+"জলবায়ুসহিষ্ণু ফসল, যেমন লবণসহিষ্ণু ধান, উপকূলের কৃষকদের সাহায্য করে।"
+],
+[
+"Digital services, e.g. online land records, reduce corruption.",
+"ডিজিটাল সেবা, যেমন অনলাইন ভূমি রেকর্ড, দুর্নীতি কমায়।"
+]
+],
+"test": [
+{
+"q": "‘e.g.’ stands for —",
+"o": [
+"exempli gratia",
+"id est",
+"et cetera"
+],
+"a": 0
+},
+{
+"q": "‘i.e.’ means —",
+"o": [
+"that is",
+"for example",
+"and so on"
+],
+"a": 0
+},
+{
+"q": "‘e.g.’ means —",
+"o": [
+"for example",
+"that is",
+"namely"
+],
+"a": 0
+}
+],
+"mem": "E.G. = Example Given; I.E. = In Essence (অর্থাৎ)।"
+},
+"f-la-mode": {
+"core": {
+"en": "(French: ‘in the fashion’) In fashion, stylish; (in American food) served with ice cream.",
+"bn": "অর্থাৎ, হালফ্যাশনের, ফ্যাশনদুরস্ত; (আমেরিকান খাবারে) আইসক্রিমসহ পরিবেশিত।"
+},
+"ctx": [
+{
+"ic": "👗",
+"t": "Fashion",
+"tb": "ফ্যাশন",
+"ex": [
+"Her dress is quite à la mode.",
+"Short hair was à la mode then."
+],
+"bn": "তার পোশাক বেশ হালফ্যাশনের।"
+},
+{
+"ic": "🍰",
+"t": "Food",
+"tb": "খাবার",
+"ex": [
+"Apple pie à la mode is popular in the USA.",
+"He ordered cake à la mode."
+],
+"bn": "আমেরিকায় আইসক্রিমসহ অ্যাপল পাই জনপ্রিয়।"
+},
+{
+"ic": "💡",
+"t": "Ideas",
+"tb": "ধারণা",
+"ex": [
+"Minimalism is very à la mode.",
+"Such views are no longer à la mode."
+],
+"bn": "এমন মত আর প্রচলিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"à la mode",
+"হালফ্যাশনের",
+"dress"
+],
+[
+"in vogue",
+"প্রচলিত, জনপ্রিয়",
+"style"
+],
+[
+"trendy",
+"ট্রেন্ডি",
+"clothes"
+],
+[
+"out of fashion / outdated",
+"সেকেলে (বিপরীত)",
+"style"
+]
+],
+"ex": [
+[
+"Bell-bottoms are back in vogue.",
+"বেলবটম আবার জনপ্রিয়।"
+]
+],
+"note": "উচ্চারণ: ‘আ লা মোড’।"
+},
+"pat": {
+"rows": [
+[
+"be à la mode",
+"Her style is à la mode."
+],
+[
+"food + à la mode",
+"pie à la mode"
+]
+],
+"tip": "অক্ষরের ওপর চিহ্ন (à) থাকে; সহজভাবে a la mode-ও লেখা হয়।",
+"forms": [
+[
+"Adjective / Adverb",
+"à la mode"
+]
+]
+},
+"err": [
+[
+"Her outdated dress is à la mode.",
+"Her dress is à la mode.",
+"বিরোধ।"
+],
+[
+"a la mood",
+"à la mode",
+"বানান।"
+]
+],
+"acad": [
+[
+"Not every idea that is à la mode in the West suits developing countries.",
+"পশ্চিমে যা হালফ্যাশন, তার সবই উন্নয়নশীল দেশের জন্য উপযোগী নয়।"
+],
+[
+"Handloom fabrics are becoming à la mode again among young buyers.",
+"তাঁতের কাপড় তরুণ ক্রেতাদের মধ্যে আবার জনপ্রিয় হচ্ছে।"
+]
+],
+"test": [
+{
+"q": "‘À la mode’ means —",
+"o": [
+"fashionable",
+"old-fashioned",
+"expensive"
+],
+"a": 0
+},
+{
+"q": "Synonym:",
+"o": [
+"in vogue",
+"outdated",
+"obsolete"
+],
+"a": 0
+},
+{
+"q": "Language of origin:",
+"o": [
+"French",
+"Latin",
+"Italian"
+],
+"a": 0
+}
+],
+"mem": "MODE = ফ্যাশন (মডেল) → À LA MODE = ফ্যাশন মতো।"
+},
+"f-alma-mater": {
+"core": {
+"en": "(Latin: ‘nourishing mother’) The school, college or university that one attended.",
+"bn": "অর্থাৎ, নিজের প্রাক্তন শিক্ষাপ্রতিষ্ঠান — যেখানে কেউ পড়াশোনা করেছে।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Graduates",
+"tb": "স্নাতক",
+"ex": [
+"He donated books to his alma mater.",
+"Dhaka University is her alma mater."
+],
+"bn": "সে তার প্রাক্তন বিদ্যাপীঠে বই দান করল।"
+},
+{
+"ic": "🏫",
+"t": "Reunions",
+"tb": "পুনর্মিলনী",
+"ex": [
+"Alumni returned to their alma mater for the jubilee.",
+"I visited my alma mater after 20 years."
+],
+"bn": "২০ বছর পর আমি নিজের স্কুলে গেলাম।"
+},
+{
+"ic": "🎵",
+"t": "School song",
+"tb": "প্রতিষ্ঠানের গান",
+"ex": [
+"Students sang the alma mater at convocation.",
+"The alma mater song moved everyone."
+],
+"bn": "সমাবর্তনে শিক্ষার্থীরা প্রতিষ্ঠানের সংগীত গাইল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"alma mater",
+"প্রাক্তন শিক্ষাপ্রতিষ্ঠান",
+"university"
+],
+[
+"alumnus / alumni",
+"প্রাক্তন ছাত্র (একবচন/বহুবচন)",
+"graduate"
+],
+[
+"almanac",
+"পঞ্জিকা",
+"calendar"
+],
+[
+"alter ego",
+"দ্বিতীয় সত্তা (ভিন্ন অর্থ)",
+"person"
+]
+],
+"ex": [
+[
+"He is an alumnus of BUET.",
+"তিনি বুয়েটের প্রাক্তন ছাত্র।"
+]
+],
+"note": "alumnus (ছেলে, একবচন), alumna (মেয়ে), alumni (বহুবচন)।"
+},
+"pat": {
+"rows": [
+[
+"someone's alma mater",
+"his alma mater"
+]
+],
+"tip": "possessive দিয়ে বসে।",
+"forms": [
+[
+"Noun",
+"alma mater"
+]
+]
+},
+"err": [
+[
+"My alma mater is my mother.",
+"My alma mater is the university I attended.",
+"অর্থ।"
+],
+[
+"alma matter",
+"alma mater",
+"বানান।"
+]
+],
+"acad": [
+[
+"Successful graduates can contribute to their alma mater through scholarships.",
+"সফল স্নাতকেরা বৃত্তির মাধ্যমে নিজের বিদ্যাপীঠে অবদান রাখতে পারেন।"
+],
+[
+"Strong alumni networks help universities improve facilities.",
+"শক্তিশালী প্রাক্তন শিক্ষার্থী নেটওয়ার্ক বিশ্ববিদ্যালয়ের সুযোগ-সুবিধা বাড়াতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "‘Alma mater’ means —",
+"o": [
+"one's former school/university",
+"one's mother",
+"a textbook"
+],
+"a": 0
+},
+{
+"q": "Former students are called —",
+"o": [
+"alumni",
+"almanacs",
+"amici"
+],
+"a": 0
+},
+{
+"q": "Literal meaning:",
+"o": [
+"nourishing mother",
+"old house",
+"great teacher"
+],
+"a": 0
+}
+],
+"mem": "ALMA MATER = জ্ঞানের ‘মা’ — যে বিদ্যাপীঠ তোমাকে গড়েছে।"
+},
+"f-in-toto": {
+"core": {
+"en": "(Latin) As a whole; completely; entirely.",
+"bn": "অর্থাৎ, সম্পূর্ণভাবে, পুরোপুরি — সবটা একসাথে।"
+},
+"ctx": [
+{
+"ic": "✅",
+"t": "Acceptance",
+"tb": "গ্রহণ",
+"ex": [
+"The board accepted the proposal in toto.",
+"The recommendations were adopted in toto."
+],
+"bn": "বোর্ড প্রস্তাবটি সম্পূর্ণভাবে গ্রহণ করল।"
+},
+{
+"ic": "❌",
+"t": "Rejection",
+"tb": "প্রত্যাখ্যান",
+"ex": [
+"They rejected the plan in toto.",
+"The court set aside the order in toto."
+],
+"bn": "তারা পরিকল্পনাটি পুরোপুরি প্রত্যাখ্যান করল।"
+},
+{
+"ic": "📚",
+"t": "Copying",
+"tb": "অনুকরণ",
+"ex": [
+"Don't copy foreign models in toto.",
+"The text was reproduced in toto."
+],
+"bn": "বিদেশি মডেল হুবহু নকল কোরো না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"in toto",
+"সম্পূর্ণভাবে",
+"accept, reject"
+],
+[
+"entirely",
+"পুরোপুরি",
+"agree"
+],
+[
+"in full",
+"পূর্ণাঙ্গ",
+"pay"
+],
+[
+"partly / in part",
+"আংশিকভাবে (বিপরীত)",
+"accept"
+]
+],
+"ex": [
+[
+"The plan was accepted in part.",
+"পরিকল্পনাটি আংশিক গৃহীত হলো।"
+]
+],
+"note": "verbatim (শব্দে শব্দে) ≠ in toto (সম্পূর্ণভাবে)।"
+},
+"pat": {
+"rows": [
+[
+"verb + in toto",
+"accept in toto"
+]
+],
+"tip": "বাক্যের শেষে বসে।",
+"forms": [
+[
+"Adverb",
+"in toto"
+]
+]
+},
+"err": [
+[
+"They accepted it in toto, only some parts.",
+"They accepted it in part.",
+"বিরোধ।"
+],
+[
+"in totto",
+"in toto",
+"বানান।"
+]
+],
+"acad": [
+[
+"Reform recommendations are rarely implemented in toto.",
+"সংস্কার সুপারিশ কদাচিৎ সম্পূর্ণভাবে বাস্তবায়িত হয়।"
+],
+[
+"Foreign education models should be adapted, not adopted in toto.",
+"বিদেশি শিক্ষা মডেল হুবহু নয়, মানিয়ে নিয়ে গ্রহণ করা উচিত।"
+]
+],
+"test": [
+{
+"q": "‘In toto’ means —",
+"o": [
+"completely",
+"partly",
+"secretly"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"in part",
+"in full",
+"entirely"
+],
+"a": 0
+},
+{
+"q": "The board accepted the plan _____.",
+"o": [
+"in toto",
+"inter alia",
+"ex parte"
+],
+"a": 0
+}
+],
+"mem": "TOTO ≈ TOTAL → সম্পূর্ণ।"
+},
+"f-modus-operandi": {
+"core": {
+"en": "(Latin: ‘mode of operating’) A particular way or method of doing something, especially characteristic of a person or group.",
+"bn": "অর্থাৎ, কর্মপদ্ধতি — কাজের নির্দিষ্ট ধরন, বিশেষত কোনো ব্যক্তি বা চক্রের বৈশিষ্ট্যপূর্ণ কৌশল।"
+},
+"ctx": [
+{
+"ic": "🕵️",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"The police studied the gang's modus operandi.",
+"The thief's modus operandi was always the same."
+],
+"bn": "পুলিশ চক্রটির কর্মপদ্ধতি বিশ্লেষণ করল।"
+},
+{
+"ic": "📱",
+"t": "Fraud",
+"tb": "প্রতারণা",
+"ex": [
+"The scammers' modus operandi was fake calls.",
+"Know the modus operandi of online fraud."
+],
+"bn": "প্রতারকদের কৌশল ছিল ভুয়া ফোনকল।"
+},
+{
+"ic": "🏢",
+"t": "Organisations",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The company's modus operandi is teamwork.",
+"Each office has its own modus operandi."
+],
+"bn": "প্রতিষ্ঠানটির কাজের ধরন দলগত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"modus operandi (M.O.)",
+"কর্মপদ্ধতি",
+"gang, firm"
+],
+[
+"method",
+"পদ্ধতি",
+"teaching"
+],
+[
+"procedure",
+"প্রক্রিয়া",
+"official"
+],
+[
+"modus vivendi",
+"সহাবস্থানের উপায় (ভিন্ন অর্থ)",
+"rivals"
+]
+],
+"ex": [
+[
+"The two parties reached a modus vivendi.",
+"দুই পক্ষ সহাবস্থানের একটা উপায় খুঁজে পেল।"
+]
+],
+"note": "modus operandi (কাজের ধরন) ≠ modus vivendi (একসাথে চলার আপস)।"
+},
+"pat": {
+"rows": [
+[
+"someone's modus operandi",
+"the gang's modus operandi"
+]
+],
+"tip": "সংক্ষেপ: M.O.।",
+"forms": [
+[
+"Noun",
+"modus operandi"
+],
+[
+"Plural",
+"modi operandi"
+]
+]
+},
+"err": [
+[
+"modes operandi",
+"modus operandi",
+"বানান।"
+],
+[
+"Their modus operandi was a peace deal between rivals.",
+"Their modus vivendi was a peace deal between rivals.",
+"ভিন্ন শব্দ।"
+]
+],
+"acad": [
+[
+"Understanding the modus operandi of human traffickers helps prevent trafficking.",
+"মানবপাচারকারীদের কৌশল বোঝা পাচার প্রতিরোধে সহায়ক।"
+],
+[
+"Cyber criminals constantly change their modus operandi.",
+"সাইবার অপরাধীরা প্রতিনিয়ত তাদের কৌশল বদলায়।"
+]
+],
+"test": [
+{
+"q": "‘Modus operandi’ means —",
+"o": [
+"method of working",
+"a type of crime",
+"a court order"
+],
+"a": 0
+},
+{
+"q": "Abbreviation:",
+"o": [
+"M.O.",
+"e.g.",
+"i.e."
+],
+"a": 0
+},
+{
+"q": "‘Modus vivendi’ means —",
+"o": [
+"a way of living together",
+"a way of working",
+"a way of escaping"
+],
+"a": 0
+}
+],
+"mem": "MODUS (ধরন — mode) + OPERANDI (কাজ — operate) = কাজের ধরন।"
+},
+"f-persona-non-grata": {
+"core": {
+"en": "(Latin: ‘unwelcome person’) A person, especially a foreign diplomat, who is officially unwelcome in a country.",
+"bn": "অর্থাৎ, অবাঞ্ছিত ব্যক্তি — বিশেষত এমন বিদেশি কূটনীতিক যাকে কোনো দেশ আনুষ্ঠানিকভাবে অগ্রহণযোগ্য ঘোষণা করে।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Diplomacy",
+"tb": "কূটনীতি",
+"ex": [
+"The diplomat was declared persona non grata.",
+"He was expelled as persona non grata."
+],
+"bn": "কূটনীতিককে অবাঞ্ছিত ব্যক্তি ঘোষণা করা হলো।"
+},
+{
+"ic": "🚫",
+"t": "Social",
+"tb": "সামাজিক",
+"ex": [
+"After the scandal, he became persona non grata at the club.",
+"She is persona non grata in that office."
+],
+"bn": "কেলেঙ্কারির পর ক্লাবে সে অবাঞ্ছিত হয়ে পড়ল।"
+},
+{
+"ic": "🛂",
+"t": "Entry bans",
+"tb": "প্রবেশ নিষেধ",
+"ex": [
+"The journalist was named persona non grata.",
+"Persona non grata status bars entry."
+],
+"bn": "অবাঞ্ছিত ঘোষিত হলে প্রবেশ নিষিদ্ধ হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"persona non grata",
+"অবাঞ্ছিত ব্যক্তি",
+"diplomat"
+],
+[
+"persona grata",
+"গ্রহণযোগ্য ব্যক্তি (বিপরীত)",
+"ambassador"
+],
+[
+"outcast",
+"সমাজচ্যুত",
+"person"
+],
+[
+"welcome guest",
+"স্বাগত অতিথি (বিপরীত)",
+"visitor"
+]
+],
+"ex": [
+[
+"He was accepted as persona grata.",
+"তাকে গ্রহণযোগ্য ব্যক্তি হিসেবে স্বীকার করা হলো।"
+]
+],
+"note": "ভিয়েনা কনভেনশন (১৯৬১) অনুযায়ী যেকোনো দেশ কূটনীতিককে persona non grata ঘোষণা করতে পারে।"
+},
+"pat": {
+"rows": [
+[
+"declare + someone + persona non grata",
+"declared persona non grata"
+]
+],
+"tip": "article ছাড়াই বসে।",
+"forms": [
+[
+"Noun",
+"persona non grata"
+]
+]
+},
+"err": [
+[
+"He was declared a persona non grata and warmly welcomed.",
+"He was declared persona non grata and expelled.",
+"বিরোধ।"
+],
+[
+"persona non gratta",
+"persona non grata",
+"বানান।"
+]
+],
+"acad": [
+[
+"Declaring a diplomat persona non grata is a strong signal of diplomatic displeasure.",
+"কোনো কূটনীতিককে অবাঞ্ছিত ঘোষণা কূটনৈতিক অসন্তোষের জোরালো সংকেত।"
+],
+[
+"Under international law, a persona non grata must leave within a set period.",
+"আন্তর্জাতিক আইন অনুযায়ী অবাঞ্ছিত ব্যক্তিকে নির্দিষ্ট সময়ের মধ্যে দেশ ছাড়তে হয়।"
+]
+],
+"test": [
+{
+"q": "‘Persona non grata’ means —",
+"o": [
+"an unwelcome person",
+"a VIP",
+"a lawyer"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"persona grata",
+"outcast",
+"exile"
+],
+"a": 0
+},
+{
+"q": "It is mostly used in —",
+"o": [
+"diplomacy",
+"cooking",
+"sports"
+],
+"a": 0
+}
+],
+"mem": "NON GRATA = ‘গ্রেট’ নয়, স্বাগত নয় 🚫।"
+},
+"f-quorum": {
+"core": {
+"en": "(Latin) The minimum number of members who must be present for a meeting to be valid.",
+"bn": "অর্থাৎ, কোরাম — সভা বৈধভাবে চালাতে প্রয়োজনীয় ন্যূনতম উপস্থিত সদস্যসংখ্যা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"The quorum of the Jatiya Sangsad is sixty members.",
+"The sitting was adjourned for lack of quorum."
+],
+"bn": "জাতীয় সংসদের কোরাম ৬০ জন সদস্য।"
+},
+{
+"ic": "🗂️",
+"t": "Meetings",
+"tb": "সভা",
+"ex": [
+"The meeting was postponed for want of quorum.",
+"We have a quorum; let's begin."
+],
+"bn": "কোরাম না হওয়ায় সভা স্থগিত হলো।"
+},
+{
+"ic": "🏢",
+"t": "Boards",
+"tb": "বোর্ড",
+"ex": [
+"Five directors form a quorum.",
+"Decisions without quorum are invalid."
+],
+"bn": "কোরাম ছাড়া সিদ্ধান্ত অবৈধ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"quorum",
+"ন্যূনতম উপস্থিতি",
+"meeting"
+],
+[
+"majority",
+"সংখ্যাগরিষ্ঠতা",
+"vote"
+],
+[
+"attendance",
+"উপস্থিতি",
+"class"
+],
+[
+"lack of quorum",
+"কোরাম-সংকট (বিপরীত অবস্থা)",
+"meeting"
+]
+],
+"ex": [
+[
+"The bill passed by a two-thirds majority.",
+"বিলটি দুই-তৃতীয়াংশ সংখ্যাগরিষ্ঠতায় পাস হলো।"
+]
+],
+"note": "for want of / lack of quorum — প্রচলিত গঠন।"
+},
+"pat": {
+"rows": [
+[
+"for want/lack of (a) quorum",
+"adjourned for lack of quorum"
+],
+[
+"form/have a quorum",
+"have a quorum"
+]
+],
+"tip": "বহুবচন: quorums।",
+"forms": [
+[
+"Noun",
+"quorum"
+]
+]
+},
+"err": [
+[
+"The meeting was held for lack of quorum.",
+"The meeting was postponed for lack of quorum.",
+"অর্থ।"
+],
+[
+"corum",
+"quorum",
+"বানান।"
+]
+],
+"acad": [
+[
+"Frequent quorum crises in Parliament waste public money and time.",
+"সংসদে ঘন ঘন কোরাম-সংকট জনগণের অর্থ ও সময়ের অপচয় ঘটায়।"
+],
+[
+"Committees cannot take binding decisions without a quorum.",
+"কোরাম ছাড়া কমিটি বাধ্যতামূলক সিদ্ধান্ত নিতে পারে না।"
+]
+],
+"test": [
+{
+"q": "‘Quorum’ means —",
+"o": [
+"minimum members needed",
+"a type of vote",
+"a chairman"
+],
+"a": 0
+},
+{
+"q": "The meeting was postponed for want _____ quorum.",
+"o": [
+"of",
+"for",
+"in"
+],
+"a": 0
+},
+{
+"q": "Quorum of the Jatiya Sangsad is —",
+"o": [
+"60",
+"50",
+"100"
+],
+"a": 0
+}
+],
+"mem": "QUORUM ≈ ‘কোরাম’ — কমপক্ষে এত জন না এলে সভা শুরু হয় না।"
+},
+"f-vis-vis": {
+"core": {
+"en": "(French: ‘face to face’) In relation to; compared with.",
+"bn": "অর্থাৎ, তুলনায়, সম্পর্কে — কোনো কিছুর সাপেক্ষে।"
+},
+"ctx": [
+{
+"ic": "📊",
+"t": "Comparison",
+"tb": "তুলনা",
+"ex": [
+"Let us discuss our exports vis-à-vis imports.",
+"Prices rose vis-à-vis wages."
+],
+"bn": "আমদানির তুলনায় আমাদের রপ্তানি নিয়ে আলোচনা করি।"
+},
+{
+"ic": "🌍",
+"t": "Relations",
+"tb": "সম্পর্ক",
+"ex": [
+"Bangladesh's position vis-à-vis its neighbours",
+"The policy vis-à-vis refugees has changed."
+],
+"bn": "শরণার্থীদের সম্পর্কে নীতি বদলেছে।"
+},
+{
+"ic": "🗣️",
+"t": "Face to face",
+"tb": "মুখোমুখি",
+"ex": [
+"The two leaders met vis-à-vis.",
+"They sat vis-à-vis at the table."
+],
+"bn": "দুই নেতা মুখোমুখি বৈঠক করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"vis-à-vis",
+"তুলনায়; সম্পর্কে",
+"exports, policy"
+],
+[
+"in relation to",
+"সম্পর্কে",
+"issue"
+],
+[
+"compared with",
+"তুলনায়",
+"last year"
+],
+[
+"regardless of",
+"নির্বিশেষে (ভিন্ন ভাব)",
+"cost"
+]
+],
+"ex": [
+[
+"Sales rose compared with last year.",
+"গত বছরের তুলনায় বিক্রি বেড়েছে।"
+]
+],
+"note": "উচ্চারণ: ‘ভি-জা-ভি’।"
+},
+"pat": {
+"rows": [
+[
+"noun + vis-à-vis + noun",
+"position vis-à-vis India"
+]
+],
+"tip": "হাইফেনসহ।",
+"forms": [
+[
+"Preposition",
+"vis-à-vis"
+]
+]
+},
+"err": [
+[
+"vice versa (meaning compared with)",
+"vis-à-vis",
+"ভিন্ন শব্দ।"
+],
+[
+"vis a vis",
+"vis-à-vis",
+"হাইফেন।"
+]
+],
+"acad": [
+[
+"Bangladesh's trade deficit vis-à-vis China has widened.",
+"চীনের সাথে বাংলাদেশের বাণিজ্য ঘাটতি বেড়েছে।"
+],
+[
+"Wages have lagged vis-à-vis rising living costs.",
+"বাড়তে থাকা জীবনযাত্রার ব্যয়ের তুলনায় মজুরি পিছিয়ে আছে।"
+]
+],
+"test": [
+{
+"q": "‘Vis-à-vis’ means —",
+"o": [
+"in relation to",
+"vice versa",
+"without"
+],
+"a": 0
+},
+{
+"q": "Literal meaning:",
+"o": [
+"face to face",
+"back to back",
+"side by side"
+],
+"a": 0
+},
+{
+"q": "Language of origin:",
+"o": [
+"French",
+"Latin",
+"Spanish"
+],
+"a": 0
+}
+],
+"mem": "VIS (মুখ — visage) À VIS → মুখোমুখি → তুলনা।"
+},
+"f-verbatim": {
+"core": {
+"en": "(Latin) In exactly the same words; word for word.",
+"bn": "অর্থাৎ, হুবহু, অক্ষরে অক্ষরে — ঠিক একই শব্দে।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Reporting",
+"tb": "প্রতিবেদন",
+"ex": [
+"He reported the speech verbatim.",
+"The statement was quoted verbatim."
+],
+"bn": "সে বক্তৃতাটি হুবহু প্রকাশ করল।"
+},
+{
+"ic": "📚",
+"t": "Memorising",
+"tb": "মুখস্থ",
+"ex": [
+"Students memorise answers verbatim.",
+"Don't copy the book verbatim."
+],
+"bn": "শিক্ষার্থীরা উত্তর হুবহু মুখস্থ করে।"
+},
+{
+"ic": "🏛️",
+"t": "Records",
+"tb": "রেকর্ড",
+"ex": [
+"Parliament keeps a verbatim record of debates.",
+"A verbatim transcript was released."
+],
+"bn": "সংসদ বিতর্কের হুবহু রেকর্ড রাখে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"verbatim",
+"হুবহু",
+"speech, copy"
+],
+[
+"word for word",
+"শব্দে শব্দে",
+"translate"
+],
+[
+"literally",
+"আক্ষরিক অর্থে",
+"translate"
+],
+[
+"paraphrased / in summary",
+"নিজের ভাষায় / সংক্ষেপে (বিপরীত)",
+"report"
+]
+],
+"ex": [
+[
+"Paraphrase the passage in your own words.",
+"অনুচ্ছেদটি নিজের ভাষায় লেখো।"
+]
+],
+"note": "verbatim (শব্দ হুবহু) vs in toto (সম্পূর্ণ)।"
+},
+"pat": {
+"rows": [
+[
+"verb + verbatim",
+"quote verbatim"
+],
+[
+"a verbatim + record/report",
+"a verbatim account"
+]
+],
+"tip": "বিশেষণ ও ক্রিয়াবিশেষণ।",
+"forms": [
+[
+"Adjective / Adverb",
+"verbatim"
+]
+]
+},
+"err": [
+[
+"He repeated it verbatim in his own words.",
+"He repeated it verbatim.",
+"বিরোধ।"
+],
+[
+"verbatum",
+"verbatim",
+"বানান।"
+]
+],
+"acad": [
+[
+"Rote learning encourages students to reproduce textbook answers verbatim.",
+"মুখস্থনির্ভর শিক্ষা শিক্ষার্থীদের পাঠ্যবইয়ের উত্তর হুবহু লিখতে উৎসাহিত করে।"
+],
+[
+"Verbatim parliamentary records ensure accountability.",
+"সংসদের হুবহু রেকর্ড জবাবদিহি নিশ্চিত করে।"
+]
+],
+"test": [
+{
+"q": "‘Verbatim’ means —",
+"o": [
+"word for word",
+"in short",
+"partly"
+],
+"a": 0
+},
+{
+"q": "Opposite:",
+"o": [
+"paraphrased",
+"word for word",
+"exactly"
+],
+"a": 0
+},
+{
+"q": "It comes from —",
+"o": [
+"Latin",
+"French",
+"Greek"
+],
+"a": 0
+}
+],
+"mem": "VERB (শব্দ — verbal) → শব্দে শব্দে হুবহু।"
+},
+"f-alibi": {
+"core": {
+"en": "(Latin: ‘elsewhere’) Proof that a person was somewhere else when a crime happened; (informal) an excuse.",
+"bn": "অর্থাৎ, অপরাধের সময় অন্যত্র থাকার প্রমাণ; (সাধারণ কথায়) অজুহাত।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"The accused had a strong alibi.",
+"Police checked his alibi."
+],
+"bn": "অভিযুক্তের অন্যত্র থাকার জোরালো প্রমাণ ছিল।"
+},
+{
+"ic": "📹",
+"t": "Evidence",
+"tb": "প্রমাণ",
+"ex": [
+"CCTV footage confirmed her alibi.",
+"His alibi fell apart under questioning."
+],
+"bn": "সিসিটিভি ফুটেজে তার দাবি নিশ্চিত হলো।"
+},
+{
+"ic": "🙊",
+"t": "Excuse",
+"tb": "অজুহাত",
+"ex": [
+"He always has an alibi for being late.",
+"Traffic is a common alibi in Dhaka."
+],
+"bn": "ঢাকায় যানজট একটা সাধারণ অজুহাত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"alibi",
+"অন্যত্র থাকার প্রমাণ",
+"accused"
+],
+[
+"excuse",
+"অজুহাত",
+"late"
+],
+[
+"defence",
+"আত্মপক্ষ সমর্থন",
+"trial"
+],
+[
+"confession",
+"স্বীকারোক্তি (বিপরীত)",
+"crime"
+]
+],
+"ex": [
+[
+"The accused made a confession.",
+"অভিযুক্ত স্বীকারোক্তি দিল।"
+]
+],
+"note": "বহুবচন: alibis।"
+},
+"pat": {
+"rows": [
+[
+"have/provide an alibi",
+"provide an alibi"
+],
+[
+"check/confirm/break an alibi",
+"break his alibi"
+]
+],
+"tip": "an alibi — article লাগে।",
+"forms": [
+[
+"Noun",
+"alibi"
+],
+[
+"Plural",
+"alibis"
+]
+]
+},
+"err": [
+[
+"His alibi proved he was at the crime scene.",
+"His alibi proved he was elsewhere.",
+"অর্থ।"
+],
+[
+"alliby",
+"alibi",
+"বানান।"
+]
+],
+"acad": [
+[
+"Digital evidence such as phone records can confirm or destroy an alibi.",
+"ফোন রেকর্ডের মতো ডিজিটাল প্রমাণ অন্যত্র থাকার দাবি নিশ্চিত বা খণ্ডন করতে পারে।"
+],
+[
+"Poor planning, not lack of funds, is often the real alibi for delays.",
+"তহবিল সংকট নয়, দুর্বল পরিকল্পনাই প্রায়ই বিলম্বের আসল অজুহাত।"
+]
+],
+"test": [
+{
+"q": "‘Alibi’ literally means —",
+"o": [
+"elsewhere",
+"guilty",
+"witness"
+],
+"a": 0
+},
+{
+"q": "Opposite in court:",
+"o": [
+"confession",
+"defence",
+"excuse"
+],
+"a": 0
+},
+{
+"q": "Plural:",
+"o": [
+"alibis",
+"alibies",
+"alibii"
+],
+"a": 0
+}
+],
+"mem": "ALIBI → ‘আলি বাই’ ছিল অন্য শহরে — সে করতেই পারে না!"
+},
+"f-rendezvous": {
+"core": {
+"en": "(French: ‘present yourselves’) An agreed meeting place or meeting; a popular gathering place.",
+"bn": "অর্থাৎ, নির্ধারিত মিলনস্থল বা সাক্ষাৎ — যেখানে লোকজন একত্র হয়।"
+},
+"ctx": [
+{
+"ic": "☕",
+"t": "Meeting place",
+"tb": "আড্ডার জায়গা",
+"ex": [
+"The TSC was our usual rendezvous.",
+"Madhur Canteen was a famous rendezvous of students."
+],
+"bn": "টিএসসি ছিল আমাদের নিয়মিত আড্ডাস্থল।"
+},
+{
+"ic": "📍",
+"t": "Planned meeting",
+"tb": "পূর্বনির্ধারিত সাক্ষাৎ",
+"ex": [
+"They arranged a rendezvous at the station.",
+"The spies met at a secret rendezvous."
+],
+"bn": "তারা স্টেশনে সাক্ষাতের ব্যবস্থা করল।"
+},
+{
+"ic": "🚀",
+"t": "Space and ships",
+"tb": "মহাকাশ ও জাহাজ",
+"ex": [
+"The spacecraft made a rendezvous with the station.",
+"Ships rendezvoused at sea."
+],
+"bn": "মহাকাশযানটি স্টেশনের সাথে মিলিত হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"rendezvous",
+"মিলনস্থল; সাক্ষাৎ",
+"TSC, station"
+],
+[
+"venue",
+"অনুষ্ঠানস্থল",
+"conference"
+],
+[
+"haunt",
+"প্রিয় আড্ডাস্থল",
+"café"
+],
+[
+"parting / departure",
+"বিচ্ছেদ (বিপরীত)",
+"friends"
+]
+],
+"ex": [
+[
+"The venue of the conference is Dhaka.",
+"সম্মেলনের ভেন্যু ঢাকা।"
+]
+],
+"note": "উচ্চারণ: ‘রঁদেভু’ (s ও z নীরব)। Verb হিসেবেও চলে: rendezvoused।"
+},
+"pat": {
+"rows": [
+[
+"a rendezvous for/of + people",
+"a rendezvous for writers"
+],
+[
+"arrange/have a rendezvous",
+"arrange a rendezvous"
+]
+],
+"tip": "বহুবচন একই বানান।",
+"forms": [
+[
+"Noun / Verb",
+"rendezvous"
+]
+]
+},
+"err": [
+[
+"rendevous",
+"rendezvous",
+"বানান (z)।"
+],
+[
+"Pronounced ‘ren-dez-vus’",
+"Pronounced ‘ron-day-voo’",
+"s, z নীরব।"
+]
+],
+"acad": [
+[
+"Public spaces like the TSC have long been a rendezvous for cultural movements.",
+"টিএসসির মতো জনপরিসর দীর্ঘদিন সাংস্কৃতিক আন্দোলনের মিলনস্থল ছিল।"
+],
+[
+"Cities need safe public rendezvous points for citizens.",
+"শহরে নাগরিকদের জন্য নিরাপদ মিলনস্থল প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "‘Rendezvous’ means —",
+"o": [
+"a meeting place",
+"a farewell",
+"a restaurant only"
+],
+"a": 0
+},
+{
+"q": "Correct pronunciation:",
+"o": [
+"ron-day-voo",
+"ren-dez-vus",
+"ran-dez-vows"
+],
+"a": 0
+},
+{
+"q": "Language of origin:",
+"o": [
+"French",
+"Latin",
+"German"
+],
+"a": 0
+}
+],
+"mem": "‘রঁদেভু’ — ফরাসি প্রেমিক-প্রেমিকার দেখা হওয়ার জায়গা 💑।"
 }
 }
