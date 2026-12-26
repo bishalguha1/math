@@ -19974,5 +19974,2367 @@
 }
 ],
 "mem": "SAGE (ঋষি) → ঋষির মতো জ্ঞানী = SAGAcious।"
+},
+"w-scanty": {
+"core": {
+"en": "Too small in amount or size; barely enough.",
+"bn": "অর্থাৎ, অপ্রতুল, স্বল্প — প্রয়োজনের তুলনায় পরিমাণে খুব কম; কোনোমতে চলে এমন।"
+},
+"ctx": [
+{
+"ic": "🌧️",
+"t": "Rain and crops",
+"tb": "বৃষ্টি ও ফসল",
+"ex": [
+"Scanty rainfall damaged the crops.",
+"The harvest was scanty this year."
+],
+"bn": "অল্প বৃষ্টিতে ফসলের ক্ষতি হলো।"
+},
+{
+"ic": "📊",
+"t": "Information and evidence",
+"tb": "তথ্য ও প্রমাণ",
+"ex": [
+"Evidence against him was scanty.",
+"We have only scanty information."
+],
+"bn": "তার বিরুদ্ধে প্রমাণ ছিল অপ্রতুল।"
+},
+{
+"ic": "🍚",
+"t": "Food and income",
+"tb": "খাদ্য ও আয়",
+"ex": [
+"They lived on a scanty income.",
+"The prisoners got scanty meals."
+],
+"bn": "তারা সামান্য আয়ে জীবনযাপন করত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"scanty",
+"অপ্রতুল",
+"rainfall, evidence"
+],
+[
+"meagre",
+"নগণ্য, সামান্য",
+"income, salary"
+],
+[
+"sparse",
+"ছড়ানো-ছিটানো, বিরল",
+"population, hair"
+],
+[
+"abundant / ample / plentiful",
+"প্রচুর (বিপরীত)",
+"rainfall, food"
+]
+],
+"ex": [
+[
+"The region has sparse population.",
+"অঞ্চলটিতে জনবসতি বিরল।"
+]
+],
+"note": "পরীক্ষায় antonym: abundant / ample।"
+},
+"pat": {
+"rows": [
+[
+"scanty + rainfall/evidence/income",
+"scanty evidence"
+]
+],
+"tip": "Adverb scantily (scantily dressed)।",
+"forms": [
+[
+"Adjective",
+"scanty"
+],
+[
+"Adverb",
+"scantily"
+]
+]
+},
+"err": [
+[
+"The scanty rainfall caused severe floods.",
+"The heavy rainfall caused severe floods.",
+"বিরোধ।"
+],
+[
+"scantly",
+"scanty / scantily",
+"বানান।"
+]
+],
+"acad": [
+[
+"Scanty rainfall in the north-west increases the risk of drought.",
+"উত্তর-পশ্চিমাঞ্চলে স্বল্প বৃষ্টিপাত খরার ঝুঁকি বাড়ায়।"
+],
+[
+"Research on the issue remains scanty, so policy is based on guesswork.",
+"বিষয়টি নিয়ে গবেষণা অপ্রতুল, তাই নীতি অনুমাননির্ভর।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘scanty’ is —",
+"o": [
+"meagre",
+"abundant",
+"ample"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘scanty’ is —",
+"o": [
+"sparse",
+"abundant",
+"scarce"
+],
+"a": 1
+},
+{
+"q": "_____ rainfall leads to drought.",
+"o": [
+"Scanty",
+"Ample",
+"Heavy"
+],
+"a": 0
+}
+],
+"mem": "SCANTY ≈ SCANT ≈ ‘স্বল্প’ — শুকনো মাঠে দু-ফোঁটা বৃষ্টি।"
+},
+"w-scarcity": {
+"core": {
+"en": "A situation in which something is not easy to find or get because there is not enough of it.",
+"bn": "অর্থাৎ, অভাব, স্বল্পতা, দুষ্প্রাপ্যতা — চাহিদার তুলনায় সরবরাহ কম হওয়ায় কোনো কিছু সহজে পাওয়া যায় না।"
+},
+"ctx": [
+{
+"ic": "💧",
+"t": "Resources",
+"tb": "সম্পদ",
+"ex": [
+"Water scarcity is a global problem.",
+"The coastal belt faces scarcity of fresh water."
+],
+"bn": "উপকূলীয় অঞ্চল সুপেয় পানির অভাবে ভুগছে।"
+},
+{
+"ic": "📈",
+"t": "Economics",
+"tb": "অর্থনীতি",
+"ex": [
+"Scarcity drives prices up.",
+"Economics studies the problem of scarcity."
+],
+"bn": "স্বল্পতা দাম বাড়িয়ে দেয়।"
+},
+{
+"ic": "🛢️",
+"t": "Supply",
+"tb": "সরবরাহ",
+"ex": [
+"Fuel scarcity caused long queues.",
+"There was a scarcity of skilled workers."
+],
+"bn": "জ্বালানি সংকটে লম্বা লাইন হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"scarcity",
+"স্বল্পতা, দুষ্প্রাপ্যতা",
+"water, fuel"
+],
+[
+"shortage",
+"ঘাটতি",
+"staff, food"
+],
+[
+"dearth",
+"অভাব (formal)",
+"of talent"
+],
+[
+"abundance / plenty / surplus",
+"প্রাচুর্য, উদ্বৃত্ত (বিপরীত)",
+"food"
+]
+],
+"ex": [
+[
+"There is a dearth of good teachers.",
+"ভালো শিক্ষকের অভাব রয়েছে।"
+]
+],
+"note": "Adjective scarce (দুষ্প্রাপ্য); adverb scarcely (কদাচিৎ)।"
+},
+"pat": {
+"rows": [
+[
+"scarcity of + noun",
+"scarcity of water"
+],
+[
+"water/food/fuel scarcity",
+"water scarcity"
+]
+],
+"tip": "scarce → scarcity; scarcely = hardly।",
+"forms": [
+[
+"Noun",
+"scarcity"
+],
+[
+"Adjective",
+"scarce"
+],
+[
+"Adverb",
+"scarcely"
+]
+]
+},
+"fam": [
+[
+"scarce",
+"adjective",
+"দুষ্প্রাপ্য",
+"Jobs are scarce."
+],
+[
+"scarcely",
+"adverb",
+"কদাচিৎ",
+"I scarcely know him."
+]
+],
+"err": [
+[
+"Due to scarcity, food was cheap and plentiful.",
+"Due to scarcity, food was expensive.",
+"বিরোধ।"
+],
+[
+"scarcity for water",
+"scarcity of water",
+"of।"
+]
+],
+"acad": [
+[
+"Salinity intrusion has caused acute drinking water scarcity in the southwest.",
+"লবণাক্ততা বৃদ্ধির ফলে দক্ষিণ-পশ্চিমে খাবার পানির তীব্র সংকট দেখা দিয়েছে।"
+],
+[
+"Scarcity of skilled labour limits the growth of high-value industries.",
+"দক্ষ শ্রমের স্বল্পতা উচ্চমূল্যের শিল্পের প্রবৃদ্ধি সীমিত করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘scarcity’ is —",
+"o": [
+"dearth",
+"abundance",
+"shortage"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘scarcity’ is —",
+"o": [
+"dearth",
+"plenty",
+"surplus"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘scarcity’ is —",
+"o": [
+"scarce",
+"scarcely",
+"scarcitous"
+],
+"a": 0
+}
+],
+"mem": "SCARCE → ‘স্কেয়ার’ (ভয়) — জিনিস ফুরিয়ে যাওয়ার ভয়!"
+},
+"w-scrupulous": {
+"core": {
+"en": "Very careful to do things correctly and honestly; paying great attention to detail.",
+"bn": "অর্থাৎ, নীতিনিষ্ঠ, অতি সতর্ক — সততা ও নৈতিকতা মেনে খুঁটিনাটির দিকে যত্নবান।"
+},
+"ctx": [
+{
+"ic": "✅",
+"t": "Honesty",
+"tb": "সততা",
+"ex": [
+"He is scrupulous in money matters.",
+"A scrupulous officer refuses bribes."
+],
+"bn": "একজন নীতিনিষ্ঠ কর্মকর্তা ঘুষ প্রত্যাখ্যান করেন।"
+},
+{
+"ic": "🔍",
+"t": "Care",
+"tb": "যত্ন",
+"ex": [
+"She paid scrupulous attention to detail.",
+"Scrupulous cleanliness is needed in hospitals."
+],
+"bn": "হাসপাতালে নিখুঁত পরিচ্ছন্নতা দরকার।"
+},
+{
+"ic": "📚",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"The historian was scrupulous with sources.",
+"Scrupulous fact-checking avoids errors."
+],
+"bn": "ইতিহাসবিদ সূত্র ব্যবহারে অতি সতর্ক ছিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"scrupulous",
+"নীতিনিষ্ঠ; খুঁতখুঁতে-সতর্ক",
+"officer, attention"
+],
+[
+"meticulous",
+"খুঁটিনাটিতে নিখুঁত",
+"work"
+],
+[
+"conscientious",
+"বিবেকবান, কর্তব্যনিষ্ঠ",
+"student"
+],
+[
+"unscrupulous / careless",
+"নীতিহীন, অসতর্ক (বিপরীত)",
+"businessman"
+]
+],
+"ex": [
+[
+"Unscrupulous traders hoard goods.",
+"নীতিহীন ব্যবসায়ীরা মজুতদারি করে।"
+]
+],
+"note": "unscrupulous (নীতিহীন) সংবাদে খুব আসে।"
+},
+"pat": {
+"rows": [
+[
+"scrupulous in/about + noun/-ing",
+"scrupulous about paying tax"
+],
+[
+"scrupulous + attention/care",
+"scrupulous care"
+]
+],
+"tip": "Noun scruple (নৈতিক দ্বিধা); adverb scrupulously।",
+"forms": [
+[
+"Adjective",
+"scrupulous"
+],
+[
+"Opposite",
+"unscrupulous"
+],
+[
+"Adverb",
+"scrupulously"
+]
+]
+},
+"fam": [
+[
+"unscrupulous",
+"adjective",
+"নীতিহীন",
+"unscrupulous traders"
+],
+[
+"scruple",
+"noun",
+"নৈতিক দ্বিধা",
+"He has no scruples."
+]
+],
+"err": [
+[
+"The scrupulous trader cheated his customers.",
+"The unscrupulous trader cheated his customers.",
+"বিপরীত।"
+],
+[
+"scrupulus",
+"scrupulous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Unscrupulous syndicates manipulate prices of essential goods.",
+"নীতিহীন সিন্ডিকেট নিত্যপণ্যের দাম নিয়ন্ত্রণ করে।"
+],
+[
+"Public funds must be managed with scrupulous honesty.",
+"সরকারি অর্থ নিখুঁত সততার সাথে পরিচালনা করতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘scrupulous’ is —",
+"o": [
+"conscientious",
+"careless",
+"dishonest"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘scrupulous’ is —",
+"o": [
+"meticulous",
+"unscrupulous",
+"honest"
+],
+"a": 1
+},
+{
+"q": "_____ traders hoard goods to raise prices.",
+"o": [
+"Unscrupulous",
+"Scrupulous",
+"Sagacious"
+],
+"a": 0
+}
+],
+"mem": "SCRUPLE = জুতায় ছোট্ট পাথর — বিবেক খচখচ করে, তাই অন্যায় করে না।"
+},
+"w-scuttle": {
+"core": {
+"en": "To sink a ship deliberately; to cause a plan or deal to fail; to run with short quick steps.",
+"bn": "অর্থাৎ, ইচ্ছা করে (জাহাজ) ডুবিয়ে দেওয়া; পরিকল্পনা বা চুক্তি ভেস্তে দেওয়া; ছোট ছোট পায়ে তাড়াহুড়ো করে পালানো।"
+},
+"ctx": [
+{
+"ic": "🚢",
+"t": "Ships",
+"tb": "জাহাজ",
+"ex": [
+"The crew scuttled the ship to stop the enemy taking it.",
+"The old vessel was scuttled at sea."
+],
+"bn": "শত্রুর হাতে না পড়তে নাবিকেরা জাহাজটি ডুবিয়ে দিল।"
+},
+{
+"ic": "📄",
+"t": "Plans and deals",
+"tb": "পরিকল্পনা ও চুক্তি",
+"ex": [
+"The dispute scuttled the peace talks.",
+"Opposition scuttled the project."
+],
+"bn": "বিরোধ শান্তি আলোচনা ভেস্তে দিল।"
+},
+{
+"ic": "🦀",
+"t": "Movement",
+"tb": "চলাফেরা",
+"ex": [
+"Crabs scuttled across the sand.",
+"The mouse scuttled into its hole."
+],
+"bn": "কাঁকড়াগুলো বালির ওপর দিয়ে দ্রুত সরে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"scuttle",
+"ডুবিয়ে/ভেস্তে দেওয়া",
+"ship, deal"
+],
+[
+"sabotage",
+"নাশকতা করে নষ্ট করা",
+"machine, plan"
+],
+[
+"wreck",
+"ধ্বংস করা",
+"car, chances"
+],
+[
+"save / salvage / preserve",
+"রক্ষা/উদ্ধার করা (বিপরীত)",
+"ship, deal"
+]
+],
+"ex": [
+[
+"They managed to salvage the deal.",
+"তারা চুক্তিটি রক্ষা করতে পারল।"
+]
+],
+"note": "১৯৭১-এর অপারেশন জ্যাকপটে নৌ-কমান্ডোরা জাহাজ ডুবিয়েছিলেন — sink/scuttle ভাবনা মনে রাখতে কাজে আসে।"
+},
+"pat": {
+"rows": [
+[
+"scuttle + ship/plan/deal",
+"scuttle the deal"
+],
+[
+"scuttle + away/across/off",
+"scuttle away"
+]
+],
+"tip": "Transitive (ডোবানো/ভেস্তে দেওয়া) ও intransitive (দৌড়ে পালানো) — দুটোই।",
+"forms": [
+[
+"Verb",
+"scuttle / scuttled"
+]
+]
+},
+"err": [
+[
+"They scuttled the ship to keep it safe afloat.",
+"They scuttled the ship to sink it.",
+"বিরোধ।"
+],
+[
+"scutle",
+"scuttle",
+"বানান (tt)।"
+]
+],
+"acad": [
+[
+"Mistrust between the parties scuttled hopes of a negotiated settlement.",
+"দলগুলোর মধ্যে অবিশ্বাস আলোচনার মাধ্যমে সমাধানের আশা ভেস্তে দিল।"
+],
+[
+"Corruption can scuttle even well-funded development projects.",
+"দুর্নীতি ভালো অর্থায়নের উন্নয়ন প্রকল্পও ভেস্তে দিতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘scuttle’ (a plan) is —",
+"o": [
+"wreck",
+"save",
+"preserve"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘scuttle’ is —",
+"o": [
+"sink",
+"salvage",
+"sabotage"
+],
+"a": 1
+},
+{
+"q": "‘The crabs scuttled away’ means they —",
+"o": [
+"ran quickly",
+"sank",
+"slept"
+],
+"a": 0
+}
+],
+"mem": "SCUTTLE → কাঁকড়ার (🦀) মতো চুপিচুপি ছুট, আর জাহাজে ফুটো করে ডোবানো।"
+},
+"w-shabby": {
+"core": {
+"en": "Old and in poor condition from too much use; (of behaviour) unfair or mean.",
+"bn": "অর্থাৎ, জীর্ণ, মলিন — অতিরিক্ত ব্যবহারে পুরোনো ও খারাপ অবস্থা; আচরণ অন্যায্য বা হীন।"
+},
+"ctx": [
+{
+"ic": "👕",
+"t": "Clothes and things",
+"tb": "পোশাক ও জিনিস",
+"ex": [
+"He wore a shabby coat.",
+"The hotel room was shabby."
+],
+"bn": "সে একটা জীর্ণ কোট পরেছিল।"
+},
+{
+"ic": "🏚️",
+"t": "Places",
+"tb": "স্থান",
+"ex": [
+"They lived in a shabby rented room.",
+"The office looked shabby and neglected."
+],
+"bn": "তারা একটি জীর্ণ ভাড়াঘরে থাকত।"
+},
+{
+"ic": "😒",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"That was a shabby way to treat a friend.",
+"He received shabby treatment from his employer."
+],
+"bn": "বন্ধুর সাথে এমন আচরণ হীন কাজ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"shabby",
+"জীর্ণ; হীন",
+"coat, treatment"
+],
+[
+"ragged",
+"ছেঁড়া-ফাটা",
+"clothes"
+],
+[
+"dilapidated",
+"ভগ্নদশা (ভবন)",
+"building"
+],
+[
+"smart / neat / elegant",
+"পরিপাটি, রুচিশীল (বিপরীত)",
+"dress"
+]
+],
+"ex": [
+[
+"He looked smart in his new suit.",
+"নতুন স্যুটে তাকে বেশ পরিপাটি লাগছিল।"
+]
+],
+"note": "Idiom: not shabby = বেশ ভালো (Not too shabby!)।"
+},
+"pat": {
+"rows": [
+[
+"shabby + clothes/room/building",
+"a shabby building"
+],
+[
+"shabby treatment of + someone",
+"shabby treatment of workers"
+]
+],
+"tip": "Adverb shabbily (shabbily dressed/treated)।",
+"forms": [
+[
+"Adjective",
+"shabby"
+],
+[
+"Adverb",
+"shabbily"
+]
+]
+},
+"err": [
+[
+"She looked shabby in her elegant new dress.",
+"She looked smart in her elegant new dress.",
+"বিরোধ।"
+],
+[
+"shabbi",
+"shabby",
+"বানান।"
+]
+],
+"acad": [
+[
+"Shabby treatment of migrant workers damages a country's reputation.",
+"প্রবাসী শ্রমিকদের প্রতি হীন আচরণ দেশের সুনাম নষ্ট করে।"
+],
+[
+"Many public schools still operate in shabby, unsafe buildings.",
+"অনেক সরকারি বিদ্যালয় এখনো জীর্ণ, অনিরাপদ ভবনে চলছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘shabby’ is —",
+"o": [
+"ragged",
+"smart",
+"elegant"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘shabby’ is —",
+"o": [
+"worn",
+"neat",
+"dilapidated"
+],
+"a": 1
+},
+{
+"q": "‘Shabby treatment’ means treatment that is —",
+"o": [
+"unfair",
+"generous",
+"excellent"
+],
+"a": 0
+}
+],
+"mem": "SHABBY → ‘শ্যাবি’ ≈ ছেঁড়া — বহু বছরের পুরোনো মলিন কোট।"
+},
+"w-stanch": {
+"core": {
+"en": "To stop the flow of something, especially blood from a wound; (also spelled staunch).",
+"bn": "অর্থাৎ, (রক্তপাত বা প্রবাহ) বন্ধ করা, রোধ করা। বানানভেদ staunch।"
+},
+"ctx": [
+{
+"ic": "🩹",
+"t": "First aid",
+"tb": "প্রাথমিক চিকিৎসা",
+"ex": [
+"The nurse stanched the bleeding with a bandage.",
+"Press firmly to stanch the flow of blood."
+],
+"bn": "নার্স ব্যান্ডেজ দিয়ে রক্তপাত বন্ধ করলেন।"
+},
+{
+"ic": "💸",
+"t": "Losses",
+"tb": "ক্ষতি",
+"ex": [
+"The company tried to stanch its losses.",
+"Measures to stanch the outflow of money."
+],
+"bn": "কোম্পানি লোকসান থামাতে চেষ্টা করল।"
+},
+{
+"ic": "✈️",
+"t": "Brain drain",
+"tb": "মেধাপাচার",
+"ex": [
+"Better pay may stanch the brain drain.",
+"They failed to stanch the flood of rumours."
+],
+"bn": "ভালো বেতন মেধাপাচার রোধ করতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"stanch / staunch (v.)",
+"প্রবাহ বন্ধ করা",
+"bleeding, losses"
+],
+[
+"check",
+"রোধ করা",
+"spread"
+],
+[
+"stem",
+"থামানো, আটকানো",
+"the tide, flow"
+],
+[
+"start / allow / release",
+"শুরু করা, বইতে দেওয়া (বিপরীত)",
+"flow"
+]
+],
+"ex": [
+[
+"They tried to stem the spread of disease.",
+"তারা রোগের বিস্তার আটকাতে চেষ্টা করল।"
+]
+],
+"note": "staunch (adj.) = অনুগত, কট্টর (a staunch supporter) — ভিন্ন অর্থ!"
+},
+"pat": {
+"rows": [
+[
+"stanch + the bleeding/flow/losses",
+"stanch the bleeding"
+]
+],
+"tip": "Verb হিসেবে stanch ও staunch দুটোই চলে; adjective হিসেবে শুধু staunch।",
+"forms": [
+[
+"Verb",
+"stanch / stanched (staunch)"
+],
+[
+"Adjective (different)",
+"staunch = অনুগত"
+]
+]
+},
+"err": [
+[
+"He is a stanch supporter of the party.",
+"He is a staunch supporter of the party.",
+"বিশেষণে staunch।"
+],
+[
+"They stanched the bleeding so it flowed faster.",
+"They stanched the bleeding so it stopped.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Better opportunities at home could stanch the brain drain of skilled graduates.",
+"দেশে ভালো সুযোগ দক্ষ স্নাতকদের মেধাপাচার রোধ করতে পারে।"
+],
+[
+"The central bank acted to stanch the fall of the currency.",
+"মুদ্রার দরপতন থামাতে কেন্দ্রীয় ব্যাংক পদক্ষেপ নিল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘stanch’ is —",
+"o": [
+"check",
+"start",
+"release"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘stanch’ is —",
+"o": [
+"stem",
+"start",
+"stop"
+],
+"a": 1
+},
+{
+"q": "‘A _____ supporter’ (loyal) —",
+"o": [
+"staunch",
+"stanched",
+"stench"
+],
+"a": 0
+}
+],
+"mem": "STANCH → ‘STAND’ করিয়ে দাও রক্তকে — আর বইতে দেবে না।"
+},
+"w-stringent": {
+"core": {
+"en": "(Of rules, laws or conditions) very strict and precise, and must be obeyed.",
+"bn": "অর্থাৎ, কঠোর, কড়া — নিয়ম, আইন বা শর্ত এতটাই কড়া যে অবশ্যই মানতে হয়।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Laws",
+"tb": "আইন",
+"ex": [
+"The government introduced stringent anti-pollution laws.",
+"Stringent penalties deter offenders."
+],
+"bn": "সরকার কঠোর দূষণবিরোধী আইন করল।"
+},
+{
+"ic": "🔒",
+"t": "Security",
+"tb": "নিরাপত্তা",
+"ex": [
+"Stringent security measures were taken at the airport.",
+"Checks have become more stringent."
+],
+"bn": "বিমানবন্দরে কড়া নিরাপত্তাব্যবস্থা নেওয়া হলো।"
+},
+{
+"ic": "🧪",
+"t": "Standards",
+"tb": "মান",
+"ex": [
+"Medicines must meet stringent standards.",
+"Exports face stringent quality tests."
+],
+"bn": "ওষুধকে কঠোর মান পূরণ করতে হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"stringent",
+"(নিয়ম) কঠোর",
+"law, standards"
+],
+[
+"strict",
+"কড়া",
+"teacher, rule"
+],
+[
+"rigorous",
+"পুঙ্খানুপুঙ্খ ও কঠোর",
+"test, training"
+],
+[
+"lenient / lax / flexible",
+"শিথিল, নরম (বিপরীত)",
+"rule, judge"
+]
+],
+"ex": [
+[
+"The judge was lenient with first-time offenders.",
+"বিচারক প্রথমবারের অপরাধীদের প্রতি নমনীয় ছিলেন।"
+]
+],
+"note": "stringent ↔ lenient / lax — পরীক্ষায় জোড়া হিসেবে আসে।"
+},
+"pat": {
+"rows": [
+[
+"stringent + rules/laws/measures/standards",
+"stringent measures"
+]
+],
+"tip": "Adverb stringently; noun stringency।",
+"forms": [
+[
+"Adjective",
+"stringent"
+],
+[
+"Noun",
+"stringency"
+]
+]
+},
+"err": [
+[
+"The rules were stringent, so anyone could break them freely.",
+"The rules were lax, so anyone could break them freely.",
+"বিপরীত।"
+],
+[
+"stringnet",
+"stringent",
+"বানান।"
+]
+],
+"acad": [
+[
+"Stringent enforcement of building codes could prevent industrial disasters.",
+"ইমারত নির্মাণ বিধির কঠোর প্রয়োগ শিল্প দুর্ঘটনা রোধ করতে পারে।"
+],
+[
+"Exporters must comply with the stringent standards of foreign buyers.",
+"রপ্তানিকারকদের বিদেশি ক্রেতাদের কঠোর মান মেনে চলতে হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘stringent’ is —",
+"o": [
+"strict",
+"lenient",
+"lax"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘stringent’ is —",
+"o": [
+"rigorous",
+"lenient",
+"severe"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘stringent’ is —",
+"o": [
+"stringency",
+"stringence only",
+"stringentness"
+],
+"a": 0
+}
+],
+"mem": "STRING (দড়ি) টানটান করে বাঁধা → একচুলও ঢিল নেই = STRINGENT।"
+},
+"w-synopsis": {
+"core": {
+"en": "A brief summary of a book, film, play or argument.",
+"bn": "অর্থাৎ, সারসংক্ষেপ, সংক্ষিপ্তসার — কোনো বই, চলচ্চিত্র, নাটক বা বক্তব্যের মূল বিষয়ের সংক্ষিপ্ত বিবরণ।"
+},
+"ctx": [
+{
+"ic": "🎬",
+"t": "Films and books",
+"tb": "চলচ্চিত্র ও বই",
+"ex": [
+"Read the synopsis before watching the film.",
+"The back cover has a short synopsis."
+],
+"bn": "বইয়ের পেছনের মলাটে সংক্ষিপ্তসার আছে।"
+},
+{
+"ic": "🎓",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"Submit a one-page synopsis of your thesis.",
+"The synopsis was approved by the committee."
+],
+"bn": "তোমার থিসিসের এক পৃষ্ঠার সারসংক্ষেপ জমা দাও।"
+},
+{
+"ic": "📰",
+"t": "Reports",
+"tb": "প্রতিবেদন",
+"ex": [
+"He gave a synopsis of the meeting.",
+"A synopsis of the budget was published."
+],
+"bn": "বাজেটের সারসংক্ষেপ প্রকাশ করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"synopsis",
+"সারসংক্ষেপ (বই/চলচ্চিত্র/গবেষণা)",
+"film, thesis"
+],
+[
+"summary",
+"সারাংশ",
+"report"
+],
+[
+"abstract",
+"সারসংক্ষেপ (গবেষণাপত্র)",
+"paper"
+],
+[
+"expansion / elaboration",
+"বিস্তার, বিশদ বর্ণনা (বিপরীত)",
+"essay"
+]
+],
+"ex": [
+[
+"Write an abstract of 200 words.",
+"২০০ শব্দের একটি সারসংক্ষেপ লেখো।"
+]
+],
+"note": "বহুবচন synopses (/সিনপসিজ/)। SYN (একত্রে) + OPSIS (দেখা) — এক নজরে সব।"
+},
+"pat": {
+"rows": [
+[
+"a synopsis of + noun",
+"a synopsis of the novel"
+],
+[
+"give/write a synopsis",
+"write a synopsis"
+]
+],
+"tip": "বহুবচন synopses।",
+"forms": [
+[
+"Noun",
+"synopsis"
+],
+[
+"Plural",
+"synopses"
+]
+]
+},
+"err": [
+[
+"Write two synopsises.",
+"Write two synopses.",
+"বহুবচন।"
+],
+[
+"The 500-page synopsis was very brief.",
+"The one-page synopsis was very brief.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"A clear synopsis helps reviewers quickly understand a research proposal.",
+"একটি স্পষ্ট সারসংক্ষেপ পর্যালোচকদের গবেষণা প্রস্তাব দ্রুত বুঝতে সাহায্য করে।"
+],
+[
+"Newspapers often publish a synopsis of the national budget.",
+"সংবাদপত্র প্রায়ই জাতীয় বাজেটের সারসংক্ষেপ প্রকাশ করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘synopsis’ is —",
+"o": [
+"summary",
+"expansion",
+"elaboration"
+],
+"a": 0
+},
+{
+"q": "The plural of ‘synopsis’ is —",
+"o": [
+"synopses",
+"synopsises",
+"synopsi"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘synopsis’ is —",
+"o": [
+"abstract",
+"elaboration",
+"outline"
+],
+"a": 1
+}
+],
+"mem": "SYN (একসাথে) + OPSIS (দেখা) → পুরো গল্প এক নজরে দেখা।"
+},
+"w-tedious": {
+"core": {
+"en": "Too long, slow or dull; boring and tiring.",
+"bn": "অর্থাৎ, ক্লান্তিকর, একঘেয়ে — অতি দীর্ঘ, ধীর বা বৈচিত্র্যহীন হওয়ায় বিরক্তিকর।"
+},
+"ctx": [
+{
+"ic": "📋",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Data entry is tedious work.",
+"Filling in forms is tedious."
+],
+"bn": "ডেটা এন্ট্রি একঘেয়ে কাজ।"
+},
+{
+"ic": "🎤",
+"t": "Speeches",
+"tb": "বক্তৃতা",
+"ex": [
+"The speech was long and tedious.",
+"He gave a tedious lecture."
+],
+"bn": "বক্তৃতাটি ছিল দীর্ঘ ও ক্লান্তিকর।"
+},
+{
+"ic": "🚌",
+"t": "Travel",
+"tb": "ভ্রমণ",
+"ex": [
+"The traffic made the journey tedious.",
+"It was a tedious wait at the station."
+],
+"bn": "যানজটে যাত্রাটা ক্লান্তিকর হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"tedious",
+"ক্লান্তিকর, একঘেয়ে",
+"work, speech"
+],
+[
+"monotonous",
+"একঘেয়ে (একই সুরে)",
+"voice, routine"
+],
+[
+"wearisome",
+"শ্রান্তিকর",
+"task"
+],
+[
+"interesting / exciting / engaging",
+"আকর্ষণীয় (বিপরীত)",
+"book"
+]
+],
+"ex": [
+[
+"His voice was monotonous.",
+"তার কণ্ঠস্বর ছিল একঘেয়ে।"
+]
+],
+"note": "Noun tedium (একঘেয়েমি)।"
+},
+"pat": {
+"rows": [
+[
+"tedious + work/task/journey",
+"a tedious task"
+],
+[
+"it is tedious to + verb",
+"It is tedious to copy everything."
+]
+],
+"tip": "Noun tedium; adverb tediously।",
+"forms": [
+[
+"Adjective",
+"tedious"
+],
+[
+"Noun",
+"tedium"
+]
+]
+},
+"fam": [
+[
+"tedium",
+"noun",
+"একঘেয়েমি",
+"the tedium of office work"
+]
+],
+"err": [
+[
+"The film was so tedious that we were thrilled throughout.",
+"The film was so exciting that we were thrilled throughout.",
+"বিপরীত।"
+],
+[
+"tedius",
+"tedious",
+"বানান।"
+]
+],
+"acad": [
+[
+"Automation can free workers from tedious and repetitive tasks.",
+"স্বয়ংক্রিয়তা শ্রমিকদের ক্লান্তিকর ও পুনরাবৃত্তিমূলক কাজ থেকে মুক্তি দিতে পারে।"
+],
+[
+"Tedious paperwork discourages citizens from using public services.",
+"ক্লান্তিকর কাগজপত্রের ঝামেলা নাগরিকদের সরকারি সেবা নিতে নিরুৎসাহিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘tedious’ is —",
+"o": [
+"monotonous",
+"exciting",
+"interesting"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘tedious’ is —",
+"o": [
+"boring",
+"engaging",
+"wearisome"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘tedious’ is —",
+"o": [
+"tedium",
+"tediosity",
+"tediance"
+],
+"a": 0
+}
+],
+"mem": "TEDIOUS ≈ ‘টেডি’ বিয়ার নিয়ে ঘণ্টার পর ঘণ্টা বসে থাকা — একঘেয়ে!"
+},
+"w-temporal": {
+"core": {
+"en": "Relating to the physical world rather than religious or spiritual matters; also, relating to time.",
+"bn": "অর্থাৎ, জাগতিক, পার্থিব — আধ্যাত্মিক নয়, দুনিয়াবি বিষয় সংক্রান্ত। আবার সময়-সংক্রান্ত অর্থেও ব্যবহৃত হয়।"
+},
+"ctx": [
+{
+"ic": "👑",
+"t": "Power and religion",
+"tb": "ক্ষমতা ও ধর্ম",
+"ex": [
+"The king had temporal power, not spiritual authority.",
+"The Pope held both spiritual and temporal power."
+],
+"bn": "রাজার জাগতিক ক্ষমতা ছিল, আধ্যাত্মিক কর্তৃত্ব নয়।"
+},
+{
+"ic": "⏳",
+"t": "Time",
+"tb": "সময়",
+"ex": [
+"The study looks at temporal changes in rainfall.",
+"Temporal and spatial patterns of disease."
+],
+"bn": "গবেষণাটি বৃষ্টিপাতের সময়ভিত্তিক পরিবর্তন দেখে।"
+},
+{
+"ic": "🌍",
+"t": "Worldly life",
+"tb": "জাগতিক জীবন",
+"ex": [
+"Monks give up temporal pleasures.",
+"Temporal wealth does not last forever."
+],
+"bn": "সন্ন্যাসীরা পার্থিব সুখ ত্যাগ করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"temporal",
+"জাগতিক; সময়-সংক্রান্ত",
+"power, change"
+],
+[
+"worldly / earthly",
+"পার্থিব",
+"pleasures"
+],
+[
+"temporary",
+"অস্থায়ী",
+"job, shelter"
+],
+[
+"spiritual / eternal",
+"আধ্যাত্মিক, চিরন্তন (বিপরীত)",
+"authority, truth"
+]
+],
+"ex": [
+[
+"It is a temporary job.",
+"এটা একটা অস্থায়ী চাকরি।"
+]
+],
+"note": "temporal (জাগতিক) ≠ temporary (অস্থায়ী) — পরীক্ষায় ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"temporal + power/authority/affairs",
+"temporal affairs"
+],
+[
+"temporal and spatial",
+"temporal and spatial data"
+]
+],
+"tip": "TEMPOR = সময় (ল্যাটিন tempus); contemporary একই মূলের।",
+"forms": [
+[
+"Adjective",
+"temporal"
+]
+]
+},
+"err": [
+[
+"He got a temporal job for three months.",
+"He got a temporary job for three months.",
+"অস্থায়ী = temporary।"
+],
+[
+"Prayer brings temporal power.",
+"Prayer brings spiritual comfort.",
+"অর্থ বিপরীত।"
+]
+],
+"acad": [
+[
+"Secular states separate temporal authority from religious institutions.",
+"ধর্মনিরপেক্ষ রাষ্ট্র জাগতিক কর্তৃত্বকে ধর্মীয় প্রতিষ্ঠান থেকে আলাদা রাখে।"
+],
+[
+"Satellite data reveal temporal changes in forest cover.",
+"স্যাটেলাইট তথ্য বনভূমির সময়ভিত্তিক পরিবর্তন তুলে ধরে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘temporal’ is —",
+"o": [
+"worldly",
+"spiritual",
+"eternal"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘temporal’ is —",
+"o": [
+"earthly",
+"spiritual",
+"secular"
+],
+"a": 1
+},
+{
+"q": "A job for three months is a _____ job.",
+"o": [
+"temporary",
+"temporal",
+"contemporary"
+],
+"a": 0
+}
+],
+"mem": "TEMPO (সময়) → সময়ের অধীন পৃথিবী = জাগতিক; চিরন্তন = SPIRITUAL।"
+},
+"w-trivial": {
+"core": {
+"en": "Of little value or importance; unimportant.",
+"bn": "অর্থাৎ, তুচ্ছ, নগণ্য, মামুলি — তেমন গুরুত্ব বা মূল্য নেই এমন।"
+},
+"ctx": [
+{
+"ic": "🗯️",
+"t": "Arguments",
+"tb": "ঝগড়া",
+"ex": [
+"They quarrelled over a trivial matter.",
+"Don't waste time on trivial issues."
+],
+"bn": "তারা তুচ্ছ বিষয় নিয়ে ঝগড়া করল।"
+},
+{
+"ic": "📝",
+"t": "Mistakes",
+"tb": "ভুল",
+"ex": [
+"It was only a trivial error.",
+"The difference is trivial."
+],
+"bn": "এটা ছিল সামান্য ভুল।"
+},
+{
+"ic": "🧮",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"This problem is not trivial.",
+"Climate change is no trivial concern."
+],
+"bn": "জলবায়ু পরিবর্তন কোনো তুচ্ছ বিষয় নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"trivial",
+"তুচ্ছ",
+"matter, error"
+],
+[
+"petty",
+"খুঁটিনাটি, হীন",
+"quarrel, crime"
+],
+[
+"insignificant",
+"নগণ্য",
+"amount"
+],
+[
+"important / significant / vital",
+"গুরুত্বপূর্ণ (বিপরীত)",
+"issue"
+]
+],
+"ex": [
+[
+"Petty quarrels ruin friendships.",
+"তুচ্ছ ঝগড়া বন্ধুত্ব নষ্ট করে।"
+]
+],
+"note": "Noun triviality; trivia (খুঁটিনাটি তথ্য — trivia quiz)।"
+},
+"pat": {
+"rows": [
+[
+"a trivial + matter/issue/error",
+"a trivial issue"
+],
+[
+"over/about + trivial matters",
+"quarrel over trivial matters"
+]
+],
+"tip": "Verb trivialise = গুরুত্ব কমিয়ে দেখানো।",
+"forms": [
+[
+"Adjective",
+"trivial"
+],
+[
+"Noun",
+"triviality"
+],
+[
+"Verb",
+"trivialise"
+]
+]
+},
+"fam": [
+[
+"trivialise",
+"verb",
+"তুচ্ছ করে দেখানো",
+"Don't trivialise the problem."
+]
+],
+"err": [
+[
+"It was a trivial matter of life and death.",
+"It was a vital matter of life and death.",
+"বিরোধ।"
+],
+[
+"trivival",
+"trivial",
+"বানান।"
+]
+],
+"acad": [
+[
+"Disputes over trivial matters often escalate into violence in rural areas.",
+"গ্রামাঞ্চলে তুচ্ছ বিষয়ের বিরোধ প্রায়ই সহিংসতায় রূপ নেয়।"
+],
+[
+"Mental health should never be trivialised.",
+"মানসিক স্বাস্থ্যকে কখনো তুচ্ছ করে দেখা উচিত নয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘trivial’ is —",
+"o": [
+"insignificant",
+"vital",
+"crucial"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘trivial’ is —",
+"o": [
+"petty",
+"significant",
+"minor"
+],
+"a": 1
+},
+{
+"q": "They fought over a _____ matter.",
+"o": [
+"trivial",
+"trivially",
+"triviality"
+],
+"a": 0
+}
+],
+"mem": "TRI (তিন) + VIA (রাস্তা) → তিন রাস্তার মোড়ের আড্ডা = মামুলি গল্প।"
+},
+"w-untidy": {
+"core": {
+"en": "Not neat or well arranged; messy.",
+"bn": "অর্থাৎ, অগোছালো, অপরিচ্ছন্ন — সাজানো-গোছানো নয়; এলোমেলো।"
+},
+"ctx": [
+{
+"ic": "🛏️",
+"t": "Rooms",
+"tb": "ঘর",
+"ex": [
+"His room is always untidy.",
+"Clean up your untidy desk."
+],
+"bn": "তার ঘর সবসময় অগোছালো।"
+},
+{
+"ic": "💇",
+"t": "Appearance",
+"tb": "চেহারা",
+"ex": [
+"She had untidy hair.",
+"He looked untidy after the trip."
+],
+"bn": "তার চুল এলোমেলো ছিল।"
+},
+{
+"ic": "✍️",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Your handwriting is untidy.",
+"The report was untidy and full of errors."
+],
+"bn": "তোমার হাতের লেখা অগোছালো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"untidy",
+"অগোছালো",
+"room, hair"
+],
+[
+"messy",
+"এলোমেলো, নোংরা",
+"kitchen"
+],
+[
+"slovenly",
+"অপরিচ্ছন্ন (অভ্যাসে)",
+"habits"
+],
+[
+"tidy / neat / orderly",
+"গোছানো, পরিপাটি (বিপরীত)",
+"room"
+]
+],
+"ex": [
+[
+"Keep your room tidy.",
+"তোমার ঘর গুছিয়ে রাখো।"
+]
+],
+"note": "UN (না) + TIDY (গোছানো)।"
+},
+"pat": {
+"rows": [
+[
+"an untidy + room/desk/hair",
+"an untidy desk"
+]
+],
+"tip": "Noun untidiness।",
+"forms": [
+[
+"Adjective",
+"untidy"
+],
+[
+"Noun",
+"untidiness"
+]
+]
+},
+"err": [
+[
+"His room was untidy; everything was in perfect order.",
+"His room was tidy; everything was in perfect order.",
+"বিপরীত।"
+],
+[
+"untydy",
+"untidy",
+"বানান।"
+]
+],
+"acad": [
+[
+"Untidy streets and open drains spread disease in crowded cities.",
+"অপরিচ্ছন্ন রাস্তা ও খোলা নর্দমা ঘনবসতিপূর্ণ শহরে রোগ ছড়ায়।"
+],
+[
+"An untidy workplace can reduce efficiency and cause accidents.",
+"অগোছালো কর্মস্থল দক্ষতা কমায় ও দুর্ঘটনা ঘটাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘untidy’ is —",
+"o": [
+"messy",
+"neat",
+"orderly"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘untidy’ is —",
+"o": [
+"slovenly",
+"tidy",
+"disorderly"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘untidy’ is —",
+"o": [
+"untidiness",
+"untidity",
+"untidance"
+],
+"a": 0
+}
+],
+"mem": "UN-TIDY → গোছানো (TIDY) নয় — বিছানায় বই, মেঝেতে জামা!"
+},
+"w-vigilant": {
+"core": {
+"en": "Carefully watching for possible danger or problems; alert.",
+"bn": "অর্থাৎ, সতর্ক, সজাগ — সম্ভাব্য বিপদ বা সমস্যার দিকে সতর্ক দৃষ্টি রাখে এমন।"
+},
+"ctx": [
+{
+"ic": "👮",
+"t": "Security",
+"tb": "নিরাপত্তা",
+"ex": [
+"Police remained vigilant during the festival.",
+"Stay vigilant in crowded places."
+],
+"bn": "উৎসবের সময় পুলিশ সতর্ক ছিল।"
+},
+{
+"ic": "🦟",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Be vigilant about dengue symptoms.",
+"Parents must be vigilant about children's online activity."
+],
+"bn": "ডেঙ্গুর লক্ষণ সম্পর্কে সতর্ক থাকো।"
+},
+{
+"ic": "📱",
+"t": "Fraud",
+"tb": "প্রতারণা",
+"ex": [
+"Be vigilant against online scams.",
+"Vigilant customers report suspicious calls."
+],
+"bn": "অনলাইন প্রতারণার বিরুদ্ধে সতর্ক থাকো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"vigilant",
+"সজাগ, সতর্ক",
+"police, parents"
+],
+[
+"alert",
+"তৎপর, সজাগ",
+"guard"
+],
+[
+"watchful",
+"সতর্ক দৃষ্টি রাখা",
+"eye"
+],
+[
+"careless / negligent / heedless",
+"অসতর্ক, অবহেলাকারী (বিপরীত)",
+"guard"
+]
+],
+"ex": [
+[
+"The guard was negligent.",
+"প্রহরী অবহেলা করেছিল।"
+]
+],
+"note": "Noun vigilance; vigil (রাত্রিজাগরণ; মোমবাতি প্রজ্বালন)।"
+},
+"pat": {
+"rows": [
+[
+"be/remain/stay vigilant",
+"stay vigilant"
+],
+[
+"vigilant about/against + noun",
+"vigilant against fraud"
+]
+],
+"tip": "Noun vigilance।",
+"forms": [
+[
+"Adjective",
+"vigilant"
+],
+[
+"Noun",
+"vigilance"
+]
+]
+},
+"fam": [
+[
+"vigilance",
+"noun",
+"সতর্কতা",
+"Eternal vigilance is the price of liberty."
+],
+[
+"vigil",
+"noun",
+"রাত্রিজাগরণ",
+"a candlelight vigil"
+]
+],
+"err": [
+[
+"The vigilant guard fell asleep on duty.",
+"The careless guard fell asleep on duty.",
+"বিপরীত।"
+],
+[
+"vigilent",
+"vigilant",
+"বানান।"
+]
+],
+"acad": [
+[
+"Citizens must remain vigilant against misinformation during elections.",
+"নির্বাচনের সময় নাগরিকদের ভুয়া তথ্যের বিরুদ্ধে সতর্ক থাকতে হবে।"
+],
+[
+"Vigilant monitoring of rivers helps provide early flood warnings.",
+"নদীর সতর্ক পর্যবেক্ষণ আগাম বন্যা সতর্কতা দিতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘vigilant’ is —",
+"o": [
+"alert",
+"careless",
+"negligent"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘vigilant’ is —",
+"o": [
+"watchful",
+"heedless",
+"wary"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘vigilant’ is —",
+"o": [
+"vigilance",
+"vigilation",
+"vigilancy only"
+],
+"a": 0
+}
+],
+"mem": "VIGIL → রাত জেগে পাহারা = সদা সজাগ।"
+},
+"w-vigorous": {
+"core": {
+"en": "Strong, healthy and full of energy; done with great force.",
+"bn": "অর্থাৎ, তেজোদীপ্ত, প্রবল, জোরালো — শক্তি ও উদ্যমে ভরপুর; প্রবলভাবে করা।"
+},
+"ctx": [
+{
+"ic": "🏃",
+"t": "Exercise",
+"tb": "ব্যায়াম",
+"ex": [
+"Do vigorous exercise three times a week.",
+"He is still vigorous at seventy."
+],
+"bn": "সত্তর বছরেও তিনি প্রাণশক্তিতে ভরপুর।"
+},
+{
+"ic": "📢",
+"t": "Campaigns",
+"tb": "প্রচারণা",
+"ex": [
+"They launched a vigorous campaign against drugs.",
+"The government made vigorous efforts."
+],
+"bn": "তারা মাদকের বিরুদ্ধে জোরালো প্রচারণা শুরু করল।"
+},
+{
+"ic": "🗣️",
+"t": "Debate",
+"tb": "বিতর্ক",
+"ex": [
+"There was a vigorous debate in Parliament.",
+"She vigorously denied the charge."
+],
+"bn": "সংসদে জোরালো বিতর্ক হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"vigorous",
+"প্রবল, জোরালো",
+"exercise, campaign"
+],
+[
+"energetic",
+"কর্মোদ্যমী",
+"child, leader"
+],
+[
+"robust",
+"মজবুত, শক্তপোক্ত",
+"health, economy"
+],
+[
+"weak / feeble / lethargic",
+"দুর্বল, নিস্তেজ (বিপরীত)",
+"effort"
+]
+],
+"ex": [
+[
+"He made a feeble attempt.",
+"সে দুর্বল চেষ্টা করল।"
+]
+],
+"note": "Noun vigour (BrE) / vigor (AmE)।"
+},
+"pat": {
+"rows": [
+[
+"vigorous + exercise/campaign/debate",
+"vigorous debate"
+],
+[
+"vigorously + deny/oppose",
+"vigorously opposed"
+]
+],
+"tip": "Noun vigour; adverb vigorously।",
+"forms": [
+[
+"Adjective",
+"vigorous"
+],
+[
+"Noun",
+"vigour"
+],
+[
+"Adverb",
+"vigorously"
+]
+]
+},
+"fam": [
+[
+"vigour",
+"noun",
+"তেজ, উদ্যম",
+"full of vigour"
+]
+],
+"err": [
+[
+"He made a vigorous but feeble effort.",
+"He made a vigorous effort.",
+"বিরোধ।"
+],
+[
+"vigourous",
+"vigorous",
+"বানান (u নেই)।"
+]
+],
+"acad": [
+[
+"A vigorous campaign is needed to eliminate child marriage.",
+"বাল্যবিবাহ নির্মূলে জোরালো প্রচারণা প্রয়োজন।"
+],
+[
+"Vigorous debate is a sign of a healthy democracy.",
+"প্রাণবন্ত বিতর্ক সুস্থ গণতন্ত্রের লক্ষণ।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘vigorous’ is —",
+"o": [
+"energetic",
+"feeble",
+"lethargic"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘vigorous’ is —",
+"o": [
+"robust",
+"feeble",
+"strong"
+],
+"a": 1
+},
+{
+"q": "The correct spelling is —",
+"o": [
+"vigorous",
+"vigourous",
+"vigorus"
+],
+"a": 0
+}
+],
+"mem": "VIGOR → ‘বাঘের’ (tiger) মতো প্রবল শক্তি!"
+},
+"w-vilify": {
+"core": {
+"en": "To say or write very unpleasant things about someone in order to damage their reputation; to defame.",
+"bn": "অর্থাৎ, কুৎসা রটানো, অপবাদ দেওয়া — কারও সুনাম নষ্ট করতে তার সম্পর্কে জঘন্য কথা বলা বা লেখা।"
+},
+"ctx": [
+{
+"ic": "📰",
+"t": "Media",
+"tb": "গণমাধ্যম",
+"ex": [
+"The press vilified the minister.",
+"He was vilified in the newspapers."
+],
+"bn": "সংবাদপত্রে তার কুৎসা রটানো হলো।"
+},
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"Opponents vilified her as a traitor.",
+"Politicians should debate, not vilify."
+],
+"bn": "বিরোধীরা তাকে বিশ্বাসঘাতক বলে অপবাদ দিল।"
+},
+{
+"ic": "💬",
+"t": "Social media",
+"tb": "সামাজিক মাধ্যম",
+"ex": [
+"Trolls vilified the journalist online.",
+"Minorities are often vilified unfairly."
+],
+"bn": "ট্রলেরা অনলাইনে সাংবাদিকের কুৎসা রটাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"vilify",
+"কুৎসা রটানো",
+"person, group"
+],
+[
+"defame",
+"মানহানি করা",
+"character"
+],
+[
+"slander",
+"মৌখিক অপবাদ",
+"rival"
+],
+[
+"praise / glorify / eulogise",
+"প্রশংসা/মহিমান্বিত করা (বিপরীত)",
+"hero"
+]
+],
+"ex": [
+[
+"He sued them for defamation.",
+"সে তাদের বিরুদ্ধে মানহানির মামলা করল।"
+]
+],
+"note": "VILE (জঘন্য) + IFY (করা) → জঘন্য বানিয়ে দেখানো। বানান: vilified।"
+},
+"pat": {
+"rows": [
+[
+"vilify + someone + as + noun",
+"vilified as a traitor"
+],
+[
+"be vilified by/in + noun",
+"vilified in the press"
+]
+],
+"tip": "Past vilified; noun vilification।",
+"forms": [
+[
+"Verb",
+"vilify / vilified"
+],
+[
+"Noun",
+"vilification"
+]
+]
+},
+"err": [
+[
+"The people vilified the hero with flowers and praise.",
+"The people glorified the hero with flowers and praise.",
+"বিপরীত।"
+],
+[
+"villify",
+"vilify",
+"বানান (l একটি)।"
+]
+],
+"acad": [
+[
+"Vilifying journalists undermines press freedom and public accountability.",
+"সাংবাদিকদের কুৎসা রটানো সংবাদপত্রের স্বাধীনতা ও জবাবদিহি দুর্বল করে।"
+],
+[
+"Healthy politics criticises policies instead of vilifying individuals.",
+"সুস্থ রাজনীতি ব্যক্তির কুৎসা না রটিয়ে নীতির সমালোচনা করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘vilify’ is —",
+"o": [
+"defame",
+"praise",
+"glorify"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘vilify’ is —",
+"o": [
+"slander",
+"eulogise",
+"malign"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘vilify’ is —",
+"o": [
+"vilification",
+"vilifyment",
+"vility"
+],
+"a": 0
+}
+],
+"mem": "VILE-IFY → ‘VILLAIN’ বানিয়ে দেওয়া!"
+},
+"w-waive": {
+"core": {
+"en": "To choose not to demand or enforce a right, claim, rule or fee.",
+"bn": "অর্থাৎ, (দাবি, অধিকার, ফি) ছেড়ে দেওয়া, মওকুফ করা — আদায় বা প্রয়োগ না করার সিদ্ধান্ত নেওয়া।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Fees",
+"tb": "ফি",
+"ex": [
+"The university waived the fees of poor students.",
+"Late fees were waived this month."
+],
+"bn": "বিশ্ববিদ্যালয় দরিদ্র ছাত্রদের বেতন মওকুফ করল।"
+},
+{
+"ic": "⚖️",
+"t": "Rights",
+"tb": "অধিকার",
+"ex": [
+"He waived his right to a lawyer.",
+"The accused waived bail."
+],
+"bn": "সে আইনজীবী নেওয়ার অধিকার ছেড়ে দিল।"
+},
+{
+"ic": "📋",
+"t": "Rules",
+"tb": "নিয়ম",
+"ex": [
+"The age limit was waived for freedom fighters' children.",
+"Visa requirements were waived."
+],
+"bn": "বয়সসীমার শর্ত শিথিল/মওকুফ করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"waive",
+"(অধিকার/ফি) ছেড়ে দেওয়া",
+"fee, right"
+],
+[
+"forgo",
+"ভোগ না করা, ছেড়ে দেওয়া",
+"pleasure, salary"
+],
+[
+"relinquish",
+"(ক্ষমতা) পরিত্যাগ",
+"power, title"
+],
+[
+"claim / enforce / insist on",
+"দাবি করা, বলবৎ করা (বিপরীত)",
+"right, rule"
+]
+],
+"ex": [
+[
+"He relinquished his post.",
+"তিনি পদ ছেড়ে দিলেন।"
+]
+],
+"note": "waive (মওকুফ) ≠ wave (হাত নাড়া; ঢেউ) — একই উচ্চারণ!"
+},
+"pat": {
+"rows": [
+[
+"waive + fee/right/requirement",
+"waive the fee"
+],
+[
+"be waived for + someone",
+"waived for students"
+]
+],
+"tip": "Noun waiver (মওকুফপত্র: fee waiver)।",
+"forms": [
+[
+"Verb",
+"waive / waived"
+],
+[
+"Noun",
+"waiver"
+]
+]
+},
+"err": [
+[
+"She waived goodbye to us.",
+"She waved goodbye to us.",
+"হাত নাড়া = wave।"
+],
+[
+"They waived the fee and charged double.",
+"They waived the fee and charged nothing.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Waiving tuition fees for poor students can reduce dropout rates.",
+"দরিদ্র শিক্ষার্থীদের বেতন মওকুফ ঝরে পড়ার হার কমাতে পারে।"
+],
+[
+"Developing countries seek to have patent rules waived for essential medicines.",
+"উন্নয়নশীল দেশগুলো অত্যাবশ্যক ওষুধের পেটেন্ট বিধি মওকুফ চায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘waive’ is —",
+"o": [
+"forgo",
+"claim",
+"enforce"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘waive’ is —",
+"o": [
+"relinquish",
+"claim",
+"give up"
+],
+"a": 1
+},
+{
+"q": "She _____ goodbye from the train.",
+"o": [
+"waved",
+"waived",
+"weaved"
+],
+"a": 0
+}
+],
+"mem": "WAIVE → দাবিকে হাত নেড়ে (wave) বিদায় — ‘থাক, লাগবে না!’"
 }
 }
