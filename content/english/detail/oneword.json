@@ -166,5 +166,161 @@
 }
 ],
 "mem": "VERB (শব্দ) + OSE (পূর্ণ) = শব্দে ঠাসা। দুই পাতার উত্তরে আসল কথা এক লাইন — verbose!"
+},
+"o-maiden-speech": {
+"core": {
+"en": "The first speech given by someone, especially a new member of parliament or of a formal body.",
+"bn": "অর্থাৎ, কারও প্রথম বক্তৃতা — বিশেষ করে সংসদ বা কোনো আনুষ্ঠানিক সভায় নতুন সদস্যের প্রথম ভাষণ। maiden = প্রথম (maiden voyage = প্রথম যাত্রা)।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"The new MP delivered his maiden speech on education.",
+"Her maiden speech impressed the House."
+],
+"bn": "নতুন সংসদ সদস্য শিক্ষা নিয়ে তাঁর প্রথম বক্তৃতা দিলেন।"
+},
+{
+"ic": "🎓",
+"t": "New roles and posts",
+"tb": "নতুন পদ ও দায়িত্ব",
+"ex": [
+"The new vice-chancellor's maiden speech focused on research.",
+"In his maiden speech as captain, he thanked the fans."
+],
+"bn": "নতুন উপাচার্যের প্রথম বক্তৃতায় গবেষণার ওপর জোর ছিল।"
+},
+{
+"ic": "🚢",
+"t": "Other ‘maiden’ firsts",
+"tb": "অন্য ‘প্রথম’",
+"ex": [
+"The ship sank on its maiden voyage.",
+"He scored a century in his maiden Test."
+],
+"bn": "জাহাজটি প্রথম যাত্রাতেই ডুবে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"maiden speech",
+"প্রথম বক্তৃতা",
+"MP, new member"
+],
+[
+"maiden voyage / flight",
+"প্রথম যাত্রা/উড্ডয়ন",
+"ship, aircraft"
+],
+[
+"maiden name",
+"বিয়ের আগের নাম (নারীর)",
+"married woman"
+],
+[
+"swan song",
+"শেষ বক্তৃতা/পরিবেশনা (বিপরীত)",
+"career end"
+]
+],
+"ex": [
+[
+"Her maiden name was Rahman.",
+"তাঁর বিয়ের আগের নাম ছিল রহমান।"
+],
+[
+"The concert was his swan song.",
+"কনসার্টটি ছিল তাঁর শেষ পরিবেশনা।"
+]
+],
+"note": "Maiden = প্রথম; swan song = শেষ। One-word substitution: ‘the first speech of a new member’ = maiden speech।"
+},
+"pat": {
+"rows": [
+[
+"make / deliver / give a maiden speech",
+"deliver a maiden speech"
+],
+[
+"(one's) maiden speech in + place",
+"his maiden speech in Parliament"
+],
+[
+"maiden speech on + topic",
+"a maiden speech on climate"
+]
+],
+"tip": "Noun phrase। make/deliver/give — তিনটি ক্রিয়াই চলে।",
+"forms": [
+[
+"Singular",
+"a maiden speech"
+],
+[
+"Plural",
+"maiden speeches"
+]
+]
+},
+"err": [
+[
+"The retiring MP gave his maiden speech.",
+"The retiring MP gave his farewell speech.",
+"বিদায়ী বক্তৃতা maiden নয়।"
+],
+[
+"He did a maiden speech.",
+"He made/delivered a maiden speech.",
+"do নয়।"
+]
+],
+"acad": [
+[
+"In her maiden speech, the young MP called for better rural healthcare.",
+"তরুণ সংসদ সদস্য তাঁর প্রথম বক্তৃতায় গ্রামীণ স্বাস্থ্যসেবার উন্নয়নের আহ্বান জানান।"
+],
+[
+"A maiden speech often reveals a new member's priorities.",
+"প্রথম বক্তৃতা প্রায়ই নতুন সদস্যের অগ্রাধিকার প্রকাশ করে।"
+],
+[
+"His maiden speech on climate justice received wide media coverage.",
+"জলবায়ু ন্যায়বিচার নিয়ে তাঁর প্রথম বক্তৃতা ব্যাপক প্রচার পায়।"
+]
+],
+"test": [
+{
+"q": "‘Maiden speech’ means —",
+"o": [
+"a first speech",
+"a speech by a girl",
+"a long speech"
+],
+"a": 0
+},
+{
+"q": "The ship's first journey is its _____ voyage.",
+"o": [
+"maiden",
+"swan",
+"virgin only"
+],
+"a": 0
+},
+{
+"q": "The last performance of a career is a —",
+"o": [
+"swan song",
+"maiden speech",
+"red-letter day"
+],
+"a": 0
+}
+],
+"mem": "নতুন এমপি প্রথমবার সংসদে দাঁড়িয়ে, হাত কাঁপছে — maiden (প্রথম) speech।"
 }
 }
