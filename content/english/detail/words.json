@@ -1,23 +1,5477 @@
 {
-"w-abandon":{
- "core":{"en":"To leave someone or something completely and for good — usually because you have no choice, or because you have stopped caring about it.","bn":"অর্থাৎ, কোনো মানুষ, জিনিস, জায়গা বা পরিকল্পনাকে চিরতরে ছেড়ে দেওয়া — আর ফিরে না আসার মনোভাব নিয়ে। এতে প্রায়ই দুটো ভাব থাকে: (১) বাধ্য হয়ে ছাড়া, অথবা (২) দায়িত্ব ফেলে রেখে চলে যাওয়া।"},
- "ctx":[
-  {"ic":"🚢","t":"Places and things","tb":"জায়গা ও জিনিস ছেড়ে যাওয়া","ex":["The crew abandoned the sinking ship.","Hundreds of villagers abandoned their homes during the flood."],"bn":"বন্যার সময় শত শত গ্রামবাসী ঘরবাড়ি ছেড়ে চলে যায়।"},
-  {"ic":"👶","t":"People and responsibilities","tb":"মানুষ ও দায়িত্ব ফেলে যাওয়া","ex":["He abandoned his family and moved abroad.","A good leader never abandons his team in a crisis."],"bn":"একজন ভালো নেতা সংকটে কখনো দলকে ফেলে যান না।"},
-  {"ic":"📋","t":"Plans, projects and attempts","tb":"পরিকল্পনা বা চেষ্টা বাদ দেওয়া","ex":["The government abandoned the project due to lack of funds.","The match was abandoned because of heavy rain."],"bn":"অর্থের অভাবে সরকার প্রকল্পটি বাতিল করে দেয়।"},
-  {"ic":"💭","t":"Ideas, beliefs and hopes","tb":"বিশ্বাস, নীতি বা আশা ত্যাগ করা","ex":["She never abandoned hope of finding her lost son.","The party abandoned its old policy of nationalisation."],"bn":"হারানো ছেলেকে খুঁজে পাওয়ার আশা তিনি কখনো ছাড়েননি।"},
-  {"ic":"🎭","t":"Feelings — abandon oneself to","tb":"কোনো আবেগে নিজেকে পুরোপুরি ছেড়ে দেওয়া (সাহিত্যিক)","ex":["She abandoned herself to grief.","For one night, they abandoned themselves to joy."],"bn":"তিনি শোকে নিজেকে সম্পূর্ণ সঁপে দিলেন।"}
- ],
- "cmp":{"rows":[["Abandon","চিরতরে ছেড়ে দেওয়া (প্রায়ই দায়িত্ব ফেলে)","home, ship, family, plan, hope"],["Desert","যার প্রতি দায়িত্ব আছে তাকে ফেলে পালানো","family, army post, friends"],["Forsake","ভালোবাসা/বিশ্বাসের জিনিস ত্যাগ (সাহিত্যিক)","faith, friends, principles"],["Quit","কাজ/অভ্যাস ছেড়ে দেওয়া (সাধারণ, অনানুষ্ঠানিক)","job, smoking, school"],["Give up","চেষ্টা বা অভ্যাস বন্ধ করা (কথ্য)","hope, trying, sugar"]],
-  "ex":[["He abandoned his car in the snow.","সে বরফের মধ্যে গাড়িটি ফেলে চলে গেল।"],["The soldier deserted his post.","সৈনিকটি নিজের দায়িত্বের জায়গা ফেলে পালাল।"],["He quit his job last month.","সে গত মাসে চাকরি ছেড়ে দিয়েছে।"]],
-  "note":"Quit বা give up শুধু ‘বন্ধ করা’; abandon-এ থাকে ‘চিরতরে, প্রায়ই অসহায় অবস্থায় ফেলে রেখে’ যাওয়ার ভারী ভাব।"},
- "pat":{"rows":[["abandon + place/thing","They abandoned the village."],["abandon + person","He abandoned his wife and children."],["abandon + plan/attempt","We abandoned the idea."],["abandon + hope / attempt + to do","They abandoned their attempt to climb the peak."],["abandon oneself to + feeling","He abandoned himself to despair."],["be abandoned (passive)","The building was abandoned years ago."]],
-  "tip":"Abandon একটি transitive verb — সবসময় একটি object লাগে। ✗ He abandoned. ✓ He abandoned the plan.",
-  "forms":[["Present","abandon / abandons"],["Past","abandoned"],["Past participle","abandoned"],["-ing form","abandoning"]]},
- "fam":[["abandonment","noun","পরিত্যাগ, ফেলে যাওয়া","The abandonment of the project cost millions."],["abandoned","adjective","পরিত্যক্ত","Police found an abandoned car near the river."],["abandon","noun (with)","বেপরোয়া উচ্ছ্বাস, লাগামছাড়া ভাব","They danced with wild abandon."]],
- "err":[["He abandoned from the house.","He abandoned the house.","abandon-এর পরে from বসে না; সরাসরি object।"],["The plan was abandon.","The plan was abandoned.","passive-এ past participle (abandoned) লাগে।"]],
- "acad":[["Rapid urbanisation has forced many farmers to abandon agriculture.","দ্রুত নগরায়ণ বহু কৃষককে কৃষিকাজ ছেড়ে দিতে বাধ্য করেছে।"],["A state must never abandon its citizens in times of crisis.","সংকটের সময় রাষ্ট্র কখনোই তার নাগরিকদের ফেলে যেতে পারে না।"],["The policy was abandoned after it failed to reduce unemployment.","বেকারত্ব কমাতে ব্যর্থ হওয়ায় নীতিটি বাতিল করা হয়।"]],
- "test":[{"q":"The residents had to _____ their homes as the river rose.","o":["abandon","adopt","retain"],"a":0},{"q":"The old factory has been _____ for twenty years.","o":["abandon","abandoning","abandoned"],"a":2},{"q":"Which sentence uses ‘abandon’ correctly?","o":["He abandoned from his village.","He abandoned his village.","He abandoned to his village."],"a":1}],
- "mem":"Abandon দেখলেই ভাবুন: একটা ডুবন্ত জাহাজ, পেছনে ফিরে না তাকিয়ে সবাই চলে যাচ্ছে — চিরতরে ছেড়ে যাওয়া, আর ফেরা নেই।"
+"w-abandon": {
+"core": {
+"en": "To leave someone or something completely and for good — usually because you have no choice, or because you have stopped caring about it.",
+"bn": "অর্থাৎ, কোনো মানুষ, জিনিস, জায়গা বা পরিকল্পনাকে চিরতরে ছেড়ে দেওয়া — আর ফিরে না আসার মনোভাব নিয়ে। এতে প্রায়ই দুটো ভাব থাকে: (১) বাধ্য হয়ে ছাড়া, অথবা (২) দায়িত্ব ফেলে রেখে চলে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "🚢",
+"t": "Places and things",
+"tb": "জায়গা ও জিনিস ছেড়ে যাওয়া",
+"ex": [
+"The crew abandoned the sinking ship.",
+"Hundreds of villagers abandoned their homes during the flood."
+],
+"bn": "বন্যার সময় শত শত গ্রামবাসী ঘরবাড়ি ছেড়ে চলে যায়।"
+},
+{
+"ic": "👶",
+"t": "People and responsibilities",
+"tb": "মানুষ ও দায়িত্ব ফেলে যাওয়া",
+"ex": [
+"He abandoned his family and moved abroad.",
+"A good leader never abandons his team in a crisis."
+],
+"bn": "একজন ভালো নেতা সংকটে কখনো দলকে ফেলে যান না।"
+},
+{
+"ic": "📋",
+"t": "Plans, projects and attempts",
+"tb": "পরিকল্পনা বা চেষ্টা বাদ দেওয়া",
+"ex": [
+"The government abandoned the project due to lack of funds.",
+"The match was abandoned because of heavy rain."
+],
+"bn": "অর্থের অভাবে সরকার প্রকল্পটি বাতিল করে দেয়।"
+},
+{
+"ic": "💭",
+"t": "Ideas, beliefs and hopes",
+"tb": "বিশ্বাস, নীতি বা আশা ত্যাগ করা",
+"ex": [
+"She never abandoned hope of finding her lost son.",
+"The party abandoned its old policy of nationalisation."
+],
+"bn": "হারানো ছেলেকে খুঁজে পাওয়ার আশা তিনি কখনো ছাড়েননি।"
+},
+{
+"ic": "🎭",
+"t": "Feelings — abandon oneself to",
+"tb": "কোনো আবেগে নিজেকে পুরোপুরি ছেড়ে দেওয়া (সাহিত্যিক)",
+"ex": [
+"She abandoned herself to grief.",
+"For one night, they abandoned themselves to joy."
+],
+"bn": "তিনি শোকে নিজেকে সম্পূর্ণ সঁপে দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Abandon",
+"চিরতরে ছেড়ে দেওয়া (প্রায়ই দায়িত্ব ফেলে)",
+"home, ship, family, plan, hope"
+],
+[
+"Desert",
+"যার প্রতি দায়িত্ব আছে তাকে ফেলে পালানো",
+"family, army post, friends"
+],
+[
+"Forsake",
+"ভালোবাসা/বিশ্বাসের জিনিস ত্যাগ (সাহিত্যিক)",
+"faith, friends, principles"
+],
+[
+"Quit",
+"কাজ/অভ্যাস ছেড়ে দেওয়া (সাধারণ, অনানুষ্ঠানিক)",
+"job, smoking, school"
+],
+[
+"Give up",
+"চেষ্টা বা অভ্যাস বন্ধ করা (কথ্য)",
+"hope, trying, sugar"
+]
+],
+"ex": [
+[
+"He abandoned his car in the snow.",
+"সে বরফের মধ্যে গাড়িটি ফেলে চলে গেল।"
+],
+[
+"The soldier deserted his post.",
+"সৈনিকটি নিজের দায়িত্বের জায়গা ফেলে পালাল।"
+],
+[
+"He quit his job last month.",
+"সে গত মাসে চাকরি ছেড়ে দিয়েছে।"
+]
+],
+"note": "Quit বা give up শুধু ‘বন্ধ করা’; abandon-এ থাকে ‘চিরতরে, প্রায়ই অসহায় অবস্থায় ফেলে রেখে’ যাওয়ার ভারী ভাব।"
+},
+"pat": {
+"rows": [
+[
+"abandon + place/thing",
+"They abandoned the village."
+],
+[
+"abandon + person",
+"He abandoned his wife and children."
+],
+[
+"abandon + plan/attempt",
+"We abandoned the idea."
+],
+[
+"abandon + hope / attempt + to do",
+"They abandoned their attempt to climb the peak."
+],
+[
+"abandon oneself to + feeling",
+"He abandoned himself to despair."
+],
+[
+"be abandoned (passive)",
+"The building was abandoned years ago."
+]
+],
+"tip": "Abandon একটি transitive verb — সবসময় একটি object লাগে। ✗ He abandoned. ✓ He abandoned the plan.",
+"forms": [
+[
+"Present",
+"abandon / abandons"
+],
+[
+"Past",
+"abandoned"
+],
+[
+"Past participle",
+"abandoned"
+],
+[
+"-ing form",
+"abandoning"
+]
+]
+},
+"fam": [
+[
+"abandonment",
+"noun",
+"পরিত্যাগ, ফেলে যাওয়া",
+"The abandonment of the project cost millions."
+],
+[
+"abandoned",
+"adjective",
+"পরিত্যক্ত",
+"Police found an abandoned car near the river."
+],
+[
+"abandon",
+"noun (with)",
+"বেপরোয়া উচ্ছ্বাস, লাগামছাড়া ভাব",
+"They danced with wild abandon."
+]
+],
+"err": [
+[
+"He abandoned from the house.",
+"He abandoned the house.",
+"abandon-এর পরে from বসে না; সরাসরি object।"
+],
+[
+"The plan was abandon.",
+"The plan was abandoned.",
+"passive-এ past participle (abandoned) লাগে।"
+]
+],
+"acad": [
+[
+"Rapid urbanisation has forced many farmers to abandon agriculture.",
+"দ্রুত নগরায়ণ বহু কৃষককে কৃষিকাজ ছেড়ে দিতে বাধ্য করেছে।"
+],
+[
+"A state must never abandon its citizens in times of crisis.",
+"সংকটের সময় রাষ্ট্র কখনোই তার নাগরিকদের ফেলে যেতে পারে না।"
+],
+[
+"The policy was abandoned after it failed to reduce unemployment.",
+"বেকারত্ব কমাতে ব্যর্থ হওয়ায় নীতিটি বাতিল করা হয়।"
+]
+],
+"test": [
+{
+"q": "The residents had to _____ their homes as the river rose.",
+"o": [
+"abandon",
+"adopt",
+"retain"
+],
+"a": 0
+},
+{
+"q": "The old factory has been _____ for twenty years.",
+"o": [
+"abandon",
+"abandoning",
+"abandoned"
+],
+"a": 2
+},
+{
+"q": "Which sentence uses ‘abandon’ correctly?",
+"o": [
+"He abandoned from his village.",
+"He abandoned his village.",
+"He abandoned to his village."
+],
+"a": 1
+}
+],
+"mem": "Abandon দেখলেই ভাবুন: একটা ডুবন্ত জাহাজ, পেছনে ফিরে না তাকিয়ে সবাই চলে যাচ্ছে — চিরতরে ছেড়ে যাওয়া, আর ফেরা নেই।"
+},
+"w-adieu": {
+"core": {
+"en": "A formal, old-fashioned way of saying goodbye — often a long or final goodbye.",
+"bn": "অর্থাৎ, ‘বিদায়’ জানানোর একটি আনুষ্ঠানিক ও কিছুটা পুরোনো ধাঁচের শব্দ। সাধারণ ‘bye’ নয় — এতে থাকে দীর্ঘ বা শেষ বিদায়ের ভারী আবেগ। ফরাসি à Dieu (‘ঈশ্বরের হাতে সঁপে দিলাম’) থেকে এসেছে।"
+},
+"ctx": [
+{
+"ic": "👋",
+"t": "A final goodbye",
+"tb": "চূড়ান্ত বিদায়",
+"ex": [
+"He bade adieu to his homeland and sailed for England.",
+"It was time to say adieu to our school life."
+],
+"bn": "সে মাতৃভূমিকে বিদায় জানিয়ে ইংল্যান্ডের পথে যাত্রা করল।"
+},
+{
+"ic": "📜",
+"t": "Literature and formal writing",
+"tb": "সাহিত্য ও আনুষ্ঠানিক লেখা",
+"ex": [
+"With a last adieu, the old soldier left the stage.",
+"The poet wrote a touching adieu to his youth."
+],
+"bn": "শেষবারের মতো বিদায় জানিয়ে বৃদ্ধ সৈনিক মঞ্চ ছাড়লেন।"
+},
+{
+"ic": "🎓",
+"t": "Farewell occasions",
+"tb": "বিদায় অনুষ্ঠান",
+"ex": [
+"The headmaster said his adieus at the farewell ceremony.",
+"Without further adieu? — No! The phrase is ‘without further ado’."
+],
+"bn": "প্রধান শিক্ষক বিদায় অনুষ্ঠানে সবার কাছ থেকে বিদায় নিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Adieu",
+"আনুষ্ঠানিক, প্রায়ই চূড়ান্ত বিদায়",
+"literature, speeches"
+],
+[
+"Farewell",
+"বিদায় (আনুষ্ঠানিক, দীর্ঘ সময়ের জন্য)",
+"ceremonies, letters"
+],
+[
+"Goodbye",
+"সাধারণ বিদায়",
+"everyday speech"
+],
+[
+"Ado",
+"হইচই, ঝামেলা (সম্পূর্ণ আলাদা শব্দ!)",
+"without further ado"
+]
+],
+"ex": [
+[
+"They gave him a warm farewell.",
+"তারা তাঁকে উষ্ণ বিদায় সংবর্ধনা দিল।"
+],
+[
+"Without further ado, let's begin.",
+"আর দেরি না করে শুরু করা যাক।"
+]
+],
+"note": "পরীক্ষার ফাঁদ: adieu (বিদায়) আর ado (হইচই) উচ্চারণে কাছাকাছি — ‘without further ado’-তে কখনো adieu নয়।"
+},
+"pat": {
+"rows": [
+[
+"bid adieu (to someone/something)",
+"She bade adieu to her friends."
+],
+[
+"say adieu (to)",
+"It is hard to say adieu to childhood."
+],
+[
+"a last / final adieu",
+"He waved a final adieu."
+],
+[
+"adieus / adieux (plural)",
+"They exchanged their adieux at the station."
+]
+],
+"tip": "Adieu একটি noun (কখনো interjection: ‘Adieu, my friend!’)। bid-এর past tense হিসেবে bade (উচ্চারণ ‘ব্যাড’) সাহিত্যে বেশি চলে।",
+"forms": [
+[
+"Singular",
+"adieu"
+],
+[
+"Plural",
+"adieus / adieux"
+],
+[
+"উচ্চারণ",
+"আ-ডিউ"
+]
+]
+},
+"err": [
+[
+"Without further adieu, he started.",
+"Without further ado, he started.",
+"‘হইচই/দেরি’ অর্থে ado।"
+],
+[
+"He bid adieu with his friends.",
+"He bade adieu to his friends.",
+"bid adieu-এর পরে to বসে।"
+]
+],
+"acad": [
+[
+"After forty years of service, the professor bade adieu to the university.",
+"চল্লিশ বছরের চাকরি শেষে অধ্যাপক বিশ্ববিদ্যালয়কে বিদায় জানালেন।"
+],
+[
+"The nation said a tearful adieu to its beloved leader.",
+"জাতি তার প্রিয় নেতাকে অশ্রুসিক্ত বিদায় জানাল।"
+],
+[
+"It is time we bid adieu to outdated methods of teaching.",
+"এখনই সময় পুরোনো শিক্ষাপদ্ধতিকে বিদায় জানানোর।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘adieu’ is —",
+"o": [
+"farewell",
+"welcome",
+"greeting"
+],
+"a": 0
+},
+{
+"q": "Without further _____, let us start the meeting.",
+"o": [
+"adieu",
+"ado",
+"audio"
+],
+"a": 1
+},
+{
+"q": "She bade _____ to her village.",
+"o": [
+"adieu",
+"ado",
+"hello"
+],
+"a": 0
+}
+],
+"mem": "Adieu = à Dieu = ‘ঈশ্বরের হাতে রেখে গেলাম’ — স্টেশনে রুমাল নেড়ে শেষ বিদায়ের দৃশ্যটা ভাবুন।"
+},
+"w-altitude": {
+"core": {
+"en": "The height of something (especially a place or an aircraft) above sea level.",
+"bn": "অর্থাৎ, সমুদ্রপৃষ্ঠ থেকে কোনো জায়গা, পাহাড় বা উড়ন্ত বস্তুর উচ্চতা। কোনো জিনিস কত লম্বা (height) — তা নয়; কত উঁচুতে অবস্থিত — সেটাই altitude।"
+},
+"ctx": [
+{
+"ic": "✈️",
+"t": "Aircraft and flight",
+"tb": "বিমান ও উড্ডয়ন",
+"ex": [
+"The plane was flying at an altitude of 35,000 feet.",
+"The pilot lost altitude rapidly after the engine failed."
+],
+"bn": "বিমানটি ৩৫,০০০ ফুট উচ্চতায় উড়ছিল।"
+},
+{
+"ic": "🏔️",
+"t": "Mountains and places",
+"tb": "পাহাড় ও স্থান",
+"ex": [
+"Few trees grow at such high altitudes.",
+"Saka Haphong stands at an altitude of about 1,050 metres."
+],
+"bn": "এত বেশি উচ্চতায় খুব কম গাছ জন্মায়।"
+},
+{
+"ic": "🫁",
+"t": "Health and climate",
+"tb": "স্বাস্থ্য ও জলবায়ু",
+"ex": [
+"Climbers often suffer from altitude sickness.",
+"Temperature falls as altitude increases."
+],
+"bn": "উচ্চতা বাড়ার সাথে সাথে তাপমাত্রা কমে যায়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Altitude",
+"সমুদ্রপৃষ্ঠ থেকে উচ্চতা",
+"planes, mountains, cities"
+],
+[
+"Height",
+"নিচ থেকে উপর পর্যন্ত মাপ",
+"people, buildings, trees"
+],
+[
+"Elevation",
+"ভূমির উচ্চতা (ভূগোল)",
+"land, towns, terrain"
+],
+[
+"Latitude",
+"অক্ষাংশ (সম্পূর্ণ আলাদা!)",
+"maps, globe"
+]
+],
+"ex": [
+[
+"What is your height?",
+"তোমার উচ্চতা কত? (মানুষের দৈর্ঘ্য)"
+],
+[
+"The city is at an altitude of 2,000 metres.",
+"শহরটি ২,০০০ মিটার উচ্চতায় অবস্থিত।"
+]
+],
+"note": "মানুষের উচ্চতায় height; বিমান বা পাহাড়ের অবস্থানে altitude। Altitude/latitude/longitude গুলিয়ে ফেলবেন না।"
+},
+"pat": {
+"rows": [
+[
+"at an altitude of + number",
+"at an altitude of 3,000 metres"
+],
+[
+"at high / low altitude(s)",
+"Oxygen is scarce at high altitudes."
+],
+[
+"gain / lose altitude",
+"The balloon slowly gained altitude."
+],
+[
+"altitude sickness",
+"He developed altitude sickness in Nepal."
+]
+],
+"tip": "Altitude একটি countable noun — at an altitude of…, at high altitudes। বিশেষণ হিসেবে high-altitude (hyphen দিয়ে): high-altitude flights।",
+"forms": [
+[
+"Singular",
+"altitude"
+],
+[
+"Plural",
+"altitudes"
+],
+[
+"Compound adj.",
+"high-altitude / low-altitude"
+]
+]
+},
+"err": [
+[
+"He has a good altitude for basketball.",
+"He has a good height for basketball.",
+"মানুষের দৈর্ঘ্যে height।"
+],
+[
+"The plane flew in an altitude of 10,000 feet.",
+"The plane flew at an altitude of 10,000 feet.",
+"altitude-এর আগে at বসে।"
+]
+],
+"acad": [
+[
+"Atmospheric pressure decreases steadily with altitude.",
+"উচ্চতার সাথে বায়ুমণ্ডলীয় চাপ ক্রমশ কমে।"
+],
+[
+"Tea grows best on well-drained slopes at moderate altitudes.",
+"মাঝারি উচ্চতার পানি-নিষ্কাশিত ঢালে চা সবচেয়ে ভালো জন্মায়।"
+],
+[
+"Commercial aircraft cruise at an altitude where air resistance is low.",
+"বাণিজ্যিক বিমান এমন উচ্চতায় চলে যেখানে বায়ুর বাধা কম।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘altitude’ is —",
+"o": [
+"elevation",
+"latitude",
+"depth"
+],
+"a": 0
+},
+{
+"q": "The jet was cruising _____ an altitude of 30,000 feet.",
+"o": [
+"in",
+"at",
+"on"
+],
+"a": 1
+},
+{
+"q": "The antonym of ‘altitude’ is —",
+"o": [
+"height",
+"depth",
+"elevation"
+],
+"a": 1
+}
+],
+"mem": "ALTitude → ALToh উঁচুতে: বিমানের ককপিটে ‘Altitude 35,000 ft’ লেখা মিটারটা ভাবুন।"
+},
+"w-amicable": {
+"core": {
+"en": "Friendly and peaceful, especially when people settle a disagreement without anger or fighting.",
+"bn": "অর্থাৎ, বন্ধুত্বপূর্ণ ও শান্তিপূর্ণ — বিশেষ করে যখন দুই পক্ষের মধ্যে মতভেদ থাকলেও তারা ঝগড়া ছাড়া, সৌহার্দ্য বজায় রেখে মীমাংসা করে। মানুষের স্বভাবের চেয়ে সম্পর্ক, আলোচনা, সমাধান — এগুলোর ক্ষেত্রে বেশি বসে।"
+},
+"ctx": [
+{
+"ic": "🤝",
+"t": "Settlements and agreements",
+"tb": "মীমাংসা ও চুক্তি",
+"ex": [
+"The two companies reached an amicable settlement.",
+"The dispute was resolved in an amicable manner."
+],
+"bn": "দুই কোম্পানি একটি সৌহার্দ্যপূর্ণ মীমাংসায় পৌঁছাল।"
+},
+{
+"ic": "💔",
+"t": "Separation and divorce",
+"tb": "বিচ্ছেদ",
+"ex": [
+"Their divorce was surprisingly amicable.",
+"They parted on amicable terms."
+],
+"bn": "তারা বন্ধুত্বপূর্ণ সম্পর্ক রেখেই আলাদা হয়েছিল।"
+},
+{
+"ic": "🌏",
+"t": "Diplomacy and relations",
+"tb": "কূটনীতি ও সম্পর্ক",
+"ex": [
+"Bangladesh maintains amicable relations with its neighbours.",
+"The talks were held in an amicable atmosphere."
+],
+"bn": "বাংলাদেশ প্রতিবেশীদের সাথে সৌহার্দ্যপূর্ণ সম্পর্ক বজায় রাখে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Amicable",
+"মতভেদেও বন্ধুত্বপূর্ণ ও শান্তিপূর্ণ",
+"settlement, relations, divorce"
+],
+[
+"Amiable",
+"স্বভাবে মিশুক, মিষ্টভাষী",
+"person, manner, smile"
+],
+[
+"Cordial",
+"আন্তরিক কিন্তু আনুষ্ঠানিক",
+"welcome, meeting, relations"
+],
+[
+"Hostile",
+"শত্রুভাবাপন্ন (বিপরীত)",
+"attitude, crowd, takeover"
+]
+],
+"ex": [
+[
+"He is an amiable young man.",
+"সে একজন মিশুক যুবক। (স্বভাব)"
+],
+[
+"They reached an amicable agreement.",
+"তারা সৌহার্দ্যপূর্ণ চুক্তিতে পৌঁছাল। (সম্পর্ক/সমাধান)"
+]
+],
+"note": "Amiable = মানুষের স্বভাব; amicable = সম্পর্ক বা সমাধান। ‘an amicable person’-এর চেয়ে ‘an amiable person’ স্বাভাবিক।"
+},
+"pat": {
+"rows": [
+[
+"amicable + settlement/solution/agreement",
+"an amicable solution"
+],
+[
+"on amicable terms",
+"They remained on amicable terms."
+],
+[
+"in an amicable manner/way",
+"settle in an amicable manner"
+],
+[
+"amicable relations (with)",
+"amicable relations with India"
+]
+],
+"tip": "Adjective — noun-এর আগে বসে (an amicable deal) অথবা be-এর পরে (The talks were amicable)। Adverb: amicably।",
+"forms": [
+[
+"Adjective",
+"amicable"
+],
+[
+"Adverb",
+"amicably"
+],
+[
+"Noun",
+"amicability"
+]
+]
+},
+"fam": [
+[
+"amicably",
+"adverb",
+"বন্ধুত্বপূর্ণভাবে",
+"The matter was settled amicably out of court."
+],
+[
+"amicability",
+"noun",
+"সৌহার্দ্য",
+"The amicability of the meeting surprised everyone."
+]
+],
+"err": [
+[
+"She is a very amicable girl and smiles at everyone.",
+"She is a very amiable girl and smiles at everyone.",
+"স্বভাব বোঝাতে amiable।"
+],
+[
+"They settled the dispute amicable.",
+"They settled the dispute amicably.",
+"verb-কে বিশেষিত করতে adverb amicably।"
+]
+],
+"acad": [
+[
+"Most border disputes can be resolved amicably through dialogue.",
+"অধিকাংশ সীমান্ত বিরোধ আলোচনার মাধ্যমে সৌহার্দ্যপূর্ণভাবে নিষ্পত্তি করা যায়।"
+],
+[
+"An amicable relationship between labour and management increases productivity.",
+"শ্রমিক ও ব্যবস্থাপনার মধ্যে সৌহার্দ্যপূর্ণ সম্পর্ক উৎপাদনশীলতা বাড়ায়।"
+],
+[
+"The water-sharing issue demands an amicable and lasting solution.",
+"পানি বণ্টন সমস্যার একটি সৌহার্দ্যপূর্ণ ও স্থায়ী সমাধান প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘amicable’ is —",
+"o": [
+"cordial",
+"hostile",
+"peaceful"
+],
+"a": 1
+},
+{
+"q": "The case was settled _____ out of court.",
+"o": [
+"amicable",
+"amicably",
+"amicability"
+],
+"a": 1
+},
+{
+"q": "Which is the best choice? ‘He is an _____ fellow; everyone likes him.’",
+"o": [
+"amiable",
+"amicable",
+"amenable"
+],
+"a": 0
+}
+],
+"mem": "AMIC = আমি + ক(থা) বলি শান্তভাবে → মতভেদেও হাত মেলানো — আদালতের বাইরে হাসিমুখে চুক্তি সই করার দৃশ্য।"
+},
+"w-barren": {
+"core": {
+"en": "Not able to produce anything — land where nothing grows, or (old use) a woman or animal unable to have babies.",
+"bn": "অর্থাৎ, যা থেকে কিছু উৎপন্ন হয় না। মূলত অনুর্বর জমি বোঝাতে; প্রাচীন বা সাহিত্যিক ব্যবহারে বন্ধ্যা নারী বা প্রাণী; আর রূপকভাবে ‘ফলহীন’ — যেমন barren discussion (ফলহীন আলোচনা)।"
+},
+"ctx": [
+{
+"ic": "🏜️",
+"t": "Land and landscape",
+"tb": "জমি ও ভূপ্রকৃতি",
+"ex": [
+"Nothing grows on this barren land.",
+"Salinity has turned many coastal fields barren."
+],
+"bn": "লবণাক্ততা উপকূলের বহু জমিকে অনুর্বর করে ফেলেছে।"
+},
+{
+"ic": "🌳",
+"t": "Trees and plants",
+"tb": "গাছপালা",
+"ex": [
+"The mango tree has been barren for three years.",
+"Barren trees were cut down to make room for new saplings."
+],
+"bn": "আমগাছটিতে তিন বছর ধরে কোনো ফল হয়নি।"
+},
+{
+"ic": "💬",
+"t": "Figurative — without result",
+"tb": "রূপক — ফলহীন",
+"ex": [
+"The talks proved barren.",
+"He went through a barren period with no new ideas."
+],
+"bn": "আলোচনাটি ফলহীন প্রমাণিত হলো।"
+},
+{
+"ic": "📖",
+"t": "Old/literary — unable to bear children",
+"tb": "প্রাচীন/সাহিত্যিক — বন্ধ্যা",
+"ex": [
+"In the story, the barren queen prayed for a child.",
+"(Modern English prefers ‘infertile’ for people.)"
+],
+"bn": "গল্পে নিঃসন্তান রানি সন্তানের জন্য প্রার্থনা করতেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Barren",
+"কিছুই জন্মায় না/ফলহীন",
+"land, desert, tree, talks"
+],
+[
+"Infertile",
+"উর্বরতা নেই (আধুনিক, বৈজ্ঞানিক)",
+"soil, people, animals"
+],
+[
+"Sterile",
+"জীবাণুমুক্ত; বা প্রজননে অক্ষম",
+"equipment, animals"
+],
+[
+"Fertile",
+"উর্বর (বিপরীত)",
+"soil, mind, imagination"
+]
+],
+"ex": [
+[
+"The Barind tract was once considered barren.",
+"বরেন্দ্র অঞ্চলকে একসময় অনুর্বর মনে করা হতো।"
+],
+[
+"Surgeons use sterile instruments.",
+"সার্জনরা জীবাণুমুক্ত যন্ত্র ব্যবহার করেন।"
+]
+],
+"note": "মানুষের ক্ষেত্রে আজকাল barren অসম্মানজনক শোনায় — infertile বলাই শোভন।"
+},
+"pat": {
+"rows": [
+[
+"barren + land/soil/desert/hills",
+"barren hills"
+],
+[
+"turn / become barren",
+"The land became barren."
+],
+[
+"barren of + noun (formal)",
+"a speech barren of new ideas"
+],
+[
+"prove barren (figurative)",
+"The search proved barren."
+]
+],
+"tip": "Adjective। ‘barren of’ মানে ‘…বর্জিত’ — a room barren of furniture (আসবাবশূন্য ঘর)।",
+"forms": [
+[
+"Adjective",
+"barren"
+],
+[
+"Noun",
+"barrenness"
+],
+[
+"Comparative",
+"more barren"
+]
+]
+},
+"fam": [
+[
+"barrenness",
+"noun",
+"অনুর্বরতা, শূন্যতা",
+"The barrenness of the landscape shocked the visitors."
+],
+[
+"barrens",
+"noun (plural)",
+"অনুর্বর বিস্তীর্ণ এলাকা",
+"They crossed the frozen barrens of the north."
+]
+],
+"err": [
+[
+"The land is barren from crops.",
+"The land is barren (of crops).",
+"barren-এর সাথে from নয়; প্রয়োজনে of।"
+],
+[
+"She is barren of having children.",
+"She is unable to have children.",
+"barren of + noun; মানুষের ক্ষেত্রে শোভন বিকল্প ব্যবহার করুন।"
+]
+],
+"acad": [
+[
+"Deforestation and overgrazing have turned vast areas of fertile land barren.",
+"বন উজাড় ও অতিরিক্ত চারণ বিশাল উর্বর এলাকাকে অনুর্বর করে দিয়েছে।"
+],
+[
+"Rising salinity threatens to make the southern coastal belt barren.",
+"বাড়তি লবণাক্ততা দক্ষিণের উপকূলীয় অঞ্চলকে অনুর্বর করে তোলার হুমকি দিচ্ছে।"
+],
+[
+"Years of barren negotiations left both sides frustrated.",
+"বছরের পর বছর ফলহীন আলোচনা দুই পক্ষকেই হতাশ করেছে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘barren’ is —",
+"o": [
+"sterile",
+"fertile",
+"unproductive"
+],
+"a": 1
+},
+{
+"q": "Nothing grows in this _____ soil.",
+"o": [
+"fecund",
+"barren",
+"fertile"
+],
+"a": 1
+},
+{
+"q": "‘The talks proved barren’ means the talks were —",
+"o": [
+"fruitless",
+"friendly",
+"lengthy"
+],
+"a": 0
+}
+],
+"mem": "Barren = বার + রেন(rain) নেই → বৃষ্টিহীন ফাটা মাঠ, একটাও সবুজ ঘাস নেই।"
+},
+"w-benign": {
+"core": {
+"en": "Gentle and kind; or (in medicine) not harmful — especially a tumour that is not cancer.",
+"bn": "অর্থাৎ, দুটো মূল ব্যবহার: (১) সদয়, কোমল, ক্ষতি করার ইচ্ছা নেই এমন; (২) চিকিৎসায় — যে টিউমার ক্যানসার নয়, ছড়ায় না। দুটোর মিল একটাই: ক্ষতিকর নয়।"
+},
+"ctx": [
+{
+"ic": "🩺",
+"t": "Medicine",
+"tb": "চিকিৎসা",
+"ex": [
+"The doctor said the tumour was benign.",
+"Fortunately, the lump turned out to be benign."
+],
+"bn": "সৌভাগ্যক্রমে, পিণ্ডটি ক্ষতিকর নয় বলে জানা গেল।"
+},
+{
+"ic": "😊",
+"t": "People and manner",
+"tb": "মানুষ ও আচরণ",
+"ex": [
+"The old teacher gave us a benign smile.",
+"He was a benign ruler who cared for the poor."
+],
+"bn": "বৃদ্ধ শিক্ষক আমাদের দিকে স্নেহভরা হাসি দিলেন।"
+},
+{
+"ic": "🌤️",
+"t": "Climate and environment",
+"tb": "জলবায়ু ও পরিবেশ",
+"ex": [
+"The region enjoys a benign climate.",
+"This chemical is environmentally benign."
+],
+"bn": "এই রাসায়নিকটি পরিবেশের জন্য ক্ষতিকর নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Benign",
+"সদয়; বা ক্ষতিকর নয়",
+"tumour, smile, climate"
+],
+[
+"Benevolent",
+"পরোপকারী, দানশীল",
+"ruler, society, fund"
+],
+[
+"Harmless",
+"কোনো ক্ষতি করে না (সাধারণ)",
+"joke, snake, fun"
+],
+[
+"Malignant",
+"মারাত্মক, ক্যানসারযুক্ত (বিপরীত)",
+"tumour, growth"
+]
+],
+"ex": [
+[
+"A benign tumour does not spread.",
+"বিনাইন টিউমার ছড়ায় না।"
+],
+[
+"A malignant tumour can be fatal.",
+"ম্যালিগন্যান্ট টিউমার প্রাণঘাতী হতে পারে।"
+]
+],
+"note": "চিকিৎসা প্রসঙ্গে benign-এর বিপরীত সবসময় malignant — পরীক্ষায় এই জোড়া বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"benign + tumour/growth/lump",
+"a benign growth"
+],
+[
+"turn out to be benign",
+"The cyst turned out to be benign."
+],
+[
+"environmentally benign",
+"environmentally benign fuel"
+],
+[
+"a benign smile / look / ruler",
+"a benign look"
+]
+],
+"tip": "Adjective; উচ্চারণ ‘বি-নাইন’ (g উচ্চারিত হয় না)। Adverb: benignly।",
+"forms": [
+[
+"Adjective",
+"benign"
+],
+[
+"Adverb",
+"benignly"
+],
+[
+"Noun",
+"benignity"
+]
+]
+},
+"fam": [
+[
+"benignly",
+"adverb",
+"সদয়ভাবে",
+"The judge smiled benignly at the child."
+],
+[
+"benignity",
+"noun",
+"সদাশয়তা",
+"His benignity won the hearts of the villagers."
+]
+],
+"err": [
+[
+"The tumour was benign, so it spread quickly.",
+"The tumour was malignant, so it spread quickly.",
+"ছড়িয়ে পড়ে malignant টিউমার।"
+],
+[
+"He is a very benign person to the poor.",
+"He is very kind to the poor.",
+"benign মূলত attributive (a benign ruler) — ‘to someone’ দিয়ে kind স্বাভাবিক।"
+]
+],
+"acad": [
+[
+"Early screening helps doctors distinguish benign growths from malignant ones.",
+"প্রাথমিক পরীক্ষা চিকিৎসকদের ক্ষতিকর নয় এমন টিউমারকে মারাত্মক টিউমার থেকে আলাদা করতে সাহায্য করে।"
+],
+[
+"Solar power is an environmentally benign source of energy.",
+"সৌরশক্তি পরিবেশবান্ধব জ্বালানির উৎস।"
+],
+[
+"A benign international environment encourages foreign investment.",
+"অনুকূল আন্তর্জাতিক পরিবেশ বিদেশি বিনিয়োগকে উৎসাহিত করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘benign’ (tumour) is —",
+"o": [
+"harmless",
+"malignant",
+"gentle"
+],
+"a": 1
+},
+{
+"q": "The biopsy showed that the tumour was _____, so no further treatment was needed.",
+"o": [
+"benign",
+"malignant",
+"fatal"
+],
+"a": 0
+},
+{
+"q": "A ‘benign smile’ is a —",
+"o": [
+"cruel smile",
+"kind smile",
+"false smile"
+],
+"a": 1
+}
+],
+"mem": "BENE = ভালো (benefit, benevolent)। Benign = ভালো জিনিস, ক্ষতি করে না — ডাক্তার হেসে বলছেন ‘ভয় নেই, benign’।"
+},
+"w-boisterous": {
+"core": {
+"en": "Noisy, energetic and rough — usually describing cheerful people (especially children or crowds) who are full of loud energy.",
+"bn": "অর্থাৎ, হইহুল্লোড়পূর্ণ, প্রাণচঞ্চল ও কিছুটা উচ্ছৃঙ্খল। খারাপ উদ্দেশ্য নয় — বেশি আনন্দ ও শক্তিতে চেঁচামেচি করা। শিশু, তরুণ দল, উৎসবের ভিড় — এদের ক্ষেত্রে সবচেয়ে বেশি বসে।"
+},
+"ctx": [
+{
+"ic": "🧒",
+"t": "Children and young people",
+"tb": "শিশু ও তরুণ",
+"ex": [
+"The boisterous children ran around the garden.",
+"The class became boisterous when the teacher left."
+],
+"bn": "শিক্ষক বেরিয়ে যেতেই ক্লাস হইচইয়ে ভরে গেল।"
+},
+{
+"ic": "🎉",
+"t": "Crowds and celebrations",
+"tb": "ভিড় ও উদ্‌যাপন",
+"ex": [
+"A boisterous crowd celebrated the victory.",
+"The wedding party grew boisterous late at night."
+],
+"bn": "উল্লসিত, হইচইপূর্ণ জনতা বিজয় উদ্‌যাপন করল।"
+},
+{
+"ic": "🌊",
+"t": "Weather and sea (literary)",
+"tb": "আবহাওয়া ও সমুদ্র (সাহিত্যিক)",
+"ex": [
+"The boat was tossed by the boisterous waves.",
+"A boisterous wind blew all night."
+],
+"bn": "উত্তাল ঢেউয়ে নৌকাটি দুলছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Boisterous",
+"আনন্দে হইচই ও দাপাদাপি",
+"children, crowd, laughter"
+],
+[
+"Rowdy",
+"চেঁচামেচি ও ঝামেলাপূর্ণ (নেতিবাচক)",
+"fans, behaviour"
+],
+[
+"Unruly",
+"নিয়ন্ত্রণ মানে না",
+"mob, class, hair"
+],
+[
+"Restrained",
+"সংযত (বিপরীত)",
+"manner, response"
+]
+],
+"ex": [
+[
+"The boisterous boys were laughing loudly.",
+"দুরন্ত ছেলেরা জোরে হাসছিল।"
+],
+[
+"Police removed the rowdy fans.",
+"পুলিশ ঝামেলাবাজ সমর্থকদের সরিয়ে দিল।"
+]
+],
+"note": "Boisterous সাধারণত প্রাণচঞ্চলতা বোঝায় (খুব খারাপ নয়); rowdy-তে মারামারি/ঝামেলার ইঙ্গিত বেশি।"
+},
+"pat": {
+"rows": [
+[
+"boisterous + children/crowd/party",
+"a boisterous party"
+],
+[
+"become / grow / get boisterous",
+"The audience grew boisterous."
+],
+[
+"boisterous laughter / behaviour",
+"boisterous laughter filled the room"
+]
+],
+"tip": "Adjective। Adverb boisterously, noun boisterousness। উচ্চারণ ‘বয়-স্টা-রাস’।",
+"forms": [
+[
+"Adjective",
+"boisterous"
+],
+[
+"Adverb",
+"boisterously"
+],
+[
+"Noun",
+"boisterousness"
+]
+]
+},
+"fam": [
+[
+"boisterously",
+"adverb",
+"হইচই করে",
+"The fans cheered boisterously."
+],
+[
+"boisterousness",
+"noun",
+"হইচই, দাপাদাপি",
+"The boisterousness of the class annoyed the principal."
+]
+],
+"err": [
+[
+"The library was boisterous and silent.",
+"The library was quiet and silent.",
+"boisterous মানে কোলাহলপূর্ণ — silent-এর বিপরীত।"
+],
+[
+"The children played boisterous.",
+"The children played boisterously.",
+"verb-এর পরে adverb।"
+]
+],
+"acad": [
+[
+"Boisterous celebrations broke out across the country after the victory.",
+"বিজয়ের পর সারা দেশে উচ্ছ্বসিত উদ্‌যাপন শুরু হয়।"
+],
+[
+"Teachers must channel the boisterous energy of children into creative activities.",
+"শিক্ষকদের উচিত শিশুদের দুরন্ত শক্তিকে সৃজনশীল কাজে লাগানো।"
+],
+[
+"The usually boisterous market fell silent during the strike.",
+"সাধারণত কোলাহলমুখর বাজারটি ধর্মঘটের সময় নিস্তব্ধ হয়ে যায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘boisterous’ is —",
+"o": [
+"noisy",
+"calm",
+"restrained"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘boisterous’ is —",
+"o": [
+"rowdy",
+"quiet",
+"unruly"
+],
+"a": 1
+},
+{
+"q": "The _____ fans cheered until midnight.",
+"o": [
+"boisterous",
+"docile",
+"dormant"
+],
+"a": 0
+}
+],
+"mem": "BOYS-terous → ছুটির ঘণ্টা বাজতেই একদল BOYS চিৎকার করে ছুটছে — boisterous!"
+},
+"w-candid": {
+"core": {
+"en": "Honest and direct — saying what you really think, even when the truth is unpleasant.",
+"bn": "অর্থাৎ, অকপট ও খোলামেলা — মনের কথা সরাসরি, লুকোছাপা ছাড়া বলে দেওয়া, সত্যটা অপ্রিয় হলেও। ‘সৎ’ (honest) এর চেয়ে বেশি — candid মানে মুখের উপর খোলাখুলি বলা।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Opinions and conversations",
+"tb": "মতামত ও আলাপ",
+"ex": [
+"Let me be candid with you: your plan won't work.",
+"She gave a candid account of her failures."
+],
+"bn": "তোমাকে খোলাখুলি বলি: তোমার পরিকল্পনা কাজ করবে না।"
+},
+{
+"ic": "🎤",
+"t": "Interviews and media",
+"tb": "সাক্ষাৎকার ও গণমাধ্যম",
+"ex": [
+"In a candid interview, the minister admitted the mistakes.",
+"The book is a candid portrait of village life."
+],
+"bn": "এক খোলামেলা সাক্ষাৎকারে মন্ত্রী ভুলগুলো স্বীকার করলেন।"
+},
+{
+"ic": "📸",
+"t": "Photography — unposed",
+"tb": "ছবি — না সাজিয়ে তোলা",
+"ex": [
+"The photographer took candid shots of the guests.",
+"I prefer candid photos to posed ones."
+],
+"bn": "ফটোগ্রাফার অতিথিদের অজান্তে স্বাভাবিক ছবি তুললেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Candid",
+"অকপট, খোলাখুলি",
+"opinion, interview, admission"
+],
+[
+"Frank",
+"স্পষ্টভাষী (প্রায় সমার্থক)",
+"discussion, talk"
+],
+[
+"Blunt",
+"রূঢ়ভাবে সোজাসাপ্টা (কম ভদ্র)",
+"reply, remark"
+],
+[
+"Evasive",
+"এড়িয়ে যাওয়া (বিপরীত)",
+"answer, reply"
+]
+],
+"ex": [
+[
+"He gave a candid reply.",
+"সে অকপট উত্তর দিল।"
+],
+[
+"He gave an evasive reply.",
+"সে উত্তর এড়িয়ে গেল।"
+]
+],
+"note": "Candid ও frank ইতিবাচক; blunt-এ রূঢ়তার ছাপ থাকে।"
+},
+"pat": {
+"rows": [
+[
+"be candid with + person",
+"Be candid with your doctor."
+],
+[
+"be candid about + topic",
+"He was candid about his weaknesses."
+],
+[
+"a candid + opinion/answer/interview",
+"a candid opinion"
+],
+[
+"to be candid, …",
+"To be candid, I didn't like the film."
+]
+],
+"tip": "with + মানুষ, about + বিষয়। ‘To be candid’ বাক্যের শুরুতে মত দেওয়ার আগে ভদ্র ভূমিকা।",
+"forms": [
+[
+"Adjective",
+"candid"
+],
+[
+"Adverb",
+"candidly"
+],
+[
+"Noun",
+"candour (BrE) / candor (AmE)"
+]
+]
+},
+"fam": [
+[
+"candidly",
+"adverb",
+"খোলাখুলিভাবে",
+"She spoke candidly about her illness."
+],
+[
+"candour",
+"noun",
+"অকপটতা",
+"I admire his candour."
+]
+],
+"err": [
+[
+"Be candid to me.",
+"Be candid with me.",
+"মানুষের আগে with।"
+],
+[
+"Candid means a person standing for election.",
+"That is ‘candidate’.",
+"candid ≠ candidate।"
+]
+],
+"acad": [
+[
+"A candid assessment of our education system reveals serious gaps in quality.",
+"আমাদের শিক্ষাব্যবস্থার অকপট মূল্যায়নে মানের গুরুতর ঘাটতি ধরা পড়ে।"
+],
+[
+"Policymakers must be candid about the limitations of their programmes.",
+"নীতিনির্ধারকদের উচিত তাঁদের কর্মসূচির সীমাবদ্ধতা নিয়ে খোলাখুলি হওয়া।"
+],
+[
+"Candid feedback, though painful, helps employees improve.",
+"অকপট মতামত কষ্টদায়ক হলেও কর্মীদের উন্নতিতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘candid’ is —",
+"o": [
+"frank",
+"guarded",
+"evasive"
+],
+"a": 0
+},
+{
+"q": "I'll be _____ with you — the essay needs more work.",
+"o": [
+"candid",
+"candidate",
+"candour"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘candid’ is —",
+"o": [
+"outspoken",
+"deceitful",
+"honest"
+],
+"a": 1
+}
+],
+"mem": "CANDID camera — লুকানো ক্যামেরা সবকিছু যেমন আছে তেমনই দেখায়, সাজানো নয়। Candid মানুষও তেমনি — সত্যিটা সোজা বলে।"
+},
+"w-controversy": {
+"core": {
+"en": "A long public disagreement or argument about something that many people have strong opinions on.",
+"bn": "অর্থাৎ, কোনো বিষয় নিয়ে জনসমক্ষে দীর্ঘ বিতর্ক, যেখানে অনেক মানুষ পক্ষে-বিপক্ষে জোরালো মত দেয়। দুজনের ব্যক্তিগত ঝগড়া নয় — সমাজ, রাজনীতি, খেলা বা বিজ্ঞানের মতো বড় পরিসরের মতবিরোধ।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Politics and policy",
+"tb": "রাজনীতি ও নীতি",
+"ex": [
+"The new law caused a great deal of controversy.",
+"The decision sparked controversy across the country."
+],
+"bn": "নতুন আইনটি ব্যাপক বিতর্কের জন্ম দেয়।"
+},
+{
+"ic": "🏏",
+"t": "Sport and entertainment",
+"tb": "খেলা ও বিনোদন",
+"ex": [
+"The umpire's decision became a major controversy.",
+"The film ran into controversy over its ending."
+],
+"bn": "আম্পায়ারের সিদ্ধান্ত বড় বিতর্কে পরিণত হয়।"
+},
+{
+"ic": "🔬",
+"t": "Science and ideas",
+"tb": "বিজ্ঞান ও ধারণা",
+"ex": [
+"Darwin's theory was surrounded by controversy.",
+"There is little controversy about the benefits of vaccination."
+],
+"bn": "টিকার উপকারিতা নিয়ে তেমন কোনো বিতর্ক নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Controversy",
+"বড় পরিসরের জনবিতর্ক",
+"law, decision, theory"
+],
+[
+"Dispute",
+"দুই পক্ষের বিরোধ (প্রায়ই আইনি)",
+"land, border, wages"
+],
+[
+"Debate",
+"যুক্তিপূর্ণ আলোচনা/বিতর্ক",
+"parliament, competition"
+],
+[
+"Consensus",
+"সর্বসম্মতি (বিপরীত)",
+"agreement of all"
+]
+],
+"ex": [
+[
+"There is a border dispute between the two countries.",
+"দুই দেশের মধ্যে সীমান্ত বিরোধ আছে।"
+],
+[
+"The issue is beyond controversy.",
+"বিষয়টি বিতর্কের ঊর্ধ্বে।"
+]
+],
+"note": "Beyond controversy / without controversy = বিতর্কের ঊর্ধ্বে, সবাই মেনে নেয়।"
+},
+"pat": {
+"rows": [
+[
+"cause / spark / provoke controversy",
+"The remark sparked controversy."
+],
+[
+"controversy over / about + topic",
+"controversy over the exam results"
+],
+[
+"be at the centre of a controversy",
+"He was at the centre of a controversy."
+],
+[
+"beyond controversy",
+"His honesty is beyond controversy."
+]
+],
+"tip": "সাধারণত uncountable (much controversy), তবে নির্দিষ্ট ঘটনায় countable (a controversy, controversies)। Adjective: controversial।",
+"forms": [
+[
+"Noun",
+"controversy / controversies"
+],
+[
+"Adjective",
+"controversial"
+],
+[
+"Adverb",
+"controversially"
+]
+]
+},
+"fam": [
+[
+"controversial",
+"adjective",
+"বিতর্কিত",
+"It was a controversial decision."
+],
+[
+"controversially",
+"adverb",
+"বিতর্কিতভাবে",
+"Controversially, the match was cancelled."
+]
+],
+"err": [
+[
+"The decision created many controversy.",
+"The decision created much controversy / many controversies.",
+"uncountable হলে much; বহুবচনে controversies।"
+],
+[
+"There was a controversy on his salary.",
+"There was a controversy over/about his salary.",
+"over/about বেশি স্বাভাবিক।"
+]
+],
+"acad": [
+[
+"The construction of the dam has been a subject of controversy for decades.",
+"বাঁধ নির্মাণ কয়েক দশক ধরে বিতর্কের বিষয়।"
+],
+[
+"Genetically modified crops remain a source of controversy among scientists.",
+"জিনগতভাবে পরিবর্তিত ফসল বিজ্ঞানীদের মধ্যে এখনও বিতর্কের উৎস।"
+],
+[
+"The government should avoid controversy by consulting all stakeholders.",
+"সব অংশীজনের সাথে পরামর্শ করে সরকারের উচিত বিতর্ক এড়ানো।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘controversy’ is —",
+"o": [
+"dispute",
+"consensus",
+"debate"
+],
+"a": 1
+},
+{
+"q": "The minister's comment _____ a huge controversy.",
+"o": [
+"sparked",
+"solved",
+"agreed"
+],
+"a": 0
+},
+{
+"q": "The adjective form of ‘controversy’ is —",
+"o": [
+"controversal",
+"controversial",
+"controversive"
+],
+"a": 1
+}
+],
+"mem": "CONTRA (বিরুদ্ধে) + VERSE (ঘোরা) → মত উল্টো দিকে ঘুরে যাচ্ছে: টিভিতে দুই পক্ষ চেঁচিয়ে তর্ক করছে।"
+},
+"w-dearth": {
+"core": {
+"en": "A shortage or lack of something that is needed.",
+"bn": "অর্থাৎ, প্রয়োজনীয় কোনো কিছুর অভাব বা ঘাটতি। শব্দটি আনুষ্ঠানিক; প্রায় সবসময় ‘a dearth of …’ রূপে বসে।"
+},
+"ctx": [
+{
+"ic": "👩‍🏫",
+"t": "People and skills",
+"tb": "জনবল ও দক্ষতা",
+"ex": [
+"There is a dearth of qualified teachers in rural schools.",
+"The company faces a dearth of skilled workers."
+],
+"bn": "গ্রামের স্কুলগুলোতে যোগ্য শিক্ষকের অভাব রয়েছে।"
+},
+{
+"ic": "📊",
+"t": "Information and evidence",
+"tb": "তথ্য ও প্রমাণ",
+"ex": [
+"There is a dearth of reliable data on the issue.",
+"A dearth of evidence forced the police to release him."
+],
+"bn": "প্রমাণের অভাবে পুলিশ তাকে ছেড়ে দিতে বাধ্য হলো।"
+},
+{
+"ic": "🌾",
+"t": "Food and resources",
+"tb": "খাদ্য ও সম্পদ",
+"ex": [
+"The drought caused a dearth of food grains.",
+"There is no dearth of talent in this country."
+],
+"bn": "এ দেশে মেধার কোনো অভাব নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Dearth",
+"অভাব (আনুষ্ঠানিক)",
+"teachers, data, talent"
+],
+[
+"Scarcity",
+"দুষ্প্রাপ্যতা, চাহিদার চেয়ে কম",
+"water, resources"
+],
+[
+"Paucity",
+"অতি স্বল্পতা (খুব আনুষ্ঠানিক)",
+"evidence, information"
+],
+[
+"Abundance",
+"প্রাচুর্য (বিপরীত)",
+"food, resources"
+]
+],
+"ex": [
+[
+"There is a scarcity of clean water.",
+"বিশুদ্ধ পানির দুষ্প্রাপ্যতা রয়েছে।"
+],
+[
+"The region has an abundance of natural gas.",
+"অঞ্চলটিতে প্রচুর প্রাকৃতিক গ্যাস আছে।"
+]
+],
+"note": "‘There is no dearth of …’ = …এর কোনো অভাব নেই — বাক্যটি রচনায় খুব কাজে লাগে।"
+},
+"pat": {
+"rows": [
+[
+"a dearth of + noun",
+"a dearth of jobs"
+],
+[
+"there is a dearth of …",
+"There is a dearth of hospitals."
+],
+[
+"there is no dearth of …",
+"There is no dearth of ideas."
+],
+[
+"owing to / due to a dearth of …",
+"owing to a dearth of funds"
+]
+],
+"tip": "Dearth সাধারণত একবচনে ‘a dearth of’। বহুবচন (dearths) প্রায় ব্যবহৃত হয় না।",
+"forms": [
+[
+"Noun",
+"dearth"
+],
+[
+"উচ্চারণ",
+"ডার্থ"
+]
+]
+},
+"err": [
+[
+"There is a dearth in teachers.",
+"There is a dearth of teachers.",
+"dearth-এর পরে of।"
+],
+[
+"The dearth of rain are serious.",
+"The dearth of rain is serious.",
+"কর্তা dearth (একবচন) → is।"
+]
+],
+"acad": [
+[
+"A dearth of investment in research has slowed technological progress.",
+"গবেষণায় বিনিয়োগের অভাব প্রযুক্তিগত অগ্রগতিকে ধীর করেছে।"
+],
+[
+"The healthcare system suffers from a severe dearth of nurses.",
+"স্বাস্থ্যব্যবস্থা তীব্র নার্স সংকটে ভুগছে।"
+],
+[
+"There is no dearth of natural beauty in the hill tracts.",
+"পার্বত্য অঞ্চলে প্রাকৃতিক সৌন্দর্যের কোনো অভাব নেই।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘dearth’ is —",
+"o": [
+"scarcity",
+"surplus",
+"plenty"
+],
+"a": 0
+},
+{
+"q": "There is a dearth _____ doctors in the village.",
+"o": [
+"in",
+"of",
+"for"
+],
+"a": 1
+},
+{
+"q": "The antonym of ‘dearth’ is —",
+"o": [
+"paucity",
+"abundance",
+"lack"
+],
+"a": 1
+}
+],
+"mem": "DEARTH = DEAR (দামি) + TH → অভাব হলে জিনিস দামি হয়ে যায়: বাজারে চাল নেই, দাম আকাশছোঁয়া।"
+},
+"w-docile": {
+"core": {
+"en": "Quiet and easy to control; willing to obey without arguing.",
+"bn": "অর্থাৎ, শান্ত ও সহজে বশ মানে এমন — প্রতিবাদ ছাড়াই আদেশ মেনে নেয়। প্রাণীর ক্ষেত্রে ‘পোষ মানা’; মানুষের ক্ষেত্রে কখনো প্রশংসা, কখনো ‘নিজের মত নেই’ এমন নেতিবাচক ইঙ্গিত।"
+},
+"ctx": [
+{
+"ic": "🐄",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Cows are generally docile animals.",
+"The elephant became docile after training."
+],
+"bn": "প্রশিক্ষণের পর হাতিটি পোষ মেনে গেল।"
+},
+{
+"ic": "🧑‍🎓",
+"t": "Students and children",
+"tb": "ছাত্র ও শিশু",
+"ex": [
+"She was a docile pupil who never questioned the teacher.",
+"Schools should not aim to produce docile students."
+],
+"bn": "স্কুলের লক্ষ্য শুধু অনুগত ছাত্র তৈরি করা হওয়া উচিত নয়।"
+},
+{
+"ic": "🏭",
+"t": "Workers and citizens",
+"tb": "শ্রমিক ও নাগরিক",
+"ex": [
+"The factory owners wanted a docile workforce.",
+"A docile public rarely demands accountability."
+],
+"bn": "নিরীহ-অনুগত জনগণ খুব কমই জবাবদিহি দাবি করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Docile",
+"শান্ত, সহজে বশ মানে",
+"animal, student, workforce"
+],
+[
+"Obedient",
+"আদেশ পালনকারী (ইতিবাচক)",
+"child, dog, servant"
+],
+[
+"Submissive",
+"নতি স্বীকার করে (দুর্বলতার ইঙ্গিত)",
+"attitude, behaviour"
+],
+[
+"Recalcitrant",
+"অবাধ্য, একগুঁয়ে (বিপরীত)",
+"child, member, prisoner"
+]
+],
+"ex": [
+[
+"The horse is docile and easy to ride.",
+"ঘোড়াটি শান্ত, চড়া সহজ।"
+],
+[
+"The recalcitrant prisoner refused to cooperate.",
+"অবাধ্য বন্দি সহযোগিতা করতে অস্বীকার করল।"
+]
+],
+"note": "Docile ↔ recalcitrant / unruly / defiant — বিসিএসে এই বিপরীত জোড়া এসেছে।"
+},
+"pat": {
+"rows": [
+[
+"docile + animal/person",
+"a docile dog"
+],
+[
+"become / remain docile",
+"The crowd remained docile."
+],
+[
+"docile and obedient",
+"docile and obedient children"
+]
+],
+"tip": "Adjective। Noun docility (দো-সি-লি-টি)। Adverb docilely (খুব কম ব্যবহৃত)।",
+"forms": [
+[
+"Adjective",
+"docile"
+],
+[
+"Noun",
+"docility"
+],
+[
+"উচ্চারণ",
+"ডো-সাইল (BrE) / ডা-সল (AmE)"
+]
+]
+},
+"fam": [
+[
+"docility",
+"noun",
+"বাধ্যতা, শান্ত স্বভাব",
+"The breed is known for its docility."
+]
+],
+"err": [
+[
+"The docile boy argued with every teacher.",
+"The defiant boy argued with every teacher.",
+"তর্ক করা মানে docile-এর উল্টো।"
+],
+[
+"He was docile to his parents.",
+"He was obedient to his parents.",
+"‘to someone’ গঠনে obedient স্বাভাবিক।"
+]
+],
+"acad": [
+[
+"Colonial education aimed to create a docile class of clerks.",
+"ঔপনিবেশিক শিক্ষার লক্ষ্য ছিল অনুগত কেরানি শ্রেণি তৈরি করা।"
+],
+[
+"Modern pedagogy encourages critical thinking rather than docile acceptance.",
+"আধুনিক শিক্ষাবিজ্ঞান অনুগত গ্রহণের বদলে সমালোচনামূলক চিন্তাকে উৎসাহিত করে।"
+],
+[
+"Domestic animals were bred over centuries to become docile.",
+"শতাব্দী ধরে প্রজননের মাধ্যমে গৃহপালিত প্রাণীকে শান্ত স্বভাবের করা হয়েছে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘docile’ is —",
+"o": [
+"obedient",
+"recalcitrant",
+"tame"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘docile’ is —",
+"o": [
+"submissive",
+"stubborn",
+"defiant"
+],
+"a": 0
+},
+{
+"q": "Sheep are _____ animals and easy to herd.",
+"o": [
+"docile",
+"boisterous",
+"inclement"
+],
+"a": 0
+}
+],
+"mem": "DOCile → DOCtor-এর সামনে শান্ত রোগী, যা বলেন তাই মানে। পোষা গরুর মতো নিরীহ।"
+},
+"w-dormant": {
+"core": {
+"en": "Not active now, but able to become active later — as if sleeping.",
+"bn": "অর্থাৎ, এখন নিষ্ক্রিয় বা ঘুমন্ত, কিন্তু মরে যায়নি — পরে আবার জেগে উঠতে পারে। ‘সুপ্ত’ শব্দটিই ঠিক অনুবাদ: ভেতরে শক্তি আছে, শুধু এখন প্রকাশ পাচ্ছে না।"
+},
+"ctx": [
+{
+"ic": "🌋",
+"t": "Volcanoes and nature",
+"tb": "আগ্নেয়গিরি ও প্রকৃতি",
+"ex": [
+"Mount Fuji is a dormant volcano.",
+"The volcano had lain dormant for centuries."
+],
+"bn": "আগ্নেয়গিরিটি শতাব্দীর পর শতাব্দী সুপ্ত অবস্থায় ছিল।"
+},
+{
+"ic": "🌱",
+"t": "Plants, seeds and animals",
+"tb": "উদ্ভিদ, বীজ ও প্রাণী",
+"ex": [
+"Seeds remain dormant until the rains come.",
+"Some animals stay dormant during winter."
+],
+"bn": "বৃষ্টি না আসা পর্যন্ত বীজ সুপ্ত থাকে।"
+},
+{
+"ic": "💡",
+"t": "Talents, feelings and plans",
+"tb": "প্রতিভা, অনুভূতি ও পরিকল্পনা",
+"ex": [
+"Her dormant talent for music was revived.",
+"The project lay dormant for years due to lack of funds."
+],
+"bn": "অর্থাভাবে প্রকল্পটি বছরের পর বছর থেমে ছিল।"
+},
+{
+"ic": "🏦",
+"t": "Accounts and diseases",
+"tb": "হিসাব ও রোগ",
+"ex": [
+"The bank closed all dormant accounts.",
+"The virus can stay dormant in the body for years."
+],
+"bn": "ভাইরাসটি শরীরে বছরের পর বছর সুপ্ত থাকতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Dormant",
+"সুপ্ত — পরে জাগতে পারে",
+"volcano, seed, talent"
+],
+[
+"Inactive",
+"নিষ্ক্রিয় (সাধারণ)",
+"member, account, lifestyle"
+],
+[
+"Latent",
+"লুকানো, এখনও প্রকাশ পায়নি",
+"ability, infection"
+],
+[
+"Extinct",
+"চিরতরে নিভে গেছে",
+"volcano, species"
+]
+],
+"ex": [
+[
+"A dormant volcano may erupt again.",
+"সুপ্ত আগ্নেয়গিরি আবার জেগে উঠতে পারে।"
+],
+[
+"An extinct volcano will never erupt.",
+"মৃত আগ্নেয়গিরি আর কখনো জাগবে না।"
+]
+],
+"note": "Dormant (সুপ্ত) ≠ extinct (বিলুপ্ত/মৃত)। বিপরীত শব্দ: active।"
+},
+"pat": {
+"rows": [
+[
+"lie / remain / stay dormant",
+"The issue lay dormant for years."
+],
+[
+"a dormant + volcano/seed/account",
+"a dormant account"
+],
+[
+"become dormant",
+"The bacteria become dormant in cold."
+]
+],
+"tip": "Adjective, তবে সাধারণত lie/remain/stay-এর পরে বসে। Noun: dormancy।",
+"forms": [
+[
+"Adjective",
+"dormant"
+],
+[
+"Noun",
+"dormancy"
+],
+[
+"উচ্চারণ",
+"ডর-মান্ট"
+]
+]
+},
+"fam": [
+[
+"dormancy",
+"noun",
+"সুপ্তাবস্থা",
+"Seeds break dormancy when conditions are right."
+]
+],
+"err": [
+[
+"The extinct volcano erupted last year.",
+"The dormant volcano erupted last year.",
+"যা জেগে উঠেছে তা extinct ছিল না।"
+],
+[
+"The plan was dormant by the manager.",
+"The manager let the plan lie dormant.",
+"dormant passive verb নয়।"
+]
+],
+"acad": [
+[
+"Many dormant industries could be revived with proper investment.",
+"যথাযথ বিনিয়োগে অনেক বন্ধ শিল্প আবার চালু করা যেতে পারে।"
+],
+[
+"Experts warn that the fault line beneath the region is not dead but dormant.",
+"বিশেষজ্ঞরা সতর্ক করেন যে অঞ্চলটির নিচের ফাটলরেখা মৃত নয়, সুপ্ত।"
+],
+[
+"Education can awaken the dormant potential of rural youth.",
+"শিক্ষা গ্রামীণ তরুণদের সুপ্ত সম্ভাবনাকে জাগিয়ে তুলতে পারে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘dormant’ is —",
+"o": [
+"active",
+"latent",
+"sleeping"
+],
+"a": 0
+},
+{
+"q": "The seeds lay _____ in the dry soil for months.",
+"o": [
+"dormant",
+"boisterous",
+"jovial"
+],
+"a": 0
+},
+{
+"q": "A volcano that will never erupt again is —",
+"o": [
+"dormant",
+"extinct",
+"active"
+],
+"a": 1
+}
+],
+"mem": "DORMant → DORMitory (ছাত্রাবাসের ঘুমঘর): ঘুমিয়ে আছে, মরেনি — সকালে জেগে উঠবে।"
+},
+"w-fright": {
+"core": {
+"en": "A sudden feeling of fear, usually short, caused by something unexpected.",
+"bn": "অর্থাৎ, হঠাৎ অপ্রত্যাশিত কিছুতে পাওয়া ভয় — ‘চমকে ওঠা’ ধরনের, যা সাধারণত দীর্ঘস্থায়ী নয়। দীর্ঘ ভয় বা দুশ্চিন্তা নয়; মুহূর্তের ধাক্কা।"
+},
+"ctx": [
+{
+"ic": "😱",
+"t": "Sudden shocks",
+"tb": "হঠাৎ চমক",
+"ex": [
+"You gave me a fright!",
+"She screamed in fright when the lights went out."
+],
+"bn": "বাতি নিভে যেতেই সে ভয়ে চিৎকার করে উঠল।"
+},
+{
+"ic": "🐕",
+"t": "Animals and dangers",
+"tb": "প্রাণী ও বিপদ",
+"ex": [
+"The horse took fright at the noise and bolted.",
+"The children ran away in fright from the barking dog."
+],
+"bn": "শব্দে ভয় পেয়ে ঘোড়াটি ছুটে পালাল।"
+},
+{
+"ic": "🎤",
+"t": "Stage fright",
+"tb": "মঞ্চভীতি",
+"ex": [
+"Many speakers suffer from stage fright.",
+"He overcame his stage fright after a few minutes."
+],
+"bn": "অনেক বক্তাই মঞ্চভীতিতে ভোগেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Fright",
+"হঠাৎ, অল্প সময়ের ভয়",
+"shock, noise, surprise"
+],
+[
+"Fear",
+"ভয় (সাধারণ, দীর্ঘস্থায়ীও হতে পারে)",
+"of death, of failure"
+],
+[
+"Terror",
+"চরম ভয়",
+"attack, war"
+],
+[
+"Panic",
+"আতঙ্কে বিবেক হারানো",
+"crowd, market"
+]
+],
+"ex": [
+[
+"I have a fear of heights.",
+"আমার উচ্চতাভীতি আছে।"
+],
+[
+"The explosion caused terror in the city.",
+"বিস্ফোরণে শহরে চরম আতঙ্ক ছড়াল।"
+]
+],
+"note": "Fright noun; ক্রিয়া frighten; বিশেষণ frightened (ভীত), frightening (ভীতিকর)।"
+},
+"pat": {
+"rows": [
+[
+"give someone a fright",
+"The mask gave me a fright."
+],
+[
+"get / have a fright",
+"I got a terrible fright."
+],
+[
+"in fright",
+"They fled in fright."
+],
+[
+"take fright (at)",
+"The deer took fright at our approach."
+],
+[
+"stage fright",
+"She has stage fright."
+]
+],
+"tip": "Fright noun; ‘frighten’ verb — ✗ It frighted me ✓ It frightened me।",
+"forms": [
+[
+"Noun",
+"fright"
+],
+[
+"Verb",
+"frighten"
+],
+[
+"Adjectives",
+"frightened / frightening / frightful"
+]
+]
+},
+"fam": [
+[
+"frighten",
+"verb",
+"ভয় দেখানো",
+"Don't frighten the baby."
+],
+[
+"frightened",
+"adjective",
+"ভীত",
+"She was frightened of the dark."
+],
+[
+"frightening",
+"adjective",
+"ভীতিকর",
+"It was a frightening experience."
+]
+],
+"err": [
+[
+"I was very fright.",
+"I was very frightened.",
+"বিশেষণ frightened।"
+],
+[
+"The movie was frightened.",
+"The movie was frightening.",
+"যে ভয় দেখায় → frightening; যে ভয় পায় → frightened।"
+]
+],
+"acad": [
+[
+"Sudden tremors sent residents running out of their homes in fright.",
+"হঠাৎ কম্পনে বাসিন্দারা ভয়ে ঘর ছেড়ে বেরিয়ে আসে।"
+],
+[
+"Stage fright can be reduced through regular practice and preparation.",
+"নিয়মিত অনুশীলন ও প্রস্তুতির মাধ্যমে মঞ্চভীতি কমানো যায়।"
+],
+[
+"The market took fright at the news of political unrest.",
+"রাজনৈতিক অস্থিরতার খবরে বাজার আতঙ্কিত হয়ে পড়ে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘fright’ is —",
+"o": [
+"terror",
+"courage",
+"apprehension"
+],
+"a": 1
+},
+{
+"q": "The sudden bang gave us a _____.",
+"o": [
+"fright",
+"frighten",
+"frightful"
+],
+"a": 0
+},
+{
+"q": "I was _____ by the snake.",
+"o": [
+"frightening",
+"frightened",
+"fright"
+],
+"a": 1
+}
+],
+"mem": "FRIGHT → ‘ফ্রাই’-এর গরম তেলে হঠাৎ পানির ছিটা — চমকে লাফিয়ে উঠলেন! মুহূর্তের ভয়।"
+},
+"w-hardly": {
+"core": {
+"en": "Almost not; only just; very little. It is a negative word even though it has no ‘not’.",
+"bn": "অর্থাৎ, ‘প্রায় না’ বা ‘কদাচিৎ’। শব্দটির ভেতরেই না-বাচক অর্থ আছে — তাই এর সাথে আরেকটি not বসালে ভুল (double negative)। ‘hard’ (কঠিন/কঠোরভাবে)-এর সাথে এর অর্থের কোনো মিল নেই — এটাই সবচেয়ে বড় ফাঁদ।"
+},
+"ctx": [
+{
+"ic": "🔢",
+"t": "Almost none / almost not",
+"tb": "প্রায় নেই/প্রায় না",
+"ex": [
+"I can hardly hear you.",
+"There was hardly any food left."
+],
+"bn": "প্রায় কোনো খাবারই অবশিষ্ট ছিল না।"
+},
+{
+"ic": "📅",
+"t": "Rarely",
+"tb": "কদাচিৎ",
+"ex": [
+"We hardly ever go to the cinema.",
+"He hardly visits his village these days."
+],
+"bn": "আমরা প্রায় কখনোই সিনেমায় যাই না।"
+},
+{
+"ic": "⏱️",
+"t": "Hardly … when (one event right after another)",
+"tb": "…না-হতেই…",
+"ex": [
+"Hardly had he reached home when it started raining.",
+"I had hardly sat down when the phone rang."
+],
+"bn": "সে বাড়ি পৌঁছাতে না পৌঁছাতেই বৃষ্টি শুরু হলো।"
+},
+{
+"ic": "🙄",
+"t": "Not reasonable",
+"tb": "মোটেই যুক্তিসংগত নয়",
+"ex": [
+"It is hardly surprising that he failed.",
+"This is hardly the time to joke."
+],
+"bn": "এখন মোটেই ঠাট্টার সময় নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Hardly",
+"প্রায় না (negative)",
+"hear, any, ever"
+],
+[
+"Hard",
+"কঠোরভাবে/পরিশ্রম করে",
+"work hard, try hard"
+],
+[
+"Scarcely",
+"প্রায় না (সমার্থক, আনুষ্ঠানিক)",
+"scarcely … when"
+],
+[
+"No sooner",
+"…মাত্রই (than দিয়ে)",
+"no sooner … than"
+]
+],
+"ex": [
+[
+"He works hard.",
+"সে কঠোর পরিশ্রম করে।"
+],
+[
+"He hardly works.",
+"সে প্রায় কাজই করে না।"
+]
+],
+"note": "Hardly/Scarcely … when; কিন্তু No sooner … than — ‘Hardly … than’ ভুল। পরীক্ষায় বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"hardly + verb",
+"I hardly know him."
+],
+[
+"can / could hardly + verb",
+"She could hardly walk."
+],
+[
+"hardly any / anyone / anything",
+"hardly anyone came"
+],
+[
+"hardly ever",
+"He hardly ever smiles."
+],
+[
+"Hardly + had + subject + V3 … when …",
+"Hardly had we started when the bell rang."
+]
+],
+"tip": "Hardly বাক্যের শুরুতে বসলে inversion হয়: Hardly had he… (✗ Hardly he had…)। Tag question ইতিবাচক হয়: He hardly works, does he?",
+"forms": [
+[
+"Adverb",
+"hardly"
+],
+[
+"Related",
+"scarcely, barely"
+],
+[
+"Not related",
+"hard (adj/adv)"
+]
+]
+},
+"err": [
+[
+"I can't hardly see.",
+"I can hardly see.",
+"hardly নিজেই negative — not লাগবে না।"
+],
+[
+"Hardly had he left than she arrived.",
+"Hardly had he left when she arrived.",
+"hardly-র সাথে when।"
+],
+[
+"He hardly works, doesn't he?",
+"He hardly works, does he?",
+"negative বাক্যে positive tag।"
+]
+],
+"acad": [
+[
+"It is hardly surprising that unplanned urbanisation has worsened traffic congestion.",
+"অপরিকল্পিত নগরায়ণে যানজট বেড়েছে — এতে অবাক হওয়ার কিছু নেই।"
+],
+[
+"Hardly had the policy been introduced when it faced criticism.",
+"নীতিটি চালু হতে না হতেই সমালোচনার মুখে পড়ে।"
+],
+[
+"Many rural women hardly have any access to formal banking.",
+"অনেক গ্রামীণ নারীর আনুষ্ঠানিক ব্যাংকিংয়ে প্রায় কোনো প্রবেশাধিকার নেই।"
+]
+],
+"test": [
+{
+"q": "Hardly had I reached the station _____ the train left.",
+"o": [
+"than",
+"when",
+"then"
+],
+"a": 1
+},
+{
+"q": "He hardly comes here, _____?",
+"o": [
+"doesn't he",
+"does he",
+"is he"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘hardly’ is —",
+"o": [
+"scarcely",
+"frequently",
+"fully"
+],
+"a": 0
+}
+],
+"mem": "Hardly ≠ hard! ভাবুন: ‘I hardly study’ বলা ছাত্রটি বই খোলেই না — কঠোর পরিশ্রমের ঠিক উল্টো।"
+},
+"w-inclement": {
+"core": {
+"en": "(Of weather) unpleasantly cold, wet or stormy. In old use, it also means harsh or merciless.",
+"bn": "অর্থাৎ, খারাপ আবহাওয়া — ঠান্ডা, বৃষ্টিভেজা, ঝোড়ো। আনুষ্ঠানিক শব্দ; দৈনন্দিন কথায় ‘bad weather’ বলা হয়, কিন্তু নোটিশ, সংবাদ বা রচনায় ‘inclement weather’ খুব চলে। প্রাচীন অর্থে ‘নির্দয়’ (in + clement = দয়াহীন)।"
+},
+"ctx": [
+{
+"ic": "⛈️",
+"t": "Weather notices and news",
+"tb": "আবহাওয়ার নোটিশ ও সংবাদ",
+"ex": [
+"Flights were cancelled due to inclement weather.",
+"The match was postponed because of inclement weather."
+],
+"bn": "খারাপ আবহাওয়ার কারণে ফ্লাইট বাতিল করা হয়।"
+},
+{
+"ic": "🎒",
+"t": "Planning and travel",
+"tb": "পরিকল্পনা ও ভ্রমণ",
+"ex": [
+"In case of inclement weather, the ceremony will be held indoors.",
+"Carry warm clothes in inclement conditions."
+],
+"bn": "আবহাওয়া খারাপ হলে অনুষ্ঠানটি ঘরের ভেতরে হবে।"
+},
+{
+"ic": "📜",
+"t": "Old use — harsh, unkind",
+"tb": "প্রাচীন — নির্মম",
+"ex": [
+"The inclement judge showed no pity.",
+"(This meaning is rare today.)"
+],
+"bn": "নির্দয় বিচারক কোনো করুণা দেখালেন না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Inclement",
+"খারাপ (আবহাওয়া) — আনুষ্ঠানিক",
+"weather, conditions"
+],
+[
+"Stormy",
+"ঝোড়ো",
+"sea, night, weather"
+],
+[
+"Harsh",
+"কঠোর, রূঢ়",
+"winter, climate, words"
+],
+[
+"Clement / Fine",
+"মনোরম (বিপরীত)",
+"weather, day"
+]
+],
+"ex": [
+[
+"We had fine weather throughout the trip.",
+"পুরো সফরে আবহাওয়া ভালো ছিল।"
+],
+[
+"The winter was harsh this year.",
+"এ বছর শীত কঠোর ছিল।"
+]
+],
+"note": "Inclement প্রায় সবসময় weather-এর সাথে — ‘an inclement person’ আধুনিক ইংরেজিতে প্রায় শোনা যায় না।"
+},
+"pat": {
+"rows": [
+[
+"inclement weather",
+"due to inclement weather"
+],
+[
+"in inclement conditions",
+"work in inclement conditions"
+],
+[
+"in case of inclement weather",
+"in case of inclement weather, …"
+]
+],
+"tip": "Adjective; উচ্চারণ ‘ইন-ক্লে-মান্ট’। বিপরীত clement (মৃদু, মনোরম) — clemency (ক্ষমা, দয়া) শব্দের সাথে সম্পর্কিত।",
+"forms": [
+[
+"Adjective",
+"inclement"
+],
+[
+"Noun",
+"inclemency"
+],
+[
+"Opposite",
+"clement"
+]
+]
+},
+"fam": [
+[
+"inclemency",
+"noun",
+"দুর্যোগপূর্ণ অবস্থা",
+"The inclemency of the season delayed construction."
+],
+[
+"clemency",
+"noun",
+"ক্ষমা, দয়া",
+"The prisoner asked the President for clemency."
+]
+],
+"err": [
+[
+"The weather is inclement and sunny.",
+"The weather is inclement and stormy.",
+"inclement মানে খারাপ — sunny-র সাথে বিরোধ।"
+],
+[
+"Due to inclement, school is closed.",
+"Due to inclement weather, school is closed.",
+"inclement adjective — noun লাগবে।"
+]
+],
+"acad": [
+[
+"Inclement weather frequently disrupts river transport in the monsoon.",
+"বর্ষায় খারাপ আবহাওয়া প্রায়ই নৌ-যোগাযোগ ব্যাহত করে।"
+],
+[
+"Fishermen are advised not to venture into the sea during inclement weather.",
+"দুর্যোগপূর্ণ আবহাওয়ায় জেলেদের সমুদ্রে না যেতে পরামর্শ দেওয়া হয়।"
+],
+[
+"Construction workers often have to work in inclement conditions without protection.",
+"নির্মাণশ্রমিকদের প্রায়ই সুরক্ষা ছাড়াই খারাপ আবহাওয়ায় কাজ করতে হয়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘inclement’ is —",
+"o": [
+"stormy",
+"clement",
+"harsh"
+],
+"a": 1
+},
+{
+"q": "The flight was delayed due to _____ weather.",
+"o": [
+"inclement",
+"jovial",
+"amicable"
+],
+"a": 0
+},
+{
+"q": "‘Inclement’ is mostly used with —",
+"o": [
+"weather",
+"friendship",
+"food"
+],
+"a": 0
+}
+],
+"mem": "IN-CLEMENT = দয়া (clemency) নেই → আকাশও নির্দয়: ঝড়বৃষ্টিতে বিমানবন্দরে ‘Cancelled’ বোর্ড।"
+},
+"w-intimidate": {
+"core": {
+"en": "To frighten or threaten someone so that they do what you want or stop doing something.",
+"bn": "অর্থাৎ, ভয় দেখিয়ে বা হুমকি দিয়ে কাউকে দমিয়ে রাখা বা বাধ্য করা। শুধু ভয় পাওয়ানো নয় — উদ্দেশ্য থাকে কারও আচরণ নিয়ন্ত্রণ করা। আবার passive-এ (be intimidated) মানে ‘কোনো কিছুর সামনে নিজেকে ছোট বা ভীত মনে করা’।"
+},
+"ctx": [
+{
+"ic": "🗳️",
+"t": "Politics and elections",
+"tb": "রাজনীতি ও নির্বাচন",
+"ex": [
+"Armed men tried to intimidate voters.",
+"Journalists must not be intimidated into silence."
+],
+"bn": "সশস্ত্র লোকেরা ভোটারদের ভয় দেখানোর চেষ্টা করেছিল।"
+},
+{
+"ic": "⚖️",
+"t": "Law and witnesses",
+"tb": "আইন ও সাক্ষী",
+"ex": [
+"He was charged with intimidating a witness.",
+"The gang intimidated shopkeepers into paying money."
+],
+"bn": "চক্রটি ভয় দেখিয়ে দোকানদারদের কাছ থেকে টাকা আদায় করত।"
+},
+{
+"ic": "🏫",
+"t": "Feeling overwhelmed (passive)",
+"tb": "ঘাবড়ে যাওয়া",
+"ex": [
+"New students are often intimidated by the large campus.",
+"Don't be intimidated by difficult questions."
+],
+"bn": "কঠিন প্রশ্ন দেখে ঘাবড়ে যেও না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Intimidate",
+"ভয় দেখিয়ে দমানো/বাধ্য করা",
+"voters, witness, rival"
+],
+[
+"Frighten",
+"ভয় পাওয়ানো (সাধারণ)",
+"child, animal"
+],
+[
+"Threaten",
+"হুমকি দেওয়া",
+"to do something, with violence"
+],
+[
+"Bully",
+"দুর্বলকে বারবার উৎপীড়ন",
+"classmate, colleague"
+],
+[
+"Encourage",
+"উৎসাহ দেওয়া (বিপরীত)",
+"students, investment"
+]
+],
+"ex": [
+[
+"The noise frightened the baby.",
+"শব্দে শিশুটি ভয় পেল।"
+],
+[
+"He threatened to call the police.",
+"সে পুলিশ ডাকার হুমকি দিল।"
+]
+],
+"note": "Intimidate-এ ‘উদ্দেশ্যমূলক চাপ’ থাকে; frighten-এ শুধু ভয়।"
+},
+"pat": {
+"rows": [
+[
+"intimidate + person",
+"They intimidated the witness."
+],
+[
+"intimidate + person + into + V-ing",
+"intimidated him into signing"
+],
+[
+"be intimidated by + noun",
+"She was intimidated by the crowd."
+],
+[
+"an intimidating + noun",
+"an intimidating opponent"
+]
+],
+"tip": "Transitive verb। ‘into + V-ing’ = ভয় দেখিয়ে কিছু করানো। Adjective: intimidating (ভীতিকর), intimidated (ভীত)।",
+"forms": [
+[
+"Present",
+"intimidate / intimidates"
+],
+[
+"Past / V3",
+"intimidated"
+],
+[
+"-ing",
+"intimidating"
+],
+[
+"Noun",
+"intimidation"
+]
+]
+},
+"fam": [
+[
+"intimidation",
+"noun",
+"ভীতিপ্রদর্শন",
+"Voter intimidation is a crime."
+],
+[
+"intimidating",
+"adjective",
+"ভীতিকর",
+"The interview board looked intimidating."
+]
+],
+"err": [
+[
+"They intimidated him to sign.",
+"They intimidated him into signing.",
+"intimidate … into + V-ing।"
+],
+[
+"I was intimidated from the crowd.",
+"I was intimidated by the crowd.",
+"passive-এ by।"
+]
+],
+"acad": [
+[
+"Free elections are impossible if voters are intimidated at polling centres.",
+"ভোটকেন্দ্রে ভোটারদের ভয় দেখানো হলে অবাধ নির্বাচন অসম্ভব।"
+],
+[
+"Laws must protect whistle-blowers from being intimidated.",
+"হুইসেলব্লোয়ারদের ভীতিপ্রদর্শন থেকে রক্ষা করতে আইন থাকতে হবে।"
+],
+[
+"Many first-generation learners feel intimidated by English-medium instruction.",
+"অনেক প্রথম প্রজন্মের শিক্ষার্থী ইংরেজি মাধ্যমের পাঠদানে ঘাবড়ে যায়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘intimidate’ is —",
+"o": [
+"threaten",
+"encourage",
+"bully"
+],
+"a": 1
+},
+{
+"q": "The gang intimidated the trader _____ paying them.",
+"o": [
+"to",
+"into",
+"for"
+],
+"a": 1
+},
+{
+"q": "The noun form of ‘intimidate’ is —",
+"o": [
+"intimidation",
+"intimidance",
+"intimidity"
+],
+"a": 0
+}
+],
+"mem": "IN-TIMID-ate → কাউকে TIMID (ভীতু) বানিয়ে দেওয়া: গুন্ডা দোকানের সামনে লাঠি ঠুকছে।"
+},
+"w-jovial": {
+"core": {
+"en": "Cheerful, friendly and full of good humour — the kind of person who makes others laugh.",
+"bn": "অর্থাৎ, হাসিখুশি, আমুদে ও মিশুক — যার উপস্থিতিতে পরিবেশ হালকা হয়ে যায়। সাধারণত মানুষ (বিশেষ করে মোটাসোটা, প্রাণখোলা বয়স্ক মানুষের ছবি মাথায় আসে), তাদের হাসি বা মেজাজ বোঝাতে।"
+},
+"ctx": [
+{
+"ic": "😄",
+"t": "People and personality",
+"tb": "মানুষ ও স্বভাব",
+"ex": [
+"Our uncle is a jovial man who loves telling stories.",
+"The jovial shopkeeper greeted everyone with a smile."
+],
+"bn": "আমাদের মামা একজন আমুদে মানুষ, গল্প বলতে ভালোবাসেন।"
+},
+{
+"ic": "🍽️",
+"t": "Mood and atmosphere",
+"tb": "মেজাজ ও পরিবেশ",
+"ex": [
+"The dinner was held in a jovial atmosphere.",
+"He was in a jovial mood after the victory."
+],
+"bn": "বিজয়ের পর তিনি বেশ হাসিখুশি মেজাজে ছিলেন।"
+},
+{
+"ic": "🤝",
+"t": "Manner and tone",
+"tb": "আচরণ ও স্বর",
+"ex": [
+"He spoke in a jovial tone.",
+"Her jovial manner put the nervous candidates at ease."
+],
+"bn": "তাঁর হাসিখুশি আচরণ নার্ভাস প্রার্থীদের স্বস্তি দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Jovial",
+"হাসিখুশি, আমুদে, মিশুক",
+"man, mood, host"
+],
+[
+"Jolly",
+"প্রাণচঞ্চল, আনন্দে ভরা",
+"fellow, time"
+],
+[
+"Cheerful",
+"প্রফুল্ল",
+"person, room, colour"
+],
+[
+"Morose / Sullen",
+"গোমড়ামুখো (বিপরীত)",
+"expression, teenager"
+]
+],
+"ex": [
+[
+"He seemed morose and silent.",
+"তাকে বিষণ্ণ ও চুপচাপ দেখাচ্ছিল।"
+],
+[
+"We had a jolly time at the picnic.",
+"পিকনিকে দারুণ আনন্দ করলাম।"
+]
+],
+"note": "Jovial-এর বিপরীত হিসেবে morose, sullen, gloomy পরীক্ষায় বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"a jovial + person",
+"a jovial host"
+],
+[
+"in a jovial mood",
+"in a jovial mood"
+],
+[
+"a jovial + atmosphere/manner/tone",
+"a jovial atmosphere"
+]
+],
+"tip": "Adjective। Adverb jovially, noun joviality। উচ্চারণ ‘জো-ভি-য়াল’।",
+"forms": [
+[
+"Adjective",
+"jovial"
+],
+[
+"Adverb",
+"jovially"
+],
+[
+"Noun",
+"joviality"
+]
+]
+},
+"fam": [
+[
+"jovially",
+"adverb",
+"হাসিখুশিভাবে",
+"He laughed jovially."
+],
+[
+"joviality",
+"noun",
+"প্রফুল্লতা",
+"His joviality made him popular."
+]
+],
+"err": [
+[
+"He is very jovial and never smiles.",
+"He is very morose and never smiles.",
+"jovial মানে হাসিখুশি।"
+],
+[
+"She greeted us jovial.",
+"She greeted us jovially.",
+"verb-এর পরে adverb।"
+]
+],
+"acad": [
+[
+"A jovial teacher can make even difficult subjects enjoyable.",
+"একজন হাসিখুশি শিক্ষক কঠিন বিষয়কেও উপভোগ্য করে তুলতে পারেন।"
+],
+[
+"The negotiations, which began in a jovial atmosphere, soon turned tense.",
+"হাসিখুশি পরিবেশে শুরু হওয়া আলোচনা শিগগিরই উত্তপ্ত হয়ে ওঠে।"
+],
+[
+"Behind his jovial exterior lay a sharp and calculating mind.",
+"তাঁর হাসিখুশি বাহ্যিক রূপের আড়ালে ছিল তীক্ষ্ণ ও হিসেবি মন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘jovial’ is —",
+"o": [
+"merry",
+"sullen",
+"gloomy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘jovial’ is —",
+"o": [
+"jolly",
+"morose",
+"cheerful"
+],
+"a": 1
+},
+{
+"q": "Grandfather was in a _____ mood at the wedding.",
+"o": [
+"jovial",
+"terse",
+"recalcitrant"
+],
+"a": 0
+}
+],
+"mem": "JOVIAL ← JOVE (রোমান দেবতা জুপিটার) — জ্যোতিষে জুপিটারের প্রভাবে মানুষ হাসিখুশি হয়। ভাবুন: ভুঁড়িওয়ালা হাসিখুশি মামা।"
+},
+"w-loquacious": {
+"core": {
+"en": "Talking a lot, often more than is necessary.",
+"bn": "অর্থাৎ, বাচাল — খুব বেশি কথা বলে, প্রায়ই প্রয়োজনের চেয়ে বেশি। আনুষ্ঠানিক শব্দ; talkative-এর ভারী রূপ। কখনো প্রশংসা (সহজে মেশে), কখনো বিরক্তির ইঙ্গিত।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Personality",
+"tb": "স্বভাব",
+"ex": [
+"My loquacious neighbour talks for hours.",
+"He becomes loquacious after a cup of tea."
+],
+"bn": "আমার বাচাল প্রতিবেশী ঘণ্টার পর ঘণ্টা কথা বলেন।"
+},
+{
+"ic": "🚕",
+"t": "Everyday situations",
+"tb": "দৈনন্দিন পরিস্থিতি",
+"ex": [
+"The loquacious taxi driver told us his whole life story.",
+"Loquacious guests can make a party lively."
+],
+"bn": "বাচাল ট্যাক্সিচালক আমাদের তাঁর পুরো জীবনের গল্প শোনালেন।"
+},
+{
+"ic": "✍️",
+"t": "Writing and speech style",
+"tb": "লেখা ও বক্তৃতার ধরন",
+"ex": [
+"The report was loquacious but said little.",
+"A loquacious speaker may lose the audience."
+],
+"bn": "প্রতিবেদনটি দীর্ঘ কিন্তু সারবস্তু কম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Loquacious",
+"বাচাল (আনুষ্ঠানিক)",
+"person, guest, speaker"
+],
+[
+"Talkative",
+"কথা বেশি বলে (সাধারণ)",
+"child, friend"
+],
+[
+"Garrulous",
+"অপ্রয়োজনীয় বকবক করে (নেতিবাচক)",
+"old man, neighbour"
+],
+[
+"Taciturn / Reticent",
+"স্বল্পভাষী, চাপা (বিপরীত)",
+"person, nature"
+]
+],
+"ex": [
+[
+"He is taciturn and rarely speaks.",
+"সে স্বল্পভাষী, কদাচিৎ কথা বলে।"
+],
+[
+"The garrulous old man repeated the same story.",
+"বকবকে বৃদ্ধ একই গল্প বারবার বললেন।"
+]
+],
+"note": "বিপরীত শব্দ হিসেবে taciturn আর reticent বিসিএস ও ব্যাংক পরীক্ষায় সবচেয়ে বেশি আসে।"
+},
+"pat": {
+"rows": [
+[
+"a loquacious + person",
+"a loquacious host"
+],
+[
+"become / grow loquacious",
+"He grew loquacious at the party."
+],
+[
+"loquacious about + topic",
+"loquacious about politics"
+]
+],
+"tip": "Adjective; উচ্চারণ ‘লো-কোয়ে-শাস’। Noun: loquacity বা loquaciousness।",
+"forms": [
+[
+"Adjective",
+"loquacious"
+],
+[
+"Noun",
+"loquacity / loquaciousness"
+],
+[
+"Adverb",
+"loquaciously"
+]
+]
+},
+"fam": [
+[
+"loquacity",
+"noun",
+"বাচালতা",
+"His loquacity bored the audience."
+]
+],
+"err": [
+[
+"She is loquacious; she hardly speaks.",
+"She is taciturn; she hardly speaks.",
+"কম কথা বলা = taciturn।"
+],
+[
+"He is very loquacity.",
+"He is very loquacious.",
+"বিশেষণ লাগবে।"
+]
+],
+"acad": [
+[
+"A good interviewer allows even reticent guests to become loquacious.",
+"একজন ভালো সাক্ষাৎকারগ্রহীতা স্বল্পভাষী অতিথিকেও মুখর করে তোলেন।"
+],
+[
+"Loquacious answers in a viva often hide a lack of real understanding.",
+"ভাইভায় দীর্ঘ বাচাল উত্তর প্রায়ই প্রকৃত বোঝাপড়ার অভাব ঢেকে রাখে।"
+],
+[
+"Social media rewards loquacious opinions more than careful analysis.",
+"সামাজিক মাধ্যম সতর্ক বিশ্লেষণের চেয়ে বাচাল মতামতকে বেশি পুরস্কৃত করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘loquacious’ is —",
+"o": [
+"garrulous",
+"taciturn",
+"voluble"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘loquacious’ is —",
+"o": [
+"talkative",
+"reticent",
+"silent"
+],
+"a": 0
+},
+{
+"q": "The _____ barber talked non-stop while cutting my hair.",
+"o": [
+"loquacious",
+"taciturn",
+"docile"
+],
+"a": 0
+}
+],
+"mem": "LOQU = কথা বলা (eloquent, colloquial)। Loquacious → ‘লো, কোয়েশ্চেন!’ বলে থামতেই চায় না এমন বকবকে লোক।"
+},
+"w-magnanimous": {
+"core": {
+"en": "Generous and kind, especially towards a rival or someone who has hurt you, or after you have won.",
+"bn": "অর্থাৎ, মহানুভব ও উদার — বিশেষ করে প্রতিপক্ষ বা ক্ষতিকারীকে ক্ষমা করা, কিংবা জয়ের পর পরাজিতের প্রতি সদয় আচরণ করা। শুধু টাকা দান করা (generous) নয় — মনের বড়ত্ব।"
+},
+"ctx": [
+{
+"ic": "🏆",
+"t": "In victory",
+"tb": "জয়ের পর",
+"ex": [
+"The champion was magnanimous in victory.",
+"He made a magnanimous speech praising his opponent."
+],
+"bn": "চ্যাম্পিয়ন জয়ের পর প্রতিপক্ষের প্রতি উদারতা দেখালেন।"
+},
+{
+"ic": "🕊️",
+"t": "Forgiveness",
+"tb": "ক্ষমা",
+"ex": [
+"It was magnanimous of her to forgive him.",
+"The king's magnanimous pardon freed the rebels."
+],
+"bn": "তাকে ক্ষমা করা তাঁর মহানুভবতার পরিচয়।"
+},
+{
+"ic": "🎁",
+"t": "Generous gestures",
+"tb": "উদার পদক্ষেপ",
+"ex": [
+"The company made a magnanimous offer to the flood victims.",
+"His magnanimous nature won him many friends."
+],
+"bn": "তাঁর উদার স্বভাব তাঁকে অনেক বন্ধু এনে দিয়েছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Magnanimous",
+"প্রতিপক্ষকেও ক্ষমা করার মতো মহানুভব",
+"leader, gesture, winner"
+],
+[
+"Generous",
+"দানশীল, উদার (টাকা/সময়)",
+"donor, gift, offer"
+],
+[
+"Benevolent",
+"পরোপকারী",
+"ruler, society"
+],
+[
+"Petty / Mean",
+"সংকীর্ণমনা (বিপরীত)",
+"person, quarrel"
+]
+],
+"ex": [
+[
+"She is generous with her money.",
+"তিনি টাকাপয়সায় উদার।"
+],
+[
+"Don't be petty about small mistakes.",
+"ছোট ভুল নিয়ে সংকীর্ণমনা হয়ো না।"
+]
+],
+"note": "Magnanimous-এর বিপরীতে petty / mean / selfish — পরীক্ষায় এগুলোই আসে।"
+},
+"pat": {
+"rows": [
+[
+"magnanimous in victory/defeat",
+"magnanimous in victory"
+],
+[
+"it is magnanimous of + person + to + verb",
+"It was magnanimous of you to apologise."
+],
+[
+"a magnanimous + gesture/act/offer",
+"a magnanimous gesture"
+],
+[
+"magnanimous towards + person",
+"magnanimous towards his enemies"
+]
+],
+"tip": "Adjective। ‘It is magnanimous of someone to…’ গঠনে of বসে (✗ for)। Noun: magnanimity।",
+"forms": [
+[
+"Adjective",
+"magnanimous"
+],
+[
+"Noun",
+"magnanimity"
+],
+[
+"Adverb",
+"magnanimously"
+]
+]
+},
+"fam": [
+[
+"magnanimity",
+"noun",
+"মহানুভবতা",
+"Nelson Mandela showed great magnanimity towards his former jailers."
+],
+[
+"magnanimously",
+"adverb",
+"উদারভাবে",
+"He magnanimously accepted the apology."
+]
+],
+"err": [
+[
+"It was magnanimous for him to forgive.",
+"It was magnanimous of him to forgive.",
+"গুণ বোঝাতে of।"
+],
+[
+"He is magnanimous; he never forgives anyone.",
+"He is petty; he never forgives anyone.",
+"ক্ষমা না করা মহানুভবতার বিপরীত।"
+]
+],
+"acad": [
+[
+"A magnanimous leader unites a nation after a bitter election.",
+"তিক্ত নির্বাচনের পর একজন মহানুভব নেতা জাতিকে ঐক্যবদ্ধ করেন।"
+],
+[
+"Mandela's magnanimity towards his oppressors prevented a civil war.",
+"নিপীড়কদের প্রতি ম্যান্ডেলার মহানুভবতা গৃহযুদ্ধ ঠেকিয়েছিল।"
+],
+[
+"Developed nations should take a magnanimous approach to climate finance.",
+"জলবায়ু অর্থায়নে উন্নত দেশগুলোর উদার দৃষ্টিভঙ্গি গ্রহণ করা উচিত।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘magnanimous’ is —",
+"o": [
+"noble",
+"petty",
+"generous"
+],
+"a": 1
+},
+{
+"q": "It was magnanimous _____ him to forgive his enemies.",
+"o": [
+"for",
+"of",
+"to"
+],
+"a": 1
+},
+{
+"q": "The noun form of ‘magnanimous’ is —",
+"o": [
+"magnanimity",
+"magnanimousness only",
+"magnitude"
+],
+"a": 0
+}
+],
+"mem": "MAGNA (বড়) + ANIMUS (মন) = বড় মন। খেলা জিতে হেরে যাওয়া প্রতিপক্ষকে জড়িয়ে ধরা অধিনায়ককে ভাবুন।"
+},
+"w-panic": {
+"core": {
+"en": "A sudden, very strong fear that stops you from thinking clearly and makes you act without control. It can be a noun or a verb.",
+"bn": "অর্থাৎ, হঠাৎ তীব্র আতঙ্ক, যাতে মানুষ বিবেক-বুদ্ধি হারিয়ে অস্থির আচরণ করে। noun (আতঙ্ক) ও verb (আতঙ্কিত হওয়া) — দুই রূপেই চলে। Fright মুহূর্তের চমক; panic হলো সেই ভয়ে নিয়ন্ত্রণ হারানো।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Emergencies",
+"tb": "জরুরি অবস্থা",
+"ex": [
+"Panic spread through the building when the fire alarm rang.",
+"Don't panic — walk slowly to the exit."
+],
+"bn": "আতঙ্কিত হবেন না — ধীরে ধীরে বের হওয়ার পথে হাঁটুন।"
+},
+{
+"ic": "📉",
+"t": "Markets and the public",
+"tb": "বাজার ও জনসাধারণ",
+"ex": [
+"Rumours caused panic buying of salt.",
+"The news triggered panic in the share market."
+],
+"bn": "গুজবে মানুষ আতঙ্কে লবণ কিনতে হুড়োহুড়ি করল।"
+},
+{
+"ic": "📝",
+"t": "Personal stress",
+"tb": "ব্যক্তিগত চাপ",
+"ex": [
+"I panicked when I saw the first question.",
+"She was in a panic about the deadline."
+],
+"bn": "প্রথম প্রশ্ন দেখেই আমি ঘাবড়ে গিয়েছিলাম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Panic",
+"নিয়ন্ত্রণ হারানো আতঙ্ক",
+"crowd, market, buying"
+],
+[
+"Fright",
+"হঠাৎ চমকানো ভয়",
+"noise, shock"
+],
+[
+"Alarm",
+"বিপদের আশঙ্কায় উদ্বেগ",
+"cause for alarm"
+],
+[
+"Composure / Calm",
+"স্থিরতা (বিপরীত)",
+"keep one's composure"
+]
+],
+"ex": [
+[
+"There is no cause for alarm.",
+"উদ্বেগের কোনো কারণ নেই।"
+],
+[
+"She kept her composure under pressure.",
+"চাপের মধ্যেও সে স্থির রইল।"
+]
+],
+"note": "Verb রূপে বানান খেয়াল: panic → panicked → panicking (k যোগ হয়)।"
+},
+"pat": {
+"rows": [
+[
+"(noun) in a panic",
+"He left in a panic."
+],
+[
+"cause / spread / trigger panic",
+"The rumour spread panic."
+],
+[
+"panic buying / selling",
+"panic buying of fuel"
+],
+[
+"(verb) panic (intransitive)",
+"Don't panic!"
+],
+[
+"panic about / over + noun",
+"They panicked about the exam."
+]
+],
+"tip": "Verb হিসেবে প্রায় সবসময় intransitive (object ছাড়া)। Past: panicked, -ing: panicking — বানানে k অবশ্যই।",
+"forms": [
+[
+"Present",
+"panic / panics"
+],
+[
+"Past / V3",
+"panicked"
+],
+[
+"-ing",
+"panicking"
+],
+[
+"Adjective",
+"panicky"
+]
+]
+},
+"fam": [
+[
+"panicky",
+"adjective",
+"আতঙ্কিত, ঘাবড়ে যাওয়া",
+"She gave a panicky laugh."
+],
+[
+"panic-stricken",
+"adjective",
+"আতঙ্কগ্রস্ত",
+"Panic-stricken passengers jumped into the water."
+]
+],
+"err": [
+[
+"He paniced and ran.",
+"He panicked and ran.",
+"বানানে k: panicked।"
+],
+[
+"Don't be panic.",
+"Don't panic. / Don't be panicky.",
+"panic নিজেই verb।"
+]
+],
+"acad": [
+[
+"Accurate information is the best weapon against public panic during a pandemic.",
+"মহামারির সময় জনআতঙ্কের বিরুদ্ধে সঠিক তথ্যই সবচেয়ে বড় অস্ত্র।"
+],
+[
+"Panic buying created an artificial shortage of essential goods.",
+"আতঙ্কে কেনাকাটা নিত্যপণ্যের কৃত্রিম সংকট তৈরি করেছিল।"
+],
+[
+"Regular fire drills prevent panic in real emergencies.",
+"নিয়মিত অগ্নি-মহড়া প্রকৃত জরুরি অবস্থায় আতঙ্ক ঠেকায়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘panic’ is —",
+"o": [
+"terror",
+"composure",
+"alarm"
+],
+"a": 1
+},
+{
+"q": "The passengers _____ when the boat started sinking.",
+"o": [
+"paniced",
+"panicked",
+"panicing"
+],
+"a": 1
+},
+{
+"q": "Rumours led to _____ buying of rice.",
+"o": [
+"panic",
+"panicky",
+"panicked"
+],
+"a": 0
+}
+],
+"mem": "PANIC ← গ্রিক দেবতা PAN, যার হঠাৎ চিৎকারে বনের পশুরা দিগ্‌বিদিক ছুটত। আগুন লাগা ভবনে সিঁড়িতে হুড়োহুড়ি — panic!"
+},
+"w-panoramic": {
+"core": {
+"en": "Showing or giving a very wide view of a large area — as if you can see everything around you.",
+"bn": "অর্থাৎ, চারপাশের বিস্তীর্ণ এলাকা এক নজরে দেখা যায় এমন — বিস্তৃত দৃশ্যপূর্ণ। রূপকভাবে কোনো বিষয়ের সামগ্রিক চিত্র (a panoramic view of history) বোঝাতেও বসে।"
+},
+"ctx": [
+{
+"ic": "🏔️",
+"t": "Views and places",
+"tb": "দৃশ্য ও স্থান",
+"ex": [
+"The hilltop offers a panoramic view of the valley.",
+"The hotel restaurant has panoramic windows."
+],
+"bn": "পাহাড়চূড়া থেকে পুরো উপত্যকার বিস্তৃত দৃশ্য দেখা যায়।"
+},
+{
+"ic": "📷",
+"t": "Photography",
+"tb": "ফটোগ্রাফি",
+"ex": [
+"He took a panoramic photo of the city skyline.",
+"Most phones now have a panoramic mode."
+],
+"bn": "সে শহরের আকাশরেখার একটি প্যানোরামিক ছবি তুলল।"
+},
+{
+"ic": "📚",
+"t": "Overall picture (figurative)",
+"tb": "সামগ্রিক চিত্র (রূপক)",
+"ex": [
+"The book gives a panoramic view of Bengal's history.",
+"The report offers a panoramic survey of the economy."
+],
+"bn": "বইটি বাংলার ইতিহাসের একটি সামগ্রিক চিত্র তুলে ধরে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Panoramic",
+"চারপাশজুড়ে বিস্তৃত দৃশ্য",
+"view, photo, window"
+],
+[
+"Scenic",
+"প্রাকৃতিক সৌন্দর্যপূর্ণ",
+"route, spot, drive"
+],
+[
+"Sweeping",
+"বিশাল এলাকাজুড়ে",
+"view, changes, statement"
+],
+[
+"Narrow / Limited",
+"সীমিত (বিপরীত)",
+"view, scope"
+]
+],
+"ex": [
+[
+"We took the scenic route along the river.",
+"আমরা নদীর পাশের মনোরম পথ ধরলাম।"
+],
+[
+"The window gave only a narrow view of the street.",
+"জানালা দিয়ে রাস্তার সামান্য অংশই দেখা যেত।"
+]
+],
+"note": "Panoramic মূলত ‘কতটা বিস্তৃত দেখা যায়’; scenic মূলত ‘কতটা সুন্দর’।"
+},
+"pat": {
+"rows": [
+[
+"a panoramic view of + place",
+"a panoramic view of the sea"
+],
+[
+"panoramic + photo/window/terrace",
+"a panoramic terrace"
+],
+[
+"offer / give / enjoy a panoramic view",
+"Visitors enjoy a panoramic view."
+]
+],
+"tip": "Adjective; noun panorama (বিস্তৃত দৃশ্য)। উচ্চারণ ‘প্যা-না-র্যা-মিক’।",
+"forms": [
+[
+"Adjective",
+"panoramic"
+],
+[
+"Noun",
+"panorama"
+],
+[
+"Adverb",
+"panoramically"
+]
+]
+},
+"fam": [
+[
+"panorama",
+"noun",
+"বিস্তীর্ণ দৃশ্য; সামগ্রিক চিত্র",
+"From the tower we saw a breathtaking panorama of Dhaka."
+]
+],
+"err": [
+[
+"A panoramic view on the river.",
+"A panoramic view of the river.",
+"view of + স্থান।"
+],
+[
+"The room had a panorama window.",
+"The room had a panoramic window.",
+"noun-এর আগে বিশেষণ panoramic।"
+]
+],
+"acad": [
+[
+"The newly built observation tower offers a panoramic view of the Sundarbans.",
+"নবনির্মিত পর্যবেক্ষণ টাওয়ার থেকে সুন্দরবনের বিস্তৃত দৃশ্য দেখা যায়।"
+],
+[
+"The museum presents a panoramic account of the Liberation War.",
+"জাদুঘরটি মুক্তিযুদ্ধের একটি সামগ্রিক চিত্র তুলে ধরে।"
+],
+[
+"Satellite imagery provides a panoramic picture of deforestation.",
+"স্যাটেলাইট চিত্র বন উজাড়ের একটি বিস্তৃত চিত্র তুলে ধরে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘panoramic’ is —",
+"o": [
+"sweeping",
+"narrow",
+"scenic"
+],
+"a": 1
+},
+{
+"q": "The tower gives a panoramic view _____ the city.",
+"o": [
+"of",
+"on",
+"at"
+],
+"a": 0
+},
+{
+"q": "The noun related to ‘panoramic’ is —",
+"o": [
+"panorama",
+"panic",
+"pantry"
+],
+"a": 0
+}
+],
+"mem": "PAN (সব) + HORAMA (দেখা) = সব দেখা। মোবাইলে ঘুরিয়ে ঘুরিয়ে তোলা লম্বা ‘Pano’ ছবিটা মনে করুন।"
+},
+"w-plagiarism": {
+"core": {
+"en": "Copying someone else's words, ideas or work and presenting them as your own, without giving credit.",
+"bn": "অর্থাৎ, অন্যের লেখা, ধারণা বা কাজ নিজের বলে চালিয়ে দেওয়া — উৎস উল্লেখ না করে। শিক্ষা, গবেষণা, সাংবাদিকতা ও সাহিত্যে এটি গুরুতর অপরাধ — ‘চৌর্যবৃত্তি’ বা ‘কুম্ভিলকবৃত্তি’।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Academic work",
+"tb": "শিক্ষা ও গবেষণা",
+"ex": [
+"The student was expelled for plagiarism.",
+"Universities use software to detect plagiarism."
+],
+"bn": "চৌর্যবৃত্তির দায়ে ছাত্রটিকে বহিষ্কার করা হয়।"
+},
+{
+"ic": "📰",
+"t": "Journalism and publishing",
+"tb": "সাংবাদিকতা ও প্রকাশনা",
+"ex": [
+"The journalist was accused of plagiarism.",
+"The novel was withdrawn after charges of plagiarism."
+],
+"bn": "চৌর্যবৃত্তির অভিযোগে উপন্যাসটি প্রত্যাহার করা হয়।"
+},
+{
+"ic": "🎵",
+"t": "Music and art",
+"tb": "সংগীত ও শিল্প",
+"ex": [
+"The singer denied plagiarism of the tune.",
+"Copying a design without permission is plagiarism."
+],
+"bn": "গায়ক সুর চুরির অভিযোগ অস্বীকার করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Plagiarism",
+"অন্যের লেখা/ধারণা নিজের বলে চালানো",
+"thesis, article, essay"
+],
+[
+"Piracy",
+"বেআইনি কপি করে বিক্রি/বিতরণ",
+"software, films, books"
+],
+[
+"Copyright infringement",
+"স্বত্বাধিকার লঙ্ঘন (আইনি)",
+"music, images"
+],
+[
+"Originality",
+"মৌলিকতা (বিপরীত)",
+"idea, research"
+]
+],
+"ex": [
+[
+"Software piracy costs companies billions.",
+"সফটওয়্যার পাইরেসিতে কোম্পানিগুলোর বিপুল ক্ষতি হয়।"
+],
+[
+"The judges praised the originality of her work.",
+"বিচারকেরা তাঁর কাজের মৌলিকতার প্রশংসা করলেন।"
+]
+],
+"note": "Plagiarism-এ মূল বিষয় ‘কৃতিত্ব চুরি’; piracy-তে ‘বেআইনি কপি ও বিক্রি’।"
+},
+"pat": {
+"rows": [
+[
+"accuse someone of plagiarism",
+"He was accused of plagiarism."
+],
+[
+"commit plagiarism",
+"Never commit plagiarism."
+],
+[
+"detect / check for plagiarism",
+"check the thesis for plagiarism"
+],
+[
+"plagiarise + text (verb)",
+"He plagiarised his friend's essay."
+]
+],
+"tip": "Noun (uncountable)। Verb: plagiarise (BrE) / plagiarize (AmE); কর্তা: plagiarist।",
+"forms": [
+[
+"Noun",
+"plagiarism"
+],
+[
+"Verb",
+"plagiarise / plagiarize"
+],
+[
+"Person",
+"plagiarist"
+]
+]
+},
+"fam": [
+[
+"plagiarise",
+"verb",
+"অন্যের লেখা চুরি করা",
+"She plagiarised two chapters of her thesis."
+],
+[
+"plagiarist",
+"noun",
+"লেখাচোর",
+"The plagiarist was banned from the journal."
+]
+],
+"err": [
+[
+"He did a plagiarism.",
+"He committed plagiarism.",
+"plagiarism uncountable; commit plagiarism।"
+],
+[
+"He was accused for plagiarism.",
+"He was accused of plagiarism.",
+"accuse … of।"
+]
+],
+"acad": [
+[
+"Plagiarism undermines the credibility of academic research.",
+"চৌর্যবৃত্তি একাডেমিক গবেষণার বিশ্বাসযোগ্যতাকে ক্ষুণ্ণ করে।"
+],
+[
+"Universities must adopt strict anti-plagiarism policies.",
+"বিশ্ববিদ্যালয়গুলোর কঠোর চৌর্যবৃত্তিবিরোধী নীতি গ্রহণ করা উচিত।"
+],
+[
+"Easy internet access has made plagiarism both easier and easier to detect.",
+"সহজলভ্য ইন্টারনেট চৌর্যবৃত্তিকে সহজ করেছে, আবার ধরাও সহজ করেছে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘plagiarism’ is —",
+"o": [
+"piracy",
+"originality",
+"copying"
+],
+"a": 1
+},
+{
+"q": "The researcher was accused _____ plagiarism.",
+"o": [
+"for",
+"of",
+"with"
+],
+"a": 1
+},
+{
+"q": "A person who commits plagiarism is a —",
+"o": [
+"plagiarist",
+"plagiarian",
+"plagiarer"
+],
+"a": 0
+}
+],
+"mem": "PLAGIARIUS (ল্যাটিন) = অপহরণকারী। Plagiarism = লেখা অপহরণ — অন্যের খাতা থেকে কপি করে নিজের নাম লিখে জমা দেওয়া।"
+},
+"w-prodigal": {
+"core": {
+"en": "Spending money or resources too freely and wastefully.",
+"bn": "অর্থাৎ, অপব্যয়ী — অর্থ বা সম্পদ বেহিসেবি ও অপচয়মূলকভাবে খরচ করা। বাইবেলের ‘the prodigal son’ (অপব্যয়ী পুত্র, যে সব সম্পদ উড়িয়ে পরে অনুতপ্ত হয়ে ফিরে আসে) থেকে ‘ফিরে আসা মানুষ’ অর্থেও ব্যবহৃত হয়।"
+},
+"ctx": [
+{
+"ic": "💸",
+"t": "Money and spending",
+"tb": "অর্থ ও খরচ",
+"ex": [
+"He was prodigal with his inheritance.",
+"The prodigal lifestyle of the rich shocked the villagers."
+],
+"bn": "সে উত্তরাধিকারসূত্রে পাওয়া সম্পদ দুহাতে উড়িয়েছিল।"
+},
+{
+"ic": "🏛️",
+"t": "Government and resources",
+"tb": "সরকার ও সম্পদ",
+"ex": [
+"Critics condemned the prodigal use of public funds.",
+"Prodigal use of groundwater has lowered the water table."
+],
+"bn": "ভূগর্ভস্থ পানির অপচয়মূলক ব্যবহারে পানির স্তর নেমে গেছে।"
+},
+{
+"ic": "🏠",
+"t": "The prodigal son — someone who returns",
+"tb": "ফিরে আসা মানুষ",
+"ex": [
+"The prodigal son returned home after years abroad.",
+"The fans welcomed back the prodigal striker."
+],
+"bn": "বহু বছর বিদেশে কাটিয়ে ‘অপব্যয়ী পুত্র’ ঘরে ফিরল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Prodigal",
+"অপব্যয়ী (আনুষ্ঠানিক/সাহিত্যিক)",
+"son, spending, use"
+],
+[
+"Extravagant",
+"বিলাসী, অতিরিক্ত খরচে",
+"lifestyle, wedding"
+],
+[
+"Wasteful",
+"অপচয়মূলক (সাধারণ)",
+"use, habit"
+],
+[
+"Thrifty / Frugal",
+"মিতব্যয়ী (বিপরীত)",
+"housewife, budget"
+],
+[
+"Prodigy",
+"বিস্ময়কর প্রতিভা (আলাদা শব্দ!)",
+"child prodigy"
+]
+],
+"ex": [
+[
+"My grandmother was very thrifty.",
+"আমার দাদি খুব মিতব্যয়ী ছিলেন।"
+],
+[
+"Mozart was a child prodigy.",
+"মোৎসার্ট ছিলেন বিস্ময়-শিশু।"
+]
+],
+"note": "Prodigal (অপব্যয়ী) আর prodigy (বিস্ময়-প্রতিভা) গুলিয়ে ফেলবেন না।"
+},
+"pat": {
+"rows": [
+[
+"prodigal with + money/resources",
+"prodigal with his money"
+],
+[
+"prodigal + son/spending/use",
+"prodigal spending"
+],
+[
+"the prodigal son (returns)",
+"the return of the prodigal son"
+]
+],
+"tip": "Adjective (কখনো noun: a prodigal = অপব্যয়ী লোক)। Noun prodigality। প্রস্তুতি: ‘prodigal with’।",
+"forms": [
+[
+"Adjective",
+"prodigal"
+],
+[
+"Noun",
+"prodigality"
+],
+[
+"Adverb",
+"prodigally"
+]
+]
+},
+"fam": [
+[
+"prodigality",
+"noun",
+"অপব্যয়",
+"His prodigality left the family in debt."
+]
+],
+"err": [
+[
+"He is a prodigal; he saves every taka.",
+"He is thrifty; he saves every taka.",
+"সঞ্চয়ী = thrifty।"
+],
+[
+"She was a prodigal child who played violin at five.",
+"She was a child prodigy who played violin at five.",
+"প্রতিভা = prodigy।"
+]
+],
+"acad": [
+[
+"Prodigal spending on unnecessary projects increases the burden of public debt.",
+"অপ্রয়োজনীয় প্রকল্পে অপব্যয় সরকারি ঋণের বোঝা বাড়ায়।"
+],
+[
+"A prodigal use of natural resources threatens future generations.",
+"প্রাকৃতিক সম্পদের অপচয়মূলক ব্যবহার ভবিষ্যৎ প্রজন্মকে হুমকিতে ফেলে।"
+],
+[
+"Lavish weddings reflect a prodigal culture that pressures poorer families.",
+"জাঁকজমকপূর্ণ বিয়ে এক অপব্যয়ী সংস্কৃতির প্রতিফলন, যা দরিদ্র পরিবারগুলোকে চাপে ফেলে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘prodigal’ is —",
+"o": [
+"extravagant",
+"frugal",
+"wasteful"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘prodigal’ is —",
+"o": [
+"spendthrift",
+"miserly",
+"thrifty"
+],
+"a": 0
+},
+{
+"q": "He was _____ with his father's money and soon became poor.",
+"o": [
+"prodigal",
+"prodigy",
+"frugal"
+],
+"a": 0
+}
+],
+"mem": "PRODIGAL son — বাবার সম্পত্তি দুহাতে উড়িয়ে শেষে খালি হাতে বাড়ি ফেরা ছেলে।"
+},
+"w-promulgate": {
+"core": {
+"en": "To announce something officially, especially a new law or decree, so that it comes into effect; or to spread an idea widely.",
+"bn": "অর্থাৎ, আনুষ্ঠানিকভাবে জারি বা ঘোষণা করা — বিশেষ করে আইন, অধ্যাদেশ বা প্রজ্ঞাপন, যাতে তা কার্যকর হয়। দ্বিতীয় অর্থে কোনো মতবাদ বা ধারণা ব্যাপকভাবে প্রচার করা।"
+},
+"ctx": [
+{
+"ic": "📜",
+"t": "Laws and ordinances",
+"tb": "আইন ও অধ্যাদেশ",
+"ex": [
+"The President promulgated an ordinance.",
+"The new constitution was promulgated in 1972."
+],
+"bn": "রাষ্ট্রপতি একটি অধ্যাদেশ জারি করলেন।"
+},
+{
+"ic": "🏛️",
+"t": "Official rules and policies",
+"tb": "সরকারি নিয়ম ও নীতি",
+"ex": [
+"The ministry promulgated new rules for recruitment.",
+"The decree was promulgated through a gazette notification."
+],
+"bn": "গেজেট প্রজ্ঞাপনের মাধ্যমে আদেশটি জারি করা হয়।"
+},
+{
+"ic": "📢",
+"t": "Ideas and beliefs",
+"tb": "মতবাদ ও ধারণা",
+"ex": [
+"The reformers promulgated the idea of women's education.",
+"Social media is used to promulgate false information."
+],
+"bn": "সংস্কারকেরা নারীশিক্ষার ধারণা প্রচার করেছিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Promulgate",
+"আইন/আদেশ আনুষ্ঠানিকভাবে জারি করা",
+"law, ordinance, decree"
+],
+[
+"Proclaim",
+"প্রকাশ্যে ঘোষণা করা",
+"independence, victory"
+],
+[
+"Enact",
+"(সংসদে) আইন পাস করা",
+"law, legislation"
+],
+[
+"Suppress",
+"দমন/চেপে রাখা (বিপরীত)",
+"news, protest, truth"
+]
+],
+"ex": [
+[
+"Parliament enacted the law.",
+"সংসদ আইনটি পাস করল।"
+],
+[
+"The government suppressed the report.",
+"সরকার প্রতিবেদনটি চেপে গেল।"
+]
+],
+"note": "সংসদ আইন enact করে; রাষ্ট্রপতি অধ্যাদেশ promulgate করেন — বাংলাদেশের সংবিধানের ৯৩ অনুচ্ছেদের প্রসঙ্গে এই শব্দটি আসে।"
+},
+"pat": {
+"rows": [
+[
+"promulgate + law/ordinance/decree",
+"promulgate an ordinance"
+],
+[
+"be promulgated (passive)",
+"The law was promulgated in 2009."
+],
+[
+"promulgate + idea/doctrine",
+"promulgate a new doctrine"
+]
+],
+"tip": "Transitive verb, আনুষ্ঠানিক রেজিস্টারে। Noun: promulgation। উচ্চারণ ‘প্র-মাল-গেইট’।",
+"forms": [
+[
+"Present",
+"promulgate / promulgates"
+],
+[
+"Past / V3",
+"promulgated"
+],
+[
+"-ing",
+"promulgating"
+],
+[
+"Noun",
+"promulgation"
+]
+]
+},
+"fam": [
+[
+"promulgation",
+"noun",
+"জারি, ঘোষণা",
+"The promulgation of the ordinance drew criticism."
+]
+],
+"err": [
+[
+"The ordinance was promulgated by Parliament.",
+"The ordinance was promulgated by the President.",
+"অধ্যাদেশ রাষ্ট্রপতি জারি করেন; সংসদ আইন পাস করে।"
+],
+[
+"He promulgated to the people.",
+"He promulgated the decree to the people.",
+"object লাগবে।"
+]
+],
+"acad": [
+[
+"An ordinance promulgated by the President has the same force as an Act of Parliament.",
+"রাষ্ট্রপতি কর্তৃক জারি করা অধ্যাদেশের সংসদের আইনের সমান কার্যকারিতা থাকে।"
+],
+[
+"The Constitution of Bangladesh was promulgated on 16 December 1972.",
+"বাংলাদেশের সংবিধান ১৯৭২ সালের ১৬ ডিসেম্বর কার্যকর করা হয়।"
+],
+[
+"Rules promulgated without public consultation often face resistance.",
+"জনমত না নিয়ে জারি করা বিধিমালা প্রায়ই বাধার মুখে পড়ে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘promulgate’ is —",
+"o": [
+"proclaim",
+"suppress",
+"declare"
+],
+"a": 1
+},
+{
+"q": "The President _____ an ordinance when Parliament was not in session.",
+"o": [
+"promulgated",
+"suppressed",
+"concealed"
+],
+"a": 0
+},
+{
+"q": "The noun form of ‘promulgate’ is —",
+"o": [
+"promulgation",
+"promulgance",
+"promulgment"
+],
+"a": 0
+}
+],
+"mem": "PRO (সামনে) + MULGATE ≈ জনগণের (vulgus) সামনে আনা → বঙ্গভবন থেকে গেজেটে নতুন অধ্যাদেশ জারির দৃশ্য।"
+},
+"w-recalcitrant": {
+"core": {
+"en": "Stubbornly refusing to obey rules or cooperate with authority.",
+"bn": "অর্থাৎ, একগুঁয়েভাবে অবাধ্য — নিয়ম, কর্তৃপক্ষ বা নির্দেশ মানতে জেদ ধরে অস্বীকার করে। আনুষ্ঠানিক শব্দ; মানুষ ছাড়াও ‘সহজে সমাধান হয় না’ এমন সমস্যা বা যন্ত্রের ক্ষেত্রেও রূপকভাবে বসে।"
+},
+"ctx": [
+{
+"ic": "🧒",
+"t": "Children and students",
+"tb": "শিশু ও ছাত্র",
+"ex": [
+"The teacher struggled with a few recalcitrant pupils.",
+"A recalcitrant child refused to do his homework."
+],
+"bn": "কয়েকজন অবাধ্য ছাত্রকে সামলাতে শিক্ষক হিমশিম খাচ্ছিলেন।"
+},
+{
+"ic": "🏢",
+"t": "Organisations and members",
+"tb": "সংগঠন ও সদস্য",
+"ex": [
+"The party expelled its recalcitrant members.",
+"Recalcitrant officials delayed the reform."
+],
+"bn": "দলটি তার অবাধ্য সদস্যদের বহিষ্কার করল।"
+},
+{
+"ic": "⚙️",
+"t": "Problems and things (figurative)",
+"tb": "সমস্যা ও জিনিস (রূপক)",
+"ex": [
+"Inflation has proved recalcitrant to policy measures.",
+"He fought with the recalcitrant lock for ten minutes."
+],
+"bn": "মূল্যস্ফীতি নীতিগত পদক্ষেপেও বাগ মানছে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Recalcitrant",
+"জেদ করে অবাধ্য (আনুষ্ঠানিক)",
+"member, child, official"
+],
+[
+"Stubborn",
+"একগুঁয়ে (সাধারণ)",
+"person, stain, problem"
+],
+[
+"Defiant",
+"প্রকাশ্যে চ্যালেঞ্জ করে অমান্য",
+"tone, gesture"
+],
+[
+"Docile / Compliant",
+"বাধ্য (বিপরীত)",
+"worker, student"
+]
+],
+"ex": [
+[
+"He gave a defiant reply.",
+"সে চ্যালেঞ্জের সুরে উত্তর দিল।"
+],
+[
+"The compliant staff followed every rule.",
+"বাধ্য কর্মীরা সব নিয়ম মেনে চলল।"
+]
+],
+"note": "Recalcitrant ↔ docile / compliant / obedient — বিপরীত শব্দের প্রশ্নে এগুলোই উত্তর।"
+},
+"pat": {
+"rows": [
+[
+"a recalcitrant + person/group",
+"a recalcitrant minority"
+],
+[
+"recalcitrant to + noun (formal)",
+"recalcitrant to discipline"
+],
+[
+"prove recalcitrant",
+"The disease proved recalcitrant."
+]
+],
+"tip": "Adjective (কখনো noun: a recalcitrant = অবাধ্য লোক)। Noun recalcitrance। উচ্চারণ ‘রি-ক্যাল-সি-ট্রান্ট’।",
+"forms": [
+[
+"Adjective",
+"recalcitrant"
+],
+[
+"Noun",
+"recalcitrance"
+]
+]
+},
+"fam": [
+[
+"recalcitrance",
+"noun",
+"অবাধ্যতা",
+"The union's recalcitrance stalled the negotiations."
+]
+],
+"err": [
+[
+"The recalcitrant student obeyed every instruction.",
+"The docile student obeyed every instruction.",
+"সব মানলে সে recalcitrant নয়।"
+],
+[
+"He was recalcitrant with the rules.",
+"He was recalcitrant (to the rules).",
+"with নয়; প্রয়োজনে to।"
+]
+],
+"acad": [
+[
+"Recalcitrant loan defaulters have weakened the banking sector.",
+"অবাধ্য ঋণখেলাপিরা ব্যাংকিং খাতকে দুর্বল করেছে।"
+],
+[
+"Strong institutions are needed to discipline recalcitrant polluters.",
+"দূষণকারী অবাধ্য প্রতিষ্ঠানগুলোকে শৃঙ্খলায় আনতে শক্তিশালী প্রতিষ্ঠান প্রয়োজন।"
+],
+[
+"Some social problems remain recalcitrant despite decades of intervention.",
+"কয়েক দশকের উদ্যোগ সত্ত্বেও কিছু সামাজিক সমস্যা এখনও বাগে আসেনি।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘recalcitrant’ is —",
+"o": [
+"defiant",
+"compliant",
+"stubborn"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘recalcitrant’ is —",
+"o": [
+"obedient",
+"mutinous",
+"docile"
+],
+"a": 1
+},
+{
+"q": "The headmaster punished the _____ boys who broke the rules again.",
+"o": [
+"recalcitrant",
+"docile",
+"jovial"
+],
+"a": 0
+}
+],
+"mem": "RE (পিছনে) + CALC (গোড়ালি) → গাধা পেছনের পা ছুঁড়ছে, এক পা-ও নড়বে না — জেদি অবাধ্যতা।"
+},
+"w-slothful": {
+"core": {
+"en": "Lazy and unwilling to work or make any effort.",
+"bn": "অর্থাৎ, অলস ও কুঁড়ে — পরিশ্রম বা চেষ্টা করতে অনিচ্ছুক। Sloth শব্দের অর্থ আলস্য (আর এক ধরনের খুব ধীর প্রাণী, যে গাছে ঝুলে প্রায় সারাদিন ঘুমায়)।"
+},
+"ctx": [
+{
+"ic": "🛋️",
+"t": "Personal habits",
+"tb": "ব্যক্তিগত অভ্যাস",
+"ex": [
+"He spent a slothful weekend on the sofa.",
+"Slothful habits will ruin your preparation."
+],
+"bn": "অলস অভ্যাস তোমার প্রস্তুতি নষ্ট করবে।"
+},
+{
+"ic": "🏢",
+"t": "Work and administration",
+"tb": "কাজ ও প্রশাসন",
+"ex": [
+"Slothful officials delay public services.",
+"The manager warned the slothful staff."
+],
+"bn": "অলস কর্মকর্তারা জনসেবায় দেরি করান।"
+},
+{
+"ic": "📖",
+"t": "Moral and literary",
+"tb": "নৈতিক ও সাহিত্যিক",
+"ex": [
+"Sloth is one of the seven deadly sins.",
+"The fable warns against a slothful life."
+],
+"bn": "উপকথাটি অলস জীবনের বিরুদ্ধে সতর্ক করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Slothful",
+"অলস (আনুষ্ঠানিক, নিন্দাসূচক)",
+"person, habit"
+],
+[
+"Lazy",
+"অলস (সাধারণ)",
+"student, afternoon"
+],
+[
+"Indolent",
+"কর্মবিমুখ (আনুষ্ঠানিক)",
+"youth, life"
+],
+[
+"Sluggish",
+"মন্থর, নিস্তেজ",
+"economy, traffic"
+],
+[
+"Diligent / Industrious",
+"পরিশ্রমী (বিপরীত)",
+"worker, student"
+]
+],
+"ex": [
+[
+"She is a diligent student.",
+"সে একজন পরিশ্রমী ছাত্রী।"
+],
+[
+"The economy is sluggish.",
+"অর্থনীতি মন্থর।"
+]
+],
+"note": "Slothful/lazy মানুষের স্বভাব; sluggish গতি বা কার্যক্ষমতা (economy, engine)।"
+},
+"pat": {
+"rows": [
+[
+"a slothful + person/life/habit",
+"a slothful life"
+],
+[
+"become slothful",
+"Too much comfort makes us slothful."
+]
+],
+"tip": "Adjective। Noun sloth (আলস্য; আর স্লথ প্রাণী)। Adverb slothfully।",
+"forms": [
+[
+"Adjective",
+"slothful"
+],
+[
+"Noun",
+"sloth / slothfulness"
+],
+[
+"Adverb",
+"slothfully"
+]
+]
+},
+"fam": [
+[
+"sloth",
+"noun",
+"আলস্য; স্লথ (প্রাণী)",
+"Sloth and poverty often go hand in hand."
+]
+],
+"err": [
+[
+"He is slothful; he works day and night.",
+"He is diligent; he works day and night.",
+"দিনরাত কাজ = diligent।"
+],
+[
+"The traffic was slothful.",
+"The traffic was sluggish.",
+"গতি বোঝাতে sluggish।"
+]
+],
+"acad": [
+[
+"A slothful bureaucracy discourages foreign investment.",
+"অলস আমলাতন্ত্র বিদেশি বিনিয়োগকে নিরুৎসাহিত করে।"
+],
+[
+"Success in competitive exams leaves no room for slothful habits.",
+"প্রতিযোগিতামূলক পরীক্ষায় সাফল্যের জন্য অলস অভ্যাসের কোনো জায়গা নেই।"
+],
+[
+"Technology can make us either more productive or more slothful.",
+"প্রযুক্তি আমাদের আরও কর্মক্ষম অথবা আরও অলস করে তুলতে পারে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘slothful’ is —",
+"o": [
+"idle",
+"diligent",
+"indolent"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘slothful’ is —",
+"o": [
+"lazy",
+"active",
+"energetic"
+],
+"a": 0
+},
+{
+"q": "The noun form of ‘slothful’ is —",
+"o": [
+"sloth",
+"slothness",
+"slothy"
+],
+"a": 0
+}
+],
+"mem": "SLOTH প্রাণীটা গাছে উল্টো হয়ে ঝুলে দিনে ২০ ঘণ্টা ঘুমায় — slothful মানুষও তেমনি।"
+},
+"w-sluggish": {
+"core": {
+"en": "Moving, working or reacting more slowly than normal; lacking energy.",
+"bn": "অর্থাৎ, স্বাভাবিকের চেয়ে মন্থর ও নিস্তেজ। মানুষ (ঘুম ঘুম ভাব), যন্ত্র, যানবাহন, অর্থনীতি বা বাজার — যা কিছু ঢিমেতালে চলে, সবকিছুতেই বসে। অলসতা (slothful) নয়, মূলত গতি ও কার্যক্ষমতা কম।"
+},
+"ctx": [
+{
+"ic": "📉",
+"t": "Economy and markets",
+"tb": "অর্থনীতি ও বাজার",
+"ex": [
+"Exports remained sluggish this quarter.",
+"The economy recovered slowly after a sluggish year."
+],
+"bn": "এই প্রান্তিকে রপ্তানি মন্থর ছিল।"
+},
+{
+"ic": "🥱",
+"t": "People and the body",
+"tb": "মানুষ ও শরীর",
+"ex": [
+"I feel sluggish after a heavy lunch.",
+"Lack of sleep makes students sluggish."
+],
+"bn": "ভারী দুপুরের খাবারের পর আমার শরীর ঝিমিয়ে পড়ে।"
+},
+{
+"ic": "💻",
+"t": "Machines and traffic",
+"tb": "যন্ত্র ও যানবাহন",
+"ex": [
+"My old computer is very sluggish.",
+"Traffic was sluggish on the highway."
+],
+"bn": "মহাসড়কে যান চলাচল ধীর ছিল।"
+},
+{
+"ic": "🌊",
+"t": "Rivers and water",
+"tb": "নদী ও পানি",
+"ex": [
+"The sluggish river was full of silt.",
+"Water flows sluggishly in the dry season."
+],
+"bn": "মন্থর নদীটি পলিতে ভরা ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Sluggish",
+"মন্থর, নিস্তেজ (গতি/কার্যক্ষমতা)",
+"economy, traffic, computer"
+],
+[
+"Slow",
+"ধীর (সাধারণ)",
+"car, progress"
+],
+[
+"Lethargic",
+"শক্তিহীন, ঝিমানো",
+"patient, mood"
+],
+[
+"Brisk / Lively",
+"দ্রুত, প্রাণবন্ত (বিপরীত)",
+"walk, trade, market"
+]
+],
+"ex": [
+[
+"Trade was brisk before Eid.",
+"ঈদের আগে কেনাবেচা জমজমাট ছিল।"
+],
+[
+"The fever made him lethargic.",
+"জ্বরে সে নিস্তেজ হয়ে পড়ল।"
+]
+],
+"note": "Sluggish ↔ brisk / animated / lively — বিপরীত প্রশ্নে এগুলো আসে।"
+},
+"pat": {
+"rows": [
+[
+"sluggish + economy/growth/demand",
+"sluggish demand"
+],
+[
+"feel / become sluggish",
+"I feel sluggish today."
+],
+[
+"remain sluggish",
+"Sales remained sluggish."
+]
+],
+"tip": "Adjective। Adverb sluggishly, noun sluggishness। মূল শব্দ slug (শামুকের মতো ধীর প্রাণী)।",
+"forms": [
+[
+"Adjective",
+"sluggish"
+],
+[
+"Adverb",
+"sluggishly"
+],
+[
+"Noun",
+"sluggishness"
+]
+]
+},
+"fam": [
+[
+"sluggishness",
+"noun",
+"মন্থরতা",
+"The sluggishness of the market worried investors."
+],
+[
+"sluggishly",
+"adverb",
+"ঢিমেতালে",
+"The queue moved sluggishly."
+]
+],
+"err": [
+[
+"The market was sluggish and very busy.",
+"The market was brisk and very busy.",
+"ব্যস্ত বাজার brisk।"
+],
+[
+"The car moved sluggish.",
+"The car moved sluggishly.",
+"verb-এর পরে adverb।"
+]
+],
+"acad": [
+[
+"Sluggish private investment has slowed job creation.",
+"মন্থর বেসরকারি বিনিয়োগ কর্মসংস্থান সৃষ্টিকে ধীর করেছে।"
+],
+[
+"Sluggish implementation of projects increases their cost.",
+"প্রকল্প বাস্তবায়নের ধীরগতি ব্যয় বাড়িয়ে দেয়।"
+],
+[
+"Global demand remained sluggish due to high interest rates.",
+"উচ্চ সুদের হারের কারণে বৈশ্বিক চাহিদা মন্থর থাকে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘sluggish’ is —",
+"o": [
+"lethargic",
+"brisk",
+"inactive"
+],
+"a": 1
+},
+{
+"q": "Economic growth has been _____ this year.",
+"o": [
+"sluggish",
+"boisterous",
+"jovial"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘sluggish’ is —",
+"o": [
+"lively",
+"slow",
+"animated"
+],
+"a": 1
+}
+],
+"mem": "SLUG = বাগানের পিচ্ছিল শামুক, ধীরে ধীরে চলে। Sluggish = slug-এর মতো ঢিমেতালে।"
+},
+"w-spectacular": {
+"core": {
+"en": "Extremely impressive or exciting to look at; or very great and dramatic.",
+"bn": "অর্থাৎ, চোখ ধাঁধানো, দর্শনীয় — দেখে বিস্মিত হতে হয় এমন। দৃশ্য ছাড়াও অসাধারণ সাফল্য, ব্যর্থতা বা পরিবর্তন বোঝাতে (a spectacular rise, a spectacular failure)।"
+},
+"ctx": [
+{
+"ic": "🎆",
+"t": "Sights and views",
+"tb": "দৃশ্য",
+"ex": [
+"The fireworks display was spectacular.",
+"We enjoyed a spectacular sunset at Kuakata."
+],
+"bn": "কুয়াকাটায় আমরা দর্শনীয় সূর্যাস্ত উপভোগ করলাম।"
+},
+{
+"ic": "🏏",
+"t": "Performance and success",
+"tb": "নৈপুণ্য ও সাফল্য",
+"ex": [
+"He took a spectacular catch.",
+"The company achieved spectacular growth."
+],
+"bn": "সে একটি অবিশ্বাস্য ক্যাচ নিল।"
+},
+{
+"ic": "💥",
+"t": "Dramatic failures or changes",
+"tb": "নাটকীয় ব্যর্থতা বা পরিবর্তন",
+"ex": [
+"The plan ended in spectacular failure.",
+"Prices saw a spectacular fall."
+],
+"bn": "পরিকল্পনাটি চরম ব্যর্থতায় শেষ হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Spectacular",
+"চোখ ধাঁধানো, নাটকীয়",
+"view, show, success"
+],
+[
+"Magnificent",
+"জাঁকালো, মহিমান্বিত",
+"palace, building"
+],
+[
+"Breathtaking",
+"শ্বাসরুদ্ধকর সুন্দর",
+"scenery, view"
+],
+[
+"Ordinary / Dull",
+"সাধারণ, নিষ্প্রভ (বিপরীত)",
+"performance, day"
+]
+],
+"ex": [
+[
+"The Taj Mahal is a magnificent monument.",
+"তাজমহল এক মহিমান্বিত স্থাপত্য।"
+],
+[
+"It was a dull, ordinary match.",
+"এটি ছিল একটি নিষ্প্রভ, সাধারণ ম্যাচ।"
+]
+],
+"note": "Spectacular noun হিসেবেও চলে: a TV spectacular (জাঁকালো অনুষ্ঠান)।"
+},
+"pat": {
+"rows": [
+[
+"a spectacular + view/show/catch",
+"a spectacular show"
+],
+[
+"spectacular + success/failure/growth",
+"spectacular success"
+],
+[
+"look / be spectacular",
+"The city looks spectacular at night."
+]
+],
+"tip": "Adjective। Adverb spectacularly (spectacularly successful)। Noun spectacle (দৃশ্য/তামাশা)।",
+"forms": [
+[
+"Adjective",
+"spectacular"
+],
+[
+"Adverb",
+"spectacularly"
+],
+[
+"Noun",
+"spectacle"
+]
+]
+},
+"fam": [
+[
+"spectacle",
+"noun",
+"দর্শনীয় দৃশ্য; তামাশা",
+"The opening ceremony was a grand spectacle."
+],
+[
+"spectacularly",
+"adverb",
+"অসাধারণভাবে",
+"The plan failed spectacularly."
+],
+[
+"spectator",
+"noun",
+"দর্শক",
+"Thousands of spectators filled the stadium."
+]
+],
+"err": [
+[
+"The view was very spectacle.",
+"The view was spectacular.",
+"বিশেষণ spectacular।"
+],
+[
+"He played spectacular.",
+"He played spectacularly.",
+"verb-এর পরে adverb।"
+]
+],
+"acad": [
+[
+"Bangladesh has made spectacular progress in reducing child mortality.",
+"শিশুমৃত্যু হ্রাসে বাংলাদেশ অসাধারণ অগ্রগতি অর্জন করেছে।"
+],
+[
+"The Padma Bridge offers a spectacular view of the mighty river.",
+"পদ্মা সেতু থেকে বিশাল নদীর দর্শনীয় দৃশ্য দেখা যায়।"
+],
+[
+"Projects built without feasibility studies often fail spectacularly.",
+"সম্ভাব্যতা যাচাই ছাড়া নির্মিত প্রকল্প প্রায়ই চরমভাবে ব্যর্থ হয়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘spectacular’ is —",
+"o": [
+"stunning",
+"ordinary",
+"breathtaking"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘spectacular’ is —",
+"o": [
+"magnificent",
+"dull",
+"plain"
+],
+"a": 0
+},
+{
+"q": "The economy grew _____ last decade.",
+"o": [
+"spectacular",
+"spectacularly",
+"spectacle"
+],
+"a": 1
+}
+],
+"mem": "SPECT = দেখা (spectator, spectacles)। Spectacular = এত সুন্দর যে চশমা (spectacles) খুলে আবার দেখতে হয় — আতশবাজির রাত।"
+},
+"w-terse": {
+"core": {
+"en": "Using very few words, often in a way that sounds rude, unfriendly or impatient.",
+"bn": "অর্থাৎ, অল্প কথায় — এবং প্রায়ই রূঢ় বা বিরক্ত ভঙ্গিতে। Concise (সংক্ষিপ্ত ও পরিষ্কার) ইতিবাচক; terse-এ সংক্ষিপ্ততার সাথে একটু ঠান্ডা/রুক্ষ সুর মেশানো থাকে।"
+},
+"ctx": [
+{
+"ic": "💬",
+"t": "Replies and conversation",
+"tb": "উত্তর ও কথাবার্তা",
+"ex": [
+"He gave a terse reply: “No.”",
+"Her terse tone showed she was angry."
+],
+"bn": "তার রুক্ষ সংক্ষিপ্ত সুরে বোঝা গেল সে রেগে আছে।"
+},
+{
+"ic": "📄",
+"t": "Official statements",
+"tb": "দাপ্তরিক বিবৃতি",
+"ex": [
+"The ministry issued a terse statement.",
+"The police gave a terse “no comment”."
+],
+"bn": "মন্ত্রণালয় একটি সংক্ষিপ্ত, কাটাকাটা বিবৃতি দিল।"
+},
+{
+"ic": "✍️",
+"t": "Writing style",
+"tb": "লেখার ধরন",
+"ex": [
+"His terse style suits news headlines.",
+"The note was terse but clear."
+],
+"bn": "চিরকুটটি সংক্ষিপ্ত কিন্তু স্পষ্ট ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Terse",
+"অল্প কথায়, রুক্ষ সুরে",
+"reply, statement, tone"
+],
+[
+"Concise",
+"সংক্ষিপ্ত ও পরিষ্কার (ইতিবাচক)",
+"summary, answer"
+],
+[
+"Curt",
+"অভদ্রভাবে সংক্ষিপ্ত",
+"nod, reply"
+],
+[
+"Verbose",
+"শব্দবহুল (বিপরীত)",
+"speech, report"
+]
+],
+"ex": [
+[
+"Write a concise summary.",
+"একটি সংক্ষিপ্ত সারাংশ লেখো।"
+],
+[
+"His verbose speech bored everyone.",
+"তাঁর দীর্ঘ বক্তৃতা সবাইকে বিরক্ত করল।"
+]
+],
+"note": "Terse ↔ verbose / lengthy / detailed — বিপরীত শব্দের প্রশ্নে।"
+},
+"pat": {
+"rows": [
+[
+"a terse + reply/statement/message",
+"a terse message"
+],
+[
+"terse and to the point",
+"His answer was terse and to the point."
+]
+],
+"tip": "Adjective। Adverb tersely, noun terseness।",
+"forms": [
+[
+"Adjective",
+"terse"
+],
+[
+"Comparative",
+"terser / tersest"
+],
+[
+"Adverb",
+"tersely"
+]
+]
+},
+"fam": [
+[
+"tersely",
+"adverb",
+"কাটাকাটা ভাষায়",
+"“Go away,” he said tersely."
+],
+[
+"terseness",
+"noun",
+"রুক্ষ সংক্ষিপ্ততা",
+"The terseness of the email worried her."
+]
+],
+"err": [
+[
+"His terse speech lasted two hours.",
+"His verbose speech lasted two hours.",
+"দীর্ঘ বক্তৃতা = verbose।"
+],
+[
+"She replied terse.",
+"She replied tersely.",
+"verb-এর পরে adverb।"
+]
+],
+"acad": [
+[
+"The government's terse response failed to satisfy the protesters.",
+"সরকারের সংক্ষিপ্ত ও রুক্ষ প্রতিক্রিয়া বিক্ষোভকারীদের সন্তুষ্ট করতে পারেনি।"
+],
+[
+"In formal emails, being concise is good, but being terse may seem rude.",
+"আনুষ্ঠানিক ইমেইলে সংক্ষিপ্ত হওয়া ভালো, কিন্তু রুক্ষ সংক্ষিপ্ততা অভদ্র মনে হতে পারে।"
+],
+[
+"The court issued a terse order directing the authorities to act.",
+"আদালত কর্তৃপক্ষকে ব্যবস্থা নিতে একটি সংক্ষিপ্ত আদেশ দেয়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘terse’ is —",
+"o": [
+"curt",
+"verbose",
+"brief"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘terse’ is —",
+"o": [
+"concise",
+"lengthy",
+"detailed"
+],
+"a": 0
+},
+{
+"q": "He gave a _____ reply and walked away.",
+"o": [
+"terse",
+"verbose",
+"loquacious"
+],
+"a": 0
+}
+],
+"mem": "TERSE → ‘টার্স’ শব্দটাই এক সিলেবলের, কাটা কাটা। বিরক্ত বস শুধু বললেন: ‘No.’"
+},
+"w-tranquil": {
+"core": {
+"en": "Calm, quiet and peaceful, without noise, worry or disturbance.",
+"bn": "অর্থাৎ, শান্ত, নিরিবিলি ও নিরুদ্বেগ — কোনো কোলাহল বা অস্থিরতা নেই। প্রকৃতি (লেক, গ্রাম, সন্ধ্যা), পরিবেশ বা মনের অবস্থা — সবকিছুতে বসে; একটু সাহিত্যিক স্বাদ আছে।"
+},
+"ctx": [
+{
+"ic": "🏞️",
+"t": "Places and nature",
+"tb": "স্থান ও প্রকৃতি",
+"ex": [
+"We stayed in a tranquil village by the river.",
+"The tranquil waters of the lake reflected the hills."
+],
+"bn": "আমরা নদীর ধারে এক নিরিবিলি গ্রামে ছিলাম।"
+},
+{
+"ic": "🧘",
+"t": "Mind and feelings",
+"tb": "মন ও অনুভূতি",
+"ex": [
+"Meditation keeps her mind tranquil.",
+"He remained tranquil even in danger."
+],
+"bn": "ধ্যান তাঁর মনকে শান্ত রাখে।"
+},
+{
+"ic": "🌙",
+"t": "Time and atmosphere",
+"tb": "সময় ও পরিবেশ",
+"ex": [
+"It was a tranquil evening after the storm.",
+"The garden has a tranquil atmosphere."
+],
+"bn": "ঝড়ের পর সন্ধ্যাটা ছিল প্রশান্ত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Tranquil",
+"শান্ত, নিরিবিলি (সাহিত্যিক)",
+"lake, village, mind"
+],
+[
+"Calm",
+"শান্ত (সাধারণ)",
+"sea, voice, person"
+],
+[
+"Serene",
+"স্নিগ্ধ, প্রশান্ত",
+"smile, face, sky"
+],
+[
+"Turbulent / Chaotic",
+"অশান্ত, বিশৃঙ্খল (বিপরীত)",
+"times, sea, city"
+]
+],
+"ex": [
+[
+"She has a serene smile.",
+"তাঁর মুখে স্নিগ্ধ হাসি।"
+],
+[
+"The country went through turbulent times.",
+"দেশটি অস্থির সময় পার করেছে।"
+]
+],
+"note": "Tranquil ↔ turbulent / noisy / chaotic।"
+},
+"pat": {
+"rows": [
+[
+"a tranquil + place/scene/life",
+"a tranquil life"
+],
+[
+"remain / stay tranquil",
+"The town remained tranquil."
+],
+[
+"a tranquil atmosphere / setting",
+"in a tranquil setting"
+]
+],
+"tip": "Adjective। Noun tranquillity (BrE) / tranquility (AmE)। ঘুমের ওষুধ বা উত্তেজনা প্রশমক ওষুধ = tranquillizer।",
+"forms": [
+[
+"Adjective",
+"tranquil"
+],
+[
+"Noun",
+"tranquillity"
+],
+[
+"Verb",
+"tranquillize"
+],
+[
+"Adverb",
+"tranquilly"
+]
+]
+},
+"fam": [
+[
+"tranquillity",
+"noun",
+"প্রশান্তি",
+"We enjoyed the tranquillity of the hills."
+],
+[
+"tranquillizer",
+"noun",
+"প্রশমক ওষুধ",
+"The vet gave the tiger a tranquillizer."
+]
+],
+"err": [
+[
+"The tranquil market was full of shouting.",
+"The noisy market was full of shouting.",
+"চিৎকার-চেঁচামেচি tranquil নয়।"
+],
+[
+"I want to live a tranquility life.",
+"I want to live a tranquil life.",
+"noun-এর আগে বিশেষণ।"
+]
+],
+"acad": [
+[
+"Rapid urbanisation has destroyed the tranquil character of many villages.",
+"দ্রুত নগরায়ণ অনেক গ্রামের শান্ত চরিত্র নষ্ট করেছে।"
+],
+[
+"Green spaces offer tranquil retreats from the noise of city life.",
+"সবুজ এলাকা শহুরে কোলাহল থেকে প্রশান্ত আশ্রয় দেয়।"
+],
+[
+"A tranquil learning environment improves students' concentration.",
+"শান্ত শিক্ষার পরিবেশ শিক্ষার্থীদের মনোযোগ বাড়ায়।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘tranquil’ is —",
+"o": [
+"serene",
+"turbulent",
+"peaceful"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘tranquil’ is —",
+"o": [
+"calm",
+"chaotic",
+"noisy"
+],
+"a": 0
+},
+{
+"q": "We spent a _____ weekend in a hill resort.",
+"o": [
+"tranquil",
+"boisterous",
+"turbulent"
+],
+"a": 0
+}
+],
+"mem": "TRANQUIL → TRAN(কোনো) + QUIET → ভোরের নিস্তরঙ্গ লেক, একটাও ঢেউ নেই।"
+},
+"w-verbose": {
+"core": {
+"en": "Using or containing more words than are needed.",
+"bn": "অর্থাৎ, প্রয়োজনের চেয়ে বেশি শব্দ ব্যবহার করে — শব্দবহুল, বাগাড়ম্বরপূর্ণ। বক্তৃতা, লেখা, প্রতিবেদন বা বক্তা — সবকিছুর ক্ষেত্রে বসে; প্রায় সবসময় সমালোচনার সুরে।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speeches and speakers",
+"tb": "বক্তৃতা ও বক্তা",
+"ex": [
+"The chief guest gave a long, verbose speech.",
+"Verbose speakers often lose their audience."
+],
+"bn": "প্রধান অতিথি দীর্ঘ, শব্দবহুল বক্তৃতা দিলেন।"
+},
+{
+"ic": "📝",
+"t": "Writing and reports",
+"tb": "লেখা ও প্রতিবেদন",
+"ex": [
+"The report was verbose and hard to follow.",
+"Cut the verbose sentences from your essay."
+],
+"bn": "প্রতিবেদনটি শব্দবহুল ও দুর্বোধ্য ছিল।"
+},
+{
+"ic": "💻",
+"t": "Technology — verbose mode",
+"tb": "প্রযুক্তি",
+"ex": [
+"Run the program in verbose mode to see every step.",
+"The log file was very verbose."
+],
+"bn": "প্রতিটি ধাপ দেখতে প্রোগ্রামটি verbose mode-এ চালাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Verbose",
+"অপ্রয়োজনীয় শব্দে ভরা",
+"speech, report, writer"
+],
+[
+"Wordy",
+"শব্দবহুল (সাধারণ)",
+"sentence, letter"
+],
+[
+"Loquacious",
+"বাচাল (কথা বেশি বলে)",
+"person"
+],
+[
+"Concise / Succinct / Terse",
+"সংক্ষিপ্ত (বিপরীত)",
+"answer, summary"
+]
+],
+"ex": [
+[
+"Give a succinct answer.",
+"সংক্ষিপ্ত ও যথাযথ উত্তর দাও।"
+],
+[
+"He is a loquacious man.",
+"তিনি বাচাল মানুষ।"
+]
+],
+"note": "Verbose মূলত লেখা/বক্তব্যের ধরন; loquacious মূলত মানুষের স্বভাব। One-word substitution: ‘a speech full of too many words’ = verbose।"
+},
+"pat": {
+"rows": [
+[
+"a verbose + speech/report/style",
+"a verbose style"
+],
+[
+"be verbose",
+"The article is too verbose."
+],
+[
+"verbose mode (tech)",
+"switch on verbose mode"
+]
+],
+"tip": "Adjective। Noun verbosity (বাগাড়ম্বর)। Adverb verbosely।",
+"forms": [
+[
+"Adjective",
+"verbose"
+],
+[
+"Noun",
+"verbosity"
+],
+[
+"Adverb",
+"verbosely"
+]
+]
+},
+"fam": [
+[
+"verbosity",
+"noun",
+"শব্দবাহুল্য",
+"The verbosity of the law makes it difficult to understand."
+]
+],
+"err": [
+[
+"His verbose answer was only one word.",
+"His terse answer was only one word.",
+"এক শব্দের উত্তর terse।"
+],
+[
+"The speech was full of verbosity words.",
+"The speech was verbose.",
+"verbosity noun।"
+]
+],
+"acad": [
+[
+"Verbose official documents make public services harder to access.",
+"শব্দবহুল দাপ্তরিক নথি জনসেবা পাওয়াকে কঠিন করে তোলে।"
+],
+[
+"Examiners prefer precise answers to verbose ones.",
+"পরীক্ষকেরা শব্দবহুল উত্তরের চেয়ে সুনির্দিষ্ট উত্তর পছন্দ করেন।"
+],
+[
+"Good editing turns a verbose draft into a clear and readable text.",
+"ভালো সম্পাদনা শব্দবহুল খসড়াকে স্পষ্ট ও পাঠযোগ্য লেখায় পরিণত করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘verbose’ is —",
+"o": [
+"wordy",
+"succinct",
+"prolix"
+],
+"a": 1
+},
+{
+"q": "A speech full of too many words is —",
+"o": [
+"terse",
+"verbose",
+"laconic"
+],
+"a": 1
+},
+{
+"q": "The noun form of ‘verbose’ is —",
+"o": [
+"verbosity",
+"verbosion",
+"verbage"
+],
+"a": 0
+}
+],
+"mem": "VERB (শব্দ) + OSE (পূর্ণ) = শব্দে ঠাসা। দুই পাতার উত্তরে আসল কথা এক লাইন — verbose!"
 }
 }

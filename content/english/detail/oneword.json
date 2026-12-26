@@ -1,0 +1,170 @@
+{
+"o-verbose": {
+"core": {
+"en": "Using or containing more words than are needed.",
+"bn": "অর্থাৎ, প্রয়োজনের চেয়ে বেশি শব্দ ব্যবহার করে — শব্দবহুল, বাগাড়ম্বরপূর্ণ। বক্তৃতা, লেখা, প্রতিবেদন বা বক্তা — সবকিছুর ক্ষেত্রে বসে; প্রায় সবসময় সমালোচনার সুরে।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speeches and speakers",
+"tb": "বক্তৃতা ও বক্তা",
+"ex": [
+"The chief guest gave a long, verbose speech.",
+"Verbose speakers often lose their audience."
+],
+"bn": "প্রধান অতিথি দীর্ঘ, শব্দবহুল বক্তৃতা দিলেন।"
+},
+{
+"ic": "📝",
+"t": "Writing and reports",
+"tb": "লেখা ও প্রতিবেদন",
+"ex": [
+"The report was verbose and hard to follow.",
+"Cut the verbose sentences from your essay."
+],
+"bn": "প্রতিবেদনটি শব্দবহুল ও দুর্বোধ্য ছিল।"
+},
+{
+"ic": "💻",
+"t": "Technology — verbose mode",
+"tb": "প্রযুক্তি",
+"ex": [
+"Run the program in verbose mode to see every step.",
+"The log file was very verbose."
+],
+"bn": "প্রতিটি ধাপ দেখতে প্রোগ্রামটি verbose mode-এ চালাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"Verbose",
+"অপ্রয়োজনীয় শব্দে ভরা",
+"speech, report, writer"
+],
+[
+"Wordy",
+"শব্দবহুল (সাধারণ)",
+"sentence, letter"
+],
+[
+"Loquacious",
+"বাচাল (কথা বেশি বলে)",
+"person"
+],
+[
+"Concise / Succinct / Terse",
+"সংক্ষিপ্ত (বিপরীত)",
+"answer, summary"
+]
+],
+"ex": [
+[
+"Give a succinct answer.",
+"সংক্ষিপ্ত ও যথাযথ উত্তর দাও।"
+],
+[
+"He is a loquacious man.",
+"তিনি বাচাল মানুষ।"
+]
+],
+"note": "Verbose মূলত লেখা/বক্তব্যের ধরন; loquacious মূলত মানুষের স্বভাব। One-word substitution: ‘a speech full of too many words’ = verbose।"
+},
+"pat": {
+"rows": [
+[
+"a verbose + speech/report/style",
+"a verbose style"
+],
+[
+"be verbose",
+"The article is too verbose."
+],
+[
+"verbose mode (tech)",
+"switch on verbose mode"
+]
+],
+"tip": "Adjective। Noun verbosity (বাগাড়ম্বর)। Adverb verbosely।",
+"forms": [
+[
+"Adjective",
+"verbose"
+],
+[
+"Noun",
+"verbosity"
+],
+[
+"Adverb",
+"verbosely"
+]
+]
+},
+"fam": [
+[
+"verbosity",
+"noun",
+"শব্দবাহুল্য",
+"The verbosity of the law makes it difficult to understand."
+]
+],
+"err": [
+[
+"His verbose answer was only one word.",
+"His terse answer was only one word.",
+"এক শব্দের উত্তর terse।"
+],
+[
+"The speech was full of verbosity words.",
+"The speech was verbose.",
+"verbosity noun।"
+]
+],
+"acad": [
+[
+"Verbose official documents make public services harder to access.",
+"শব্দবহুল দাপ্তরিক নথি জনসেবা পাওয়াকে কঠিন করে তোলে।"
+],
+[
+"Examiners prefer precise answers to verbose ones.",
+"পরীক্ষকেরা শব্দবহুল উত্তরের চেয়ে সুনির্দিষ্ট উত্তর পছন্দ করেন।"
+],
+[
+"Good editing turns a verbose draft into a clear and readable text.",
+"ভালো সম্পাদনা শব্দবহুল খসড়াকে স্পষ্ট ও পাঠযোগ্য লেখায় পরিণত করে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘verbose’ is —",
+"o": [
+"wordy",
+"succinct",
+"prolix"
+],
+"a": 1
+},
+{
+"q": "A speech full of too many words is —",
+"o": [
+"terse",
+"verbose",
+"laconic"
+],
+"a": 1
+},
+{
+"q": "The noun form of ‘verbose’ is —",
+"o": [
+"verbosity",
+"verbosion",
+"verbage"
+],
+"a": 0
+}
+],
+"mem": "VERB (শব্দ) + OSE (পূর্ণ) = শব্দে ঠাসা। দুই পাতার উত্তরে আসল কথা এক লাইন — verbose!"
+}
+}
