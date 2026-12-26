@@ -12744,5 +12744,3613 @@
 }
 ],
 "mem": "EPI (ওপরে) + DEMOS (জনগণ) → জনগণের ওপর হঠাৎ চেপে বসা রোগ; PAN = সব মানুষ।"
+},
+"w-equity": {
+"core": {
+"en": "Fairness and justice, especially treating people according to their needs; in finance, the value of shares or ownership in a company.",
+"bn": "অর্থাৎ, ন্যায্যতা — প্রত্যেকের প্রয়োজন অনুযায়ী ন্যায়সংগত আচরণ। অর্থনীতিতে কোম্পানির মালিকানার অংশ বা শেয়ারের মূল্য।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Fairness",
+"tb": "ন্যায্যতা",
+"ex": [
+"The policy promotes equity in education.",
+"Gender equity is a key development goal."
+],
+"bn": "নীতিটি শিক্ষায় ন্যায্যতা বাড়ায়।"
+},
+{
+"ic": "📈",
+"t": "Finance",
+"tb": "অর্থনীতি",
+"ex": [
+"He owns 30% equity in the company.",
+"The firm raised capital through equity."
+],
+"bn": "কোম্পানিটিতে তার ৩০% মালিকানা আছে।"
+},
+{
+"ic": "🏛️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"The court decided the case on grounds of equity.",
+"Equity supplements common law."
+],
+"bn": "আদালত ন্যায়পরতার ভিত্তিতে রায় দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"equity",
+"প্রয়োজনভিত্তিক ন্যায্যতা",
+"education, health"
+],
+[
+"equality",
+"সবার জন্য সমান",
+"rights"
+],
+[
+"justice",
+"ন্যায়বিচার",
+"court"
+],
+[
+"inequality / injustice",
+"অসমতা, অন্যায় (বিপরীত)",
+"society"
+]
+],
+"ex": [
+[
+"Equality means giving everyone the same shoes; equity means giving everyone shoes that fit.",
+"সমতা মানে সবাইকে একই জুতা দেওয়া; ন্যায্যতা মানে সবাইকে মাপমতো জুতা দেওয়া।"
+]
+],
+"note": "equity (প্রয়োজন অনুযায়ী) বনাম equality (সবাইকে সমান) — রচনায় চমৎকার পয়েন্ট।"
+},
+"pat": {
+"rows": [
+[
+"equity in + field",
+"equity in healthcare"
+],
+[
+"gender / social equity",
+"social equity"
+],
+[
+"equity share / capital",
+"equity capital"
+]
+],
+"tip": "Adjective equitable (ন্যায্য)।",
+"forms": [
+[
+"Noun",
+"equity"
+],
+[
+"Adjective",
+"equitable"
+]
+]
+},
+"fam": [
+[
+"equitable",
+"adjective",
+"ন্যায্য",
+"equitable distribution of wealth"
+]
+],
+"err": [
+[
+"Equity means everyone gets exactly the same regardless of need.",
+"Equality means everyone gets exactly the same.",
+"পার্থক্য।"
+],
+[
+"equitity",
+"equity",
+"বানান।"
+]
+],
+"acad": [
+[
+"Development must ensure equity so that marginalised groups are not left behind.",
+"উন্নয়নে ন্যায্যতা নিশ্চিত করতে হবে, যাতে প্রান্তিক জনগোষ্ঠী পিছিয়ে না পড়ে।"
+],
+[
+"Equitable distribution of resources reduces regional disparity.",
+"সম্পদের ন্যায্য বণ্টন আঞ্চলিক বৈষম্য কমায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘equity’ is —",
+"o": [
+"fairness",
+"bias",
+"injustice"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘equity’ is —",
+"o": [
+"justice",
+"inequality",
+"impartiality"
+],
+"a": 1
+},
+{
+"q": "The adjective of ‘equity’ is —",
+"o": [
+"equitable",
+"equital",
+"equitious"
+],
+"a": 0
+}
+],
+"mem": "EQUI (সমান) → সবার জন্য ন্যায্য ভাগ — কিন্তু প্রয়োজন বুঝে।"
+},
+"w-esoteric": {
+"core": {
+"en": "Understood by or meant for only a small group of people with special knowledge; obscure.",
+"bn": "অর্থাৎ, দুর্বোধ্য — কেবল অল্প কিছু বিশেষজ্ঞ বা দীক্ষিত মানুষ বোঝে এমন; সাধারণের বোধগম্য নয়।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Knowledge",
+"tb": "জ্ঞান",
+"ex": [
+"The book deals with esoteric philosophy.",
+"His lecture was too esoteric for students."
+],
+"bn": "তার বক্তৃতা ছাত্রদের জন্য খুবই দুর্বোধ্য ছিল।"
+},
+{
+"ic": "🔣",
+"t": "Language",
+"tb": "ভাষা",
+"ex": [
+"Legal documents use esoteric terms.",
+"Avoid esoteric jargon in your essay."
+],
+"bn": "রচনায় দুর্বোধ্য পরিভাষা এড়িয়ে চলো।"
+},
+{
+"ic": "🎨",
+"t": "Interests",
+"tb": "আগ্রহ",
+"ex": [
+"He has esoteric hobbies.",
+"Esoteric art appeals to few people."
+],
+"bn": "তার শখগুলো অদ্ভুত ও বিরল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"esoteric",
+"অল্প কয়েকজনের বোধগম্য",
+"philosophy, jargon"
+],
+[
+"obscure",
+"অস্পষ্ট; অখ্যাত",
+"meaning, poet"
+],
+[
+"abstruse",
+"গভীর ও দুর্বোধ্য",
+"theory"
+],
+[
+"popular / simple",
+"জনপ্রিয়, সহজ (বিপরীত)",
+"book"
+]
+],
+"ex": [
+[
+"The theory is abstruse.",
+"তত্ত্বটি গভীর ও দুর্বোধ্য।"
+]
+],
+"note": "বিপরীত exoteric = সাধারণের জন্য (বিরল শব্দ)।"
+},
+"pat": {
+"rows": [
+[
+"esoteric + knowledge/terms/subject",
+"esoteric terms"
+]
+],
+"tip": "উচ্চারণ ‘এ-সো-টে-রিক’।",
+"forms": [
+[
+"Adjective",
+"esoteric"
+]
+]
+},
+"err": [
+[
+"The book is esoteric, so everyone understands it easily.",
+"The book is simple, so everyone understands it easily.",
+"বিপরীত।"
+],
+[
+"esotoric",
+"esoteric",
+"বানান।"
+]
+],
+"acad": [
+[
+"Public policy should be explained in plain language, not esoteric jargon.",
+"সরকারি নীতি দুর্বোধ্য পরিভাষায় নয়, সহজ ভাষায় ব্যাখ্যা করা উচিত।"
+],
+[
+"Research must not remain esoteric; it should benefit society.",
+"গবেষণা যেন দুর্বোধ্য না থেকে সমাজের উপকারে আসে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘esoteric’ is —",
+"o": [
+"obscure",
+"popular",
+"simple"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘esoteric’ is —",
+"o": [
+"abstruse",
+"familiar",
+"cryptic"
+],
+"a": 1
+},
+{
+"q": "Knowledge meant for only a few is —",
+"o": [
+"esoteric",
+"exotic",
+"erratic"
+],
+"a": 0
+}
+],
+"mem": "ESO (ভেতরে) → ভেতরের লোকেরাই শুধু বোঝে — গোপন গুরুবিদ্যা।"
+},
+"w-exonerate": {
+"core": {
+"en": "To officially declare that someone is not guilty or not to blame.",
+"bn": "অর্থাৎ, অভিযোগ থেকে মুক্ত করা, দায়মুক্ত ঘোষণা করা — আনুষ্ঠানিকভাবে নির্দোষ প্রমাণিত করা।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The court exonerated him of all charges.",
+"New evidence exonerated the prisoner."
+],
+"bn": "আদালত তাকে সব অভিযোগ থেকে অব্যাহতি দিলেন।"
+},
+{
+"ic": "🕵️",
+"t": "Investigations",
+"tb": "তদন্ত",
+"ex": [
+"The inquiry exonerated the officer.",
+"DNA tests exonerated the suspect."
+],
+"bn": "তদন্তে কর্মকর্তাকে দায়মুক্ত করা হলো।"
+},
+{
+"ic": "🗣️",
+"t": "Blame",
+"tb": "দোষ",
+"ex": [
+"The report exonerated the pilot from blame.",
+"He was fully exonerated."
+],
+"bn": "প্রতিবেদনে পাইলটকে দোষমুক্ত করা হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"exonerate",
+"দায়মুক্ত/নির্দোষ ঘোষণা",
+"accused, officer"
+],
+[
+"acquit",
+"(আদালতে) খালাস দেওয়া",
+"defendant"
+],
+[
+"absolve",
+"দায়/পাপ থেকে মুক্তি দেওয়া",
+"sin, responsibility"
+],
+[
+"convict / accuse",
+"দোষী সাব্যস্ত/অভিযুক্ত করা (বিপরীত)",
+"criminal"
+]
+],
+"ex": [
+[
+"The jury acquitted him.",
+"জুরি তাকে খালাস দিলেন।"
+],
+[
+"He was convicted of murder.",
+"তাকে হত্যার দায়ে দোষী সাব্যস্ত করা হলো।"
+]
+],
+"note": "exonerate someone OF / FROM a charge।"
+},
+"pat": {
+"rows": [
+[
+"exonerate + someone + of/from + charge",
+"exonerate him of the charge"
+],
+[
+"be exonerated",
+"He was exonerated."
+]
+],
+"tip": "Noun exoneration।",
+"forms": [
+[
+"Verb",
+"exonerate / exonerated"
+],
+[
+"Noun",
+"exoneration"
+]
+]
+},
+"err": [
+[
+"The court exonerated him and sent him to jail.",
+"The court convicted him and sent him to jail.",
+"বিপরীত।"
+],
+[
+"exonerated with the charge",
+"exonerated of the charge",
+"of/from।"
+]
+],
+"acad": [
+[
+"Fair trials ensure that the innocent are exonerated and the guilty punished.",
+"ন্যায্য বিচার নিশ্চিত করে যে নির্দোষরা দায়মুক্ত ও দোষীরা শাস্তি পাবে।"
+],
+[
+"Independent inquiries should not be used merely to exonerate the powerful.",
+"স্বাধীন তদন্ত যেন শুধু ক্ষমতাবানদের দায়মুক্ত করার হাতিয়ার না হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘exonerate’ is —",
+"o": [
+"acquit",
+"convict",
+"accuse"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘exonerate’ is —",
+"o": [
+"absolve",
+"convict",
+"clear"
+],
+"a": 1
+},
+{
+"q": "He was exonerated _____ all charges.",
+"o": [
+"of",
+"with",
+"by"
+],
+"a": 0
+}
+],
+"mem": "EX (বাইরে) + ONUS (বোঝা) → অভিযোগের বোঝা নামিয়ে দেওয়া।"
+},
+"w-expunge": {
+"core": {
+"en": "To remove completely, especially to delete something from an official record or document.",
+"bn": "অর্থাৎ, সম্পূর্ণ মুছে ফেলা বা বাদ দেওয়া — বিশেষত সরকারি নথি বা কার্যবিবরণী থেকে।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"The Speaker expunged the remark from the proceedings.",
+"Offensive words were expunged from the record."
+],
+"bn": "স্পিকার মন্তব্যটি কার্যবিবরণী থেকে বাদ দিলেন।"
+},
+{
+"ic": "⚖️",
+"t": "Criminal records",
+"tb": "অপরাধের নথি",
+"ex": [
+"His conviction was expunged after appeal.",
+"She asked the court to expunge her record."
+],
+"bn": "আপিলের পর তার দণ্ড নথি থেকে মুছে ফেলা হলো।"
+},
+{
+"ic": "🧠",
+"t": "Memories",
+"tb": "স্মৃতি",
+"ex": [
+"He tried to expunge the memory from his mind.",
+"Nothing can expunge such shame."
+],
+"bn": "সে স্মৃতিটা মন থেকে মুছে ফেলতে চাইল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"expunge",
+"(নথি থেকে) সম্পূর্ণ মুছে ফেলা",
+"record, remark"
+],
+[
+"delete",
+"মুছে ফেলা",
+"file"
+],
+[
+"eradicate",
+"নির্মূল করা",
+"disease, poverty"
+],
+[
+"insert / include",
+"যোগ করা (বিপরীত)",
+"clause"
+]
+],
+"ex": [
+[
+"Polio has almost been eradicated.",
+"পোলিও প্রায় নির্মূল হয়েছে।"
+]
+],
+"note": "সংসদীয় প্রসঙ্গে খুব প্রচলিত: expunged from the proceedings।"
+},
+"pat": {
+"rows": [
+[
+"expunge + something + from + record",
+"expunge it from the record"
+],
+[
+"be expunged",
+"The remarks were expunged."
+]
+],
+"tip": "উচ্চারণ ‘ইক্স-পাঞ্জ’।",
+"forms": [
+[
+"Verb",
+"expunge / expunged"
+],
+[
+"Noun",
+"expunction"
+]
+]
+},
+"err": [
+[
+"The remark was expunged into the record.",
+"The remark was expunged from the record.",
+"from বসে।"
+],
+[
+"They expunged a new clause into the law.",
+"They inserted a new clause into the law.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Unparliamentary language is routinely expunged from the official proceedings.",
+"অসংসদীয় ভাষা নিয়মিতভাবে সরকারি কার্যবিবরণী থেকে বাদ দেওয়া হয়।"
+],
+[
+"Juvenile records are sometimes expunged to give young offenders a fresh start.",
+"কিশোর অপরাধীদের নতুন জীবনের সুযোগ দিতে কখনো তাদের নথি মুছে ফেলা হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘expunge’ is —",
+"o": [
+"erase",
+"insert",
+"add"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘expunge’ is —",
+"o": [
+"delete",
+"include",
+"eradicate"
+],
+"a": 1
+},
+{
+"q": "The remark was expunged _____ the record.",
+"o": [
+"from",
+"of",
+"in"
+],
+"a": 0
+}
+],
+"mem": "EX-PUNGE → SPONGE দিয়ে ঘষে খাতার লেখা পুরো মুছে ফেলা।"
+},
+"w-farcical": {
+"core": {
+"en": "So absurd or badly organised that it is ridiculous; like a farce (a silly comedy).",
+"bn": "অর্থাৎ, হাস্যকর, প্রহসনমূলক — এতটাই অযৌক্তিক বা বিশৃঙ্খল যে তা নিয়ে হাসি পায়। farce = প্রহসন (হাস্যরসাত্মক নাটক)।"
+},
+"ctx": [
+{
+"ic": "🗳️",
+"t": "Elections and events",
+"tb": "নির্বাচন ও ঘটনা",
+"ex": [
+"The election was a farcical exercise.",
+"Observers called the trial farcical."
+],
+"bn": "পর্যবেক্ষকেরা বিচারটিকে প্রহসন বললেন।"
+},
+{
+"ic": "🤦",
+"t": "Situations",
+"tb": "পরিস্থিতি",
+"ex": [
+"The meeting turned farcical when nobody agreed.",
+"It's farcical that the bridge has no road."
+],
+"bn": "সেতু আছে অথচ রাস্তা নেই — এটা হাস্যকর।"
+},
+{
+"ic": "🎭",
+"t": "Theatre",
+"tb": "নাটক",
+"ex": [
+"The play has many farcical scenes.",
+"Dinabandhu Mitra wrote farcical plays."
+],
+"bn": "নাটকটিতে অনেক হাস্যকর দৃশ্য আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"farcical",
+"প্রহসনমূলক, হাস্যকর",
+"election, trial"
+],
+[
+"absurd",
+"অযৌক্তিক",
+"idea"
+],
+[
+"ludicrous",
+"হাস্যকরভাবে অযৌক্তিক",
+"claim"
+],
+[
+"serious / sensible",
+"গুরুতর, যৌক্তিক (বিপরীত)",
+"discussion"
+]
+],
+"ex": [
+[
+"That's an absurd idea.",
+"এটা একটা অযৌক্তিক ধারণা।"
+]
+],
+"note": "Noun farce।"
+},
+"pat": {
+"rows": [
+[
+"a farcical + election/trial/situation",
+"a farcical situation"
+],
+[
+"turn farcical",
+"The debate turned farcical."
+]
+],
+"tip": "Noun farce: The election was a farce.",
+"forms": [
+[
+"Adjective",
+"farcical"
+],
+[
+"Noun",
+"farce"
+]
+]
+},
+"fam": [
+[
+"farce",
+"noun",
+"প্রহসন",
+"The trial was a farce."
+]
+],
+"err": [
+[
+"The farcical meeting was serious and productive.",
+"The meeting was serious and productive.",
+"বিরোধ।"
+],
+[
+"a farce election",
+"a farcical election",
+"বিশেষণ।"
+]
+],
+"acad": [
+[
+"An election without credible opposition risks being seen as farcical.",
+"বিশ্বাসযোগ্য বিরোধী দল ছাড়া নির্বাচন প্রহসন হিসেবে দেখা হওয়ার ঝুঁকি থাকে।"
+],
+[
+"Building roads that wash away every monsoon is a farcical waste of money.",
+"প্রতি বর্ষায় ভেসে যাওয়া রাস্তা বানানো অর্থের হাস্যকর অপচয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘farcical’ is —",
+"o": [
+"ridiculous",
+"serious",
+"sensible"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘farcical’ is —",
+"o": [
+"absurd",
+"serious",
+"ludicrous"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘farcical’ is —",
+"o": [
+"farce",
+"farcity",
+"farcement"
+],
+"a": 0
+}
+],
+"mem": "FARCE = প্রহসন নাটক → মঞ্চে যেমন উদ্ভট কাণ্ড, বাস্তবেও তেমন!"
+},
+"w-fatal": {
+"core": {
+"en": "Causing death; or causing disaster or failure.",
+"bn": "অর্থাৎ, প্রাণঘাতী — মৃত্যু ঘটায় এমন; রূপকভাবে মারাত্মক, সর্বনাশা (a fatal mistake)।"
+},
+"ctx": [
+{
+"ic": "🚑",
+"t": "Accidents and disease",
+"tb": "দুর্ঘটনা ও রোগ",
+"ex": [
+"The accident proved fatal.",
+"Rabies is fatal if untreated."
+],
+"bn": "চিকিৎসা না হলে জলাতঙ্ক প্রাণঘাতী।"
+},
+{
+"ic": "⚠️",
+"t": "Mistakes",
+"tb": "ভুল",
+"ex": [
+"It was a fatal mistake.",
+"Overconfidence can be fatal."
+],
+"bn": "এটা ছিল এক মারাত্মক ভুল।"
+},
+{
+"ic": "📉",
+"t": "Plans and business",
+"tb": "পরিকল্পনা ও ব্যবসা",
+"ex": [
+"The scandal dealt a fatal blow to his career.",
+"Lack of funds was fatal to the project."
+],
+"bn": "কেলেঙ্কারি তার ক্যারিয়ারে মারাত্মক আঘাত হানল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fatal",
+"প্রাণঘাতী; সর্বনাশা",
+"accident, mistake"
+],
+[
+"lethal",
+"প্রাণঘাতী (মাত্রা/অস্ত্র)",
+"dose, weapon"
+],
+[
+"mortal",
+"মরণশীল; মারাত্মক",
+"wound, man"
+],
+[
+"harmless / non-fatal",
+"নিরীহ, অপ্রাণঘাতী (বিপরীত)",
+"injury"
+]
+],
+"ex": [
+[
+"A lethal dose of poison",
+"বিষের প্রাণঘাতী মাত্রা"
+],
+[
+"All men are mortal.",
+"সব মানুষ মরণশীল।"
+]
+],
+"note": "fatal (প্রাণঘাতী) ≠ fateful (ভাগ্যনির্ধারক, the fateful day)।"
+},
+"pat": {
+"rows": [
+[
+"a fatal + accident/mistake/blow",
+"a fatal blow"
+],
+[
+"prove fatal",
+"The injury proved fatal."
+],
+[
+"fatal to + noun",
+"fatal to the plan"
+]
+],
+"tip": "Noun fatality (মৃত্যু, বহুবচন fatalities = নিহতের সংখ্যা)।",
+"forms": [
+[
+"Adjective",
+"fatal"
+],
+[
+"Noun",
+"fatality"
+],
+[
+"Adverb",
+"fatally"
+]
+]
+},
+"fam": [
+[
+"fatality",
+"noun",
+"মৃত্যু (দুর্ঘটনায়)",
+"road fatalities"
+],
+[
+"fatally",
+"adverb",
+"প্রাণঘাতীভাবে",
+"fatally injured"
+]
+],
+"err": [
+[
+"It was a fatal accident; nobody was hurt.",
+"It was a minor accident; nobody was hurt.",
+"বিরোধ।"
+],
+[
+"16 December was a fatal day for Bangladesh.",
+"16 December was a fateful day for Bangladesh.",
+"ভাগ্যনির্ধারক = fateful।"
+]
+],
+"acad": [
+[
+"Road accidents cause thousands of fatalities every year.",
+"সড়ক দুর্ঘটনায় প্রতিবছর হাজারো মানুষ নিহত হয়।"
+],
+[
+"Ignoring early warnings can prove fatal during cyclones.",
+"ঘূর্ণিঝড়ের সময় আগাম সতর্কতা উপেক্ষা করা প্রাণঘাতী হতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘fatal’ is —",
+"o": [
+"lethal",
+"harmless",
+"minor"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘fatal’ is —",
+"o": [
+"deadly",
+"harmless",
+"mortal"
+],
+"a": 1
+},
+{
+"q": "The number of deaths in an accident are called —",
+"o": [
+"fatalities",
+"fatalists",
+"fates"
+],
+"a": 0
+}
+],
+"mem": "FATE (নিয়তি) → যে ঘটনা নিয়তির মতো মৃত্যু ডেকে আনে।"
+},
+"w-genesis": {
+"core": {
+"en": "The origin or beginning of something; also the first book of the Bible.",
+"bn": "অর্থাৎ, উৎপত্তি, সূচনা — কোনো কিছু কীভাবে শুরু হলো। বাইবেলের প্রথম গ্রন্থের নামও Genesis।"
+},
+"ctx": [
+{
+"ic": "🌱",
+"t": "Origins",
+"tb": "উৎপত্তি",
+"ex": [
+"The genesis of the idea was a student's question.",
+"This book traces the genesis of Bengali nationalism."
+],
+"bn": "বইটি বাঙালি জাতীয়তাবাদের উৎপত্তি অনুসন্ধান করে।"
+},
+{
+"ic": "🏛️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The Language Movement was the genesis of our independence struggle.",
+"The genesis of the conflict lies in the partition."
+],
+"bn": "ভাষা আন্দোলন ছিল আমাদের স্বাধীনতা সংগ্রামের সূচনা।"
+},
+{
+"ic": "📖",
+"t": "Religion",
+"tb": "ধর্মগ্রন্থ",
+"ex": [
+"The story of creation is in Genesis.",
+"Genesis is the first book of the Old Testament."
+],
+"bn": "সৃষ্টির কাহিনি জেনেসিস গ্রন্থে আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"genesis",
+"উৎপত্তি",
+"idea, movement"
+],
+[
+"origin",
+"উৎস",
+"word, species"
+],
+[
+"inception",
+"সূচনা (প্রতিষ্ঠানের)",
+"company"
+],
+[
+"end / conclusion",
+"সমাপ্তি (বিপরীত)",
+"story"
+]
+],
+"ex": [
+[
+"Since its inception, the bank has grown fast.",
+"প্রতিষ্ঠার পর থেকে ব্যাংকটি দ্রুত বেড়েছে।"
+]
+],
+"note": "বহুবচন geneses (বিরল)।"
+},
+"pat": {
+"rows": [
+[
+"the genesis of + noun",
+"the genesis of the crisis"
+]
+],
+"tip": "সাধারণত the genesis of …।",
+"forms": [
+[
+"Noun",
+"genesis"
+],
+[
+"Plural",
+"geneses"
+]
+]
+},
+"err": [
+[
+"The genesis of the story is its last chapter.",
+"The conclusion of the story is its last chapter.",
+"বিপরীত।"
+],
+[
+"genisis",
+"genesis",
+"বানান।"
+]
+],
+"acad": [
+[
+"The genesis of many environmental problems lies in unplanned urbanisation.",
+"অনেক পরিবেশগত সমস্যার মূলে রয়েছে অপরিকল্পিত নগরায়ণ।"
+],
+[
+"Understanding the genesis of a conflict is essential to resolving it.",
+"সংঘাত নিরসনে এর উৎপত্তি বোঝা অপরিহার্য।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘genesis’ is —",
+"o": [
+"origin",
+"end",
+"termination"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘genesis’ is —",
+"o": [
+"beginning",
+"conclusion",
+"source"
+],
+"a": 1
+},
+{
+"q": "The first book of the Bible is —",
+"o": [
+"Genesis",
+"Exodus",
+"Psalms"
+],
+"a": 0
+}
+],
+"mem": "GENE (জিন — জন্মের উৎস) → GENESIS = শুরুর জন্মকথা।"
+},
+"w-gullible": {
+"core": {
+"en": "Easily tricked because of being too willing to believe what people say.",
+"bn": "অর্থাৎ, সরল বিশ্বাসী — যা শোনে তাই বিশ্বাস করে, তাই সহজেই প্রতারিত হয়।"
+},
+"ctx": [
+{
+"ic": "📱",
+"t": "Scams",
+"tb": "প্রতারণা",
+"ex": [
+"Fraudsters target gullible people online.",
+"Only a gullible person would believe that offer."
+],
+"bn": "প্রতারকেরা অনলাইনে সরল বিশ্বাসীদের নিশানা করে।"
+},
+{
+"ic": "🗞️",
+"t": "Rumours",
+"tb": "গুজব",
+"ex": [
+"Gullible readers spread fake news.",
+"Don't be so gullible — check the source."
+],
+"bn": "এত সহজে বিশ্বাস কোরো না — উৎস যাচাই করো।"
+},
+{
+"ic": "🛍️",
+"t": "Advertising",
+"tb": "বিজ্ঞাপন",
+"ex": [
+"Advertisers exploit gullible customers.",
+"Gullible buyers paid for fake products."
+],
+"bn": "সরল ক্রেতারা ভুয়া পণ্যের দাম দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"gullible",
+"সহজে প্রতারিত হয়",
+"person, buyer"
+],
+[
+"credulous",
+"অতি বিশ্বাসপ্রবণ",
+"audience"
+],
+[
+"naive",
+"সরল, অনভিজ্ঞ",
+"youth"
+],
+[
+"cynical / sceptical / shrewd",
+"সন্দেহপ্রবণ, চতুর (বিপরীত)",
+"investor"
+]
+],
+"ex": [
+[
+"A shrewd investor checks every claim.",
+"চতুর বিনিয়োগকারী প্রতিটি দাবি যাচাই করেন।"
+]
+],
+"note": "Gullible ↔ cynical / sceptical — পরীক্ষায় বিপরীত হিসেবে আসে।"
+},
+"pat": {
+"rows": [
+[
+"a gullible + person",
+"gullible customers"
+],
+[
+"be gullible enough to + verb",
+"gullible enough to believe it"
+]
+],
+"tip": "Noun gullibility।",
+"forms": [
+[
+"Adjective",
+"gullible"
+],
+[
+"Noun",
+"gullibility"
+]
+]
+},
+"fam": [
+[
+"gullibility",
+"noun",
+"সরল বিশ্বাস",
+"Scammers exploit gullibility."
+]
+],
+"err": [
+[
+"He is gullible; he never believes anything without proof.",
+"He is sceptical; he never believes anything without proof.",
+"বিপরীত।"
+],
+[
+"gulible",
+"gullible",
+"বানান।"
+]
+],
+"acad": [
+[
+"Digital literacy protects gullible users from online fraud.",
+"ডিজিটাল সাক্ষরতা সরল ব্যবহারকারীদের অনলাইন প্রতারণা থেকে রক্ষা করে।"
+],
+[
+"Pyramid schemes thrive on the gullibility of ordinary investors.",
+"পিরামিড স্কিম সাধারণ বিনিয়োগকারীদের সরল বিশ্বাসের ওপর টিকে থাকে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘gullible’ is —",
+"o": [
+"credulous",
+"cynical",
+"shrewd"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘gullible’ is —",
+"o": [
+"naive",
+"sceptical",
+"trusting"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘gullible’ is —",
+"o": [
+"gullibility",
+"gullibleness only",
+"gullery"
+],
+"a": 0
+}
+],
+"mem": "GULL (গাংচিল) — রুটির টুকরো দেখালেই ছুটে আসে, ফাঁদ বোঝে না!"
+},
+"w-hasten": {
+"core": {
+"en": "To make something happen sooner or faster; also, to go or do something quickly.",
+"bn": "অর্থাৎ, ত্বরান্বিত করা — কোনো কিছু দ্রুত ঘটানো; আবার নিজে তাড়াতাড়ি কিছু করা (hasten to add = তাড়াতাড়ি যোগ করা)।"
+},
+"ctx": [
+{
+"ic": "⏩",
+"t": "Speeding up",
+"tb": "ত্বরান্বিত করা",
+"ex": [
+"Technology hastened economic growth.",
+"The scandal hastened his resignation."
+],
+"bn": "কেলেঙ্কারি তার পদত্যাগ ত্বরান্বিত করল।"
+},
+{
+"ic": "🏃",
+"t": "Doing quickly",
+"tb": "তাড়াতাড়ি করা",
+"ex": [
+"He hastened to the hospital.",
+"I hasten to add that it was not my idea."
+],
+"bn": "সে তাড়াতাড়ি হাসপাতালে ছুটল।"
+},
+{
+"ic": "🏥",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Rest will hasten your recovery.",
+"Smoking hastens ageing."
+],
+"bn": "বিশ্রাম তোমার সুস্থতা ত্বরান্বিত করবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hasten",
+"ত্বরান্বিত করা",
+"growth, recovery"
+],
+[
+"accelerate",
+"গতি বাড়ানো",
+"car, process"
+],
+[
+"expedite",
+"(কাজ) দ্রুত সম্পন্ন করা",
+"file, process"
+],
+[
+"delay / retard",
+"দেরি/মন্থর করা (বিপরীত)",
+"progress"
+]
+],
+"ex": [
+[
+"Please expedite the process.",
+"অনুগ্রহ করে প্রক্রিয়াটি দ্রুত করুন।"
+]
+],
+"note": "উচ্চারণে t নীরব: ‘হেই-সন’। Noun haste (তাড়াহুড়া)।"
+},
+"pat": {
+"rows": [
+[
+"hasten + noun",
+"hasten the process"
+],
+[
+"hasten to + verb",
+"hasten to explain"
+]
+],
+"tip": "Noun haste; adjective hasty।",
+"forms": [
+[
+"Verb",
+"hasten / hastened"
+],
+[
+"Noun",
+"haste"
+],
+[
+"Adjective",
+"hasty"
+]
+]
+},
+"fam": [
+[
+"haste",
+"noun",
+"তাড়াহুড়া",
+"Haste makes waste."
+],
+[
+"hasty",
+"adjective",
+"তাড়াহুড়ো করে করা",
+"a hasty decision"
+]
+],
+"err": [
+[
+"Rest will hasten your recovery and make it slower.",
+"Rest will hasten your recovery.",
+"বিরোধ।"
+],
+[
+"He hastened for the station.",
+"He hastened to the station.",
+"to বসে।"
+]
+],
+"acad": [
+[
+"Digitalisation can hasten the delivery of public services.",
+"ডিজিটালাইজেশন জনসেবা প্রদান ত্বরান্বিত করতে পারে।"
+],
+[
+"Deforestation hastens soil erosion and flooding.",
+"বন উজাড় মাটিক্ষয় ও বন্যা ত্বরান্বিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘hasten’ is —",
+"o": [
+"expedite",
+"delay",
+"retard"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘hasten’ is —",
+"o": [
+"hurry",
+"delay",
+"accelerate"
+],
+"a": 1
+},
+{
+"q": "‘Haste makes waste’ — ‘haste’ is the _____ of ‘hasten’.",
+"o": [
+"noun",
+"adjective",
+"adverb"
+],
+"a": 0
+}
+],
+"mem": "HASTE → হাঁসফাঁস করে তাড়াতাড়ি!"
+},
+"w-hazardous": {
+"core": {
+"en": "Risky and dangerous, likely to cause harm.",
+"bn": "অর্থাৎ, বিপজ্জনক, ঝুঁকিপূর্ণ — ক্ষতি বা দুর্ঘটনা ঘটাতে পারে এমন।"
+},
+"ctx": [
+{
+"ic": "☣️",
+"t": "Chemicals and waste",
+"tb": "রাসায়নিক ও বর্জ্য",
+"ex": [
+"Hospitals produce hazardous waste.",
+"Store hazardous chemicals safely."
+],
+"bn": "হাসপাতাল বিপজ্জনক বর্জ্য তৈরি করে।"
+},
+{
+"ic": "👷",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Ship-breaking is hazardous work.",
+"Children must not do hazardous jobs."
+],
+"bn": "জাহাজভাঙা ঝুঁকিপূর্ণ কাজ।"
+},
+{
+"ic": "🌫️",
+"t": "Environment",
+"tb": "পরিবেশ",
+"ex": [
+"The air quality was hazardous.",
+"Driving in fog is hazardous."
+],
+"bn": "কুয়াশায় গাড়ি চালানো বিপজ্জনক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hazardous",
+"বিপজ্জনক",
+"waste, work"
+],
+[
+"dangerous",
+"বিপজ্জনক (সাধারণ)",
+"road, animal"
+],
+[
+"perilous",
+"অত্যন্ত বিপৎসংকুল",
+"journey"
+],
+[
+"safe / harmless",
+"নিরাপদ (বিপরীত)",
+"product"
+]
+],
+"ex": [
+[
+"It was a perilous journey across the sea.",
+"সমুদ্র পাড়ি দেওয়া ছিল বিপৎসংকুল যাত্রা।"
+]
+],
+"note": "Noun hazard (বিপদ, ঝুঁকি)।"
+},
+"pat": {
+"rows": [
+[
+"hazardous + waste/work/chemicals",
+"hazardous chemicals"
+],
+[
+"hazardous to + health",
+"hazardous to health"
+]
+],
+"tip": "hazardous TO + something।",
+"forms": [
+[
+"Adjective",
+"hazardous"
+],
+[
+"Noun",
+"hazard"
+]
+]
+},
+"fam": [
+[
+"hazard",
+"noun",
+"ঝুঁকি",
+"health hazards"
+]
+],
+"err": [
+[
+"Smoking is hazardous for health.",
+"Smoking is hazardous to health.",
+"to বসে।"
+],
+[
+"This toy is hazardous, so it is perfectly safe.",
+"This toy is hazardous, so it is unsafe.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Child labour in hazardous industries must be eliminated.",
+"ঝুঁকিপূর্ণ শিল্পে শিশুশ্রম নির্মূল করতে হবে।"
+],
+[
+"Proper disposal of hazardous medical waste protects public health.",
+"বিপজ্জনক চিকিৎসা বর্জ্যের সঠিক নিষ্কাশন জনস্বাস্থ্য রক্ষা করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘hazardous’ is —",
+"o": [
+"perilous",
+"safe",
+"secure"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘hazardous’ is —",
+"o": [
+"risky",
+"harmless",
+"dangerous"
+],
+"a": 1
+},
+{
+"q": "Smoking is hazardous _____ health.",
+"o": [
+"to",
+"for",
+"with"
+],
+"a": 0
+}
+],
+"mem": "HAZARD সাইন — হলুদ ত্রিভুজে বিস্ময়চিহ্ন: সাবধান!"
+},
+"w-hibernate": {
+"core": {
+"en": "(Of some animals) to spend the winter in a deep sleep-like state; figuratively, to remain inactive.",
+"bn": "অর্থাৎ, শীতনিদ্রায় যাওয়া — কিছু প্রাণী শীতকাল গভীর নিদ্রার মতো নিষ্ক্রিয় অবস্থায় কাটায়। রূপকভাবে দীর্ঘ সময় নিষ্ক্রিয় থাকা।"
+},
+"ctx": [
+{
+"ic": "🐻",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Bears hibernate in winter.",
+"Some frogs hibernate in mud."
+],
+"bn": "ভালুক শীতকালে শীতনিদ্রায় যায়।"
+},
+{
+"ic": "💻",
+"t": "Computers",
+"tb": "কম্পিউটার",
+"ex": [
+"Set your laptop to hibernate.",
+"The computer hibernated when the battery was low."
+],
+"bn": "ব্যাটারি কম থাকায় কম্পিউটারটি হাইবারনেট হলো।"
+},
+{
+"ic": "🛋️",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"I just want to hibernate this winter.",
+"The committee seems to have hibernated."
+],
+"bn": "কমিটি যেন শীতনিদ্রায় গেছে — কোনো কাজ নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hibernate",
+"শীতনিদ্রা",
+"bear, frog"
+],
+[
+"aestivate",
+"গ্রীষ্মনিদ্রা",
+"snail, lungfish"
+],
+[
+"dormant",
+"সুপ্ত",
+"volcano, seed"
+],
+[
+"be active / awaken",
+"সক্রিয় থাকা, জেগে ওঠা (বিপরীত)",
+"animal"
+]
+],
+"ex": [
+[
+"Snails aestivate in hot, dry weather.",
+"গরম শুকনো আবহাওয়ায় শামুক গ্রীষ্মনিদ্রায় যায়।"
+]
+],
+"note": "HIBERN (শীত — ল্যাটিন hibernus)।"
+},
+"pat": {
+"rows": [
+[
+"animal + hibernate",
+"Bears hibernate."
+],
+[
+"hibernation (noun)",
+"come out of hibernation"
+]
+],
+"tip": "Intransitive verb; noun hibernation।",
+"forms": [
+[
+"Verb",
+"hibernate / hibernated"
+],
+[
+"Noun",
+"hibernation"
+]
+]
+},
+"fam": [
+[
+"hibernation",
+"noun",
+"শীতনিদ্রা",
+"Bears come out of hibernation in spring."
+]
+],
+"err": [
+[
+"Bears hibernate in summer.",
+"Bears hibernate in winter.",
+"শীতকালে।"
+],
+[
+"The bear was hibernated.",
+"The bear hibernated.",
+"intransitive।"
+]
+],
+"acad": [
+[
+"Climate change is disrupting the hibernation patterns of many species.",
+"জলবায়ু পরিবর্তন অনেক প্রজাতির শীতনিদ্রার ধরন ব্যাহত করছে।"
+],
+[
+"Some reforms seem to hibernate between election cycles.",
+"কিছু সংস্কার যেন নির্বাচনের মাঝখানে শীতনিদ্রায় চলে যায়।"
+]
+],
+"test": [
+{
+"q": "‘Hibernate’ means —",
+"o": [
+"sleep through winter",
+"sleep through summer",
+"migrate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘hibernate’ is —",
+"o": [
+"lie dormant",
+"be active",
+"sleep"
+],
+"a": 1
+},
+{
+"q": "Summer sleep of animals is called —",
+"o": [
+"aestivation",
+"hibernation",
+"migration"
+],
+"a": 0
+}
+],
+"mem": "HIBER ≈ ‘হিম’ — হিমশীতল শীতে গুহায় ভালুকের লম্বা ঘুম।"
+},
+"w-hindrance": {
+"core": {
+"en": "Something that makes it difficult to do something or to make progress; an obstacle.",
+"bn": "অর্থাৎ, বাধা, প্রতিবন্ধক — যা কোনো কাজ বা অগ্রগতিকে কঠিন বা ধীর করে।"
+},
+"ctx": [
+{
+"ic": "🚧",
+"t": "Progress",
+"tb": "অগ্রগতি",
+"ex": [
+"Corruption is a major hindrance to development.",
+"Lack of roads is a hindrance to trade."
+],
+"bn": "দুর্নীতি উন্নয়নের বড় প্রতিবন্ধক।"
+},
+{
+"ic": "🗣️",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"Shyness can be a hindrance in interviews.",
+"His accent was no hindrance to success."
+],
+"bn": "লাজুকতা সাক্ষাৎকারে বাধা হতে পারে।"
+},
+{
+"ic": "🤝",
+"t": "Help or hindrance",
+"tb": "সাহায্য না বাধা",
+"ex": [
+"Were the children a help or a hindrance?",
+"Bureaucracy is more a hindrance than a help."
+],
+"bn": "আমলাতন্ত্র সাহায্যের চেয়ে বাধাই বেশি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hindrance",
+"বাধা",
+"development, progress"
+],
+[
+"obstacle",
+"প্রতিবন্ধক",
+"path, success"
+],
+[
+"impediment",
+"অন্তরায় (formal)",
+"growth, speech"
+],
+[
+"help / aid / assistance",
+"সাহায্য (বিপরীত)",
+"project"
+]
+],
+"ex": [
+[
+"He has a speech impediment.",
+"তার কথায় জড়তা আছে।"
+]
+],
+"note": "Verb hinder (বাধা দেওয়া) — বানান বদলায়: hinder → hindrance (e নেই)।"
+},
+"pat": {
+"rows": [
+[
+"a hindrance to + noun",
+"a hindrance to growth"
+],
+[
+"more of a hindrance than a help",
+"more of a hindrance than a help"
+]
+],
+"tip": "বানান: hindrance (✗ hinderance)।",
+"forms": [
+[
+"Noun",
+"hindrance"
+],
+[
+"Verb",
+"hinder"
+]
+]
+},
+"fam": [
+[
+"hinder",
+"verb",
+"বাধা দেওয়া",
+"Bad weather hindered the rescue."
+]
+],
+"err": [
+[
+"Corruption is a hinderance to progress.",
+"Corruption is a hindrance to progress.",
+"বানান।"
+],
+[
+"a hindrance for development",
+"a hindrance to development",
+"to বসে।"
+]
+],
+"acad": [
+[
+"Inadequate infrastructure remains a major hindrance to foreign investment.",
+"অপর্যাপ্ত অবকাঠামো বিদেশি বিনিয়োগের বড় প্রতিবন্ধক।"
+],
+[
+"Language barriers can be a hindrance to migrant workers abroad.",
+"ভাষাগত বাধা প্রবাসী শ্রমিকদের জন্য প্রতিবন্ধক হতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘hindrance’ is —",
+"o": [
+"impediment",
+"help",
+"aid"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘hindrance’ is —",
+"o": [
+"obstacle",
+"assistance",
+"barrier"
+],
+"a": 1
+},
+{
+"q": "The correct spelling is —",
+"o": [
+"hindrance",
+"hinderance",
+"hindrence"
+],
+"a": 0
+}
+],
+"mem": "HINDER → পথের মাঝে পড়ে থাকা গাছের গুঁড়ি, এগোতে দেয় না।"
+},
+"w-hostile": {
+"core": {
+"en": "Unfriendly and aggressive; opposed to something; (of conditions) harsh and difficult.",
+"bn": "অর্থাৎ, শত্রুভাবাপন্ন, বৈরী — অবন্ধুসুলভ ও আক্রমণাত্মক; কোনো কিছুর ঘোর বিরোধী; পরিস্থিতি প্রতিকূল।"
+},
+"ctx": [
+{
+"ic": "😠",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"The crowd was hostile to the speaker.",
+"He gave me a hostile look."
+],
+"bn": "জনতা বক্তার প্রতি শত্রুভাবাপন্ন ছিল।"
+},
+{
+"ic": "⚔️",
+"t": "Countries and forces",
+"tb": "দেশ ও বাহিনী",
+"ex": [
+"Hostile forces attacked the border post.",
+"The two nations remain hostile."
+],
+"bn": "শত্রুবাহিনী সীমান্তচৌকিতে হামলা চালাল।"
+},
+{
+"ic": "🏜️",
+"t": "Conditions",
+"tb": "পরিবেশ",
+"ex": [
+"Plants cannot grow in such a hostile environment.",
+"The desert is hostile to life."
+],
+"bn": "এমন প্রতিকূল পরিবেশে গাছ জন্মাতে পারে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"hostile",
+"শত্রুভাবাপন্ন; প্রতিকূল",
+"crowd, environment"
+],
+[
+"antagonistic",
+"বিরোধী",
+"relationship"
+],
+[
+"belligerent",
+"যুদ্ধংদেহী",
+"nation"
+],
+[
+"friendly / amicable / cordial",
+"বন্ধুত্বপূর্ণ (বিপরীত)",
+"relations"
+]
+],
+"ex": [
+[
+"They maintain friendly relations.",
+"তারা বন্ধুত্বপূর্ণ সম্পর্ক বজায় রাখে।"
+]
+],
+"note": "hostile TO / TOWARDS someone। Noun hostility; hostilities = যুদ্ধ।"
+},
+"pat": {
+"rows": [
+[
+"hostile to/towards + noun",
+"hostile to change"
+],
+[
+"a hostile + crowd/environment/takeover",
+"a hostile takeover"
+]
+],
+"tip": "Noun hostility (বহুবচনে যুদ্ধবিগ্রহ: the end of hostilities)।",
+"forms": [
+[
+"Adjective",
+"hostile"
+],
+[
+"Noun",
+"hostility"
+]
+]
+},
+"fam": [
+[
+"hostility",
+"noun",
+"বৈরিতা",
+"hostility between the groups"
+]
+],
+"err": [
+[
+"He was hostile with me.",
+"He was hostile to/towards me.",
+"to/towards।"
+],
+[
+"The hostile host welcomed us warmly.",
+"The friendly host welcomed us warmly.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"A hostile business environment discourages entrepreneurship.",
+"প্রতিকূল ব্যবসায়িক পরিবেশ উদ্যোক্তা হতে নিরুৎসাহিত করে।"
+],
+[
+"Diplomacy aims to turn hostile relations into cooperation.",
+"কূটনীতির লক্ষ্য বৈরী সম্পর্ককে সহযোগিতায় রূপ দেওয়া।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘hostile’ is —",
+"o": [
+"antagonistic",
+"amicable",
+"aggressive"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘hostile’ is —",
+"o": [
+"unfriendly",
+"cordial",
+"friendly"
+],
+"a": 0
+},
+{
+"q": "The crowd was hostile _____ the speaker.",
+"o": [
+"to",
+"with",
+"on"
+],
+"a": 0
+}
+],
+"mem": "HOSTILE ≠ HOST: অতিথিপরায়ণ ‘হোস্ট’-এর ঠিক উল্টো — দরজা বন্ধ করে চোখ রাঙানো।"
+},
+"w-impermeable": {
+"core": {
+"en": "Not allowing liquid or gas to pass through.",
+"bn": "অর্থাৎ, অভেদ্য — পানি বা গ্যাস চুঁইয়ে ঢুকতে বা বের হতে পারে না এমন।"
+},
+"ctx": [
+{
+"ic": "🧥",
+"t": "Materials",
+"tb": "উপাদান",
+"ex": [
+"Raincoats are made of impermeable material.",
+"Plastic is impermeable to water."
+],
+"bn": "রেইনকোট পানিরোধী উপাদানে তৈরি।"
+},
+{
+"ic": "🌍",
+"t": "Geography",
+"tb": "ভূগোল",
+"ex": [
+"Clay forms an impermeable layer.",
+"Water collects above impermeable rock."
+],
+"bn": "কাদামাটি একটি অভেদ্য স্তর তৈরি করে।"
+},
+{
+"ic": "🏙️",
+"t": "Cities",
+"tb": "শহর",
+"ex": [
+"Concrete surfaces are impermeable, causing waterlogging.",
+"Impermeable roads stop rain from soaking into the ground."
+],
+"bn": "কংক্রিটের পৃষ্ঠ পানি শোষণ করে না, ফলে জলাবদ্ধতা হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"impermeable",
+"অভেদ্য",
+"clay, plastic"
+],
+[
+"waterproof",
+"পানিরোধী",
+"watch, coat"
+],
+[
+"impervious",
+"অভেদ্য; (রূপক) প্রভাবহীন",
+"criticism"
+],
+[
+"permeable / porous",
+"ভেদ্য, ছিদ্রযুক্ত (বিপরীত)",
+"sand, sponge"
+]
+],
+"ex": [
+[
+"Sandy soil is porous.",
+"বেলে মাটি ছিদ্রযুক্ত।"
+],
+[
+"He is impervious to criticism.",
+"সমালোচনা তাকে স্পর্শ করে না।"
+]
+],
+"note": "IM (না) + PERMEABLE (ভেদ্য)।"
+},
+"pat": {
+"rows": [
+[
+"impermeable to + liquid/gas",
+"impermeable to water"
+],
+[
+"an impermeable + layer/membrane",
+"an impermeable membrane"
+]
+],
+"tip": "Noun impermeability।",
+"forms": [
+[
+"Adjective",
+"impermeable"
+],
+[
+"Noun",
+"impermeability"
+]
+]
+},
+"err": [
+[
+"Sand is impermeable, so water passes through it.",
+"Sand is permeable, so water passes through it.",
+"বিপরীত।"
+],
+[
+"impermeable from water",
+"impermeable to water",
+"to বসে।"
+]
+],
+"acad": [
+[
+"The expansion of impermeable surfaces in cities increases flood risk.",
+"শহরে অভেদ্য পৃষ্ঠ বাড়ায় বন্যার ঝুঁকি বেড়ে যায়।"
+],
+[
+"Landfills need an impermeable lining to prevent groundwater pollution.",
+"ভূগর্ভস্থ পানিদূষণ ঠেকাতে ভাগাড়ে অভেদ্য আস্তরণ প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘impermeable’ is —",
+"o": [
+"waterproof",
+"porous",
+"impenetrable"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘impermeable’ is —",
+"o": [
+"impenetrable",
+"permeable",
+"porous"
+],
+"a": 0
+},
+{
+"q": "Plastic is impermeable _____ water.",
+"o": [
+"to",
+"from",
+"with"
+],
+"a": 0
+}
+],
+"mem": "IM-PERMEABLE → পানিকে ‘PERMIT’ (অনুমতি) দেয় না ঢোকার!"
+},
+"w-inadvertent": {
+"core": {
+"en": "Not done on purpose; accidental, often because of carelessness.",
+"bn": "অর্থাৎ, অনিচ্ছাকৃত — ইচ্ছা করে নয়, অসাবধানতাবশত ঘটে যাওয়া।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Mistakes",
+"tb": "ভুল",
+"ex": [
+"It was an inadvertent error.",
+"I made an inadvertent mistake in the form."
+],
+"bn": "এটি ছিল অনিচ্ছাকৃত ভুল।"
+},
+{
+"ic": "📧",
+"t": "Communication",
+"tb": "যোগাযোগ",
+"ex": [
+"He inadvertently sent the email to everyone.",
+"She inadvertently revealed the secret."
+],
+"bn": "সে অসাবধানে গোপন কথাটা ফাঁস করে দিল।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"The breach was inadvertent, not deliberate.",
+"Inadvertent violations may get lighter penalties."
+],
+"bn": "নিয়মভঙ্গটি ইচ্ছাকৃত নয়, অনিচ্ছাকৃত ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"inadvertent",
+"অনিচ্ছাকৃত",
+"error, disclosure"
+],
+[
+"accidental",
+"দুর্ঘটনাবশত",
+"fire, death"
+],
+[
+"unintentional",
+"অনিচ্ছাকৃত (সমার্থক)",
+"harm"
+],
+[
+"deliberate / intentional",
+"ইচ্ছাকৃত (বিপরীত)",
+"act"
+]
+],
+"ex": [
+[
+"It was a deliberate insult.",
+"এটি ছিল ইচ্ছাকৃত অপমান।"
+]
+],
+"note": "Adverb inadvertently — খুব প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"an inadvertent + error/mistake",
+"an inadvertent error"
+],
+[
+"inadvertently + verb",
+"inadvertently deleted"
+]
+],
+"tip": "Noun inadvertence।",
+"forms": [
+[
+"Adjective",
+"inadvertent"
+],
+[
+"Adverb",
+"inadvertently"
+]
+]
+},
+"fam": [
+[
+"inadvertently",
+"adverb",
+"অসাবধানতাবশত",
+"He inadvertently broke the vase."
+]
+],
+"err": [
+[
+"He made an inadvertent plan to cheat.",
+"He made a deliberate plan to cheat.",
+"পরিকল্পনা ইচ্ছাকৃত।"
+],
+[
+"She inadvertent deleted the file.",
+"She inadvertently deleted the file.",
+"adverb।"
+]
+],
+"acad": [
+[
+"Inadvertent errors in land records can lead to years of litigation.",
+"ভূমি রেকর্ডের অনিচ্ছাকৃত ভুল বছরের পর বছর মামলার জন্ম দিতে পারে।"
+],
+[
+"Policies sometimes have inadvertent negative effects on the poor.",
+"নীতি কখনো দরিদ্রদের ওপর অনিচ্ছাকৃত নেতিবাচক প্রভাব ফেলে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘inadvertent’ is —",
+"o": [
+"accidental",
+"deliberate",
+"unintended"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘inadvertent’ is —",
+"o": [
+"unintentional",
+"wilful",
+"planned"
+],
+"a": 0
+},
+{
+"q": "He _____ sent the message to the wrong person.",
+"o": [
+"inadvertently",
+"inadvertent",
+"inadvertence"
+],
+"a": 0
+}
+],
+"mem": "IN (না) + ADVERT (মনোযোগ — advertise) → মনোযোগ না দিয়ে ঘটে যাওয়া।"
+},
+"w-incredulous": {
+"core": {
+"en": "Unable or unwilling to believe something; showing disbelief.",
+"bn": "অর্থাৎ, অবিশ্বাসী — কোনো কিছু বিশ্বাস করতে পারছে না বা চাইছে না; মুখে অবিশ্বাসের ছাপ।"
+},
+"ctx": [
+{
+"ic": "😲",
+"t": "Reactions",
+"tb": "প্রতিক্রিয়া",
+"ex": [
+"She was incredulous when she heard the result.",
+"He gave an incredulous laugh."
+],
+"bn": "ফল শুনে সে বিশ্বাসই করতে পারছিল না।"
+},
+{
+"ic": "👀",
+"t": "Looks and expressions",
+"tb": "চাহনি",
+"ex": [
+"The audience stared in incredulous silence.",
+"She looked at me with incredulous eyes."
+],
+"bn": "দর্শকেরা অবিশ্বাসে নিস্তব্ধ হয়ে তাকিয়ে রইল।"
+},
+{
+"ic": "📰",
+"t": "News",
+"tb": "সংবাদ",
+"ex": [
+"People were incredulous at the price hike.",
+"Fans were incredulous at the defeat."
+],
+"bn": "দাম বাড়ার খবরে মানুষ হতবাক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"incredulous",
+"অবিশ্বাসী (মানুষ)",
+"person, look"
+],
+[
+"incredible",
+"অবিশ্বাস্য (ঘটনা)",
+"story, speed"
+],
+[
+"sceptical",
+"সংশয়ী",
+"scientist"
+],
+[
+"credulous / gullible",
+"অতি বিশ্বাসপ্রবণ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"It was an incredible story.",
+"এটি ছিল এক অবিশ্বাস্য গল্প।"
+]
+],
+"note": "incredulous (যে বিশ্বাস করে না) ≠ incredible (যা বিশ্বাস করা কঠিন)।"
+},
+"pat": {
+"rows": [
+[
+"incredulous at/about + noun",
+"incredulous at the news"
+],
+[
+"an incredulous + look/laugh",
+"an incredulous look"
+]
+],
+"tip": "Noun incredulity।",
+"forms": [
+[
+"Adjective",
+"incredulous"
+],
+[
+"Noun",
+"incredulity"
+],
+[
+"Adverb",
+"incredulously"
+]
+]
+},
+"fam": [
+[
+"incredulity",
+"noun",
+"অবিশ্বাস",
+"She stared in incredulity."
+]
+],
+"err": [
+[
+"It was an incredulous story.",
+"It was an incredible story.",
+"যা অবিশ্বাস্য = incredible।"
+],
+[
+"He is incredulous, so he believes every rumour.",
+"He is credulous, so he believes every rumour.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Many were incredulous at the scale of the financial scam.",
+"আর্থিক কেলেঙ্কারির ব্যাপকতায় অনেকেই হতবাক হন।"
+],
+[
+"Incredulous citizens demanded proof of the official claims.",
+"সন্দিহান নাগরিকেরা সরকারি দাবির প্রমাণ চাইলেন।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘incredulous’ is —",
+"o": [
+"sceptical",
+"credulous",
+"doubtful"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘incredulous’ is —",
+"o": [
+"disbelieving",
+"trusting",
+"gullible"
+],
+"a": 0
+},
+{
+"q": "The speed of the train was _____.",
+"o": [
+"incredible",
+"incredulous",
+"credulous"
+],
+"a": 0
+}
+],
+"mem": "IN (না) + CRED (বিশ্বাস — credit card) → যে বিশ্বাস করে না।"
+},
+"w-intrepid": {
+"core": {
+"en": "Fearless and adventurous; not afraid of danger.",
+"bn": "অর্থাৎ, নির্ভীক, অকুতোভয় — বিপদ বা অজানাকে ভয় না পেয়ে সাহসের সাথে এগিয়ে যায় এমন।"
+},
+"ctx": [
+{
+"ic": "🧭",
+"t": "Explorers",
+"tb": "অভিযাত্রী",
+"ex": [
+"Intrepid explorers reached the South Pole.",
+"The intrepid climber scaled Everest."
+],
+"bn": "নির্ভীক পর্বতারোহী এভারেস্ট জয় করলেন।"
+},
+{
+"ic": "📰",
+"t": "Journalists",
+"tb": "সাংবাদিক",
+"ex": [
+"An intrepid reporter exposed the scandal.",
+"Intrepid journalists work in war zones."
+],
+"bn": "এক অকুতোভয় সাংবাদিক কেলেঙ্কারি ফাঁস করলেন।"
+},
+{
+"ic": "🎖️",
+"t": "Freedom fighters",
+"tb": "মুক্তিযোদ্ধা",
+"ex": [
+"The intrepid freedom fighters attacked the enemy camp.",
+"Their intrepid spirit inspired the nation."
+],
+"bn": "মুক্তিযোদ্ধাদের নির্ভীক চেতনা জাতিকে অনুপ্রাণিত করেছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"intrepid",
+"নির্ভীক (অভিযানে)",
+"explorer, reporter"
+],
+[
+"dauntless",
+"অদম্য",
+"courage"
+],
+[
+"valiant",
+"বীরত্বপূর্ণ",
+"soldier, effort"
+],
+[
+"timid / cowardly / fearful",
+"ভীরু, কাপুরুষ (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"He made a valiant effort.",
+"সে বীরত্বপূর্ণ চেষ্টা করল।"
+]
+],
+"note": "IN (না) + TREPID (ভীত) — trepidation = আতঙ্ক।"
+},
+"pat": {
+"rows": [
+[
+"an intrepid + explorer/traveller/reporter",
+"an intrepid traveller"
+]
+],
+"tip": "Noun intrepidity।",
+"forms": [
+[
+"Adjective",
+"intrepid"
+],
+[
+"Noun",
+"intrepidity"
+]
+]
+},
+"err": [
+[
+"The intrepid boy was afraid of the dark.",
+"The timid boy was afraid of the dark.",
+"বিপরীত।"
+],
+[
+"intrapid",
+"intrepid",
+"বানান।"
+]
+],
+"acad": [
+[
+"Intrepid entrepreneurs are willing to take risks in untested markets.",
+"নির্ভীক উদ্যোক্তারা অপরীক্ষিত বাজারে ঝুঁকি নিতে প্রস্তুত থাকেন।"
+],
+[
+"The intrepid spirit of 1971 still inspires the youth of Bangladesh.",
+"একাত্তরের নির্ভীক চেতনা আজও বাংলাদেশের তরুণদের অনুপ্রাণিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘intrepid’ is —",
+"o": [
+"fearless",
+"timid",
+"cowardly"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘intrepid’ is —",
+"o": [
+"bold",
+"timid",
+"valiant"
+],
+"a": 1
+},
+{
+"q": "‘Trepidation’ means —",
+"o": [
+"fear",
+"courage",
+"joy"
+],
+"a": 0
+}
+],
+"mem": "IN (না) + TREPID (কাঁপা) → ভয়ে কাঁপে না যে!"
+},
+"w-invective": {
+"core": {
+"en": "Insulting, abusive or highly critical language.",
+"bn": "অর্থাৎ, কটূক্তি, গালিগালাজ — অপমানজনক ও তীব্র আক্রমণাত্মক ভাষা।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The debate turned into a stream of invective.",
+"Leaders should avoid personal invective."
+],
+"bn": "বিতর্কটি কটূক্তির স্রোতে পরিণত হলো।"
+},
+{
+"ic": "💬",
+"t": "Social media",
+"tb": "সামাজিক মাধ্যম",
+"ex": [
+"She faced online invective after the post.",
+"Invective has no place in healthy discussion."
+],
+"bn": "পোস্টের পর তাকে অনলাইনে গালিগালাজের শিকার হতে হলো।"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখা",
+"ex": [
+"The critic's review was pure invective.",
+"He hurled invective at his rivals."
+],
+"bn": "সমালোচকের পর্যালোচনা ছিল নিছক কটূক্তি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"invective",
+"কটূক্তি, গালাগাল",
+"debate, attack"
+],
+[
+"abuse",
+"গালি; অপব্যবহার",
+"verbal abuse"
+],
+[
+"vituperation",
+"তীব্র গালমন্দ (formal)",
+"speech"
+],
+[
+"praise / eulogy / compliment",
+"প্রশংসা (বিপরীত)",
+"speech"
+]
+],
+"ex": [
+[
+"He delivered a eulogy at the funeral.",
+"তিনি শেষকৃত্যে প্রশস্তিবাক্য পাঠ করলেন।"
+]
+],
+"note": "Uncountable noun: a stream/torrent of invective।"
+},
+"pat": {
+"rows": [
+[
+"a stream/torrent of invective",
+"a torrent of invective"
+],
+[
+"hurl invective at + someone",
+"hurl invective at critics"
+]
+],
+"tip": "Uncountable — ‘an invective’ বিরল।",
+"forms": [
+[
+"Noun",
+"invective"
+]
+]
+},
+"err": [
+[
+"His speech was full of invectives and praise.",
+"His speech was full of invective.",
+"uncountable; বিরোধ।"
+],
+[
+"He hurled invective to his opponent.",
+"He hurled invective at his opponent.",
+"at বসে।"
+]
+],
+"acad": [
+[
+"Political discourse suffers when argument is replaced by invective.",
+"যুক্তির বদলে কটূক্তি স্থান নিলে রাজনৈতিক আলোচনা ক্ষতিগ্রস্ত হয়।"
+],
+[
+"Cyberbullying often takes the form of anonymous invective.",
+"সাইবার বুলিং প্রায়ই বেনামি গালিগালাজের রূপ নেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘invective’ is —",
+"o": [
+"abuse",
+"praise",
+"eulogy"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘invective’ is —",
+"o": [
+"vituperation",
+"praise",
+"insult"
+],
+"a": 1
+},
+{
+"q": "He hurled invective _____ his rival.",
+"o": [
+"at",
+"to",
+"on"
+],
+"a": 0
+}
+],
+"mem": "INVECTIVE → ‘ইন-ভেক্টর’ — তীরের মতো ছোড়া কটু কথা।"
+},
+"w-liability": {
+"core": {
+"en": "Legal responsibility for something; a debt; or a person/thing that causes problems.",
+"bn": "অর্থাৎ, দায়, দায়বদ্ধতা — আইনি দায়িত্ব; আর্থিক দেনা; আবার এমন কেউ বা কিছু যা বোঝা বা সমস্যা (a liability to the team)।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"The company accepted liability for the accident.",
+"He denied any liability."
+],
+"bn": "কোম্পানি দুর্ঘটনার দায় স্বীকার করল।"
+},
+{
+"ic": "💰",
+"t": "Finance",
+"tb": "অর্থনীতি",
+"ex": [
+"The firm's liabilities exceed its assets.",
+"Loans are listed as liabilities."
+],
+"bn": "প্রতিষ্ঠানটির দেনা সম্পদের চেয়ে বেশি।"
+},
+{
+"ic": "⚽",
+"t": "Burden",
+"tb": "বোঝা",
+"ex": [
+"The injured player became a liability.",
+"His temper is a liability."
+],
+"bn": "তার রাগ একটা বোঝা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"liability",
+"দায়; দেনা; বোঝা",
+"company, player"
+],
+[
+"responsibility",
+"দায়িত্ব",
+"duty"
+],
+[
+"burden",
+"বোঝা",
+"family, tax"
+],
+[
+"asset",
+"সম্পদ (বিপরীত)",
+"company, team"
+]
+],
+"ex": [
+[
+"He is an asset to the team.",
+"সে দলের সম্পদ।"
+]
+],
+"note": "asset ↔ liability — হিসাববিজ্ঞান ও পরীক্ষায় বহুল প্রচলিত জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"liability for + noun",
+"liability for damage"
+],
+[
+"a liability to + someone",
+"a liability to the team"
+],
+[
+"limited liability company",
+"Ltd."
+]
+],
+"tip": "Adjective liable (দায়ী; প্রবণ): liable for / liable to।",
+"forms": [
+[
+"Noun",
+"liability"
+],
+[
+"Adjective",
+"liable"
+]
+]
+},
+"fam": [
+[
+"liable",
+"adjective",
+"দায়ী; প্রবণ",
+"You are liable for the damage."
+]
+],
+"err": [
+[
+"He is a great liability; the team depends on him.",
+"He is a great asset; the team depends on him.",
+"বিপরীত।"
+],
+[
+"liability of the accident",
+"liability for the accident",
+"for বসে।"
+]
+],
+"acad": [
+[
+"Strict liability rules can make companies more careful about safety.",
+"কঠোর দায়বিধি কোম্পানিগুলোকে নিরাপত্তায় আরও সতর্ক করতে পারে।"
+],
+[
+"An unskilled workforce can become a liability instead of a demographic dividend.",
+"অদক্ষ জনশক্তি জনমিতিক লভ্যাংশের বদলে বোঝা হয়ে উঠতে পারে।"
+]
+],
+"test": [
+{
+"q": "The antonym of ‘liability’ is —",
+"o": [
+"debt",
+"asset",
+"burden"
+],
+"a": 1
+},
+{
+"q": "The synonym of ‘liability’ is —",
+"o": [
+"responsibility",
+"advantage",
+"benefit"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘liability’ is —",
+"o": [
+"liable",
+"liabilitous",
+"liablely"
+],
+"a": 0
+}
+],
+"mem": "LIABLE → দায়ী → দায়িত্বের বোঝাই LIABILITY; বিপরীতে ASSET = সম্পদ।"
+},
+"w-limpid": {
+"core": {
+"en": "(Of water, eyes, air) completely clear and transparent; (of writing) clear and easy to understand.",
+"bn": "অর্থাৎ, স্বচ্ছ, নির্মল — পানি, চোখ বা বাতাস একেবারে পরিষ্কার; লেখা বা ভাষা সহজ ও প্রাঞ্জল।"
+},
+"ctx": [
+{
+"ic": "💧",
+"t": "Water",
+"tb": "পানি",
+"ex": [
+"The limpid stream sparkled in the sun.",
+"You could see fish in the limpid lake."
+],
+"bn": "স্বচ্ছ হ্রদে মাছ দেখা যাচ্ছিল।"
+},
+{
+"ic": "👁️",
+"t": "Eyes",
+"tb": "চোখ",
+"ex": [
+"She had limpid blue eyes.",
+"The child's limpid gaze touched everyone."
+],
+"bn": "শিশুটির নির্মল চাহনি সবাইকে ছুঁয়ে গেল।"
+},
+{
+"ic": "✍️",
+"t": "Style",
+"tb": "লেখার ধরন",
+"ex": [
+"He writes in limpid prose.",
+"Her explanation was limpid."
+],
+"bn": "তিনি প্রাঞ্জল গদ্যে লেখেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"limpid",
+"স্বচ্ছ; প্রাঞ্জল",
+"water, prose"
+],
+[
+"transparent",
+"স্বচ্ছ",
+"glass"
+],
+[
+"lucid",
+"সুস্পষ্ট (চিন্তা/লেখা)",
+"explanation"
+],
+[
+"turbid / murky / opaque",
+"ঘোলা, অস্বচ্ছ (বিপরীত)",
+"water"
+]
+],
+"ex": [
+[
+"The river water was murky after the flood.",
+"বন্যার পর নদীর পানি ঘোলা হয়ে গেল।"
+]
+],
+"note": "limpid ≠ limp (খোঁড়ানো; নেতিয়ে পড়া)।"
+},
+"pat": {
+"rows": [
+[
+"limpid + water/eyes/prose",
+"limpid water"
+]
+],
+"tip": "সাহিত্যিক শব্দ।",
+"forms": [
+[
+"Adjective",
+"limpid"
+],
+[
+"Noun",
+"limpidity"
+]
+]
+},
+"err": [
+[
+"The limpid water was too muddy to see through.",
+"The murky water was too muddy to see through.",
+"বিপরীত।"
+],
+[
+"He walked limpid after the injury.",
+"He limped after the injury.",
+"ভিন্ন শব্দ।"
+]
+],
+"acad": [
+[
+"Good textbooks explain complex ideas in limpid language.",
+"ভালো পাঠ্যবই জটিল ধারণা প্রাঞ্জল ভাষায় ব্যাখ্যা করে।"
+],
+[
+"Pollution has turned once-limpid rivers into murky drains.",
+"দূষণ একসময়ের স্বচ্ছ নদীগুলোকে ঘোলা নর্দমায় পরিণত করেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘limpid’ is —",
+"o": [
+"transparent",
+"murky",
+"turbid"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘limpid’ is —",
+"o": [
+"clear",
+"turbid",
+"lucid"
+],
+"a": 1
+},
+{
+"q": "‘Limpid prose’ means writing that is —",
+"o": [
+"clear",
+"boring",
+"difficult"
+],
+"a": 0
+}
+],
+"mem": "LIMPID ≈ LIQUID + CLEAR → কাচের মতো স্বচ্ছ পানি।"
+},
+"w-luminous": {
+"core": {
+"en": "Giving off light; shining or glowing brightly, especially in the dark.",
+"bn": "অর্থাৎ, দীপ্তিমান, উজ্জ্বল — নিজে আলো ছড়ায় বা অন্ধকারে জ্বলজ্বল করে এমন।"
+},
+"ctx": [
+{
+"ic": "⌚",
+"t": "Objects",
+"tb": "বস্তু",
+"ex": [
+"My watch has luminous hands.",
+"Luminous paint glows in the dark."
+],
+"bn": "আমার ঘড়ির কাঁটা অন্ধকারে জ্বলে।"
+},
+{
+"ic": "🌕",
+"t": "Nature",
+"tb": "প্রকৃতি",
+"ex": [
+"The luminous moon lit the field.",
+"Fireflies are luminous insects."
+],
+"bn": "জোনাকি আলো দেয় এমন পতঙ্গ।"
+},
+{
+"ic": "✨",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"She had a luminous smile.",
+"His luminous performance won awards."
+],
+"bn": "তার উজ্জ্বল হাসি সবাইকে মুগ্ধ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"luminous",
+"আলো বিকিরণকারী",
+"paint, moon"
+],
+[
+"radiant",
+"দীপ্ত (মুখ/হাসি)",
+"smile, bride"
+],
+[
+"brilliant",
+"ঝলমলে; মেধাবী",
+"light, student"
+],
+[
+"dark / dim / dull",
+"অন্ধকার, ম্লান (বিপরীত)",
+"room, light"
+]
+],
+"ex": [
+[
+"The bride looked radiant.",
+"কনেকে দীপ্তিময় দেখাচ্ছিল।"
+]
+],
+"note": "LUMEN (আলো) — illuminate (আলোকিত করা) একই মূলের।"
+},
+"pat": {
+"rows": [
+[
+"luminous + paint/hands/sky",
+"luminous paint"
+]
+],
+"tip": "Noun luminosity (দীপ্তি)।",
+"forms": [
+[
+"Adjective",
+"luminous"
+],
+[
+"Noun",
+"luminosity"
+]
+]
+},
+"fam": [
+[
+"illuminate",
+"verb",
+"আলোকিত করা",
+"Lamps illuminated the street."
+],
+[
+"luminosity",
+"noun",
+"দীপ্তি",
+"the luminosity of a star"
+]
+],
+"err": [
+[
+"The luminous room was completely dark.",
+"The dim room was almost dark.",
+"বিপরীত।"
+],
+[
+"luminious",
+"luminous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Luminous road markings reduce night-time accidents.",
+"আলো-প্রতিফলক সড়কচিহ্ন রাতের দুর্ঘটনা কমায়।"
+],
+[
+"Solar-powered luminous signs are useful in off-grid areas.",
+"গ্রিডবিহীন এলাকায় সৌরচালিত আলোকিত সংকেত কার্যকর।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘luminous’ is —",
+"o": [
+"shining",
+"dim",
+"dull"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘luminous’ is —",
+"o": [
+"bright",
+"dark",
+"radiant"
+],
+"a": 1
+},
+{
+"q": "Fireflies are _____ insects.",
+"o": [
+"luminous",
+"voluminous",
+"ominous"
+],
+"a": 0
+}
+],
+"mem": "LUMI = LIGHT (আলো) → জোনাকির মতো আলো ছড়ায়।"
+},
+"w-mimic": {
+"core": {
+"en": "To copy the way someone speaks, moves or behaves, often to make fun of them; to imitate closely.",
+"bn": "অর্থাৎ, নকল করা, অনুকরণ করা — কারও কথা, ভঙ্গি বা আচরণ হুবহু নকল করা, প্রায়ই মজা করতে। Noun হিসেবে mimic = নকলবাজ।"
+},
+"ctx": [
+{
+"ic": "🎭",
+"t": "Imitation for fun",
+"tb": "মজার নকল",
+"ex": [
+"He can mimic our teacher perfectly.",
+"The comedian mimicked famous voices."
+],
+"bn": "সে আমাদের শিক্ষককে হুবহু নকল করতে পারে।"
+},
+{
+"ic": "🦜",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Parrots can mimic human speech.",
+"Some insects mimic leaves to hide."
+],
+"bn": "টিয়া মানুষের কথা নকল করতে পারে।"
+},
+{
+"ic": "🔬",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"The drug mimics a natural hormone.",
+"Robots mimic human movement."
+],
+"bn": "ওষুধটি প্রাকৃতিক হরমোনের মতো কাজ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"mimic",
+"(হুবহু/মজা করে) নকল",
+"voice, teacher"
+],
+[
+"imitate",
+"অনুকরণ",
+"style, behaviour"
+],
+[
+"ape",
+"অন্ধ অনুকরণ",
+"West, culture"
+],
+[
+"originate / create",
+"উদ্ভাবন করা (বিপরীত)",
+"idea"
+]
+],
+"ex": [
+[
+"We should not ape Western culture blindly.",
+"পশ্চিমা সংস্কৃতির অন্ধ অনুকরণ উচিত নয়।"
+]
+],
+"note": "বানান: mimicked, mimicking — k যোগ হয়!"
+},
+"pat": {
+"rows": [
+[
+"mimic + someone/something",
+"mimic his voice"
+]
+],
+"tip": "Past: mimicked; -ing: mimicking। Noun mimicry।",
+"forms": [
+[
+"Verb",
+"mimic / mimicked / mimicking"
+],
+[
+"Noun",
+"mimicry"
+]
+]
+},
+"fam": [
+[
+"mimicry",
+"noun",
+"অনুকরণ",
+"Mimicry helps animals survive."
+]
+],
+"err": [
+[
+"She mimiced her sister.",
+"She mimicked her sister.",
+"k যোগ।"
+],
+[
+"He mimicked to his friend's voice.",
+"He mimicked his friend's voice.",
+"to লাগে না।"
+]
+],
+"acad": [
+[
+"Biomimicry designs products that mimic natural systems.",
+"বায়োমিমিক্রি এমন পণ্য তৈরি করে যা প্রাকৃতিক ব্যবস্থার অনুকরণ করে।"
+],
+[
+"Developing countries should adapt, not merely mimic, foreign models.",
+"উন্নয়নশীল দেশগুলোর উচিত বিদেশি মডেল শুধু নকল না করে মানিয়ে নেওয়া।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘mimic’ is —",
+"o": [
+"imitate",
+"create",
+"invent"
+],
+"a": 0
+},
+{
+"q": "The past form of ‘mimic’ is —",
+"o": [
+"mimicked",
+"mimiced",
+"mimicd"
+],
+"a": 0
+},
+{
+"q": "The noun of ‘mimic’ is —",
+"o": [
+"mimicry",
+"mimicness",
+"mimication"
+],
+"a": 0
+}
+],
+"mem": "MIME (মূকাভিনয়) → অভিনেতা অন্যের ভঙ্গি নকল করে।"
+},
+"w-mutiny": {
+"core": {
+"en": "An open rebellion against authority, especially by soldiers or sailors against their officers.",
+"bn": "অর্থাৎ, বিদ্রোহ — বিশেষত সৈন্য বা নাবিকদের তাদের কর্মকর্তাদের বিরুদ্ধে প্রকাশ্য বিদ্রোহ।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The Sepoy Mutiny broke out in 1857.",
+"The mutiny began at Barrackpore and Meerut."
+],
+"bn": "সিপাহি বিদ্রোহ ১৮৫৭ সালে শুরু হয়।"
+},
+{
+"ic": "⛵",
+"t": "Ships",
+"tb": "জাহাজ",
+"ex": [
+"The crew staged a mutiny.",
+"Mutiny on the Bounty is a famous story."
+],
+"bn": "নাবিকেরা বিদ্রোহ করল।"
+},
+{
+"ic": "🏢",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"There was a mutiny among party members.",
+"Staff threatened mutiny over pay cuts."
+],
+"bn": "বেতন কাটায় কর্মীরা বিদ্রোহের হুমকি দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"mutiny",
+"(সৈন্য/নাবিকের) বিদ্রোহ",
+"army, crew"
+],
+[
+"rebellion",
+"বিদ্রোহ (সাধারণ)",
+"people"
+],
+[
+"insurrection",
+"সশস্ত্র অভ্যুত্থান",
+"armed group"
+],
+[
+"obedience / loyalty",
+"আনুগত্য (বিপরীত)",
+"soldier"
+]
+],
+"ex": [
+[
+"The army demands strict obedience.",
+"সেনাবাহিনী কঠোর আনুগত্য চায়।"
+]
+],
+"note": "১৮৫৭ = Sepoy Mutiny / First War of Independence — BCS-এ বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"stage/lead a mutiny",
+"stage a mutiny"
+],
+[
+"mutiny against + authority",
+"mutiny against officers"
+]
+],
+"tip": "Adjective mutinous; person mutineer।",
+"forms": [
+[
+"Noun / Verb",
+"mutiny"
+],
+[
+"Adjective",
+"mutinous"
+],
+[
+"Person",
+"mutineer"
+]
+]
+},
+"fam": [
+[
+"mutineer",
+"noun",
+"বিদ্রোহী",
+"The mutineers took the ship."
+],
+[
+"mutinous",
+"adjective",
+"বিদ্রোহী",
+"mutinous soldiers"
+]
+],
+"err": [
+[
+"The loyal soldiers staged a mutiny out of obedience.",
+"The soldiers staged a mutiny against their officers.",
+"বিরোধ।"
+],
+[
+"mutiny on the officers",
+"mutiny against the officers",
+"against।"
+]
+],
+"acad": [
+[
+"The Sepoy Mutiny of 1857 marked the end of East India Company rule.",
+"১৮৫৭ সালের সিপাহি বিদ্রোহ ইস্ট ইন্ডিয়া কোম্পানির শাসনের অবসান ঘটায়।"
+],
+[
+"Discipline and fair treatment help prevent mutiny in armed forces.",
+"শৃঙ্খলা ও ন্যায্য আচরণ সশস্ত্র বাহিনীতে বিদ্রোহ প্রতিরোধে সহায়ক।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘mutiny’ is —",
+"o": [
+"rebellion",
+"obedience",
+"loyalty"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘mutiny’ is —",
+"o": [
+"revolt",
+"obedience",
+"uprising"
+],
+"a": 1
+},
+{
+"q": "The Sepoy Mutiny took place in —",
+"o": [
+"1857",
+"1757",
+"1905"
+],
+"a": 0
+}
+],
+"mem": "MUTINY ≈ ‘মাতিয়ে নাই’ — সৈন্যরা আদেশ না মেনে মেতে উঠল বিদ্রোহে (১৮৫৭)।"
+},
+"w-obdurate": {
+"core": {
+"en": "Stubbornly refusing to change one's opinion or action; hard-hearted.",
+"bn": "অর্থাৎ, একগুঁয়ে, অনমনীয় — কারও কথায় মত বা সিদ্ধান্ত বদলায় না; কঠোরহৃদয়।"
+},
+"ctx": [
+{
+"ic": "🙅",
+"t": "Attitude",
+"tb": "মনোভাব",
+"ex": [
+"He remained obdurate despite our pleas.",
+"The obdurate official refused to listen."
+],
+"bn": "আমাদের অনুরোধ সত্ত্বেও সে অনমনীয় রইল।"
+},
+{
+"ic": "🤝",
+"t": "Negotiations",
+"tb": "আলোচনা",
+"ex": [
+"Talks failed due to the obdurate stance of both sides.",
+"They were obdurate on the issue of pay."
+],
+"bn": "দুই পক্ষের অনমনীয় অবস্থানে আলোচনা ব্যর্থ হলো।"
+},
+{
+"ic": "🧱",
+"t": "Hard-hearted",
+"tb": "কঠোরহৃদয়",
+"ex": [
+"The obdurate landlord evicted the family.",
+"Nothing could move his obdurate heart."
+],
+"bn": "কোনো কিছুই তার কঠিন হৃদয় গলাতে পারল না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"obdurate",
+"একগুঁয়ে; কঠোরহৃদয়",
+"official, heart"
+],
+[
+"obstinate",
+"জেদি",
+"child"
+],
+[
+"adamant",
+"দৃঢ়প্রতিজ্ঞ",
+"refusal"
+],
+[
+"flexible / amenable / docile",
+"নমনীয়, বাধ্য (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"She was adamant that she was right.",
+"সে দৃঢ়ভাবে বলল যে সে-ই ঠিক।"
+]
+],
+"note": "OB (বিরুদ্ধে) + DURARE (শক্ত হওয়া) → durable একই মূলের।"
+},
+"pat": {
+"rows": [
+[
+"remain/be obdurate",
+"remain obdurate"
+],
+[
+"obdurate + refusal/stance",
+"an obdurate refusal"
+]
+],
+"tip": "উচ্চারণ ‘অব-ডিউ-রেট’।",
+"forms": [
+[
+"Adjective",
+"obdurate"
+],
+[
+"Noun",
+"obduracy"
+]
+]
+},
+"err": [
+[
+"He was obdurate and readily changed his mind.",
+"He was flexible and readily changed his mind.",
+"বিপরীত।"
+],
+[
+"obdurated",
+"obdurate",
+"adjective।"
+]
+],
+"acad": [
+[
+"An obdurate bureaucracy can delay vital reforms for years.",
+"অনমনীয় আমলাতন্ত্র গুরুত্বপূর্ণ সংস্কার বছরের পর বছর আটকে রাখতে পারে।"
+],
+[
+"Obdurate positions on water-sharing hinder regional cooperation.",
+"পানিবণ্টনে অনমনীয় অবস্থান আঞ্চলিক সহযোগিতায় বাধা সৃষ্টি করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘obdurate’ is —",
+"o": [
+"obstinate",
+"flexible",
+"docile"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘obdurate’ is —",
+"o": [
+"stubborn",
+"amenable",
+"adamant"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘obdurate’ is —",
+"o": [
+"obduracy",
+"obduration",
+"obdurance"
+],
+"a": 0
+}
+],
+"mem": "OB-DURA-TE → DURABLE (টেকসই/শক্ত) → মন পাথরের মতো শক্ত।"
 }
 }
