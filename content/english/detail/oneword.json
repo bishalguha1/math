@@ -1853,5 +1853,2835 @@
 }
 ],
 "mem": "SYN (একসাথে) + TAXIS (সাজানো) = শব্দগুলো একসাথে সাজানো → বাক্যের ইট গাঁথুনি।"
+},
+"o-fatalist": {
+"core": {
+"en": "A person who believes that all events are decided in advance by fate and that humans cannot change them.",
+"bn": "অর্থাৎ, অদৃষ্টবাদী — যিনি বিশ্বাস করেন সবকিছু আগে থেকেই ভাগ্যে নির্ধারিত, মানুষের চেষ্টায় কিছু বদলায় না। মতবাদটি fatalism।"
+},
+"ctx": [
+{
+"ic": "🎲",
+"t": "Attitude to life",
+"tb": "জীবনদর্শন",
+"ex": [
+"He is a fatalist; he never plans for the future.",
+"As a fatalist, she accepted the loss calmly."
+],
+"bn": "সে অদৃষ্টবাদী, ভবিষ্যতের জন্য কোনো পরিকল্পনা করে না।"
+},
+{
+"ic": "🌊",
+"t": "Disasters and hardship",
+"tb": "দুর্যোগ ও দুঃখকষ্ট",
+"ex": [
+"Some villagers take a fatalist view of floods.",
+"Fatalism can prevent people from preparing for disasters."
+],
+"bn": "অদৃষ্টবাদ মানুষকে দুর্যোগের প্রস্তুতি নিতে বাধা দিতে পারে।"
+},
+{
+"ic": "📖",
+"t": "Literature and philosophy",
+"tb": "সাহিত্য ও দর্শন",
+"ex": [
+"Thomas Hardy's novels have a fatalist tone.",
+"Fatalists believe free will is an illusion."
+],
+"bn": "টমাস হার্ডির উপন্যাসে অদৃষ্টবাদী সুর আছে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"fatalist",
+"অদৃষ্টবাদী — সব ভাগ্যে লেখা",
+"person, view"
+],
+[
+"optimist",
+"আশাবাদী",
+"person"
+],
+[
+"pessimist",
+"নৈরাশ্যবাদী",
+"person"
+],
+[
+"atheist",
+"নাস্তিক",
+"person"
+],
+[
+"realist",
+"বাস্তববাদী",
+"approach"
+]
+],
+"ex": [
+[
+"An optimist sees opportunity in every difficulty.",
+"আশাবাদী প্রতিটি সমস্যায় সুযোগ দেখেন।"
+],
+[
+"A pessimist expects the worst.",
+"নৈরাশ্যবাদী সবচেয়ে খারাপটা আশা করেন।"
+]
+],
+"note": "One-word: ‘one who believes that all events are predetermined’ = fatalist।"
+},
+"pat": {
+"rows": [
+[
+"a fatalist (noun)",
+"He is a fatalist."
+],
+[
+"fatalistic + attitude/view (adj)",
+"a fatalistic attitude"
+],
+[
+"fatalism (doctrine)",
+"the danger of fatalism"
+]
+],
+"tip": "fate (ভাগ্য) + -ist (বিশ্বাসী)। Adjective: fatalistic।",
+"forms": [
+[
+"Person",
+"fatalist"
+],
+[
+"Doctrine",
+"fatalism"
+],
+[
+"Adjective",
+"fatalistic"
+]
+]
+},
+"fam": [
+[
+"fatalism",
+"noun",
+"অদৃষ্টবাদ",
+"Fatalism discourages effort."
+],
+[
+"fatalistic",
+"adjective",
+"অদৃষ্টবাদী",
+"a fatalistic view of life"
+]
+],
+"err": [
+[
+"A fatalist believes he can change his destiny by hard work.",
+"A fatalist believes destiny cannot be changed.",
+"অর্থের উল্টো।"
+],
+[
+"He is fatal about life.",
+"He is fatalistic about life.",
+"fatal = প্রাণঘাতী।"
+]
+],
+"acad": [
+[
+"Fatalist attitudes towards disease can delay people from seeking treatment.",
+"রোগ নিয়ে অদৃষ্টবাদী মনোভাব মানুষকে চিকিৎসা নিতে দেরি করায়।"
+],
+[
+"Education helps replace fatalism with a sense of personal responsibility.",
+"শিক্ষা অদৃষ্টবাদের জায়গায় ব্যক্তিগত দায়িত্ববোধ তৈরি করে।"
+],
+[
+"Disaster preparedness programmes challenge the fatalist belief that nothing can be done.",
+"দুর্যোগ প্রস্তুতি কর্মসূচি ‘কিছুই করার নেই’ এমন অদৃষ্টবাদী বিশ্বাসকে চ্যালেঞ্জ করে।"
+]
+],
+"test": [
+{
+"q": "One who believes that all events are predetermined is a —",
+"o": [
+"fatalist",
+"optimist",
+"atheist"
+],
+"a": 0
+},
+{
+"q": "The doctrine of a fatalist is —",
+"o": [
+"fatalism",
+"fatality",
+"fatefulness"
+],
+"a": 0
+},
+{
+"q": "One who always expects the worst is a —",
+"o": [
+"pessimist",
+"fatalist",
+"realist"
+],
+"a": 0
+}
+],
+"mem": "FATE (ভাগ্য) + IST → ‘কপালে যা আছে তা-ই হবে’ বলে বসে থাকা মানুষ।"
+},
+"o-misanthrope": {
+"core": {
+"en": "A person who dislikes and distrusts other people and avoids human society.",
+"bn": "অর্থাৎ, মানববিদ্বেষী — যে মানুষকে অপছন্দ ও অবিশ্বাস করে, মানুষের সঙ্গ এড়িয়ে চলে। বিপরীত philanthropist (মানবহিতৈষী)।"
+},
+"ctx": [
+{
+"ic": "🚪",
+"t": "Personality",
+"tb": "স্বভাব",
+"ex": [
+"The old man became a misanthrope after his family left him.",
+"He is a misanthrope who trusts no one."
+],
+"bn": "পরিবার ছেড়ে যাওয়ার পর বৃদ্ধ মানববিদ্বেষী হয়ে উঠলেন।"
+},
+{
+"ic": "📚",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Molière wrote a famous play called The Misanthrope.",
+"Swift's satire is often called misanthropic."
+],
+"bn": "সুইফটের ব্যঙ্গরচনাকে প্রায়ই মানববিদ্বেষী বলা হয়।"
+},
+{
+"ic": "💬",
+"t": "Describing views",
+"tb": "মতামত",
+"ex": [
+"His misanthropic remarks shocked the audience.",
+"Repeated betrayal turned her into a misanthrope."
+],
+"bn": "বারবার বিশ্বাসঘাতকতা তাকে মানববিদ্বেষী করে তুলল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"misanthrope",
+"মানববিদ্বেষী",
+"hates mankind"
+],
+[
+"philanthropist",
+"মানবহিতৈষী (বিপরীত)",
+"loves mankind"
+],
+[
+"misogynist",
+"নারীবিদ্বেষী",
+"hates women"
+],
+[
+"misogamist",
+"বিবাহবিদ্বেষী",
+"hates marriage"
+],
+[
+"misologist",
+"যুক্তি/জ্ঞানবিদ্বেষী",
+"hates reasoning"
+]
+],
+"ex": [
+[
+"A misogynist refuses to respect women.",
+"নারীবিদ্বেষী নারীদের সম্মান করতে অস্বীকার করে।"
+],
+[
+"The philanthropist built a hospital.",
+"মানবহিতৈষী একটি হাসপাতাল তৈরি করলেন।"
+]
+],
+"note": "MIS (ঘৃণা) + ANTHROPOS (মানুষ) ↔ PHIL (ভালোবাসা) + ANTHROPOS।"
+},
+"pat": {
+"rows": [
+[
+"a misanthrope (noun)",
+"a bitter misanthrope"
+],
+[
+"misanthropic (adj)",
+"misanthropic views"
+],
+[
+"misanthropy (noun)",
+"his misanthropy"
+]
+],
+"tip": "বানান misanthrope (শেষে e)। উচ্চারণ ‘মিস-অ্যান-থ্রোপ’।",
+"forms": [
+[
+"Person",
+"misanthrope / misanthropist"
+],
+[
+"Noun",
+"misanthropy"
+],
+[
+"Adjective",
+"misanthropic"
+]
+]
+},
+"fam": [
+[
+"misanthropy",
+"noun",
+"মানববিদ্বেষ",
+"His misanthropy kept him isolated."
+],
+[
+"misanthropic",
+"adjective",
+"মানববিদ্বেষী",
+"a misanthropic character"
+]
+],
+"err": [
+[
+"One who loves mankind is a misanthrope.",
+"One who loves mankind is a philanthropist.",
+"বিপরীত।"
+],
+[
+"One who hates women is a misanthrope.",
+"One who hates women is a misogynist.",
+"নারীবিদ্বেষী = misogynist।"
+]
+],
+"acad": [
+[
+"Prolonged isolation and betrayal can turn a sociable person into a misanthrope.",
+"দীর্ঘ একাকিত্ব ও বিশ্বাসঘাতকতা মিশুক মানুষকেও মানববিদ্বেষী করে তুলতে পারে।"
+],
+[
+"Misanthropic content on social media spreads distrust among people.",
+"সামাজিক মাধ্যমে মানববিদ্বেষী কনটেন্ট মানুষের মধ্যে অবিশ্বাস ছড়ায়।"
+],
+[
+"Literature often portrays the misanthrope as a tragic, lonely figure.",
+"সাহিত্য প্রায়ই মানববিদ্বেষীকে এক করুণ, নিঃসঙ্গ চরিত্র হিসেবে আঁকে।"
+]
+],
+"test": [
+{
+"q": "One who hates mankind is a —",
+"o": [
+"misanthrope",
+"philanthropist",
+"misogynist"
+],
+"a": 0
+},
+{
+"q": "One who hates women is a —",
+"o": [
+"misogynist",
+"misanthrope",
+"misogamist"
+],
+"a": 0
+},
+{
+"q": "One who hates marriage is a —",
+"o": [
+"misogamist",
+"misogynist",
+"bachelor"
+],
+"a": 0
+}
+],
+"mem": "MIS (ঘৃণা — mistake-এর মতো খারাপ) + ANTHROPE (মানুষ) → মানুষকে ঘৃণা।"
+},
+"o-misogynist": {
+"core": {
+"en": "A person, usually a man, who hates, dislikes or is strongly prejudiced against women.",
+"bn": "অর্থাৎ, নারীবিদ্বেষী — যে নারীদের ঘৃণা বা হেয় করে, নারীর প্রতি তীব্র কুসংস্কার পোষণ করে। মতবাদ misogyny।"
+},
+"ctx": [
+{
+"ic": "🚫",
+"t": "Attitudes",
+"tb": "মনোভাব",
+"ex": [
+"His jokes revealed him as a misogynist.",
+"Misogynist comments have no place in the workplace."
+],
+"bn": "কর্মক্ষেত্রে নারীবিদ্বেষী মন্তব্যের কোনো জায়গা নেই।"
+},
+{
+"ic": "📱",
+"t": "Media and online",
+"tb": "গণমাধ্যম ও অনলাইন",
+"ex": [
+"Online misogyny targets female journalists.",
+"The film was criticised as misogynist."
+],
+"bn": "অনলাইন নারীবিদ্বেষ নারী সাংবাদিকদের নিশানা করে।"
+},
+{
+"ic": "⚖️",
+"t": "Society and law",
+"tb": "সমাজ ও আইন",
+"ex": [
+"Laws alone cannot end deep-rooted misogyny.",
+"Misogynist practices limit girls' education."
+],
+"bn": "শুধু আইন দিয়ে গভীরে প্রোথিত নারীবিদ্বেষ দূর করা যায় না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"misogynist",
+"নারীবিদ্বেষী",
+"hates women"
+],
+[
+"misandrist",
+"পুরুষবিদ্বেষী",
+"hates men"
+],
+[
+"misanthrope",
+"মানববিদ্বেষী",
+"hates mankind"
+],
+[
+"feminist",
+"নারীর সমঅধিকারের পক্ষে",
+"supports equality"
+],
+[
+"philogynist",
+"নারীর প্রতি অনুরাগী (বিপরীত)",
+"admires women"
+]
+],
+"ex": [
+[
+"She is a committed feminist.",
+"তিনি একনিষ্ঠ নারীবাদী।"
+],
+[
+"He was accused of being a misandrist.",
+"তাকে পুরুষবিদ্বেষী বলে অভিযুক্ত করা হয়।"
+]
+],
+"note": "MISO (ঘৃণা) + GYN (নারী — gynaecology)।"
+},
+"pat": {
+"rows": [
+[
+"a misogynist (noun)",
+"He is a misogynist."
+],
+[
+"misogynist / misogynistic (adj)",
+"misogynistic remarks"
+],
+[
+"misogyny (noun)",
+"fight misogyny"
+]
+],
+"tip": "উচ্চারণ ‘মি-সজি-নিস্ট’।",
+"forms": [
+[
+"Person",
+"misogynist"
+],
+[
+"Noun",
+"misogyny"
+],
+[
+"Adjective",
+"misogynistic"
+]
+]
+},
+"fam": [
+[
+"misogyny",
+"noun",
+"নারীবিদ্বেষ",
+"Misogyny is a social disease."
+],
+[
+"misogynistic",
+"adjective",
+"নারীবিদ্বেষী",
+"misogynistic lyrics"
+]
+],
+"err": [
+[
+"One who hates marriage is a misogynist.",
+"One who hates marriage is a misogamist.",
+"বিবাহবিদ্বেষী = misogamist।"
+],
+[
+"One who hates mankind is a misogynist.",
+"One who hates mankind is a misanthrope.",
+"মানববিদ্বেষী = misanthrope।"
+]
+],
+"acad": [
+[
+"Misogynist attitudes contribute to violence and discrimination against women.",
+"নারীবিদ্বেষী মনোভাব নারীর প্রতি সহিংসতা ও বৈষম্যে ভূমিকা রাখে।"
+],
+[
+"Schools must teach respect to counter misogyny from an early age.",
+"ছোটবেলা থেকেই নারীবিদ্বেষ মোকাবিলায় স্কুলে শ্রদ্ধাবোধ শেখাতে হবে।"
+],
+[
+"Online platforms should act against misogynistic harassment.",
+"অনলাইন প্ল্যাটফর্মগুলোর নারীবিদ্বেষী হয়রানির বিরুদ্ধে ব্যবস্থা নেওয়া উচিত।"
+]
+],
+"test": [
+{
+"q": "One who hates women is a —",
+"o": [
+"misogynist",
+"misanthrope",
+"misogamist"
+],
+"a": 0
+},
+{
+"q": "The noun ‘misogyny’ means —",
+"o": [
+"hatred of women",
+"hatred of marriage",
+"love of mankind"
+],
+"a": 0
+},
+{
+"q": "One who hates men is a —",
+"o": [
+"misandrist",
+"misogynist",
+"misologist"
+],
+"a": 0
+}
+],
+"mem": "GYN = নারী (গাইনি ডাক্তার = নারীরোগ বিশেষজ্ঞ) + MISO = ঘৃণা → নারীবিদ্বেষী।"
+},
+"o-polyglot": {
+"core": {
+"en": "A person who knows and can use several languages.",
+"bn": "অর্থাৎ, বহুভাষাবিদ — যিনি অনেকগুলো ভাষা জানেন ও ব্যবহার করতে পারেন। বিশেষণ হিসেবে ‘বহুভাষিক’ (a polyglot city)।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"Dr. Muhammad Shahidullah was a great polyglot.",
+"A polyglot can speak to people from many countries."
+],
+"bn": "ড. মুহম্মদ শহীদুল্লাহ ছিলেন একজন মহান বহুভাষাবিদ।"
+},
+{
+"ic": "🌐",
+"t": "Jobs and careers",
+"tb": "চাকরি ও পেশা",
+"ex": [
+"The embassy hired a polyglot interpreter.",
+"Polyglots are in demand in tourism."
+],
+"bn": "দূতাবাস একজন বহুভাষী দোভাষী নিয়োগ দিল।"
+},
+{
+"ic": "🏙️",
+"t": "Places (adjective)",
+"tb": "স্থান (বিশেষণ)",
+"ex": [
+"London is a polyglot city.",
+"India has a polyglot population."
+],
+"bn": "লন্ডন একটি বহুভাষিক শহর।"
+}
+],
+"cmp": {
+"rows": [
+[
+"polyglot",
+"বহুভাষাবিদ",
+"scholar, interpreter"
+],
+[
+"bilingual",
+"দুই ভাষায় দক্ষ",
+"child, speaker"
+],
+[
+"linguist",
+"ভাষাবিজ্ঞানী; ভাষায় দক্ষ",
+"researcher"
+],
+[
+"monolingual",
+"এক ভাষাভাষী (বিপরীত)",
+"speaker"
+],
+[
+"interpreter",
+"দোভাষী",
+"embassy"
+]
+],
+"ex": [
+[
+"She is bilingual in Bangla and English.",
+"সে বাংলা ও ইংরেজিতে দক্ষ।"
+],
+[
+"A linguist studies the structure of language.",
+"ভাষাবিজ্ঞানী ভাষার গঠন নিয়ে গবেষণা করেন।"
+]
+],
+"note": "POLY (বহু) + GLOT (জিহ্বা/ভাষা)। দুটি ভাষা = bilingual; বহু = polyglot / multilingual।"
+},
+"pat": {
+"rows": [
+[
+"a polyglot (noun)",
+"a famous polyglot"
+],
+[
+"polyglot + city/population (adj)",
+"a polyglot society"
+]
+],
+"tip": "Noun ও adjective।",
+"forms": [
+[
+"Noun / Adjective",
+"polyglot"
+],
+[
+"Synonym",
+"multilingual"
+]
+]
+},
+"err": [
+[
+"He speaks only Bangla; he is a polyglot.",
+"He speaks only Bangla; he is monolingual.",
+"এক ভাষা = monolingual।"
+],
+[
+"A polyglot is a person with many wives.",
+"That is a polygamist.",
+"polygamy = বহুবিবাহ।"
+]
+],
+"acad": [
+[
+"In a globalised economy, polyglots enjoy a clear advantage in the job market.",
+"বৈশ্বিক অর্থনীতিতে বহুভাষাবিদেরা চাকরির বাজারে স্পষ্ট সুবিধা পান।"
+],
+[
+"Dr. Shahidullah, a renowned polyglot, enriched the study of the Bangla language.",
+"খ্যাতিমান বহুভাষাবিদ ড. শহীদুল্লাহ বাংলা ভাষাচর্চাকে সমৃদ্ধ করেছেন।"
+],
+[
+"Learning several languages early in life can make children natural polyglots.",
+"শৈশবে একাধিক ভাষা শিখলে শিশুরা স্বাভাবিকভাবেই বহুভাষী হয়ে ওঠে।"
+]
+],
+"test": [
+{
+"q": "One who knows many languages is a —",
+"o": [
+"polyglot",
+"polygamist",
+"polytheist"
+],
+"a": 0
+},
+{
+"q": "One who speaks two languages is —",
+"o": [
+"bilingual",
+"polyglot",
+"monolingual"
+],
+"a": 0
+},
+{
+"q": "One who believes in many gods is a —",
+"o": [
+"polytheist",
+"polyglot",
+"monotheist"
+],
+"a": 0
+}
+],
+"mem": "POLY (বহু — polygon) + GLOT (জিভ) → বহু জিভে কথা বলা মানুষ।"
+},
+"o-somnambulist": {
+"core": {
+"en": "A person who walks while asleep; a sleepwalker.",
+"bn": "অর্থাৎ, নিদ্রাচারী — ঘুমের মধ্যে হাঁটে এমন মানুষ। অবস্থাটির নাম somnambulism (নিদ্রাভ্রমণ)।"
+},
+"ctx": [
+{
+"ic": "🌙",
+"t": "Sleep behaviour",
+"tb": "ঘুমের আচরণ",
+"ex": [
+"The somnambulist walked out of the house at night.",
+"Somnambulists rarely remember their night walks."
+],
+"bn": "নিদ্রাচারী ব্যক্তিটি রাতে ঘর থেকে বেরিয়ে গেল।"
+},
+{
+"ic": "🏥",
+"t": "Medicine",
+"tb": "চিকিৎসা",
+"ex": [
+"Somnambulism is common in children.",
+"The doctor treated the somnambulist for stress."
+],
+"bn": "শিশুদের মধ্যে নিদ্রাভ্রমণ সাধারণ।"
+},
+{
+"ic": "🎭",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Lady Macbeth's sleepwalking scene is famous.",
+"The novel's hero is a somnambulist."
+],
+"bn": "লেডি ম্যাকবেথের নিদ্রাভ্রমণের দৃশ্যটি বিখ্যাত।"
+}
+],
+"cmp": {
+"rows": [
+[
+"somnambulist",
+"ঘুমের মধ্যে হাঁটে",
+"sleepwalker"
+],
+[
+"somniloquist",
+"ঘুমের মধ্যে কথা বলে",
+"sleep-talker"
+],
+[
+"insomniac",
+"অনিদ্রায় ভোগে",
+"can't sleep"
+],
+[
+"noctambulist",
+"রাতে ঘুরে বেড়ায়",
+"night walker"
+]
+],
+"ex": [
+[
+"An insomniac lies awake all night.",
+"অনিদ্রাগ্রস্ত সারারাত জেগে থাকে।"
+],
+[
+"A somniloquist talks in his sleep.",
+"ঘুমকথক ঘুমের মধ্যে কথা বলে।"
+]
+],
+"note": "SOMNUS (ঘুম) + AMBULARE (হাঁটা — ambulance)। somniloquist = ঘুমে কথা; insomniac = ঘুম নেই।"
+},
+"pat": {
+"rows": [
+[
+"a somnambulist (noun)",
+"He is a somnambulist."
+],
+[
+"somnambulism (condition)",
+"suffer from somnambulism"
+]
+],
+"tip": "উচ্চারণ ‘সম-ন্যাম-বিউ-লিস্ট’।",
+"forms": [
+[
+"Person",
+"somnambulist"
+],
+[
+"Condition",
+"somnambulism"
+],
+[
+"Simple word",
+"sleepwalker"
+]
+]
+},
+"fam": [
+[
+"somnambulism",
+"noun",
+"নিদ্রাভ্রমণ",
+"Somnambulism may be linked to stress."
+]
+],
+"err": [
+[
+"One who talks in sleep is a somnambulist.",
+"One who talks in sleep is a somniloquist.",
+"কথা বলা = somniloquist।"
+],
+[
+"An insomniac walks in his sleep.",
+"A somnambulist walks in his sleep.",
+"insomniac ঘুমাতেই পারে না।"
+]
+],
+"acad": [
+[
+"Somnambulists may injure themselves without realising it.",
+"নিদ্রাচারীরা না বুঝেই নিজেদের আহত করতে পারেন।"
+],
+[
+"Researchers link somnambulism to stress and lack of sleep.",
+"গবেষকেরা নিদ্রাভ্রমণকে মানসিক চাপ ও ঘুমের অভাবের সাথে যুক্ত করেন।"
+],
+[
+"Families of somnambulists are advised to lock doors and windows at night.",
+"নিদ্রাচারীর পরিবারকে রাতে দরজা-জানালা বন্ধ রাখার পরামর্শ দেওয়া হয়।"
+]
+],
+"test": [
+{
+"q": "One who walks in sleep is a —",
+"o": [
+"somnambulist",
+"somniloquist",
+"insomniac"
+],
+"a": 0
+},
+{
+"q": "One who talks in sleep is a —",
+"o": [
+"somniloquist",
+"somnambulist",
+"ventriloquist"
+],
+"a": 0
+},
+{
+"q": "One who cannot sleep is an —",
+"o": [
+"insomniac",
+"somnambulist",
+"amnesiac"
+],
+"a": 0
+}
+],
+"mem": "SOMN (ঘুম) + AMBUL (হাঁটা — অ্যাম্বুলেন্স হাঁটার মতো চলে) → ঘুমিয়ে হাঁটা।"
+},
+"o-neurologist": {
+"core": {
+"en": "A doctor who specialises in diseases of the nerves, brain and spinal cord.",
+"bn": "অর্থাৎ, স্নায়ুরোগ বিশেষজ্ঞ — মস্তিষ্ক, মেরুদণ্ড ও স্নায়ুতন্ত্রের রোগের চিকিৎসক। বিষয়টির নাম neurology।"
+},
+"ctx": [
+{
+"ic": "🧠",
+"t": "Brain and nerves",
+"tb": "মস্তিষ্ক ও স্নায়ু",
+"ex": [
+"The patient was referred to a neurologist.",
+"A neurologist treats stroke and epilepsy."
+],
+"bn": "রোগীকে একজন স্নায়ুরোগ বিশেষজ্ঞের কাছে পাঠানো হলো।"
+},
+{
+"ic": "🏥",
+"t": "Hospitals",
+"tb": "হাসপাতাল",
+"ex": [
+"The neurologist ordered an MRI scan.",
+"There are few neurologists in district hospitals."
+],
+"bn": "জেলা হাসপাতালে স্নায়ুরোগ বিশেষজ্ঞ কম।"
+},
+{
+"ic": "🔬",
+"t": "Research",
+"tb": "গবেষণা",
+"ex": [
+"Neurologists study memory loss.",
+"Neurology is a growing field."
+],
+"bn": "স্নায়ুবিজ্ঞান একটি বিকাশমান ক্ষেত্র।"
+}
+],
+"cmp": {
+"rows": [
+[
+"neurologist",
+"স্নায়ুরোগ বিশেষজ্ঞ",
+"brain, nerves"
+],
+[
+"cardiologist",
+"হৃদ্‌রোগ বিশেষজ্ঞ",
+"heart"
+],
+[
+"dermatologist",
+"চর্মরোগ বিশেষজ্ঞ",
+"skin"
+],
+[
+"ophthalmologist",
+"চক্ষু বিশেষজ্ঞ",
+"eyes"
+],
+[
+"psychiatrist",
+"মানসিক রোগ বিশেষজ্ঞ",
+"mind"
+]
+],
+"ex": [
+[
+"See a cardiologist for chest pain.",
+"বুকে ব্যথায় হৃদ্‌রোগ বিশেষজ্ঞ দেখান।"
+],
+[
+"A dermatologist treats skin diseases.",
+"চর্মরোগ বিশেষজ্ঞ ত্বকের রোগের চিকিৎসা করেন।"
+]
+],
+"note": "বিশেষজ্ঞ চিকিৎসকের নাম one-word প্রশ্নে বারবার আসে — একসাথে মুখস্থ করুন।"
+},
+"pat": {
+"rows": [
+[
+"a neurologist",
+"consult a neurologist"
+],
+[
+"neurology (field)",
+"department of neurology"
+],
+[
+"neurological (adj)",
+"neurological disorders"
+]
+],
+"tip": "NEURO (স্নায়ু) + LOGIST (বিশেষজ্ঞ)।",
+"forms": [
+[
+"Person",
+"neurologist"
+],
+[
+"Field",
+"neurology"
+],
+[
+"Adjective",
+"neurological"
+]
+]
+},
+"fam": [
+[
+"neurology",
+"noun",
+"স্নায়ুবিজ্ঞান",
+"She is studying neurology."
+],
+[
+"neurological",
+"adjective",
+"স্নায়বিক",
+"neurological damage"
+]
+],
+"err": [
+[
+"A neurologist treats heart disease.",
+"A cardiologist treats heart disease.",
+"হৃদ্‌রোগ = cardiologist।"
+],
+[
+"She went to a neurologist for her eyes.",
+"She went to an ophthalmologist for her eyes.",
+"চোখ = ophthalmologist।"
+]
+],
+"acad": [
+[
+"The country faces a severe shortage of neurologists outside the capital.",
+"রাজধানীর বাইরে দেশটিতে স্নায়ুরোগ বিশেষজ্ঞের তীব্র সংকট রয়েছে।"
+],
+[
+"Early consultation with a neurologist improves recovery after a stroke.",
+"স্ট্রোকের পর দ্রুত স্নায়ুরোগ বিশেষজ্ঞের পরামর্শ সুস্থতার সম্ভাবনা বাড়ায়।"
+],
+[
+"Neurological disorders are rising with an ageing population.",
+"বয়স্ক জনসংখ্যা বাড়ার সাথে স্নায়বিক রোগ বাড়ছে।"
+]
+],
+"test": [
+{
+"q": "A doctor who treats diseases of the nerves is a —",
+"o": [
+"neurologist",
+"cardiologist",
+"dermatologist"
+],
+"a": 0
+},
+{
+"q": "A specialist in skin diseases is a —",
+"o": [
+"dermatologist",
+"neurologist",
+"nephrologist"
+],
+"a": 0
+},
+{
+"q": "A heart specialist is a —",
+"o": [
+"cardiologist",
+"neurologist",
+"orthopaedist"
+],
+"a": 0
+}
+],
+"mem": "NEURON = স্নায়ুকোষ → নিউরনের ডাক্তার = neurologist।"
+},
+"o-genocide": {
+"core": {
+"en": "The deliberate, systematic killing of a large group of people because of their nation, ethnicity, race or religion.",
+"bn": "অর্থাৎ, গণহত্যা — কোনো জাতি, নৃগোষ্ঠী, বর্ণ বা ধর্মীয় গোষ্ঠীকে আংশিক বা সম্পূর্ণ ধ্বংস করার উদ্দেশ্যে পরিকল্পিত ও পদ্ধতিগত হত্যা। ১৯৭১ সালে বাংলাদেশে পাকিস্তানি বাহিনী গণহত্যা চালায়; ২৫ মার্চ জাতীয় গণহত্যা দিবস।"
+},
+"ctx": [
+{
+"ic": "🇧🇩",
+"t": "History of 1971",
+"tb": "১৯৭১-এর ইতিহাস",
+"ex": [
+"The Pakistani army committed genocide in Bangladesh in 1971.",
+"25 March is observed as Genocide Day in Bangladesh."
+],
+"bn": "২৫ মার্চ বাংলাদেশে গণহত্যা দিবস হিসেবে পালিত হয়।"
+},
+{
+"ic": "🌍",
+"t": "World history",
+"tb": "বিশ্ব ইতিহাস",
+"ex": [
+"The Holocaust was a genocide of European Jews.",
+"The Rwandan genocide shocked the world."
+],
+"bn": "রুয়ান্ডার গণহত্যা বিশ্বকে স্তম্ভিত করেছিল।"
+},
+{
+"ic": "⚖️",
+"t": "International law",
+"tb": "আন্তর্জাতিক আইন",
+"ex": [
+"Genocide is a crime under international law.",
+"The UN adopted the Genocide Convention in 1948."
+],
+"bn": "জাতিসংঘ ১৯৪৮ সালে গণহত্যা কনভেনশন গ্রহণ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"genocide",
+"নির্দিষ্ট গোষ্ঠী নির্মূলের গণহত্যা",
+"ethnic/religious group"
+],
+[
+"massacre",
+"নির্বিচারে বহু মানুষ হত্যা",
+"village, crowd"
+],
+[
+"homicide",
+"মানুষ হত্যা (সাধারণ)",
+"crime"
+],
+[
+"fratricide",
+"ভ্রাতৃহত্যা",
+"brother"
+],
+[
+"regicide",
+"রাজহত্যা",
+"king"
+]
+],
+"ex": [
+[
+"The massacre left hundreds dead.",
+"হত্যাযজ্ঞে শত শত মানুষ নিহত হয়।"
+],
+[
+"He was charged with homicide.",
+"তার বিরুদ্ধে হত্যার অভিযোগ আনা হয়।"
+]
+],
+"note": "-CIDE = হত্যা: genocide, homicide, suicide, fratricide, patricide (পিতৃহত্যা), infanticide (শিশুহত্যা) — one-word তালিকা।"
+},
+"pat": {
+"rows": [
+[
+"commit genocide",
+"commit genocide against a people"
+],
+[
+"genocide against + group",
+"genocide against the Bengalis"
+],
+[
+"recognition of the genocide",
+"demand international recognition"
+]
+],
+"tip": "GENOS (জাতি) + -CIDE (হত্যা)। শব্দটি তৈরি করেন আইনবিদ রাফায়েল লেমকিন (১৯৪৪)।",
+"forms": [
+[
+"Noun",
+"genocide"
+],
+[
+"Adjective",
+"genocidal"
+]
+]
+},
+"fam": [
+[
+"genocidal",
+"adjective",
+"গণহত্যামূলক",
+"a genocidal campaign"
+]
+],
+"err": [
+[
+"The killing of a king is genocide.",
+"The killing of a king is regicide.",
+"রাজহত্যা = regicide।"
+],
+[
+"He did a genocide.",
+"He committed genocide.",
+"commit genocide।"
+]
+],
+"acad": [
+[
+"The genocide of 1971 remains one of the darkest chapters of the twentieth century.",
+"১৯৭১-এর গণহত্যা বিংশ শতাব্দীর অন্যতম অন্ধকার অধ্যায়।"
+],
+[
+"Bangladesh continues to seek international recognition of the 1971 genocide.",
+"বাংলাদেশ ১৯৭১-এর গণহত্যার আন্তর্জাতিক স্বীকৃতি আদায়ে কাজ করে যাচ্ছে।"
+],
+[
+"Preventing genocide requires early warning and collective international action.",
+"গণহত্যা প্রতিরোধে আগাম সতর্কতা ও সম্মিলিত আন্তর্জাতিক পদক্ষেপ প্রয়োজন।"
+]
+],
+"test": [
+{
+"q": "Systematic killing of a racial or cultural group is —",
+"o": [
+"genocide",
+"homicide",
+"suicide"
+],
+"a": 0
+},
+{
+"q": "Killing of a brother is —",
+"o": [
+"fratricide",
+"patricide",
+"regicide"
+],
+"a": 0
+},
+{
+"q": "Bangladesh observes National Genocide Day on —",
+"o": [
+"25 March",
+"26 March",
+"14 December"
+],
+"a": 0
+}
+],
+"mem": "GENO (জাতি — gene) + CIDE (হত্যা — pesticide) → গোটা জাতিকে মুছে ফেলার চেষ্টা।"
+},
+"o-kennel": {
+"core": {
+"en": "A small shelter for a dog, or (often ‘kennels’) a place where dogs are bred, kept or looked after.",
+"bn": "অর্থাৎ, কুকুরের ঘর বা আস্তানা; বহুবচনে (kennels) কুকুর রাখা, প্রজনন বা দেখাশোনার প্রতিষ্ঠান।"
+},
+"ctx": [
+{
+"ic": "🐕",
+"t": "Dog's shelter",
+"tb": "কুকুরের ঘর",
+"ex": [
+"The dog sleeps in a kennel in the garden.",
+"He built a wooden kennel for his pet."
+],
+"bn": "কুকুরটি বাগানের ঘরে ঘুমায়।"
+},
+{
+"ic": "🏢",
+"t": "Boarding and breeding",
+"tb": "কুকুর রাখার প্রতিষ্ঠান",
+"ex": [
+"We left our dog at the kennels during the trip.",
+"The police dogs are trained at special kennels."
+],
+"bn": "পুলিশের কুকুরগুলোকে বিশেষ কেনেলে প্রশিক্ষণ দেওয়া হয়।"
+},
+{
+"ic": "🐾",
+"t": "Shelters",
+"tb": "আশ্রয়কেন্দ্র",
+"ex": [
+"Stray dogs are taken to the city kennel.",
+"The kennel club organises dog shows."
+],
+"bn": "পথকুকুরদের শহরের আশ্রয়কেন্দ্রে নেওয়া হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"kennel",
+"কুকুরের ঘর",
+"dog"
+],
+[
+"stable",
+"আস্তাবল",
+"horse"
+],
+[
+"sty",
+"শূকরের খোঁয়াড়",
+"pig"
+],
+[
+"byre / cowshed",
+"গোয়ালঘর",
+"cow"
+],
+[
+"aviary",
+"পাখির খাঁচাঘর",
+"birds"
+],
+[
+"apiary",
+"মৌমাছি পালনের স্থান",
+"bees"
+]
+],
+"ex": [
+[
+"The horses are in the stable.",
+"ঘোড়াগুলো আস্তাবলে আছে।"
+],
+[
+"The zoo has a large aviary.",
+"চিড়িয়াখানায় একটি বড় পক্ষীশালা আছে।"
+]
+],
+"note": "প্রাণীর বাসস্থান — one-word প্রশ্নে পুরো তালিকা আসে: kennel, stable, sty, byre, aviary, apiary, hive, den, burrow, nest।"
+},
+"pat": {
+"rows": [
+[
+"a dog kennel",
+"a wooden dog kennel"
+],
+[
+"put a dog in kennels",
+"put the dog in kennels"
+],
+[
+"kennel club",
+"the national kennel club"
+]
+],
+"tip": "Countable noun।",
+"forms": [
+[
+"Singular",
+"kennel"
+],
+[
+"Plural",
+"kennels"
+]
+]
+},
+"err": [
+[
+"The horse sleeps in a kennel.",
+"The horse sleeps in a stable.",
+"ঘোড়া = stable।"
+],
+[
+"Bees live in a kennel.",
+"Bees live in a hive / an apiary.",
+"মৌমাছি = hive।"
+]
+],
+"acad": [
+[
+"Municipal kennels can help manage the growing number of stray dogs humanely.",
+"পৌর আশ্রয়কেন্দ্র মানবিকভাবে পথকুকুরের ক্রমবর্ধমান সংখ্যা নিয়ন্ত্রণে সাহায্য করতে পারে।"
+],
+[
+"Security forces maintain kennels for trained detection dogs.",
+"নিরাপত্তা বাহিনী প্রশিক্ষিত সন্ধানী কুকুরের জন্য কেনেল রক্ষণাবেক্ষণ করে।"
+],
+[
+"Proper hygiene in kennels prevents the spread of rabies.",
+"কেনেলে যথাযথ পরিচ্ছন্নতা জলাতঙ্কের বিস্তার রোধ করে।"
+]
+],
+"test": [
+{
+"q": "A place for keeping dogs is a —",
+"o": [
+"kennel",
+"stable",
+"sty"
+],
+"a": 0
+},
+{
+"q": "A place for keeping horses is a —",
+"o": [
+"stable",
+"kennel",
+"aviary"
+],
+"a": 0
+},
+{
+"q": "A place for keeping birds is an —",
+"o": [
+"aviary",
+"apiary",
+"kennel"
+],
+"a": 0
+}
+],
+"mem": "KENNEL ≈ ‘কেন? নেল (নখ) দিয়ে আঁচড়ায়’ — কুকুরটাকে তার ছোট্ট ঘরে রাখো!"
+},
+"o-honorary": {
+"core": {
+"en": "Given as an honour without the usual requirements; or (of a job) done without payment.",
+"bn": "অর্থাৎ, (১) অবৈতনিক — বেতন ছাড়া করা কাজ বা পদ (honorary secretary), (২) সম্মানসূচক — প্রচলিত শর্ত পূরণ ছাড়াই সম্মান হিসেবে দেওয়া (honorary degree, honorary citizen)।"
+},
+"ctx": [
+{
+"ic": "🎓",
+"t": "Honours",
+"tb": "সম্মানসূচক",
+"ex": [
+"The university awarded him an honorary doctorate.",
+"She was made an honorary citizen of the city."
+],
+"bn": "বিশ্ববিদ্যালয় তাঁকে সম্মানসূচক ডক্টরেট দিল।"
+},
+{
+"ic": "🤝",
+"t": "Unpaid posts",
+"tb": "অবৈতনিক পদ",
+"ex": [
+"He is the honorary secretary of the club.",
+"She works as an honorary teacher at the night school."
+],
+"bn": "তিনি ক্লাবের অবৈতনিক সম্পাদক।"
+},
+{
+"ic": "🏛️",
+"t": "Diplomacy",
+"tb": "কূটনীতি",
+"ex": [
+"He serves as honorary consul of Norway.",
+"Honorary consuls are not paid by the state."
+],
+"bn": "তিনি নরওয়ের অবৈতনিক কনসাল হিসেবে দায়িত্ব পালন করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"honorary",
+"অবৈতনিক; সম্মানসূচক",
+"secretary, degree"
+],
+[
+"honourable",
+"সম্মানিত, শ্রদ্ধেয়",
+"member, judge"
+],
+[
+"honorarium",
+"সম্মানী (বেতন নয়)",
+"speaker, examiner"
+],
+[
+"salaried / paid",
+"বেতনভুক্ত (বিপরীত)",
+"job, staff"
+]
+],
+"ex": [
+[
+"The honourable judge delivered the verdict.",
+"মাননীয় বিচারক রায় দিলেন।"
+],
+[
+"Examiners receive an honorarium.",
+"পরীক্ষকেরা সম্মানী পান।"
+]
+],
+"note": "honorary (অবৈতনিক/সম্মানসূচক) ≠ honourable (সম্মানিত) — বানান ও অর্থে সতর্ক।"
+},
+"pat": {
+"rows": [
+[
+"honorary + post",
+"honorary secretary"
+],
+[
+"honorary + degree/title/citizen",
+"honorary degree"
+]
+],
+"tip": "Adjective, সাধারণত noun-এর আগে। বানান: honorary (u নেই, BrE-তেও)।",
+"forms": [
+[
+"Adjective",
+"honorary"
+],
+[
+"Related noun",
+"honorarium"
+]
+]
+},
+"err": [
+[
+"He gets a high salary as honorary secretary.",
+"He gets no salary as honorary secretary.",
+"honorary = অবৈতনিক।"
+],
+[
+"The honorary Prime Minister addressed the nation.",
+"The Honourable Prime Minister addressed the nation.",
+"মাননীয় = Honourable।"
+]
+],
+"acad": [
+[
+"Many social organisations depend on honorary workers who serve without pay.",
+"অনেক সামাজিক সংগঠন বিনা পারিশ্রমিকে কাজ করা অবৈতনিক কর্মীদের ওপর নির্ভরশীল।"
+],
+[
+"Universities confer honorary degrees on people with outstanding contributions to society.",
+"সমাজে অসামান্য অবদানের জন্য বিশ্ববিদ্যালয়গুলো সম্মানসূচক ডিগ্রি প্রদান করে।"
+],
+[
+"Honorary consuls promote trade and cultural ties between nations.",
+"অবৈতনিক কনসালেরা দেশগুলোর মধ্যে বাণিজ্য ও সাংস্কৃতিক সম্পর্ক জোরদার করেন।"
+]
+],
+"test": [
+{
+"q": "Work done without regular salary is —",
+"o": [
+"honorary",
+"honourable",
+"salaried"
+],
+"a": 0
+},
+{
+"q": "Payment given to a guest speaker is an —",
+"o": [
+"honorarium",
+"honorary",
+"honour"
+],
+"a": 0
+},
+{
+"q": "The university gave him an _____ doctorate.",
+"o": [
+"honorary",
+"honourable",
+"honest"
+],
+"a": 0
+}
+],
+"mem": "HONOR-ARY = শুধু সম্মান (honour) পাবেন, টাকা নয় — অবৈতনিক।"
+},
+"o-theology": {
+"core": {
+"en": "The study of religion, religious beliefs and the nature of God.",
+"bn": "অর্থাৎ, ধর্মতত্ত্ব — ধর্ম, ধর্মবিশ্বাস ও স্রষ্টার প্রকৃতি নিয়ে পদ্ধতিগত অধ্যয়ন।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Study",
+"tb": "অধ্যয়ন",
+"ex": [
+"He studied theology at university.",
+"Islamic theology is taught in many institutions."
+],
+"bn": "তিনি বিশ্ববিদ্যালয়ে ধর্মতত্ত্ব পড়েছেন।"
+},
+{
+"ic": "💭",
+"t": "Beliefs",
+"tb": "বিশ্বাস",
+"ex": [
+"The book discusses the theology of the major religions.",
+"Theologians debate the meaning of sacred texts."
+],
+"bn": "ধর্মতত্ত্ববিদেরা পবিত্র গ্রন্থের অর্থ নিয়ে আলোচনা করেন।"
+},
+{
+"ic": "🏛️",
+"t": "Institutions",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The faculty of theology offers a degree in comparative religion.",
+"She is a professor of theology."
+],
+"bn": "তিনি ধর্মতত্ত্বের অধ্যাপক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"theology",
+"ধর্মতত্ত্ব",
+"religion"
+],
+[
+"philosophy",
+"দর্শন",
+"existence, knowledge"
+],
+[
+"anthropology",
+"নৃবিজ্ঞান",
+"human societies"
+],
+[
+"mythology",
+"পুরাণতত্ত্ব",
+"myths"
+],
+[
+"astrology",
+"জ্যোতিষ",
+"stars and fate"
+]
+],
+"ex": [
+[
+"Anthropology studies human cultures.",
+"নৃবিজ্ঞান মানবসংস্কৃতি নিয়ে আলোচনা করে।"
+],
+[
+"Greek mythology is full of gods.",
+"গ্রিক পুরাণ দেবদেবীতে ভরা।"
+]
+],
+"note": "THEO (স্রষ্টা) + LOGY (বিদ্যা)। -logy শব্দের তালিকা one-word প্রশ্নে খুব আসে।"
+},
+"pat": {
+"rows": [
+[
+"study theology",
+"study theology"
+],
+[
+"a theologian (person)",
+"a renowned theologian"
+],
+[
+"theological (adj)",
+"theological debate"
+]
+],
+"tip": "Person: theologian; adjective theological।",
+"forms": [
+[
+"Field",
+"theology"
+],
+[
+"Person",
+"theologian"
+],
+[
+"Adjective",
+"theological"
+]
+]
+},
+"fam": [
+[
+"theologian",
+"noun",
+"ধর্মতত্ত্ববিদ",
+"a great theologian"
+],
+[
+"theological",
+"adjective",
+"ধর্মতাত্ত্বিক",
+"theological questions"
+]
+],
+"err": [
+[
+"Theology is the study of rocks.",
+"Geology is the study of rocks.",
+"শিলা = geology।"
+],
+[
+"Theology is the study of stars.",
+"Astronomy is the study of stars.",
+"তারা = astronomy।"
+]
+],
+"acad": [
+[
+"Comparative theology promotes understanding among followers of different faiths.",
+"তুলনামূলক ধর্মতত্ত্ব বিভিন্ন ধর্মাবলম্বীর মধ্যে বোঝাপড়া বাড়ায়।"
+],
+[
+"Medieval universities in Europe grew out of schools of theology.",
+"ইউরোপের মধ্যযুগীয় বিশ্ববিদ্যালয়গুলো ধর্মতত্ত্বের বিদ্যালয় থেকে গড়ে ওঠে।"
+],
+[
+"Theological debates have shaped legal and moral traditions.",
+"ধর্মতাত্ত্বিক বিতর্ক আইনি ও নৈতিক ঐতিহ্য গড়ে তুলেছে।"
+]
+],
+"test": [
+{
+"q": "The study of religion is —",
+"o": [
+"theology",
+"geology",
+"psychology"
+],
+"a": 0
+},
+{
+"q": "A person who studies theology is a —",
+"o": [
+"theologian",
+"theologist",
+"theocrat"
+],
+"a": 0
+},
+{
+"q": "Government by religious leaders is —",
+"o": [
+"theocracy",
+"theology",
+"democracy"
+],
+"a": 0
+}
+],
+"mem": "THEO (স্রষ্টা — atheist = নাস্তিক) + LOGY (বিদ্যা) → স্রষ্টাবিষয়ক বিদ্যা।"
+},
+"o-octogenarian": {
+"core": {
+"en": "A person who is between 80 and 89 years old.",
+"bn": "অর্থাৎ, আশির কোঠার বয়সী মানুষ — ৮০ থেকে ৮৯ বছর বয়সী।"
+},
+"ctx": [
+{
+"ic": "👴",
+"t": "Elderly people",
+"tb": "বয়স্ক মানুষ",
+"ex": [
+"My grandfather is an octogenarian.",
+"The octogenarian still walks five kilometres daily."
+],
+"bn": "আশির কোঠার বৃদ্ধ এখনও প্রতিদিন পাঁচ কিলোমিটার হাঁটেন।"
+},
+{
+"ic": "📰",
+"t": "News",
+"tb": "সংবাদ",
+"ex": [
+"An octogenarian voter cast her ballot early.",
+"The octogenarian writer published a new book."
+],
+"bn": "আশির কোঠার এক লেখক নতুন বই প্রকাশ করলেন।"
+},
+{
+"ic": "🎂",
+"t": "Celebrations",
+"tb": "উদ্‌যাপন",
+"ex": [
+"The village honoured its octogenarians.",
+"She became an octogenarian last year."
+],
+"bn": "গ্রামটি তাদের আশিবর্ষী মানুষদের সংবর্ধনা দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"sexagenarian",
+"৬০–৬৯",
+"sixties"
+],
+[
+"septuagenarian",
+"৭০–৭৯",
+"seventies"
+],
+[
+"octogenarian",
+"৮০–৮৯",
+"eighties"
+],
+[
+"nonagenarian",
+"৯০–৯৯",
+"nineties"
+],
+[
+"centenarian",
+"১০০ বা বেশি",
+"100+"
+]
+],
+"ex": [
+[
+"The centenarian celebrated her 101st birthday.",
+"শতবর্ষী নারী তাঁর ১০১তম জন্মদিন উদ্‌যাপন করলেন।"
+],
+[
+"A septuagenarian won the marathon.",
+"সত্তরের কোঠার একজন ম্যারাথন জিতলেন।"
+]
+],
+"note": "OCTO = আট (octopus — আট পা)। sexa (৬), septua (৭), octo (৮), nona (৯), cent (১০০)।"
+},
+"pat": {
+"rows": [
+[
+"an octogenarian (noun)",
+"an active octogenarian"
+],
+[
+"octogenarian + noun (adj)",
+"an octogenarian leader"
+]
+],
+"tip": "উচ্চারণ ‘অক-টো-জি-নেয়া-রিয়ান’।",
+"forms": [
+[
+"Noun / Adjective",
+"octogenarian"
+]
+]
+},
+"err": [
+[
+"A person of 75 is an octogenarian.",
+"A person of 75 is a septuagenarian.",
+"৭০–৭৯ = septuagenarian।"
+],
+[
+"A person of 100 is an octogenarian.",
+"A person of 100 is a centenarian.",
+"১০০ = centenarian।"
+]
+],
+"acad": [
+[
+"Improved healthcare has increased the number of octogenarians in Bangladesh.",
+"উন্নত স্বাস্থ্যসেবায় বাংলাদেশে আশির কোঠার মানুষের সংখ্যা বেড়েছে।"
+],
+[
+"Octogenarians often need special support for mobility and health.",
+"আশির কোঠার মানুষদের চলাফেরা ও স্বাস্থ্যে প্রায়ই বিশেষ সহায়তা প্রয়োজন।"
+],
+[
+"The octogenarian freedom fighter shared his memories of 1971.",
+"আশির কোঠার মুক্তিযোদ্ধা ১৯৭১-এর স্মৃতিচারণ করলেন।"
+]
+],
+"test": [
+{
+"q": "A person in his or her eighties is an —",
+"o": [
+"octogenarian",
+"septuagenarian",
+"nonagenarian"
+],
+"a": 0
+},
+{
+"q": "A person in his nineties is a —",
+"o": [
+"nonagenarian",
+"octogenarian",
+"centenarian"
+],
+"a": 0
+},
+{
+"q": "A person who is 100 years old is a —",
+"o": [
+"centenarian",
+"nonagenarian",
+"millennial"
+],
+"a": 0
+}
+],
+"mem": "OCTO = আট (অক্টোপাসের আট পা) → আশির কোঠা।"
+},
+"o-millennium": {
+"core": {
+"en": "A period of one thousand years; also, the point when a new thousand-year period begins.",
+"bn": "অর্থাৎ, সহস্রাব্দ — এক হাজার বছরের সময়কাল; আবার নতুন সহস্রাব্দের সূচনাকাল (the new millennium)। বহুবচন millennia।"
+},
+"ctx": [
+{
+"ic": "📅",
+"t": "Time periods",
+"tb": "সময়কাল",
+"ex": [
+"The city has a history of over a millennium.",
+"Civilisations have risen and fallen over millennia."
+],
+"bn": "শহরটির ইতিহাস এক হাজার বছরেরও বেশি পুরোনো।"
+},
+{
+"ic": "🎆",
+"t": "The year 2000",
+"tb": "২০০০ সাল",
+"ex": [
+"People celebrated the new millennium in 2000.",
+"The Millennium Development Goals ended in 2015."
+],
+"bn": "২০০০ সালে মানুষ নতুন সহস্রাব্দ উদ্‌যাপন করে।"
+},
+{
+"ic": "🏛️",
+"t": "History",
+"tb": "ইতিহাস",
+"ex": [
+"The temple is nearly a millennium old.",
+"The first millennium BC saw great empires."
+],
+"bn": "মন্দিরটি প্রায় এক হাজার বছরের পুরোনো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"decade",
+"১০ বছর",
+"decade"
+],
+[
+"century",
+"১০০ বছর",
+"century"
+],
+[
+"millennium",
+"১,০০০ বছর",
+"millennium"
+],
+[
+"jubilee",
+"বার্ষিকী উৎসব (২৫/৫০/৬০)",
+"silver/golden jubilee"
+],
+[
+"bicentenary",
+"দ্বিশতবার্ষিকী",
+"200 years"
+]
+],
+"ex": [
+[
+"Bangladesh celebrated its golden jubilee in 2021.",
+"২০২১ সালে বাংলাদেশ সুবর্ণজয়ন্তী উদ্‌যাপন করে।"
+],
+[
+"A century has a hundred years.",
+"এক শতাব্দীতে একশ বছর।"
+]
+],
+"note": "বানান: millennium (দুটি l, দুটি n)। বহুবচন millennia।"
+},
+"pat": {
+"rows": [
+[
+"a millennium (of …)",
+"a millennium of history"
+],
+[
+"the new / third millennium",
+"the third millennium"
+],
+[
+"millennia (plural)",
+"for millennia"
+]
+],
+"tip": "MILLE (হাজার) + ANNUS (বছর)।",
+"forms": [
+[
+"Singular",
+"millennium"
+],
+[
+"Plural",
+"millennia / millenniums"
+],
+[
+"Adjective",
+"millennial"
+]
+]
+},
+"fam": [
+[
+"millennial",
+"adjective/noun",
+"সহস্রাব্দের; ১৯৮১–৯৬ সালে জন্মানো প্রজন্ম",
+"Millennials grew up with the internet."
+]
+],
+"err": [
+[
+"A millennium is a period of one hundred years.",
+"A century is a period of one hundred years.",
+"১০০ = century।"
+],
+[
+"The millenium began in 2001.",
+"The millennium began in 2001.",
+"বানান: millennium।"
+]
+],
+"acad": [
+[
+"Bengal's rich cultural heritage spans more than a millennium.",
+"বাংলার সমৃদ্ধ সাংস্কৃতিক ঐতিহ্য এক হাজার বছরেরও বেশি বিস্তৃত।"
+],
+[
+"The Millennium Development Goals were followed by the Sustainable Development Goals.",
+"সহস্রাব্দ উন্নয়ন লক্ষ্যমাত্রার পর আসে টেকসই উন্নয়ন লক্ষ্যমাত্রা।"
+],
+[
+"Climate change threatens ecosystems that have existed for millennia.",
+"জলবায়ু পরিবর্তন হাজার হাজার বছর ধরে টিকে থাকা বাস্তুতন্ত্রকে হুমকিতে ফেলছে।"
+]
+],
+"test": [
+{
+"q": "A period of a thousand years is a —",
+"o": [
+"millennium",
+"century",
+"decade"
+],
+"a": 0
+},
+{
+"q": "The plural of ‘millennium’ is —",
+"o": [
+"millennia",
+"millenniae",
+"millenni"
+],
+"a": 0
+},
+{
+"q": "A period of ten years is a —",
+"o": [
+"decade",
+"century",
+"jubilee"
+],
+"a": 0
+}
+],
+"mem": "MILLE = হাজার (millimetre = মিটারের হাজার ভাগের এক) + ANNUS = বছর।"
+},
+"o-nostalgia": {
+"core": {
+"en": "A sentimental longing or wistful affection for a period in the past.",
+"bn": "অর্থাৎ, অতীতের কোনো সময়, জায়গা বা মানুষের জন্য মধুর-বেদনার্ত আকুলতা — স্মৃতিকাতরতা। বিশেষণ nostalgic।"
+},
+"ctx": [
+{
+"ic": "🏡",
+"t": "Childhood and home",
+"tb": "শৈশব ও বাড়ি",
+"ex": [
+"Old photos fill me with nostalgia.",
+"She felt nostalgia for her village childhood."
+],
+"bn": "পুরোনো ছবি আমাকে স্মৃতিকাতর করে তোলে।"
+},
+{
+"ic": "🎵",
+"t": "Music and culture",
+"tb": "সংগীত ও সংস্কৃতি",
+"ex": [
+"Old songs bring a wave of nostalgia.",
+"The film is full of nostalgia for the 1990s."
+],
+"bn": "পুরোনো গান স্মৃতির ঢেউ নিয়ে আসে।"
+},
+{
+"ic": "✈️",
+"t": "Migrants",
+"tb": "প্রবাসী",
+"ex": [
+"Expatriates feel nostalgic during Eid.",
+"Nostalgia for home is common among migrant workers."
+],
+"bn": "ঈদের সময় প্রবাসীরা স্মৃতিকাতর হয়ে পড়েন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"nostalgia",
+"অতীতের জন্য আকুলতা",
+"childhood, old days"
+],
+[
+"homesickness",
+"বাড়ির জন্য মন খারাপ",
+"students abroad"
+],
+[
+"reminiscence",
+"স্মৃতিচারণ",
+"old friends"
+],
+[
+"anticipation",
+"ভবিষ্যতের প্রত্যাশা (বিপরীত দিক)",
+"future"
+]
+],
+"ex": [
+[
+"The students felt homesick in the hostel.",
+"হোস্টেলে ছাত্রদের বাড়ির জন্য মন কেমন করছিল।"
+],
+[
+"Grandfather's reminiscences were fascinating.",
+"দাদার স্মৃতিচারণ ছিল চমৎকার।"
+]
+],
+"note": "Nostalgia অতীতের জন্য; homesickness বাড়ির জন্য — খুব কাছাকাছি।"
+},
+"pat": {
+"rows": [
+[
+"nostalgia for + past",
+"nostalgia for the old days"
+],
+[
+"feel / be filled with nostalgia",
+"filled with nostalgia"
+],
+[
+"nostalgic about/for (adj)",
+"nostalgic about school"
+]
+],
+"tip": "Uncountable noun। NOSTOS (ঘরে ফেরা) + ALGOS (ব্যথা)।",
+"forms": [
+[
+"Noun",
+"nostalgia"
+],
+[
+"Adjective",
+"nostalgic"
+],
+[
+"Adverb",
+"nostalgically"
+]
+]
+},
+"fam": [
+[
+"nostalgic",
+"adjective",
+"স্মৃতিকাতর",
+"a nostalgic song"
+]
+],
+"err": [
+[
+"I feel nostalgia for next year's holiday.",
+"I am looking forward to next year's holiday.",
+"nostalgia শুধু অতীতের জন্য।"
+],
+[
+"She is very nostalgia.",
+"She is very nostalgic.",
+"বিশেষণ nostalgic।"
+]
+],
+"acad": [
+[
+"Nostalgia for rural life is a recurring theme in Bangla literature.",
+"গ্রামীণ জীবনের প্রতি স্মৃতিকাতরতা বাংলা সাহিত্যের একটি পুনরাবৃত্ত বিষয়।"
+],
+[
+"Marketers often use nostalgia to sell products to older consumers.",
+"বিপণনকারীরা প্রায়ই বয়স্ক ভোক্তাদের কাছে পণ্য বিক্রিতে স্মৃতিকাতরতা ব্যবহার করেন।"
+],
+[
+"Nostalgia should not blind us to the hardships of the past.",
+"স্মৃতিকাতরতা যেন আমাদের অতীতের কষ্টগুলো ভুলিয়ে না দেয়।"
+]
+],
+"test": [
+{
+"q": "A longing for something in the past is —",
+"o": [
+"nostalgia",
+"anticipation",
+"amnesia"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘nostalgia’ is —",
+"o": [
+"nostalgic",
+"nostalgious",
+"nostalgical"
+],
+"a": 0
+},
+{
+"q": "Loss of memory is —",
+"o": [
+"amnesia",
+"nostalgia",
+"insomnia"
+],
+"a": 0
+}
+],
+"mem": "NOSTOS (ঘরে ফেরা) + ALGIA (ব্যথা — neuralgia) → ঘরে ফেরার ব্যথা, পুরোনো দিনের টান।"
+},
+"o-namesake": {
+"core": {
+"en": "A person or thing that has the same name as another.",
+"bn": "অর্থাৎ, নামধারী — একই নামের অন্য কোনো ব্যক্তি বা বস্তু। (‘আমার মিতা’ — বাংলায় একই নামের মানুষকে যেমন বলা হয়)।"
+},
+"ctx": [
+{
+"ic": "👥",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is my namesake; we are both called Rafiq.",
+"She met her namesake at the conference."
+],
+"bn": "সে আমার মিতা; আমাদের দুজনের নামই রফিক।"
+},
+{
+"ic": "🏙️",
+"t": "Places and things",
+"tb": "স্থান ও বস্তু",
+"ex": [
+"The town is the namesake of the river beside it.",
+"The ship was the namesake of a famous admiral."
+],
+"bn": "শহরটির নাম পাশের নদীর নামে।"
+},
+{
+"ic": "📚",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"Jhumpa Lahiri wrote a novel called The Namesake.",
+"The hero is the namesake of a Russian writer."
+],
+"bn": "উপন্যাসের নায়কের নাম এক রুশ লেখকের নামে রাখা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"namesake",
+"একই নামের অন্যজন",
+"person, place"
+],
+[
+"pseudonym",
+"ছদ্মনাম",
+"writer"
+],
+[
+"nickname",
+"ডাকনাম",
+"friend"
+],
+[
+"surname",
+"পদবি",
+"family name"
+],
+[
+"anonymous",
+"নামহীন, অজ্ঞাতনামা",
+"letter, donor"
+]
+],
+"ex": [
+[
+"Mark Twain is a pseudonym.",
+"মার্ক টোয়েন একটি ছদ্মনাম।"
+],
+[
+"An anonymous donor gave the money.",
+"এক অজ্ঞাতনামা দাতা টাকা দিলেন।"
+]
+],
+"note": "নামসংক্রান্ত one-word: namesake, pseudonym (ছদ্মনাম), anonymous (নামহীন), misnomer (ভুল নামকরণ)।"
+},
+"pat": {
+"rows": [
+[
+"one's namesake",
+"my namesake"
+],
+[
+"the namesake of + person/thing",
+"the namesake of the founder"
+]
+],
+"tip": "Countable noun।",
+"forms": [
+[
+"Singular",
+"namesake"
+],
+[
+"Plural",
+"namesakes"
+]
+]
+},
+"err": [
+[
+"A writer's false name is his namesake.",
+"A writer's false name is his pseudonym.",
+"ছদ্মনাম = pseudonym।"
+],
+[
+"A letter without the writer's name is a namesake.",
+"A letter without the writer's name is anonymous.",
+"নামহীন = anonymous।"
+]
+],
+"acad": [
+[
+"Many institutions are namesakes of national heroes.",
+"অনেক প্রতিষ্ঠান জাতীয় বীরদের নামে নামাঙ্কিত।"
+],
+[
+"Confusion between namesakes can cause errors in official records.",
+"একই নামের মানুষদের মধ্যে বিভ্রান্তি সরকারি নথিতে ভুল ঘটাতে পারে।"
+],
+[
+"National ID numbers help distinguish between namesakes.",
+"জাতীয় পরিচয়পত্রের নম্বর একই নামের মানুষদের আলাদা করতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "A person with the same name as another is a —",
+"o": [
+"namesake",
+"pseudonym",
+"nickname"
+],
+"a": 0
+},
+{
+"q": "A false name used by a writer is a —",
+"o": [
+"pseudonym",
+"namesake",
+"surname"
+],
+"a": 0
+},
+{
+"q": "A letter without the writer's name is —",
+"o": [
+"anonymous",
+"namesake",
+"eponymous"
+],
+"a": 0
+}
+],
+"mem": "NAME + SAKE (জন্য) → একই নামের ‘জন্য’ দুজন বন্ধু হয়ে গেল — মিতা।"
+},
+"o-versatile": {
+"core": {
+"en": "Having many different skills or talents; or (of a thing) able to be used in many different ways.",
+"bn": "অর্থাৎ, বহুমুখী প্রতিভাসম্পন্ন — অনেক ক্ষেত্রে দক্ষ; বস্তুর ক্ষেত্রে বহুমুখী ব্যবহারযোগ্য। কাজী নজরুল ইসলাম বা রবীন্দ্রনাথ ঠাকুর ছিলেন versatile genius।"
+},
+"ctx": [
+{
+"ic": "🎨",
+"t": "People and talent",
+"tb": "মানুষ ও প্রতিভা",
+"ex": [
+"Tagore was a versatile genius — poet, novelist, painter and composer.",
+"She is a versatile actor."
+],
+"bn": "রবীন্দ্রনাথ ছিলেন বহুমুখী প্রতিভা — কবি, ঔপন্যাসিক, চিত্রশিল্পী ও সুরকার।"
+},
+{
+"ic": "🏏",
+"t": "Sport",
+"tb": "খেলা",
+"ex": [
+"He is a versatile all-rounder.",
+"Versatile players can fill any position."
+],
+"bn": "সে একজন বহুমুখী অলরাউন্ডার।"
+},
+{
+"ic": "🧰",
+"t": "Things and materials",
+"tb": "বস্তু ও উপকরণ",
+"ex": [
+"Jute is a versatile fibre.",
+"A smartphone is a versatile device."
+],
+"bn": "পাট একটি বহুমুখী আঁশ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"versatile",
+"বহুমুখী",
+"genius, player, material"
+],
+[
+"all-rounder",
+"সব কাজে দক্ষ (informal)",
+"cricketer, student"
+],
+[
+"multi-talented",
+"বহু প্রতিভাধর",
+"artist"
+],
+[
+"limited / one-dimensional",
+"সীমিত (বিপরীত)",
+"actor, skill"
+]
+],
+"ex": [
+[
+"He is a good all-rounder.",
+"সে একজন ভালো অলরাউন্ডার।"
+],
+[
+"Her acting range is limited.",
+"তার অভিনয়ের পরিসর সীমিত।"
+]
+],
+"note": "One-word: ‘one who possesses many talents’ = versatile।"
+},
+"pat": {
+"rows": [
+[
+"a versatile + person/player/material",
+"a versatile singer"
+],
+[
+"versatile genius",
+"a versatile genius"
+]
+],
+"tip": "Adjective; noun versatility।",
+"forms": [
+[
+"Adjective",
+"versatile"
+],
+[
+"Noun",
+"versatility"
+]
+]
+},
+"fam": [
+[
+"versatility",
+"noun",
+"বহুমুখিতা",
+"the versatility of jute"
+]
+],
+"err": [
+[
+"He can only sing; he is very versatile.",
+"He can only sing; his talent is limited.",
+"এক দক্ষতা = versatile নয়।"
+],
+[
+"She is a versatility actress.",
+"She is a versatile actress.",
+"বিশেষণ versatile।"
+]
+],
+"acad": [
+[
+"Versatile skills are increasingly valued in a rapidly changing job market.",
+"দ্রুত পরিবর্তনশীল চাকরির বাজারে বহুমুখী দক্ষতার কদর বাড়ছে।"
+],
+[
+"Jute's versatility makes it a promising alternative to plastic.",
+"বহুমুখিতার কারণে পাট প্লাস্টিকের এক সম্ভাবনাময় বিকল্প।"
+],
+[
+"Kazi Nazrul Islam was a versatile genius who enriched poetry, music and journalism.",
+"কাজী নজরুল ইসলাম ছিলেন বহুমুখী প্রতিভা, যিনি কবিতা, সংগীত ও সাংবাদিকতাকে সমৃদ্ধ করেছেন।"
+]
+],
+"test": [
+{
+"q": "One who possesses many talents is —",
+"o": [
+"versatile",
+"verbose",
+"venerable"
+],
+"a": 0
+},
+{
+"q": "The noun of ‘versatile’ is —",
+"o": [
+"versatility",
+"versatileness only",
+"version"
+],
+"a": 0
+},
+{
+"q": "Jute is a _____ fibre used for bags, carpets and clothes.",
+"o": [
+"versatile",
+"volatile",
+"vulnerable"
+],
+"a": 0
+}
+],
+"mem": "VERSA = ঘোরানো (vice versa) → যেদিকে ঘোরাও, সেদিকেই দক্ষ!"
+},
+"o-phlegmatic": {
+"core": {
+"en": "Calm and not easily excited, worried or emotional, even in difficult situations.",
+"bn": "অর্থাৎ, শান্ত-নির্বিকার — সহজে উত্তেজিত, উদ্বিগ্ন বা আবেগপ্রবণ হয় না। কখনো প্রশংসা (স্থিরচিত্ত), কখনো ‘অনুভূতিহীন’ ইঙ্গিত।"
+},
+"ctx": [
+{
+"ic": "😐",
+"t": "Personality",
+"tb": "স্বভাব",
+"ex": [
+"He is phlegmatic and rarely loses his temper.",
+"Her phlegmatic nature helped in emergencies."
+],
+"bn": "সে শান্ত-নির্বিকার, কদাচিৎ মেজাজ হারায়।"
+},
+{
+"ic": "🏏",
+"t": "Under pressure",
+"tb": "চাপের মধ্যে",
+"ex": [
+"The phlegmatic captain stayed calm in the final over.",
+"Pilots need a phlegmatic temperament."
+],
+"bn": "শেষ ওভারেও শান্ত অধিনায়ক স্থির রইলেন।"
+},
+{
+"ic": "📰",
+"t": "Reactions",
+"tb": "প্রতিক্রিয়া",
+"ex": [
+"He received the news with phlegmatic calm.",
+"The market's response was phlegmatic."
+],
+"bn": "সে নির্বিকারভাবে খবরটা গ্রহণ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"phlegmatic",
+"শান্ত-নির্বিকার",
+"person, temperament"
+],
+[
+"stoic",
+"কষ্ট নীরবে সহ্যকারী",
+"patient"
+],
+[
+"composed",
+"স্থির",
+"face, voice"
+],
+[
+"excitable / hot-tempered",
+"সহজে উত্তেজিত (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"She remained stoic through the pain.",
+"ব্যথার মধ্যেও সে নীরবে সহ্য করল।"
+],
+[
+"He is hot-tempered and shouts easily.",
+"সে রগচটা, সহজেই চিৎকার করে।"
+]
+],
+"note": "One-word: ‘a person who is calm and not easily excited’ = phlegmatic।"
+},
+"pat": {
+"rows": [
+[
+"a phlegmatic + person/temperament",
+"a phlegmatic temperament"
+],
+[
+"with phlegmatic calm",
+"received it with phlegmatic calm"
+]
+],
+"tip": "উচ্চারণ ‘ফ্লেগ-ম্যা-টিক’ (ph = ফ, g উচ্চারিত)। প্রাচীন চিকিৎসায় শরীরে ‘কফ’ (phlegm) বেশি হলে মানুষ শান্ত হয় মনে করা হতো।",
+"forms": [
+[
+"Adjective",
+"phlegmatic"
+],
+[
+"Adverb",
+"phlegmatically"
+]
+]
+},
+"err": [
+[
+"He is phlegmatic and gets angry at everything.",
+"He is hot-tempered and gets angry at everything.",
+"বিপরীত অর্থ।"
+],
+[
+"She is a flegmatic girl.",
+"She is a phlegmatic girl.",
+"বানান: phlegmatic।"
+]
+],
+"acad": [
+[
+"A phlegmatic temperament is an asset for crisis managers.",
+"সংকট ব্যবস্থাপকদের জন্য শান্ত-নির্বিকার মেজাজ একটি সম্পদ।"
+],
+[
+"Despite the provocation, the diplomat remained phlegmatic.",
+"উসকানি সত্ত্বেও কূটনীতিক নির্বিকার রইলেন।"
+],
+[
+"Viva boards appreciate candidates who answer difficult questions in a phlegmatic manner.",
+"ভাইভা বোর্ড এমন প্রার্থীদের পছন্দ করে, যারা কঠিন প্রশ্নেও শান্তভাবে উত্তর দেন।"
+]
+],
+"test": [
+{
+"q": "A person who is calm and not easily excited is —",
+"o": [
+"phlegmatic",
+"excitable",
+"frantic"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘phlegmatic’ is —",
+"o": [
+"hot-tempered",
+"composed",
+"stoic"
+],
+"a": 0
+},
+{
+"q": "One who bears pain without complaint is —",
+"o": [
+"stoic",
+"phlegmatic only",
+"epicurean"
+],
+"a": 0
+}
+],
+"mem": "PHLEGM (কফ) জমলে শরীর ভারী-ঢিলে — তেমনি ‘ঠান্ডা মাথার’ মানুষ: phlegmatic।"
+},
+"o-dusk": {
+"core": {
+"en": "The time of evening after sunset, when it is getting dark.",
+"bn": "অর্থাৎ, গোধূলি বা সন্ধ্যা — সূর্য ডোবার পর থেকে অন্ধকার নামার আগ পর্যন্ত সময়। বিপরীত dawn (ভোর)।"
+},
+"ctx": [
+{
+"ic": "🌆",
+"t": "Time of day",
+"tb": "দিনের সময়",
+"ex": [
+"The birds return to their nests at dusk.",
+"Street lights come on at dusk."
+],
+"bn": "গোধূলিতে পাখিরা নীড়ে ফেরে।"
+},
+{
+"ic": "⏰",
+"t": "Dawn to dusk",
+"tb": "ভোর থেকে সন্ধ্যা",
+"ex": [
+"Farmers work from dawn to dusk.",
+"A dusk-to-dawn curfew was imposed."
+],
+"bn": "কৃষকেরা ভোর থেকে সন্ধ্যা পর্যন্ত কাজ করেন।"
+},
+{
+"ic": "📖",
+"t": "Literary",
+"tb": "সাহিত্যিক",
+"ex": [
+"In the dusk of his life, he wrote his memoirs.",
+"The village grew quiet in the dusk."
+],
+"bn": "জীবনসায়াহ্নে তিনি স্মৃতিকথা লিখলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"dusk",
+"সন্ধ্যা, গোধূলি",
+"evening"
+],
+[
+"twilight",
+"গোধূলির আলো (ভোর বা সন্ধ্যা)",
+"dim light"
+],
+[
+"dawn / daybreak",
+"ভোর (বিপরীত)",
+"morning"
+],
+[
+"nightfall",
+"রাত নামা",
+"night"
+]
+],
+"ex": [
+[
+"We left at dawn.",
+"আমরা ভোরে রওনা দিলাম।"
+],
+[
+"They reached the village before nightfall.",
+"রাত নামার আগেই তারা গ্রামে পৌঁছাল।"
+]
+],
+"note": "dawn ↔ dusk; ‘from dawn to dusk’ = সারাদিন।"
+},
+"pat": {
+"rows": [
+[
+"at dusk",
+"at dusk"
+],
+[
+"from dawn to/till dusk",
+"work from dawn till dusk"
+],
+[
+"dusk-to-dawn + noun",
+"a dusk-to-dawn curfew"
+]
+],
+"tip": "Uncountable noun; at dusk-এ article লাগে না। Adjective dusky = আবছা/শ্যামলা।",
+"forms": [
+[
+"Noun",
+"dusk"
+],
+[
+"Adjective",
+"dusky"
+]
+]
+},
+"fam": [
+[
+"dusky",
+"adjective",
+"আবছা অন্ধকার; শ্যামলা",
+"the dusky sky"
+]
+],
+"err": [
+[
+"We got up at dusk to see the sunrise.",
+"We got up at dawn to see the sunrise.",
+"সূর্যোদয় = dawn।"
+],
+[
+"The birds returned at the dusk.",
+"The birds returned at dusk.",
+"article লাগে না।"
+]
+],
+"acad": [
+[
+"A dusk-to-dawn curfew was imposed to restore law and order.",
+"আইনশৃঙ্খলা ফেরাতে সন্ধ্যা থেকে ভোর পর্যন্ত কারফিউ জারি করা হয়।"
+],
+[
+"Agricultural labourers often toil from dawn to dusk for meagre wages.",
+"কৃষিশ্রমিকেরা প্রায়ই সামান্য মজুরিতে ভোর থেকে সন্ধ্যা পর্যন্ত খাটেন।"
+],
+[
+"Accidents on highways increase at dusk when visibility drops.",
+"দৃষ্টিসীমা কমে যাওয়ায় গোধূলিতে মহাসড়কে দুর্ঘটনা বাড়ে।"
+]
+],
+"test": [
+{
+"q": "Time after sunset before it gets dark is —",
+"o": [
+"dusk",
+"dawn",
+"noon"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘dusk’ is —",
+"o": [
+"dawn",
+"twilight",
+"nightfall"
+],
+"a": 0
+},
+{
+"q": "Farmers work from dawn _____ dusk.",
+"o": [
+"to",
+"at",
+"on"
+],
+"a": 0
+}
+],
+"mem": "DUSK ≈ ‘ঢাকা’ পড়ছে আলো — সূর্য ডুবে আকাশ ধূসর (dusky)।"
 }
 }
