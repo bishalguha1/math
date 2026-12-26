@@ -22336,5 +22336,4285 @@
 }
 ],
 "mem": "WAIVE → দাবিকে হাত নেড়ে (wave) বিদায় — ‘থাক, লাগবে না!’"
+},
+"w-abate": {
+"core": {
+"en": "(Of something unpleasant or strong) to become less intense or widespread; to reduce.",
+"bn": "অর্থাৎ, কমে যাওয়া, প্রশমিত হওয়া — ঝড়, ব্যথা, রাগ বা সংকটের তীব্রতা কমা।"
+},
+"ctx": [
+{
+"ic": "🌀",
+"t": "Weather",
+"tb": "আবহাওয়া",
+"ex": [
+"The storm abated by evening.",
+"Floodwaters began to abate."
+],
+"bn": "সন্ধ্যার মধ্যে ঝড় থেমে এল।"
+},
+{
+"ic": "🤕",
+"t": "Pain and feelings",
+"tb": "ব্যথা ও অনুভূতি",
+"ex": [
+"The pain abated after the medicine.",
+"His anger slowly abated."
+],
+"bn": "ওষুধের পর ব্যথা কমল।"
+},
+{
+"ic": "📉",
+"t": "Crises",
+"tb": "সংকট",
+"ex": [
+"The crisis shows no sign of abating.",
+"Measures to abate pollution are needed."
+],
+"bn": "সংকট কমার কোনো লক্ষণ নেই।"
+}
+],
+"cmp": {
+"rows": [
+[
+"abate",
+"তীব্রতা কমা",
+"storm, pain"
+],
+[
+"subside",
+"থিতিয়ে আসা",
+"flood, noise"
+],
+[
+"diminish",
+"হ্রাস পাওয়া",
+"value, strength"
+],
+[
+"intensify / aggravate",
+"তীব্র হওয়া/বাড়ানো (বিপরীত)",
+"storm, problem"
+]
+],
+"ex": [
+[
+"The floodwater subsided.",
+"বন্যার পানি নেমে গেল।"
+]
+],
+"note": "show no sign of abating — খবরের প্রচলিত গঠন। Noun: abatement।"
+},
+"pat": {
+"rows": [
+[
+"storm/pain/crisis + abate",
+"The fever abated."
+],
+[
+"abate + pollution/noise (transitive)",
+"abate noise pollution"
+]
+],
+"tip": "Intransitive বেশি, তবে transitive-ও হয়।",
+"forms": [
+[
+"Verb",
+"abate / abated"
+],
+[
+"Noun",
+"abatement"
+]
+]
+},
+"err": [
+[
+"The storm abated and became stronger.",
+"The storm intensified.",
+"বিরোধ।"
+],
+[
+"abait",
+"abate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Price pressure began to abate after import duties were cut.",
+"আমদানি শুল্ক কমানোর পর মূল্যচাপ কমতে শুরু করে।"
+],
+[
+"Urgent action is needed to abate air pollution in Dhaka.",
+"ঢাকার বায়ুদূষণ কমাতে জরুরি পদক্ষেপ দরকার।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘abate’ is —",
+"o": [
+"subside",
+"intensify",
+"aggravate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘abate’ is —",
+"o": [
+"diminish",
+"intensify",
+"decrease"
+],
+"a": 1
+},
+{
+"q": "The crisis shows no sign of _____.",
+"o": [
+"abating",
+"abate",
+"abated"
+],
+"a": 0
+}
+],
+"mem": "A-BATE → BAT-এর আঘাত কমে আসা — ঝড় থামে 🌀↘️।"
+},
+"w-abhor": {
+"core": {
+"en": "To hate something very strongly, especially for moral reasons.",
+"bn": "অর্থাৎ, ঘৃণা করা, প্রচণ্ড অপছন্দ করা — বিশেষত নৈতিক কারণে।"
+},
+"ctx": [
+{
+"ic": "🚫",
+"t": "Injustice",
+"tb": "অন্যায়",
+"ex": [
+"I abhor violence.",
+"Honest people abhor corruption."
+],
+"bn": "আমি সহিংসতা ঘৃণা করি।"
+},
+{
+"ic": "🗣️",
+"t": "Behaviour",
+"tb": "আচরণ",
+"ex": [
+"She abhors lying.",
+"He abhors cruelty to animals."
+],
+"bn": "সে মিথ্যা বলা ঘৃণা করে।"
+},
+{
+"ic": "🔬",
+"t": "Science saying",
+"tb": "বৈজ্ঞানিক উক্তি",
+"ex": [
+"Nature abhors a vacuum.",
+"Markets abhor uncertainty."
+],
+"bn": "প্রকৃতি শূন্যস্থান পছন্দ করে না।"
+}
+],
+"cmp": {
+"rows": [
+[
+"abhor",
+"গভীর ঘৃণা (নৈতিক)",
+"violence"
+],
+[
+"detest / loathe",
+"তীব্র ঘৃণা",
+"liars"
+],
+[
+"dislike",
+"অপছন্দ",
+"food"
+],
+[
+"adore / admire / love",
+"ভালোবাসা, শ্রদ্ধা (বিপরীত)",
+"teacher"
+]
+],
+"ex": [
+[
+"I loathe hypocrisy.",
+"আমি ভণ্ডামি ঘৃণা করি।"
+]
+],
+"note": "Adjective: abhorrent (ঘৃণ্য)।"
+},
+"pat": {
+"rows": [
+[
+"abhor + noun/V-ing",
+"abhor lying"
+]
+],
+"tip": "Continuous-এ সাধারণত হয় না।",
+"forms": [
+[
+"Verb",
+"abhor / abhorred"
+],
+[
+"Adjective",
+"abhorrent"
+],
+[
+"Noun",
+"abhorrence"
+]
+]
+},
+"err": [
+[
+"I abhor to lie.",
+"I abhor lying.",
+"V-ing।"
+],
+[
+"abhored",
+"abhorred",
+"r দ্বিত্ব।"
+]
+],
+"acad": [
+[
+"A civilised society must abhor all forms of discrimination.",
+"সভ্য সমাজকে সব ধরনের বৈষম্য ঘৃণা করতে হবে।"
+],
+[
+"Citizens abhor the misuse of public funds.",
+"নাগরিকেরা সরকারি অর্থের অপব্যবহার ঘৃণা করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘abhor’ is —",
+"o": [
+"detest",
+"adore",
+"admire"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘abhor’ is —",
+"o": [
+"loathe",
+"love",
+"hate"
+],
+"a": 1
+},
+{
+"q": "The adjective of ‘abhor’ is —",
+"o": [
+"abhorrent",
+"abhorable",
+"abhorful"
+],
+"a": 0
+}
+],
+"mem": "AB-HOR(ROR) → এত ঘৃণা যে গা শিউরে ওঠে (horror) 😖।"
+},
+"w-abortive": {
+"core": {
+"en": "Failing to produce the intended result; unsuccessful.",
+"bn": "অর্থাৎ, ব্যর্থ, নিষ্ফল — উদ্দেশ্য পূরণ না করে শেষ হওয়া।"
+},
+"ctx": [
+{
+"ic": "⚔️",
+"t": "Attempts",
+"tb": "প্রচেষ্টা",
+"ex": [
+"The coup attempt was abortive.",
+"They made an abortive attempt to escape."
+],
+"bn": "পালানোর ব্যর্থ চেষ্টা করল তারা।"
+},
+{
+"ic": "🤝",
+"t": "Talks",
+"tb": "আলোচনা",
+"ex": [
+"The peace talks proved abortive.",
+"After abortive negotiations, they went to court."
+],
+"bn": "শান্তি আলোচনা নিষ্ফল হলো।"
+},
+{
+"ic": "🚀",
+"t": "Projects",
+"tb": "প্রকল্প",
+"ex": [
+"The abortive launch cost millions.",
+"An abortive plan wasted resources."
+],
+"bn": "ব্যর্থ উৎক্ষেপণে কোটি টাকা নষ্ট হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"abortive",
+"ব্যর্থ (মাঝপথে)",
+"attempt, coup"
+],
+[
+"futile",
+"অর্থহীন, নিষ্ফল",
+"effort"
+],
+[
+"fruitless",
+"নিষ্ফল",
+"search"
+],
+[
+"successful / fruitful",
+"সফল (বিপরীত)",
+"talks"
+]
+],
+"ex": [
+[
+"The search was fruitless.",
+"খোঁজাখুঁজি নিষ্ফল হলো।"
+]
+],
+"note": "an abortive attempt/coup — সবচেয়ে প্রচলিত।"
+},
+"pat": {
+"rows": [
+[
+"an abortive + attempt/coup/bid",
+"an abortive bid"
+],
+[
+"prove abortive",
+"The talks proved abortive."
+]
+],
+"tip": "বিশেষ্যের আগে বেশি।",
+"forms": [
+[
+"Adjective",
+"abortive"
+]
+]
+},
+"err": [
+[
+"The abortive plan was a great success.",
+"The abortive plan failed.",
+"বিরোধ।"
+],
+[
+"abortative",
+"abortive",
+"বানান।"
+]
+],
+"acad": [
+[
+"Several abortive attempts at reform preceded the successful law.",
+"সফল আইনের আগে সংস্কারের কয়েকটি ব্যর্থ প্রচেষ্টা হয়েছিল।"
+],
+[
+"Abortive negotiations prolonged the conflict.",
+"ব্যর্থ আলোচনা সংঘাতকে দীর্ঘায়িত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘abortive’ is —",
+"o": [
+"unsuccessful",
+"fruitful",
+"successful"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘abortive’ is —",
+"o": [
+"futile",
+"successful",
+"failed"
+],
+"a": 1
+},
+{
+"q": "They made an _____ attempt to flee.",
+"o": [
+"abortive",
+"abort",
+"aborted only"
+],
+"a": 0
+}
+],
+"mem": "ABORT বোতাম চাপলে মিশন বাতিল — ব্যর্থ 🚫।"
+},
+"w-abscond": {
+"core": {
+"en": "To leave secretly and hurriedly, especially to avoid arrest or with stolen money.",
+"bn": "অর্থাৎ, পালিয়ে যাওয়া — বিশেষত গ্রেপ্তার এড়াতে বা টাকা নিয়ে গোপনে সরে পড়া।"
+},
+"ctx": [
+{
+"ic": "🚔",
+"t": "Crime",
+"tb": "অপরাধ",
+"ex": [
+"The accused absconded after bail.",
+"Police are searching for the absconding suspect."
+],
+"bn": "জামিনের পর আসামি পালিয়ে গেল।"
+},
+{
+"ic": "💰",
+"t": "Fraud",
+"tb": "প্রতারণা",
+"ex": [
+"The manager absconded with the money.",
+"The owner absconded, leaving workers unpaid."
+],
+"bn": "ম্যানেজার টাকা নিয়ে পালাল।"
+},
+{
+"ic": "⚖️",
+"t": "Court",
+"tb": "আদালত",
+"ex": [
+"He was tried in absentia as he had absconded.",
+"Absconding accused were declared fugitives."
+],
+"bn": "পলাতক আসামিদের বিচার অনুপস্থিতিতে হলো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"abscond",
+"(আইন এড়াতে) পালানো",
+"accused"
+],
+[
+"flee",
+"পালানো",
+"danger"
+],
+[
+"escape",
+"পালিয়ে বাঁচা",
+"prison"
+],
+[
+"surrender / remain",
+"আত্মসমর্পণ, থেকে যাওয়া (বিপরীত)",
+"police"
+]
+],
+"ex": [
+[
+"He surrendered to the police.",
+"সে পুলিশের কাছে আত্মসমর্পণ করল।"
+]
+],
+"note": "abscond WITH + money; abscond FROM + place।"
+},
+"pat": {
+"rows": [
+[
+"abscond (from + place)",
+"absconded from custody"
+],
+[
+"abscond with + money",
+"absconded with the funds"
+]
+],
+"tip": "Adjective: absconding (পলাতক)।",
+"forms": [
+[
+"Verb",
+"abscond / absconded"
+]
+]
+},
+"err": [
+[
+"He absconded the money.",
+"He absconded with the money.",
+"with।"
+],
+[
+"The absconding accused surrendered.",
+"The absconding accused was finally arrested.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Factory owners who abscond without paying wages must be brought to justice.",
+"মজুরি না দিয়ে পালানো কারখানা মালিকদের বিচারের আওতায় আনতে হবে।"
+],
+[
+"Many loan defaulters abscond abroad to avoid prosecution.",
+"অনেক ঋণখেলাপি বিচার এড়াতে বিদেশে পালান।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘abscond’ is —",
+"o": [
+"flee",
+"surrender",
+"stay"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘abscond’ is —",
+"o": [
+"escape",
+"surrender",
+"bolt"
+],
+"a": 1
+},
+{
+"q": "The cashier absconded _____ the cash.",
+"o": [
+"with",
+"from",
+"by"
+],
+"a": 0
+}
+],
+"mem": "AB (দূরে) + SCOND ≈ SECOND — এক সেকেন্ডে গায়েব! 🏃💨"
+},
+"w-accelerate": {
+"core": {
+"en": "To increase speed; to make something happen faster.",
+"bn": "অর্থাৎ, গতি বাড়ানো, ত্বরান্বিত করা।"
+},
+"ctx": [
+{
+"ic": "🚗",
+"t": "Vehicles",
+"tb": "যানবাহন",
+"ex": [
+"The car accelerated on the highway.",
+"Don't accelerate near schools."
+],
+"bn": "মহাসড়কে গাড়ির গতি বাড়ল।"
+},
+{
+"ic": "📈",
+"t": "Growth",
+"tb": "প্রবৃদ্ধি",
+"ex": [
+"Investment can accelerate growth.",
+"Digitalisation accelerated service delivery."
+],
+"bn": "বিনিয়োগ প্রবৃদ্ধি ত্বরান্বিত করতে পারে।"
+},
+{
+"ic": "🌡️",
+"t": "Processes",
+"tb": "প্রক্রিয়া",
+"ex": [
+"Heat accelerates the reaction.",
+"Climate change is accelerating."
+],
+"bn": "তাপ বিক্রিয়াকে দ্রুত করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"accelerate",
+"গতি বাড়ানো",
+"car, growth"
+],
+[
+"hasten",
+"ত্বরান্বিত করা",
+"recovery"
+],
+[
+"expedite",
+"দ্রুত সম্পন্ন করা",
+"process"
+],
+[
+"decelerate / retard / slow down",
+"গতি কমানো (বিপরীত)",
+"car"
+]
+],
+"ex": [
+[
+"The train decelerated near the station.",
+"স্টেশনের কাছে ট্রেনের গতি কমল।"
+]
+],
+"note": "Noun: acceleration; accelerator = গাড়ির গতিবর্ধক প্যাডেল।"
+},
+"pat": {
+"rows": [
+[
+"accelerate + growth/process",
+"accelerate development"
+],
+[
+"vehicle + accelerate",
+"The bus accelerated."
+]
+],
+"tip": "বানান: acc + el + erate।",
+"forms": [
+[
+"Verb",
+"accelerate / accelerated"
+],
+[
+"Noun",
+"acceleration"
+]
+]
+},
+"err": [
+[
+"The car accelerated and slowed down.",
+"The car decelerated and slowed down.",
+"বিরোধ।"
+],
+[
+"accelarate",
+"accelerate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Better infrastructure can accelerate regional economic integration.",
+"উন্নত অবকাঠামো আঞ্চলিক অর্থনৈতিক সংযুক্তি ত্বরান্বিত করতে পারে।"
+],
+[
+"Deforestation accelerates soil erosion.",
+"বন উজাড় মাটিক্ষয় ত্বরান্বিত করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘accelerate’ is —",
+"o": [
+"expedite",
+"retard",
+"decelerate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘accelerate’ is —",
+"o": [
+"hasten",
+"decelerate",
+"speed up"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘accelerate’ is —",
+"o": [
+"acceleration",
+"accelerance",
+"accelerity"
+],
+"a": 0
+}
+],
+"mem": "ACCELERATOR প্যাডেল চাপলেই গতি বাড়ে 🚀।"
+},
+"w-acquaintance": {
+"core": {
+"en": "A person you know slightly but who is not a close friend; also, knowledge of something.",
+"bn": "অর্থাৎ, পরিচয়; পরিচিত ব্যক্তি (ঘনিষ্ঠ বন্ধু নয়); কোনো বিষয়ে জানাশোনা।"
+},
+"ctx": [
+{
+"ic": "👋",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is just an acquaintance, not a friend.",
+"I met an old acquaintance at the fair."
+],
+"bn": "সে শুধু পরিচিত, বন্ধু নয়।"
+},
+{
+"ic": "📚",
+"t": "Knowledge",
+"tb": "জ্ঞান",
+"ex": [
+"She has some acquaintance with French.",
+"A good acquaintance with law helps."
+],
+"bn": "ফরাসি ভাষায় তার কিছুটা জানাশোনা আছে।"
+},
+{
+"ic": "🤝",
+"t": "Meeting",
+"tb": "পরিচয় হওয়া",
+"ex": [
+"I made his acquaintance last year.",
+"It's a pleasure to make your acquaintance."
+],
+"bn": "গত বছর তার সাথে পরিচয় হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"acquaintance",
+"পরিচিত ব্যক্তি; জানাশোনা",
+"person, subject"
+],
+[
+"friend",
+"বন্ধু",
+"person"
+],
+[
+"familiarity",
+"পরিচিতি",
+"topic"
+],
+[
+"stranger / ignorance",
+"অপরিচিত / অজ্ঞতা (বিপরীত)",
+"person, subject"
+]
+],
+"ex": [
+[
+"He is a total stranger to me.",
+"সে আমার কাছে পুরোপুরি অপরিচিত।"
+]
+],
+"note": "make someone's acquaintance = পরিচিত হওয়া।"
+},
+"pat": {
+"rows": [
+[
+"an acquaintance of + someone",
+"an acquaintance of mine"
+],
+[
+"acquaintance with + subject",
+"acquaintance with history"
+]
+],
+"tip": "Verb: acquaint (পরিচিত করানো): acquaint him with the rules।",
+"forms": [
+[
+"Noun",
+"acquaintance"
+],
+[
+"Verb",
+"acquaint"
+],
+[
+"Adjective",
+"acquainted (with)"
+]
+]
+},
+"err": [
+[
+"acquaintance of English",
+"acquaintance with English",
+"with।"
+],
+[
+"aquaintance",
+"acquaintance",
+"বানান (cq)।"
+]
+],
+"acad": [
+[
+"A basic acquaintance with computers is now essential for most jobs.",
+"বেশির ভাগ চাকরিতে এখন কম্পিউটারের প্রাথমিক জ্ঞান অপরিহার্য।"
+],
+[
+"Professional networks often grow from casual acquaintances.",
+"পেশাগত নেটওয়ার্ক প্রায়ই সাধারণ পরিচয় থেকে গড়ে ওঠে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘acquaintance’ (knowledge) is —",
+"o": [
+"familiarity",
+"ignorance",
+"unfamiliarity"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘acquaintance’ is —",
+"o": [
+"knowledge",
+"ignorance",
+"awareness"
+],
+"a": 1
+},
+{
+"q": "He has some acquaintance _____ law.",
+"o": [
+"with",
+"of",
+"in"
+],
+"a": 0
+}
+],
+"mem": "AC-QUAINT-ANCE → ‘কোয়েন্ট’ = জানা → হালকা জানাশোনা মানুষ।"
+},
+"w-acquire": {
+"core": {
+"en": "To get or gain something, by effort, purchase or learning.",
+"bn": "অর্থাৎ, অর্জন করা — চেষ্টা, ক্রয় বা শেখার মাধ্যমে কিছু পাওয়া।"
+},
+"ctx": [
+{
+"ic": "📚",
+"t": "Skills",
+"tb": "দক্ষতা",
+"ex": [
+"She acquired fluency in English.",
+"Students acquire skills through practice."
+],
+"bn": "সে ইংরেজিতে সাবলীলতা অর্জন করল।"
+},
+{
+"ic": "🏢",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"The company acquired a rival firm.",
+"The government acquired land for the road."
+],
+"bn": "সরকার সড়কের জন্য জমি অধিগ্রহণ করল।"
+},
+{
+"ic": "🌟",
+"t": "Reputation",
+"tb": "সুনাম",
+"ex": [
+"He acquired a reputation for honesty.",
+"The city acquired a new look."
+],
+"bn": "সে সততার জন্য সুনাম অর্জন করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"acquire",
+"অর্জন করা",
+"skill, land"
+],
+[
+"obtain",
+"পাওয়া",
+"permit"
+],
+[
+"gain",
+"লাভ করা",
+"experience"
+],
+[
+"lose / forfeit",
+"হারানো (বিপরীত)",
+"land, right"
+]
+],
+"ex": [
+[
+"He forfeited his right by absence.",
+"অনুপস্থিতির কারণে সে অধিকার হারাল।"
+]
+],
+"note": "Noun: acquisition (অধিগ্রহণ — land acquisition)।"
+},
+"pat": {
+"rows": [
+[
+"acquire + skill/knowledge/land",
+"acquire knowledge"
+],
+[
+"an acquired taste",
+"শুরুতে ভালো না লাগলেও পরে লাগে এমন"
+]
+],
+"tip": "বানান: acquire (cq)।",
+"forms": [
+[
+"Verb",
+"acquire / acquired"
+],
+[
+"Noun",
+"acquisition"
+]
+]
+},
+"err": [
+[
+"aquire",
+"acquire",
+"বানান।"
+],
+[
+"He acquired his job and became unemployed.",
+"He lost his job and became unemployed.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Land acquisition for development projects must ensure fair compensation.",
+"উন্নয়ন প্রকল্পে জমি অধিগ্রহণে ন্যায্য ক্ষতিপূরণ নিশ্চিত করতে হবে।"
+],
+[
+"Workers who acquire new skills earn higher wages.",
+"নতুন দক্ষতা অর্জনকারী শ্রমিকেরা বেশি মজুরি পান।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘acquire’ is —",
+"o": [
+"obtain",
+"lose",
+"forfeit"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘acquire’ is —",
+"o": [
+"gain",
+"lose",
+"get"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘acquire’ is —",
+"o": [
+"acquisition",
+"acquirement only",
+"acquiration"
+],
+"a": 0
+}
+],
+"mem": "AC-QUIRE ≈ ‘কুইজে’ জিতে পুরস্কার অর্জন 🏆।"
+},
+"w-acquit": {
+"core": {
+"en": "To officially decide in court that someone is not guilty of a crime.",
+"bn": "অর্থাৎ, বেকসুর খালাস দেওয়া — আদালত কর্তৃক নির্দোষ ঘোষণা।"
+},
+"ctx": [
+{
+"ic": "⚖️",
+"t": "Courts",
+"tb": "আদালত",
+"ex": [
+"The court acquitted him of all charges.",
+"She was acquitted for lack of evidence."
+],
+"bn": "আদালত তাকে সব অভিযোগ থেকে খালাস দিলেন।"
+},
+{
+"ic": "📰",
+"t": "News",
+"tb": "খবর",
+"ex": [
+"Five accused were acquitted, two convicted.",
+"The verdict acquitted the officer."
+],
+"bn": "পাঁচ আসামি খালাস, দুজন দোষী সাব্যস্ত।"
+},
+{
+"ic": "🎭",
+"t": "Perform (acquit oneself)",
+"tb": "নিজেকে প্রমাণ (acquit oneself)",
+"ex": [
+"He acquitted himself well in the debate.",
+"The team acquitted itself creditably."
+],
+"bn": "বিতর্কে সে ভালো করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"acquit",
+"(আদালতে) খালাস দেওয়া",
+"accused"
+],
+[
+"exonerate",
+"দায়মুক্ত করা",
+"officer"
+],
+[
+"absolve",
+"দায়/পাপ থেকে মুক্ত করা",
+"sin"
+],
+[
+"convict / condemn",
+"দোষী সাব্যস্ত করা (বিপরীত)",
+"criminal"
+]
+],
+"ex": [
+[
+"He was convicted of fraud.",
+"তাকে প্রতারণার দায়ে দোষী সাব্যস্ত করা হলো।"
+]
+],
+"note": "acquit someone OF a charge। Noun: acquittal। বানান: acquitted (t দ্বিত্ব)।"
+},
+"pat": {
+"rows": [
+[
+"acquit + someone + of + charge",
+"acquitted him of murder"
+],
+[
+"acquit oneself well",
+"acquitted herself well"
+]
+],
+"tip": "Noun: acquittal।",
+"forms": [
+[
+"Verb",
+"acquit / acquitted"
+],
+[
+"Noun",
+"acquittal"
+]
+]
+},
+"err": [
+[
+"He was acquitted from the charge.",
+"He was acquitted of the charge.",
+"of।"
+],
+[
+"acquited",
+"acquitted",
+"t দ্বিত্ব।"
+]
+],
+"acad": [
+[
+"Weak investigation often leads to the acquittal of real offenders.",
+"দুর্বল তদন্ত প্রায়ই প্রকৃত অপরাধীদের খালাসের কারণ হয়।"
+],
+[
+"A fair trial must convict the guilty and acquit the innocent.",
+"ন্যায্য বিচারে দোষীর শাস্তি ও নির্দোষের খালাস নিশ্চিত হতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘acquit’ is —",
+"o": [
+"exonerate",
+"convict",
+"condemn"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘acquit’ is —",
+"o": [
+"absolve",
+"convict",
+"release"
+],
+"a": 1
+},
+{
+"q": "The court acquitted him _____ the charge.",
+"o": [
+"of",
+"from",
+"with"
+],
+"a": 0
+}
+],
+"mem": "AC-QUIT → মামলা থেকে QUIT (ছুটি) — বেকসুর খালাস 🔓।"
+},
+"w-acumen": {
+"core": {
+"en": "The ability to make good judgements and quick decisions, especially in business.",
+"bn": "অর্থাৎ, তীক্ষ্ণ বুদ্ধি, বিচক্ষণতা — বিশেষত ব্যবসা বা রাজনীতিতে দ্রুত ও সঠিক সিদ্ধান্ত নেওয়ার ক্ষমতা।"
+},
+"ctx": [
+{
+"ic": "💼",
+"t": "Business",
+"tb": "ব্যবসা",
+"ex": [
+"She has great business acumen.",
+"His financial acumen saved the company."
+],
+"bn": "তার ব্যবসায়িক বিচক্ষণতা অসাধারণ।"
+},
+{
+"ic": "🏛️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The leader showed political acumen.",
+"Political acumen is needed in crises."
+],
+"bn": "নেতা রাজনৈতিক প্রজ্ঞার পরিচয় দিলেন।"
+},
+{
+"ic": "⚖️",
+"t": "Profession",
+"tb": "পেশা",
+"ex": [
+"The lawyer's legal acumen impressed the court.",
+"Doctors need clinical acumen."
+],
+"bn": "আইনজীবীর আইনি তীক্ষ্ণতা আদালতকে মুগ্ধ করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"acumen",
+"তীক্ষ্ণ বিচারবুদ্ধি",
+"business, political"
+],
+[
+"shrewdness",
+"চতুরতা",
+"trader"
+],
+[
+"insight",
+"অন্তর্দৃষ্টি",
+"problem"
+],
+[
+"stupidity / obtuseness",
+"বোকামি (বিপরীত)",
+"decision"
+]
+],
+"ex": [
+[
+"He showed deep insight into the problem.",
+"সমস্যাটি সম্পর্কে তার গভীর অন্তর্দৃষ্টি ছিল।"
+]
+],
+"note": "business/political/financial acumen — প্রচলিত সংযোগ। উচ্চারণ: ‘অ্যাকিউমেন’।"
+},
+"pat": {
+"rows": [
+[
+"business/political + acumen",
+"business acumen"
+]
+],
+"tip": "Uncountable।",
+"forms": [
+[
+"Noun",
+"acumen"
+]
+]
+},
+"err": [
+[
+"He has a great acumens.",
+"He has great acumen.",
+"uncountable।"
+],
+[
+"His acumen led to foolish decisions.",
+"His acumen led to wise decisions.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Entrepreneurs need both business acumen and social responsibility.",
+"উদ্যোক্তাদের ব্যবসায়িক বিচক্ষণতা ও সামাজিক দায়বদ্ধতা — দুটোই দরকার।"
+],
+[
+"Diplomatic acumen helped resolve the maritime boundary dispute peacefully.",
+"কূটনৈতিক বিচক্ষণতা সমুদ্রসীমা বিরোধ শান্তিপূর্ণভাবে নিষ্পত্তিতে সাহায্য করেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘acumen’ is —",
+"o": [
+"shrewdness",
+"stupidity",
+"ignorance"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘acumen’ is —",
+"o": [
+"insight",
+"stupidity",
+"sharpness"
+],
+"a": 1
+},
+{
+"q": "She has great business _____.",
+"o": [
+"acumen",
+"acumens",
+"acuminate"
+],
+"a": 0
+}
+],
+"mem": "ACU (তীক্ষ্ণ — acute) + MEN → তীক্ষ্ণ বুদ্ধির মানুষ 🧠⚡।"
+},
+"w-adamant": {
+"core": {
+"en": "Refusing to change one's opinion or decision; very firm.",
+"bn": "অর্থাৎ, অনড়, অটল — নিজের মত বা সিদ্ধান্ত থেকে একচুলও নড়ে না।"
+},
+"ctx": [
+{
+"ic": "🙅",
+"t": "Refusal",
+"tb": "অস্বীকৃতি",
+"ex": [
+"She was adamant that she would not go.",
+"He remained adamant in his refusal."
+],
+"bn": "সে যাবে না বলে অনড় রইল।"
+},
+{
+"ic": "🗣️",
+"t": "Demands",
+"tb": "দাবি",
+"ex": [
+"Workers were adamant about their demands.",
+"The students were adamant on reform."
+],
+"bn": "শ্রমিকেরা দাবিতে অটল রইল।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The minister was adamant that prices would fall.",
+"Police were adamant they had the right man."
+],
+"bn": "মন্ত্রী দৃঢ়ভাবে বললেন দাম কমবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adamant",
+"অনড় (দৃঢ় বিশ্বাসে)",
+"refusal"
+],
+[
+"obstinate",
+"জেদি (নেতিবাচক)",
+"child"
+],
+[
+"resolute",
+"দৃঢ়প্রতিজ্ঞ (ইতিবাচক)",
+"leader"
+],
+[
+"flexible / yielding / compliant",
+"নমনীয়, মেনে নেয় এমন (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"She is resolute in her goals.",
+"সে লক্ষ্যে দৃঢ়প্রতিজ্ঞ।"
+]
+],
+"note": "be adamant that + clause / about + noun।"
+},
+"pat": {
+"rows": [
+[
+"be adamant that + clause",
+"adamant that he was right"
+],
+[
+"be adamant about/on + noun",
+"adamant about the decision"
+]
+],
+"tip": "Adverb: adamantly।",
+"forms": [
+[
+"Adjective",
+"adamant"
+],
+[
+"Adverb",
+"adamantly"
+]
+]
+},
+"err": [
+[
+"He was adamant and changed his mind at once.",
+"He was flexible and changed his mind at once.",
+"বিপরীত।"
+],
+[
+"adament",
+"adamant",
+"বানান।"
+]
+],
+"acad": [
+[
+"Workers remained adamant that the minimum wage must be raised.",
+"শ্রমিকেরা ন্যূনতম মজুরি বাড়ানোর দাবিতে অনড় ছিলেন।"
+],
+[
+"Bangladesh remained adamant on the safe return of refugees.",
+"শরণার্থীদের নিরাপদ প্রত্যাবাসনের বিষয়ে বাংলাদেশ অটল ছিল।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘adamant’ is —",
+"o": [
+"unyielding",
+"flexible",
+"compliant"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘adamant’ is —",
+"o": [
+"firm",
+"flexible",
+"obstinate"
+],
+"a": 1
+},
+{
+"q": "She was adamant _____ she was innocent.",
+"o": [
+"that",
+"to",
+"of"
+],
+"a": 0
+}
+],
+"mem": "ADAMANT = গ্রিকে ‘হীরা’ 💎 — হীরার মতো শক্ত, ভাঙে না।"
+},
+"w-adulterated": {
+"core": {
+"en": "Made impure or weaker by adding a cheaper or harmful substance.",
+"bn": "অর্থাৎ, ভেজাল মেশানো — সস্তা বা ক্ষতিকর জিনিস মিশিয়ে নষ্ট বা নিম্নমানের করা।"
+},
+"ctx": [
+{
+"ic": "🥛",
+"t": "Food",
+"tb": "খাদ্য",
+"ex": [
+"Adulterated milk is harmful to children.",
+"Mobile courts seized adulterated food."
+],
+"bn": "ভেজাল দুধ শিশুদের জন্য ক্ষতিকর।"
+},
+{
+"ic": "💊",
+"t": "Medicine",
+"tb": "ওষুধ",
+"ex": [
+"Adulterated medicines can kill.",
+"The drug was found adulterated."
+],
+"bn": "ভেজাল ওষুধ প্রাণঘাতী হতে পারে।"
+},
+{
+"ic": "⛽",
+"t": "Fuel",
+"tb": "জ্বালানি",
+"ex": [
+"Adulterated fuel damages engines.",
+"Petrol pumps selling adulterated fuel were fined."
+],
+"bn": "ভেজাল জ্বালানি ইঞ্জিন নষ্ট করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adulterated",
+"ভেজালযুক্ত",
+"food, fuel"
+],
+[
+"contaminated",
+"দূষিত",
+"water"
+],
+[
+"impure",
+"অশুদ্ধ",
+"gold"
+],
+[
+"pure / unadulterated / genuine",
+"খাঁটি (বিপরীত)",
+"honey"
+]
+],
+"ex": [
+[
+"This honey is pure.",
+"এই মধু খাঁটি।"
+]
+],
+"note": "Verb: adulterate; noun: adulteration (ভেজাল মেশানো)।"
+},
+"pat": {
+"rows": [
+[
+"adulterated + food/milk/fuel",
+"adulterated spices"
+],
+[
+"adulterate + something + with",
+"adulterate milk with water"
+]
+],
+"tip": "Noun: adulteration।",
+"forms": [
+[
+"Adjective",
+"adulterated"
+],
+[
+"Verb",
+"adulterate"
+],
+[
+"Noun",
+"adulteration"
+]
+]
+},
+"err": [
+[
+"Adulterated honey is 100% pure.",
+"Unadulterated honey is 100% pure.",
+"বিপরীত।"
+],
+[
+"adultrated",
+"adulterated",
+"বানান।"
+]
+],
+"acad": [
+[
+"Food adulteration is a serious public health threat in Bangladesh.",
+"খাদ্যে ভেজাল বাংলাদেশে জনস্বাস্থ্যের জন্য গুরুতর হুমকি।"
+],
+[
+"The Pure Food Act penalises those who sell adulterated products.",
+"নিরাপদ খাদ্য আইন ভেজাল পণ্য বিক্রেতাদের শাস্তি দেয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘adulterated’ is —",
+"o": [
+"impure",
+"genuine",
+"pure"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘adulterated’ is —",
+"o": [
+"contaminated",
+"pure",
+"debased"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"adulteration",
+"adultery",
+"adulterance"
+],
+"a": 0
+}
+],
+"mem": "ADULTER-ATED → দুধে ‘অন্য কিছু’ মেশানো = ভেজাল 🥛💧।"
+},
+"w-adversity": {
+"core": {
+"en": "A difficult or unpleasant situation; misfortune.",
+"bn": "অর্থাৎ, বিপদ, দুর্দশা — কঠিন বা দুর্ভাগ্যজনক পরিস্থিতি।"
+},
+"ctx": [
+{
+"ic": "💪",
+"t": "Courage",
+"tb": "সাহস",
+"ex": [
+"She showed courage in the face of adversity.",
+"Adversity makes us stronger."
+],
+"bn": "বিপদের মুখে সে সাহস দেখাল।"
+},
+{
+"ic": "🤝",
+"t": "Friendship",
+"tb": "বন্ধুত্ব",
+"ex": [
+"A friend in adversity is a true friend.",
+"They stood together in adversity."
+],
+"bn": "বিপদের বন্ধুই প্রকৃত বন্ধু।"
+},
+{
+"ic": "🌊",
+"t": "Disasters",
+"tb": "দুর্যোগ",
+"ex": [
+"Coastal people face adversity every year.",
+"The nation overcame adversity in 1971."
+],
+"bn": "উপকূলের মানুষ প্রতিবছর দুর্দশার মুখোমুখি হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adversity",
+"বিপদ, দুর্দশা",
+"life"
+],
+[
+"hardship",
+"কষ্ট",
+"poverty"
+],
+[
+"misfortune",
+"দুর্ভাগ্য",
+"accident"
+],
+[
+"prosperity / good fortune",
+"সমৃদ্ধি, সৌভাগ্য (বিপরীত)",
+"nation"
+]
+],
+"ex": [
+[
+"The country enjoyed prosperity.",
+"দেশটি সমৃদ্ধি উপভোগ করল।"
+]
+],
+"note": "adversity (noun) vs adverse (adj — প্রতিকূল) vs averse (অনিচ্ছুক)।"
+},
+"pat": {
+"rows": [
+[
+"in the face of adversity",
+"courage in the face of adversity"
+],
+[
+"overcome adversity",
+"overcome adversity"
+]
+],
+"tip": "Adjective: adverse।",
+"forms": [
+[
+"Noun",
+"adversity"
+],
+[
+"Adjective",
+"adverse"
+]
+]
+},
+"err": [
+[
+"In adversity, everything was easy and lucky.",
+"In prosperity, everything was easy and lucky.",
+"বিরোধ।"
+],
+[
+"adversary (meaning misfortune)",
+"adversity",
+"adversary = প্রতিপক্ষ।"
+]
+],
+"acad": [
+[
+"The resilience of Bangladeshis in the face of adversity is widely admired.",
+"প্রতিকূলতার মুখে বাংলাদেশিদের সহনশীলতা ব্যাপকভাবে প্রশংসিত।"
+],
+[
+"Education helps children rise above economic adversity.",
+"শিক্ষা শিশুদের অর্থনৈতিক দুর্দশা কাটিয়ে উঠতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘adversity’ is —",
+"o": [
+"hardship",
+"prosperity",
+"success"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘adversity’ is —",
+"o": [
+"calamity",
+"prosperity",
+"misfortune"
+],
+"a": 1
+},
+{
+"q": "‘Adversary’ means —",
+"o": [
+"opponent",
+"misfortune",
+"advertisement"
+],
+"a": 0
+}
+],
+"mem": "ADVERSE (উল্টো) বাতাস → নৌকা এগোয় না = বিপদ ⛵🌬️।"
+},
+"w-affable": {
+"core": {
+"en": "Friendly, pleasant and easy to talk to.",
+"bn": "অর্থাৎ, অমায়িক, মিশুক — বন্ধুসুলভ ও সহজে কথা বলা যায় এমন।"
+},
+"ctx": [
+{
+"ic": "🙂",
+"t": "Personality",
+"tb": "ব্যক্তিত্ব",
+"ex": [
+"Our new teacher is very affable.",
+"He is affable and easy to approach."
+],
+"bn": "আমাদের নতুন শিক্ষক খুব অমায়িক।"
+},
+{
+"ic": "🏢",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"The affable officer helped everyone.",
+"An affable manager improves morale."
+],
+"bn": "অমায়িক কর্মকর্তা সবাইকে সাহায্য করলেন।"
+},
+{
+"ic": "🎤",
+"t": "Public figures",
+"tb": "জনপরিচিত ব্যক্তি",
+"ex": [
+"The affable host put guests at ease.",
+"She has an affable manner."
+],
+"bn": "অমায়িক উপস্থাপক অতিথিদের স্বস্তি দিলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"affable",
+"অমায়িক",
+"teacher, host"
+],
+[
+"amiable",
+"বন্ধুবৎসল",
+"nature"
+],
+[
+"cordial",
+"আন্তরিক",
+"welcome"
+],
+[
+"rude / surly / unfriendly",
+"রূঢ়, খিটখিটে (বিপরীত)",
+"clerk"
+]
+],
+"ex": [
+[
+"The clerk was surly and unhelpful.",
+"কেরানিটি খিটখিটে ও অসহযোগী ছিল।"
+]
+],
+"note": "Noun: affability।"
+},
+"pat": {
+"rows": [
+[
+"an affable + person/manner",
+"an affable smile"
+]
+],
+"tip": "বানান: aff-able।",
+"forms": [
+[
+"Adjective",
+"affable"
+],
+[
+"Noun",
+"affability"
+]
+]
+},
+"err": [
+[
+"The affable clerk shouted rudely at everyone.",
+"The surly clerk shouted rudely at everyone.",
+"বিপরীত।"
+],
+[
+"afable",
+"affable",
+"ff।"
+]
+],
+"acad": [
+[
+"Affable public servants make citizens more comfortable seeking services.",
+"অমায়িক সরকারি কর্মচারী নাগরিকদের সেবা নিতে স্বচ্ছন্দ করেন।"
+],
+[
+"An affable leader can build trust across divided groups.",
+"অমায়িক নেতা বিভক্ত গোষ্ঠীর মধ্যে আস্থা গড়তে পারেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘affable’ is —",
+"o": [
+"amiable",
+"surly",
+"rude"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘affable’ is —",
+"o": [
+"cordial",
+"surly",
+"friendly"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘affable’ is —",
+"o": [
+"affability",
+"affableness only",
+"affabilitude"
+],
+"a": 0
+}
+],
+"mem": "AFFABLE → ‘আফা-বল’ — কথা বলতে সহজ, হাসিমুখ 😊।"
+},
+"w-affluent": {
+"core": {
+"en": "Having a lot of money; wealthy.",
+"bn": "অর্থাৎ, ধনী, সচ্ছল — প্রচুর অর্থ ও সম্পদের অধিকারী।"
+},
+"ctx": [
+{
+"ic": "🏙️",
+"t": "Areas",
+"tb": "এলাকা",
+"ex": [
+"Gulshan is an affluent area of Dhaka.",
+"Affluent suburbs have better schools."
+],
+"bn": "গুলশান ঢাকার একটি ধনী এলাকা।"
+},
+{
+"ic": "👨‍👩‍👧",
+"t": "Families",
+"tb": "পরিবার",
+"ex": [
+"She comes from an affluent family.",
+"Affluent families spend more on education."
+],
+"bn": "সে সচ্ছল পরিবারের মেয়ে।"
+},
+{
+"ic": "🌍",
+"t": "Countries",
+"tb": "দেশ",
+"ex": [
+"Affluent nations should help poorer ones.",
+"Affluent countries emit more carbon."
+],
+"bn": "ধনী দেশগুলোর উচিত দরিদ্র দেশকে সাহায্য করা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"affluent",
+"সচ্ছল, ধনী",
+"family, area"
+],
+[
+"wealthy",
+"ধনী",
+"businessman"
+],
+[
+"prosperous",
+"সমৃদ্ধ",
+"nation"
+],
+[
+"poor / indigent / destitute",
+"দরিদ্র, নিঃস্ব (বিপরীত)",
+"family"
+]
+],
+"ex": [
+[
+"Destitute people need shelter.",
+"নিঃস্ব মানুষের আশ্রয় দরকার।"
+]
+],
+"note": "Noun: affluence (সচ্ছলতা)।"
+},
+"pat": {
+"rows": [
+[
+"an affluent + family/area/society",
+"an affluent society"
+]
+],
+"tip": "Noun: affluence।",
+"forms": [
+[
+"Adjective",
+"affluent"
+],
+[
+"Noun",
+"affluence"
+]
+]
+},
+"err": [
+[
+"The affluent family could not afford food.",
+"The poor family could not afford food.",
+"বিপরীত।"
+],
+[
+"afluent",
+"affluent",
+"ff।"
+]
+],
+"acad": [
+[
+"Affluent nations bear greater responsibility for climate change.",
+"জলবায়ু পরিবর্তনের জন্য ধনী দেশগুলোর দায় বেশি।"
+],
+[
+"The gap between affluent and poor households is widening.",
+"সচ্ছল ও দরিদ্র পরিবারের ব্যবধান বাড়ছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘affluent’ is —",
+"o": [
+"wealthy",
+"indigent",
+"destitute"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘affluent’ is —",
+"o": [
+"prosperous",
+"indigent",
+"rich"
+],
+"a": 1
+},
+{
+"q": "The noun of ‘affluent’ is —",
+"o": [
+"affluence",
+"affluency",
+"affluention"
+],
+"a": 0
+}
+],
+"mem": "AF-FLU-ENT → টাকার প্রবাহ (FLUENT/flow) উপচে পড়ে 💰🌊।"
+},
+"w-aggravate": {
+"core": {
+"en": "To make a bad situation, problem or injury worse; (informal) to annoy.",
+"bn": "অর্থাৎ, (খারাপকে) আরও খারাপ করা — সমস্যা, রোগ বা পরিস্থিতির অবনতি ঘটানো; (কথ্য) বিরক্ত করা।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"Smoking aggravates asthma.",
+"Running aggravated his knee injury."
+],
+"bn": "ধূমপান হাঁপানি বাড়িয়ে দেয়।"
+},
+{
+"ic": "📉",
+"t": "Problems",
+"tb": "সমস্যা",
+"ex": [
+"Hoarding aggravated the food crisis.",
+"Delays aggravated public anger."
+],
+"bn": "মজুতদারি খাদ্যসংকট আরও তীব্র করল।"
+},
+{
+"ic": "⚖️",
+"t": "Law",
+"tb": "আইন",
+"ex": [
+"Aggravated assault carries a heavy penalty.",
+"The crime was aggravated by cruelty."
+],
+"bn": "গুরুতর হামলার শাস্তি কঠোর।"
+}
+],
+"cmp": {
+"rows": [
+[
+"aggravate",
+"খারাপকে আরও খারাপ করা",
+"illness, crisis"
+],
+[
+"exacerbate",
+"তীব্রতর করা",
+"tension"
+],
+[
+"worsen",
+"অবনতি ঘটানো",
+"condition"
+],
+[
+"alleviate / mitigate / ease",
+"লাঘব করা (বিপরীত)",
+"pain"
+]
+],
+"ex": [
+[
+"The medicine alleviated his pain.",
+"ওষুধ তার ব্যথা লাঘব করল।"
+]
+],
+"note": "aggravate ↔ alleviate — পরীক্ষার ক্লাসিক জোড়া।"
+},
+"pat": {
+"rows": [
+[
+"aggravate + problem/illness",
+"aggravate the situation"
+]
+],
+"tip": "Noun: aggravation।",
+"forms": [
+[
+"Verb",
+"aggravate / aggravated"
+],
+[
+"Noun",
+"aggravation"
+]
+]
+},
+"err": [
+[
+"The medicine aggravated his pain and cured him.",
+"The medicine alleviated his pain.",
+"বিপরীত।"
+],
+[
+"agravate",
+"aggravate",
+"gg।"
+]
+],
+"acad": [
+[
+"Unplanned construction aggravates waterlogging in cities.",
+"অপরিকল্পিত নির্মাণ শহরের জলাবদ্ধতা আরও বাড়ায়।"
+],
+[
+"Climate change aggravates existing inequalities.",
+"জলবায়ু পরিবর্তন বিদ্যমান বৈষম্য আরও তীব্র করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘aggravate’ is —",
+"o": [
+"worsen",
+"alleviate",
+"mitigate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘aggravate’ is —",
+"o": [
+"exacerbate",
+"alleviate",
+"intensify"
+],
+"a": 1
+},
+{
+"q": "Smoking _____ breathing problems.",
+"o": [
+"aggravates",
+"alleviates",
+"abates"
+],
+"a": 0
+}
+],
+"mem": "AG-GRAVE → কবরের (GRAVE) দিকে আরও এক ধাপ — খারাপকে আরও খারাপ ⚰️।"
+},
+"w-alien": {
+"core": {
+"en": "Belonging to a foreign country; strange or unfamiliar; (noun) a foreigner or a being from another planet.",
+"bn": "অর্থাৎ, বিদেশি; অপরিচিত, অদ্ভুত; (বিশেষ্য) বিদেশি নাগরিক বা ভিনগ্রহের প্রাণী।"
+},
+"ctx": [
+{
+"ic": "🌍",
+"t": "Foreign",
+"tb": "বিদেশি",
+"ex": [
+"Alien culture influenced the youth.",
+"Illegal aliens were deported."
+],
+"bn": "বিদেশি সংস্কৃতি তরুণদের প্রভাবিত করল।"
+},
+{
+"ic": "🤔",
+"t": "Strange",
+"tb": "অপরিচিত",
+"ex": [
+"City life was alien to him.",
+"Such ideas are alien to our tradition."
+],
+"bn": "শহুরে জীবন তার কাছে অপরিচিত ছিল।"
+},
+{
+"ic": "👽",
+"t": "Science fiction",
+"tb": "কল্পবিজ্ঞান",
+"ex": [
+"The film is about aliens from Mars.",
+"Do aliens exist?"
+],
+"bn": "চলচ্চিত্রটি মঙ্গলের ভিনগ্রহীদের নিয়ে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"alien",
+"বিদেশি; অপরিচিত",
+"culture, idea"
+],
+[
+"foreign",
+"বিদেশি",
+"country"
+],
+[
+"exotic",
+"বিদেশি ও আকর্ষণীয়",
+"fruit"
+],
+[
+"native / indigenous / familiar",
+"দেশীয়, পরিচিত (বিপরীত)",
+"plant"
+]
+],
+"ex": [
+[
+"Native plants suit local soil.",
+"দেশি গাছ স্থানীয় মাটিতে ভালো হয়।"
+]
+],
+"note": "alien TO someone = কারও কাছে অচেনা। Verb: alienate (বিচ্ছিন্ন করা)।"
+},
+"pat": {
+"rows": [
+[
+"be alien to + someone/something",
+"alien to our culture"
+],
+[
+"an alien + species/culture",
+"an alien species"
+]
+],
+"tip": "Verb: alienate; noun: alienation।",
+"forms": [
+[
+"Adjective / Noun",
+"alien"
+],
+[
+"Verb",
+"alienate"
+]
+]
+},
+"err": [
+[
+"Such customs are alien for us.",
+"Such customs are alien to us.",
+"to।"
+],
+[
+"Native plants are alien to this land.",
+"Exotic plants are alien to this land.",
+"বিপরীত।"
+]
+],
+"acad": [
+[
+"Alien invasive species threaten native biodiversity in the Sundarbans.",
+"বিদেশি আগ্রাসী প্রজাতি সুন্দরবনের দেশীয় জীববৈচিত্র্যের জন্য হুমকি।"
+],
+[
+"Policies alien to local realities often fail.",
+"স্থানীয় বাস্তবতার সাথে অসংগতিপূর্ণ নীতি প্রায়ই ব্যর্থ হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘alien’ is —",
+"o": [
+"foreign",
+"native",
+"indigenous"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘alien’ is —",
+"o": [
+"strange",
+"native",
+"exotic"
+],
+"a": 1
+},
+{
+"q": "Such ideas are alien _____ us.",
+"o": [
+"to",
+"for",
+"with"
+],
+"a": 0
+}
+],
+"mem": "ALIEN 👽 — ভিনগ্রহের অচেনা প্রাণী = বিদেশি, অপরিচিত।"
+},
+"w-alleviate": {
+"core": {
+"en": "To make suffering, pain or a problem less severe.",
+"bn": "অর্থাৎ, (দুঃখ, কষ্ট, সমস্যা) লাঘব করা, প্রশমিত করা।"
+},
+"ctx": [
+{
+"ic": "💊",
+"t": "Pain",
+"tb": "ব্যথা",
+"ex": [
+"The medicine alleviated his pain.",
+"Rest alleviates fatigue."
+],
+"bn": "ওষুধ তার ব্যথা লাঘব করল।"
+},
+{
+"ic": "🍚",
+"t": "Poverty",
+"tb": "দারিদ্র্য",
+"ex": [
+"Social safety nets alleviate poverty.",
+"Relief alleviated the suffering of flood victims."
+],
+"bn": "সামাজিক সুরক্ষা দারিদ্র্য লাঘব করে।"
+},
+{
+"ic": "🚇",
+"t": "Urban problems",
+"tb": "নগর সমস্যা",
+"ex": [
+"The metro rail will alleviate traffic congestion.",
+"Flyovers alone cannot alleviate traffic."
+],
+"bn": "মেট্রোরেল যানজট কমাবে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"alleviate",
+"লাঘব করা",
+"pain, poverty"
+],
+[
+"mitigate",
+"প্রশমিত করা",
+"risk, damage"
+],
+[
+"relieve",
+"উপশম করা",
+"pain, stress"
+],
+[
+"aggravate / worsen",
+"আরও খারাপ করা (বিপরীত)",
+"problem"
+]
+],
+"ex": [
+[
+"Embankments mitigate flood damage.",
+"বাঁধ বন্যার ক্ষতি প্রশমিত করে।"
+]
+],
+"note": "poverty alleviation — উন্নয়নের পরিভাষা।"
+},
+"pat": {
+"rows": [
+[
+"alleviate + pain/poverty/suffering",
+"alleviate poverty"
+]
+],
+"tip": "Noun: alleviation।",
+"forms": [
+[
+"Verb",
+"alleviate / alleviated"
+],
+[
+"Noun",
+"alleviation"
+]
+]
+},
+"err": [
+[
+"The new tax alleviated the burden and made life harder.",
+"The new tax aggravated the burden.",
+"বিরোধ।"
+],
+[
+"aleviate",
+"alleviate",
+"ll।"
+]
+],
+"acad": [
+[
+"Microfinance has helped alleviate rural poverty in Bangladesh.",
+"ক্ষুদ্রঋণ বাংলাদেশে গ্রামীণ দারিদ্র্য লাঘবে সাহায্য করেছে।"
+],
+[
+"Mass transit can alleviate chronic traffic congestion in Dhaka.",
+"গণপরিবহন ঢাকার দীর্ঘস্থায়ী যানজট কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘alleviate’ is —",
+"o": [
+"relieve",
+"aggravate",
+"worsen"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘alleviate’ is —",
+"o": [
+"ease",
+"aggravate",
+"mitigate"
+],
+"a": 1
+},
+{
+"q": "Poverty _____ is a national goal.",
+"o": [
+"alleviation",
+"alleviate",
+"alleviating only"
+],
+"a": 0
+}
+],
+"mem": "AL-LEVI(ATE) → LEVITATE (হালকা হয়ে ভাসা) → বোঝা হালকা করা 🎈।"
+},
+"w-allusion": {
+"core": {
+"en": "An indirect reference to someone or something.",
+"bn": "অর্থাৎ, পরোক্ষ উল্লেখ, ইঙ্গিত — সরাসরি না বলে আভাসে কিছু বোঝানো।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Literature",
+"tb": "সাহিত্য",
+"ex": [
+"The poem contains an allusion to the Ramayana.",
+"Milton's work is full of biblical allusions."
+],
+"bn": "কবিতায় রামায়ণের পরোক্ষ উল্লেখ আছে।"
+},
+{
+"ic": "🗣️",
+"t": "Speech",
+"tb": "কথা",
+"ex": [
+"He made an allusion to his rival's failures.",
+"Her remark was an allusion to the scandal."
+],
+"bn": "তার মন্তব্য ছিল কেলেঙ্কারির দিকে ইঙ্গিত।"
+},
+{
+"ic": "📝",
+"t": "Exam trap",
+"tb": "পরীক্ষার ফাঁদ",
+"ex": [
+"Allusion (reference) ≠ illusion (false impression).",
+"A mirage is an illusion, not an allusion."
+],
+"bn": "মরীচিকা হলো ভ্রম (illusion), ইঙ্গিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"allusion",
+"পরোক্ষ উল্লেখ",
+"poem, remark"
+],
+[
+"illusion",
+"ভ্রম, মায়া",
+"mirage"
+],
+[
+"delusion",
+"মিথ্যা বিশ্বাস",
+"grandeur"
+],
+[
+"direct statement",
+"সরাসরি বক্তব্য (বিপরীত)",
+"speech"
+]
+],
+"ex": [
+[
+"The mirage was an optical illusion.",
+"মরীচিকা ছিল দৃষ্টিভ্রম।"
+]
+],
+"note": "allusion / illusion / delusion — BCS-এর প্রিয় ফাঁদ। Verb: allude to।"
+},
+"pat": {
+"rows": [
+[
+"an allusion to + noun",
+"an allusion to history"
+],
+[
+"make an allusion",
+"made an allusion"
+]
+],
+"tip": "Verb: allude to (ইঙ্গিত করা)।",
+"forms": [
+[
+"Noun",
+"allusion"
+],
+[
+"Verb",
+"allude (to)"
+]
+]
+},
+"err": [
+[
+"The desert mirage is an allusion.",
+"The desert mirage is an illusion.",
+"ভ্রম = illusion।"
+],
+[
+"allusion of the scandal",
+"allusion to the scandal",
+"to।"
+]
+],
+"acad": [
+[
+"Nazrul's poems contain rich allusions to history and mythology.",
+"নজরুলের কবিতায় ইতিহাস ও পুরাণের সমৃদ্ধ পরোক্ষ উল্লেখ আছে।"
+],
+[
+"Political speeches often use allusions instead of direct accusations.",
+"রাজনৈতিক বক্তৃতায় প্রায়ই সরাসরি অভিযোগের বদলে ইঙ্গিত ব্যবহার করা হয়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘allusion’ is —",
+"o": [
+"indirect reference",
+"illusion",
+"direct statement"
+],
+"a": 0
+},
+{
+"q": "A false perception (mirage) is an —",
+"o": [
+"illusion",
+"allusion",
+"elision"
+],
+"a": 0
+},
+{
+"q": "Verb form:",
+"o": [
+"allude to",
+"allure to",
+"allusive to"
+],
+"a": 0
+}
+],
+"mem": "ALLUDE → আঙুল দিয়ে ‘আলতো’ ইশারা = ALLUSION 👉।"
+},
+"w-amalgamate": {
+"core": {
+"en": "To combine or unite two or more things into one.",
+"bn": "অর্থাৎ, একীভূত করা — দুই বা ততোধিক জিনিস মিলিয়ে এক করা।"
+},
+"ctx": [
+{
+"ic": "🏦",
+"t": "Organisations",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The two banks amalgamated last year.",
+"Small unions amalgamated into one."
+],
+"bn": "দুটি ব্যাংক গত বছর একীভূত হলো।"
+},
+{
+"ic": "🏫",
+"t": "Institutions",
+"tb": "শিক্ষাপ্রতিষ্ঠান",
+"ex": [
+"The colleges were amalgamated into a university.",
+"The departments were amalgamated."
+],
+"bn": "কলেজগুলো একীভূত করে একটি বিশ্ববিদ্যালয় করা হলো।"
+},
+{
+"ic": "🎨",
+"t": "Ideas and cultures",
+"tb": "ধারণা ও সংস্কৃতি",
+"ex": [
+"The design amalgamates old and new styles.",
+"Bengali culture amalgamates many influences."
+],
+"bn": "বাঙালি সংস্কৃতি বহু প্রভাবের মিশ্রণ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"amalgamate",
+"একীভূত করা",
+"banks, colleges"
+],
+[
+"merge",
+"মিলে যাওয়া",
+"companies"
+],
+[
+"combine",
+"একত্র করা",
+"ideas"
+],
+[
+"separate / split / divide",
+"আলাদা করা (বিপরীত)",
+"company"
+]
+],
+"ex": [
+[
+"The company split into two.",
+"কোম্পানিটি দুই ভাগ হলো।"
+]
+],
+"note": "Noun: amalgamation; amalgam (মিশ্রণ; দাঁতের ফিলিং)।"
+},
+"pat": {
+"rows": [
+[
+"amalgamate + A + with + B",
+"amalgamate the bank with another"
+],
+[
+"A and B + amalgamate",
+"The two firms amalgamated."
+]
+],
+"tip": "Noun: amalgamation।",
+"forms": [
+[
+"Verb",
+"amalgamate / amalgamated"
+],
+[
+"Noun",
+"amalgamation"
+]
+]
+},
+"err": [
+[
+"The banks amalgamated into two separate banks.",
+"The banks amalgamated into one bank.",
+"বিরোধ।"
+],
+[
+"amalgamete",
+"amalgamate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Weak banks may be amalgamated with stronger ones to protect depositors.",
+"আমানতকারীদের সুরক্ষায় দুর্বল ব্যাংককে শক্তিশালী ব্যাংকের সাথে একীভূত করা হতে পারে।"
+],
+[
+"Bengali cuisine amalgamates Mughal, Portuguese and local traditions.",
+"বাঙালি রান্না মুঘল, পর্তুগিজ ও স্থানীয় ঐতিহ্যের মিশ্রণ।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘amalgamate’ is —",
+"o": [
+"merge",
+"split",
+"divide"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘amalgamate’ is —",
+"o": [
+"unite",
+"separate",
+"combine"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"amalgamation",
+"amalgamance",
+"amalgamity"
+],
+"a": 0
+}
+],
+"mem": "AMALGAM = দাঁতের মিশ্র ধাতু → সব মিলিয়ে এক 🦷🔗।"
+},
+"w-ambiguous": {
+"core": {
+"en": "Having more than one possible meaning; not clear.",
+"bn": "অর্থাৎ, দ্ব্যর্থক, অস্পষ্ট — একাধিক অর্থ হতে পারে এমন।"
+},
+"ctx": [
+{
+"ic": "📝",
+"t": "Language",
+"tb": "ভাষা",
+"ex": [
+"The sentence is ambiguous.",
+"Avoid ambiguous words in exams."
+],
+"bn": "বাক্যটি দ্ব্যর্থক।"
+},
+{
+"ic": "⚖️",
+"t": "Law and rules",
+"tb": "আইন ও নিয়ম",
+"ex": [
+"The law is ambiguous on this point.",
+"Ambiguous rules cause disputes."
+],
+"bn": "এ বিষয়ে আইনটি অস্পষ্ট।"
+},
+{
+"ic": "🗣️",
+"t": "Answers",
+"tb": "উত্তর",
+"ex": [
+"He gave an ambiguous reply.",
+"The result was ambiguous."
+],
+"bn": "সে একটি দ্ব্যর্থক উত্তর দিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ambiguous",
+"দ্ব্যর্থক",
+"sentence, law"
+],
+[
+"equivocal",
+"ইচ্ছাকৃত দ্ব্যর্থক",
+"answer"
+],
+[
+"vague",
+"অস্পষ্ট, অনির্দিষ্ট",
+"idea"
+],
+[
+"clear / explicit / unambiguous",
+"স্পষ্ট (বিপরীত)",
+"instruction"
+]
+],
+"ex": [
+[
+"Give explicit instructions.",
+"স্পষ্ট নির্দেশ দাও।"
+]
+],
+"note": "AMBI (দুই — ambidextrous) → দুই অর্থ। Noun: ambiguity।"
+},
+"pat": {
+"rows": [
+[
+"an ambiguous + statement/reply",
+"an ambiguous answer"
+]
+],
+"tip": "Noun: ambiguity।",
+"forms": [
+[
+"Adjective",
+"ambiguous"
+],
+[
+"Noun",
+"ambiguity"
+]
+]
+},
+"err": [
+[
+"The instruction was ambiguous, so everyone understood it the same way.",
+"The instruction was clear, so everyone understood it the same way.",
+"বিরোধ।"
+],
+[
+"ambigious",
+"ambiguous",
+"বানান।"
+]
+],
+"acad": [
+[
+"Ambiguous laws give officials too much discretion.",
+"দ্ব্যর্থক আইন কর্মকর্তাদের অতিরিক্ত স্বেচ্ছাধিকার দেয়।"
+],
+[
+"Clear communication avoids ambiguous messages during emergencies.",
+"জরুরি অবস্থায় স্পষ্ট যোগাযোগ দ্ব্যর্থক বার্তা এড়ায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘ambiguous’ is —",
+"o": [
+"equivocal",
+"explicit",
+"clear"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘ambiguous’ is —",
+"o": [
+"vague",
+"explicit",
+"unclear"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"ambiguity",
+"ambiguousness only",
+"ambiguance"
+],
+"a": 0
+}
+],
+"mem": "AMBI (দুই) → দুই দিকে অর্থ — ডানহাতি না বাঁহাতি, বোঝা যায় না 🤷।"
+},
+"w-ameliorate": {
+"core": {
+"en": "To make a bad or unsatisfactory situation better.",
+"bn": "অর্থাৎ, উন্নত করা — খারাপ বা অসন্তোষজনক অবস্থার উন্নতি ঘটানো।"
+},
+"ctx": [
+{
+"ic": "🏘️",
+"t": "Living conditions",
+"tb": "জীবনযাত্রা",
+"ex": [
+"The project aims to ameliorate slum conditions.",
+"Steps were taken to ameliorate poverty."
+],
+"bn": "প্রকল্পটির লক্ষ্য বস্তির অবস্থার উন্নতি।"
+},
+{
+"ic": "🏥",
+"t": "Health",
+"tb": "স্বাস্থ্য",
+"ex": [
+"The drug ameliorates symptoms.",
+"Clean water ameliorated child health."
+],
+"bn": "বিশুদ্ধ পানি শিশুস্বাস্থ্যের উন্নতি ঘটাল।"
+},
+{
+"ic": "🤝",
+"t": "Relations",
+"tb": "সম্পর্ক",
+"ex": [
+"Dialogue may ameliorate tensions.",
+"Efforts to ameliorate relations continued."
+],
+"bn": "সংলাপ উত্তেজনা কমাতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"ameliorate",
+"উন্নতি ঘটানো",
+"conditions"
+],
+[
+"improve",
+"উন্নত করা",
+"skills"
+],
+[
+"alleviate",
+"লাঘব করা",
+"pain"
+],
+[
+"aggravate / worsen / deteriorate",
+"অবনতি ঘটানো (বিপরীত)",
+"situation"
+]
+],
+"ex": [
+[
+"His health deteriorated.",
+"তার স্বাস্থ্যের অবনতি হলো।"
+]
+],
+"note": "MELIOR (ভালো — ল্যাটিন)। Noun: amelioration।"
+},
+"pat": {
+"rows": [
+[
+"ameliorate + conditions/situation",
+"ameliorate living standards"
+]
+],
+"tip": "formal শব্দ।",
+"forms": [
+[
+"Verb",
+"ameliorate / ameliorated"
+],
+[
+"Noun",
+"amelioration"
+]
+]
+},
+"err": [
+[
+"The reforms ameliorated conditions and made them worse.",
+"The reforms worsened conditions.",
+"বিরোধ।"
+],
+[
+"ameliarate",
+"ameliorate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Targeted policies can ameliorate the living conditions of urban slum dwellers.",
+"লক্ষ্যভিত্তিক নীতি শহুরে বস্তিবাসীর জীবনমান উন্নত করতে পারে।"
+],
+[
+"Access to credit ameliorated the economic position of rural women.",
+"ঋণপ্রাপ্তি গ্রামীণ নারীর অর্থনৈতিক অবস্থান উন্নত করেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘ameliorate’ is —",
+"o": [
+"improve",
+"worsen",
+"deteriorate"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘ameliorate’ is —",
+"o": [
+"better",
+"aggravate",
+"enhance"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"amelioration",
+"ameliorance",
+"amelioty"
+],
+"a": 0
+}
+],
+"mem": "A-MELIOR(BETTER) → MELI ≈ ‘মেলা’ ভালো করা 📈।"
+},
+"w-amiable": {
+"core": {
+"en": "Friendly and pleasant; easy to like.",
+"bn": "অর্থাৎ, বন্ধুসুলভ, অমায়িক — সহজে ভালো লাগে এমন।"
+},
+"ctx": [
+{
+"ic": "🙂",
+"t": "People",
+"tb": "মানুষ",
+"ex": [
+"He is an amiable young man.",
+"Our amiable neighbour helps everyone."
+],
+"bn": "সে একজন অমায়িক যুবক।"
+},
+{
+"ic": "💬",
+"t": "Conversation",
+"tb": "আলাপ",
+"ex": [
+"We had an amiable chat.",
+"The meeting was amiable."
+],
+"bn": "আমাদের মধ্যে আন্তরিক আলাপ হলো।"
+},
+{
+"ic": "🤝",
+"t": "Relations",
+"tb": "সম্পর্ক",
+"ex": [
+"The two leaders had an amiable relationship.",
+"They parted on amiable terms."
+],
+"bn": "তারা সৌহার্দ্যপূর্ণভাবে বিদায় নিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"amiable",
+"বন্ধুবৎসল (ব্যক্তি)",
+"person, nature"
+],
+[
+"amicable",
+"সৌহার্দ্যপূর্ণ (সম্পর্ক/সমঝোতা)",
+"settlement"
+],
+[
+"affable",
+"অমায়িক",
+"host"
+],
+[
+"hostile / surly",
+"শত্রুভাবাপন্ন, খিটখিটে (বিপরীত)",
+"person"
+]
+],
+"ex": [
+[
+"They reached an amicable settlement.",
+"তারা সৌহার্দ্যপূর্ণ সমঝোতায় পৌঁছাল।"
+]
+],
+"note": "amiable (মানুষ) vs amicable (সম্পর্ক/নিষ্পত্তি) — পরীক্ষার ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"an amiable + person/manner",
+"an amiable host"
+]
+],
+"tip": "Noun: amiability।",
+"forms": [
+[
+"Adjective",
+"amiable"
+],
+[
+"Noun",
+"amiability"
+]
+]
+},
+"err": [
+[
+"an amiable settlement of the dispute",
+"an amicable settlement of the dispute",
+"amicable।"
+],
+[
+"The amiable man was always hostile.",
+"The amiable man was always friendly.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Amiable relations with neighbours benefit regional trade.",
+"প্রতিবেশীদের সাথে সৌহার্দ্যপূর্ণ সম্পর্ক আঞ্চলিক বাণিজ্যের জন্য উপকারী।"
+],
+[
+"An amiable working environment improves staff retention.",
+"বন্ধুসুলভ কর্মপরিবেশ কর্মীদের ধরে রাখতে সাহায্য করে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘amiable’ is —",
+"o": [
+"affable",
+"hostile",
+"surly"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘amiable’ is —",
+"o": [
+"genial",
+"hostile",
+"friendly"
+],
+"a": 1
+},
+{
+"q": "They reached an _____ settlement.",
+"o": [
+"amicable",
+"amiable",
+"amenable"
+],
+"a": 0
+}
+],
+"mem": "AMI = ফরাসিতে বন্ধু (ami) → বন্ধুর মতো মানুষ 🤗।"
+},
+"w-analogous": {
+"core": {
+"en": "Similar or comparable in some respects.",
+"bn": "অর্থাৎ, সদৃশ, অনুরূপ — কিছু দিক থেকে মিল আছে এমন।"
+},
+"ctx": [
+{
+"ic": "🔬",
+"t": "Science",
+"tb": "বিজ্ঞান",
+"ex": [
+"The heart is analogous to a pump.",
+"Wings of birds and bats are analogous."
+],
+"bn": "হৃৎপিণ্ড পাম্পের অনুরূপ।"
+},
+{
+"ic": "📚",
+"t": "Comparison",
+"tb": "তুলনা",
+"ex": [
+"The situation is analogous to 1971.",
+"His case is analogous to mine."
+],
+"bn": "তার বিষয়টি আমারটার মতোই।"
+},
+{
+"ic": "💻",
+"t": "Technology",
+"tb": "প্রযুক্তি",
+"ex": [
+"The brain is often called analogous to a computer.",
+"Email is analogous to a letter."
+],
+"bn": "ইমেইল চিঠির অনুরূপ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"analogous",
+"অনুরূপ",
+"situation"
+],
+[
+"similar",
+"একই রকম",
+"taste"
+],
+[
+"parallel",
+"সমান্তরাল, তুলনীয়",
+"case"
+],
+[
+"different / dissimilar",
+"ভিন্ন (বিপরীত)",
+"views"
+]
+],
+"ex": [
+[
+"The two cases are parallel.",
+"দুটো ঘটনা তুলনীয়।"
+]
+],
+"note": "analogous TO; noun analogy (উপমা, সাদৃশ্য)।"
+},
+"pat": {
+"rows": [
+[
+"be analogous to + noun",
+"analogous to a pump"
+]
+],
+"tip": "Noun: analogy।",
+"forms": [
+[
+"Adjective",
+"analogous"
+],
+[
+"Noun",
+"analogy"
+]
+]
+},
+"err": [
+[
+"analogous with a pump",
+"analogous to a pump",
+"to।"
+],
+[
+"The two are analogous and completely different.",
+"The two are analogous in many ways.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"The spread of misinformation is analogous to an epidemic.",
+"ভুয়া তথ্যের বিস্তার মহামারির অনুরূপ।"
+],
+[
+"Analogous reforms in other countries offer useful lessons.",
+"অন্য দেশে অনুরূপ সংস্কার থেকে কার্যকর শিক্ষা নেওয়া যায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘analogous’ is —",
+"o": [
+"similar",
+"different",
+"dissimilar"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘analogous’ is —",
+"o": [
+"comparable",
+"dissimilar",
+"parallel"
+],
+"a": 1
+},
+{
+"q": "The heart is analogous _____ a pump.",
+"o": [
+"to",
+"with",
+"for"
+],
+"a": 0
+}
+],
+"mem": "ANALOGY (উপমা) → ‘এটা ওটার মতো’ = ANALOGOUS 🔁।"
+},
+"w-anarchy": {
+"core": {
+"en": "A state of disorder due to absence or failure of government or authority.",
+"bn": "অর্থাৎ, নৈরাজ্য — সরকার বা কর্তৃত্ব না থাকায় বিশৃঙ্খলা।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"The country fell into anarchy after the war.",
+"Anarchy followed the collapse of government."
+],
+"bn": "যুদ্ধের পর দেশটি নৈরাজ্যে ডুবে গেল।"
+},
+{
+"ic": "🚦",
+"t": "Daily life",
+"tb": "দৈনন্দিন জীবন",
+"ex": [
+"There is anarchy on the roads.",
+"The market was in total anarchy."
+],
+"bn": "রাস্তায় নৈরাজ্য চলছে।"
+},
+{
+"ic": "🏫",
+"t": "Institutions",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"Without rules, the hostel descended into anarchy.",
+"Anarchy in admission must end."
+],
+"bn": "নিয়ম ছাড়া হোস্টেল বিশৃঙ্খলায় ডুবে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"anarchy",
+"নৈরাজ্য",
+"state, roads"
+],
+[
+"chaos",
+"বিশৃঙ্খলা",
+"traffic"
+],
+[
+"lawlessness",
+"আইনহীনতা",
+"area"
+],
+[
+"order / law / discipline",
+"শৃঙ্খলা, আইন (বিপরীত)",
+"society"
+]
+],
+"ex": [
+[
+"Law and order was restored.",
+"আইনশৃঙ্খলা ফিরিয়ে আনা হলো।"
+]
+],
+"note": "AN (নেই) + ARCHY (শাসন)। Person: anarchist।"
+},
+"pat": {
+"rows": [
+[
+"fall/descend into anarchy",
+"descend into anarchy"
+]
+],
+"tip": "Adjective: anarchic।",
+"forms": [
+[
+"Noun",
+"anarchy"
+],
+[
+"Person",
+"anarchist"
+],
+[
+"Adjective",
+"anarchic"
+]
+]
+},
+"err": [
+[
+"Anarchy means strict rule by one person.",
+"Autocracy means rule by one person.",
+"অর্থ।"
+],
+[
+"anarky",
+"anarchy",
+"বানান।"
+]
+],
+"acad": [
+[
+"Weak enforcement has created near anarchy in the transport sector.",
+"দুর্বল আইনপ্রয়োগ পরিবহন খাতে প্রায় নৈরাজ্য সৃষ্টি করেছে।"
+],
+[
+"Strong institutions prevent a slide into anarchy during political transitions.",
+"শক্তিশালী প্রতিষ্ঠান রাজনৈতিক পালাবদলের সময় নৈরাজ্য ঠেকায়।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘anarchy’ is —",
+"o": [
+"lawlessness",
+"order",
+"discipline"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘anarchy’ is —",
+"o": [
+"chaos",
+"order",
+"disorder"
+],
+"a": 1
+},
+{
+"q": "‘An-archy’ literally means —",
+"o": [
+"no rule",
+"one ruler",
+"many rulers"
+],
+"a": 0
+}
+],
+"mem": "AN (না) + ARCHY (শাসন) = শাসনহীন = নৈরাজ্য 🔥।"
+},
+"w-animosity": {
+"core": {
+"en": "Strong hostility or hatred.",
+"bn": "অর্থাৎ, শত্রুতা, বিদ্বেষ — তীব্র বৈরিতা বা ঘৃণা।"
+},
+"ctx": [
+{
+"ic": "⚔️",
+"t": "Groups",
+"tb": "গোষ্ঠী",
+"ex": [
+"There is old animosity between the two villages.",
+"Animosity between the parties increased."
+],
+"bn": "দুই গ্রামের মধ্যে পুরোনো শত্রুতা আছে।"
+},
+{
+"ic": "👥",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"He felt no animosity towards his rival.",
+"Their animosity began at college."
+],
+"bn": "প্রতিদ্বন্দ্বীর প্রতি তার কোনো বিদ্বেষ ছিল না।"
+},
+{
+"ic": "🌍",
+"t": "International",
+"tb": "আন্তর্জাতিক",
+"ex": [
+"Historical animosity hinders cooperation.",
+"Dialogue can reduce animosity."
+],
+"bn": "সংলাপ বিদ্বেষ কমাতে পারে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"animosity",
+"শত্রুতা, বিদ্বেষ",
+"villages, rivals"
+],
+[
+"enmity",
+"শত্রুতা",
+"families"
+],
+[
+"hostility",
+"বৈরিতা",
+"nations"
+],
+[
+"friendship / goodwill / amity",
+"বন্ধুত্ব, সদিচ্ছা (বিপরীত)",
+"neighbours"
+]
+],
+"ex": [
+[
+"The treaty promoted amity between nations.",
+"চুক্তিটি দেশগুলোর মধ্যে সৌহার্দ্য বাড়াল।"
+]
+],
+"note": "animosity BETWEEN / TOWARDS / AGAINST।"
+},
+"pat": {
+"rows": [
+[
+"animosity between + groups",
+"animosity between rivals"
+],
+[
+"animosity towards/against + someone",
+"animosity towards him"
+]
+],
+"tip": "Uncountable (সাধারণত)।",
+"forms": [
+[
+"Noun",
+"animosity"
+]
+]
+},
+"err": [
+[
+"animosity with him",
+"animosity towards him",
+"towards।"
+],
+[
+"Their animosity made them close friends.",
+"Their friendship made them close.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Political animosity often prevents consensus on national issues.",
+"রাজনৈতিক বিদ্বেষ প্রায়ই জাতীয় বিষয়ে ঐকমত্যে বাধা দেয়।"
+],
+[
+"Cultural exchange can reduce animosity between communities.",
+"সাংস্কৃতিক বিনিময় জনগোষ্ঠীর মধ্যে বিদ্বেষ কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘animosity’ is —",
+"o": [
+"enmity",
+"amity",
+"goodwill"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘animosity’ is —",
+"o": [
+"hostility",
+"friendship",
+"hatred"
+],
+"a": 1
+},
+{
+"q": "There is animosity _____ the two groups.",
+"o": [
+"between",
+"with",
+"on"
+],
+"a": 0
+}
+],
+"mem": "ANIMOSITY → ‘অ্যানিমেল’-এর মতো হিংস্র মনোভাব 🐺।"
+},
+"w-apathy": {
+"core": {
+"en": "Lack of interest, enthusiasm or concern.",
+"bn": "অর্থাৎ, উদাসীনতা — আগ্রহ, উৎসাহ বা চিন্তার অভাব।"
+},
+"ctx": [
+{
+"ic": "🗳️",
+"t": "Politics",
+"tb": "রাজনীতি",
+"ex": [
+"Voter apathy led to low turnout.",
+"Youth apathy towards politics is growing."
+],
+"bn": "ভোটারদের উদাসীনতায় ভোটের হার কম হলো।"
+},
+{
+"ic": "🏛️",
+"t": "Officials",
+"tb": "কর্মকর্তা",
+"ex": [
+"Official apathy delayed relief.",
+"Public apathy allowed pollution to grow."
+],
+"bn": "কর্মকর্তাদের উদাসীনতায় ত্রাণ দেরি হলো।"
+},
+{
+"ic": "😶",
+"t": "Personal",
+"tb": "ব্যক্তিগত",
+"ex": [
+"Depression can cause apathy.",
+"His apathy towards studies worried us."
+],
+"bn": "পড়াশোনায় তার উদাসীনতা আমাদের চিন্তিত করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"apathy",
+"উদাসীনতা",
+"voters, officials"
+],
+[
+"indifference",
+"নির্লিপ্ততা",
+"suffering"
+],
+[
+"lethargy",
+"অলসতা, জড়তা",
+"body"
+],
+[
+"enthusiasm / zeal / interest",
+"উৎসাহ, আগ্রহ (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"She showed great enthusiasm.",
+"সে খুব উৎসাহ দেখাল।"
+]
+],
+"note": "A (না) + PATHOS (অনুভূতি)। Adjective: apathetic।"
+},
+"pat": {
+"rows": [
+[
+"apathy towards/about + noun",
+"apathy towards politics"
+],
+[
+"voter/public apathy",
+"public apathy"
+]
+],
+"tip": "Adjective: apathetic।",
+"forms": [
+[
+"Noun",
+"apathy"
+],
+[
+"Adjective",
+"apathetic"
+]
+]
+},
+"err": [
+[
+"apathy on politics",
+"apathy towards politics",
+"towards।"
+],
+[
+"Their apathy showed great enthusiasm.",
+"Their apathy showed no interest.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Public apathy allows environmental violations to continue unchecked.",
+"জনগণের উদাসীনতা পরিবেশ লঙ্ঘনকে অবাধে চলতে দেয়।"
+],
+[
+"Civic education can reduce youth apathy towards democratic participation.",
+"নাগরিক শিক্ষা গণতান্ত্রিক অংশগ্রহণে তরুণদের উদাসীনতা কমাতে পারে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘apathy’ is —",
+"o": [
+"indifference",
+"enthusiasm",
+"zeal"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘apathy’ is —",
+"o": [
+"unconcern",
+"enthusiasm",
+"lethargy"
+],
+"a": 1
+},
+{
+"q": "Adjective form:",
+"o": [
+"apathetic",
+"apathic",
+"apathous"
+],
+"a": 0
+}
+],
+"mem": "A (না) + PATHY (অনুভূতি — sympathy) = অনুভূতিহীন 😶।"
+},
+"w-appoint": {
+"core": {
+"en": "To choose someone officially for a job or position; to fix a time or place.",
+"bn": "অর্থাৎ, নিয়োগ দেওয়া — কাউকে আনুষ্ঠানিকভাবে কোনো পদে বসানো; সময় বা স্থান নির্ধারণ করা।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Posts",
+"tb": "পদ",
+"ex": [
+"The President appointed a new Chief Justice.",
+"She was appointed headmistress."
+],
+"bn": "রাষ্ট্রপতি নতুন প্রধান বিচারপতি নিয়োগ দিলেন।"
+},
+{
+"ic": "🗂️",
+"t": "Committees",
+"tb": "কমিটি",
+"ex": [
+"A committee was appointed to investigate.",
+"They appointed an auditor."
+],
+"bn": "তদন্তে একটি কমিটি নিয়োগ করা হলো।"
+},
+{
+"ic": "⏰",
+"t": "Time",
+"tb": "সময়",
+"ex": [
+"We met at the appointed time.",
+"The appointed day arrived."
+],
+"bn": "আমরা নির্ধারিত সময়ে দেখা করলাম।"
+}
+],
+"cmp": {
+"rows": [
+[
+"appoint",
+"নিয়োগ দেওয়া",
+"judge, officer"
+],
+[
+"nominate",
+"মনোনয়ন দেওয়া",
+"candidate"
+],
+[
+"elect",
+"নির্বাচিত করা (ভোটে)",
+"MP"
+],
+[
+"dismiss / sack / discharge",
+"বরখাস্ত করা (বিপরীত)",
+"employee"
+]
+],
+"ex": [
+[
+"He was dismissed for misconduct.",
+"অসদাচরণের জন্য তাকে বরখাস্ত করা হলো।"
+]
+],
+"note": "appoint someone (AS) + পদ: appointed (as) secretary। Noun: appointment।"
+},
+"pat": {
+"rows": [
+[
+"appoint + someone + (as) + post",
+"appointed her (as) director"
+],
+[
+"be appointed to + post",
+"appointed to the board"
+]
+],
+"tip": "Noun: appointment (নিয়োগ; সাক্ষাতের সময়)।",
+"forms": [
+[
+"Verb",
+"appoint / appointed"
+],
+[
+"Noun",
+"appointment"
+]
+]
+},
+"err": [
+[
+"He was appointed for the post of Secretary.",
+"He was appointed to the post of Secretary.",
+"to।"
+],
+[
+"They appointed him and dismissed him as manager at once.",
+"They appointed him as manager.",
+"বিরোধ।"
+]
+],
+"acad": [
+[
+"Under the Constitution, the President appoints the Prime Minister.",
+"সংবিধান অনুযায়ী রাষ্ট্রপতি প্রধানমন্ত্রী নিয়োগ দেন।"
+],
+[
+"Transparent processes must govern how public officials are appointed.",
+"সরকারি কর্মকর্তা নিয়োগে স্বচ্ছ প্রক্রিয়া থাকতে হবে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘appoint’ is —",
+"o": [
+"nominate",
+"dismiss",
+"sack"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘appoint’ is —",
+"o": [
+"assign",
+"dismiss",
+"designate"
+],
+"a": 1
+},
+{
+"q": "She was appointed _____ the board.",
+"o": [
+"to",
+"for",
+"on"
+],
+"a": 0
+}
+],
+"mem": "AP-POINT → আঙুল দিয়ে POINT করে ‘তুমিই দায়িত্ব নাও’ 👉।"
+},
+"w-arrogant": {
+"core": {
+"en": "Behaving in a proud, unpleasant way, thinking oneself better than others.",
+"bn": "অর্থাৎ, উদ্ধত, অহংকারী — নিজেকে অন্যদের চেয়ে শ্রেষ্ঠ ভেবে দাম্ভিক আচরণ করে এমন।"
+},
+"ctx": [
+{
+"ic": "😤",
+"t": "Personality",
+"tb": "স্বভাব",
+"ex": [
+"He is too arrogant to apologise.",
+"Her arrogant attitude annoyed everyone."
+],
+"bn": "সে এত অহংকারী যে ক্ষমা চায় না।"
+},
+{
+"ic": "🏛️",
+"t": "Power",
+"tb": "ক্ষমতা",
+"ex": [
+"Arrogant officials ignore public complaints.",
+"Power made him arrogant."
+],
+"bn": "ক্ষমতা তাকে উদ্ধত করে তুলল।"
+},
+{
+"ic": "⚽",
+"t": "Sports",
+"tb": "খেলা",
+"ex": [
+"The arrogant team underestimated its rival.",
+"Arrogance led to defeat."
+],
+"bn": "ঔদ্ধত্যই পরাজয় ডেকে আনল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"arrogant",
+"উদ্ধত",
+"official, attitude"
+],
+[
+"haughty",
+"দাম্ভিক",
+"look"
+],
+[
+"conceited",
+"আত্মম্ভরী",
+"young man"
+],
+[
+"humble / modest / meek",
+"বিনয়ী (বিপরীত)",
+"scholar"
+]
+],
+"ex": [
+[
+"Great scholars are often humble.",
+"বড় পণ্ডিতেরা প্রায়ই বিনয়ী হন।"
+]
+],
+"note": "Noun: arrogance।"
+},
+"pat": {
+"rows": [
+[
+"an arrogant + person/attitude",
+"an arrogant reply"
+],
+[
+"be arrogant towards/to + someone",
+"arrogant towards staff"
+]
+],
+"tip": "Noun: arrogance।",
+"forms": [
+[
+"Adjective",
+"arrogant"
+],
+[
+"Noun",
+"arrogance"
+]
+]
+},
+"err": [
+[
+"The arrogant man was very humble.",
+"The arrogant man was very proud.",
+"বিরোধ।"
+],
+[
+"arrogent",
+"arrogant",
+"বানান।"
+]
+],
+"acad": [
+[
+"Arrogant attitudes among officials discourage citizens from seeking help.",
+"কর্মকর্তাদের উদ্ধত আচরণ নাগরিকদের সাহায্য চাইতে নিরুৎসাহিত করে।"
+],
+[
+"True leaders listen rather than act arrogantly.",
+"প্রকৃত নেতারা ঔদ্ধত্য না দেখিয়ে কথা শোনেন।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘arrogant’ is —",
+"o": [
+"haughty",
+"humble",
+"modest"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘arrogant’ is —",
+"o": [
+"conceited",
+"humble",
+"proud"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"arrogance",
+"arrogancy",
+"arrogation"
+],
+"a": 0
+}
+],
+"mem": "ARROGANT → ‘এরো’ (arrow)-র মতো নাক উঁচু 👃⬆️।"
+},
+"w-articulate": {
+"core": {
+"en": "(Adjective) Able to express ideas clearly and effectively in speech; (verb) to express clearly.",
+"bn": "অর্থাৎ, স্পষ্টভাষী — নিজের ভাবনা গুছিয়ে স্পষ্টভাবে প্রকাশ করতে পারে এমন; (ক্রিয়া) স্পষ্টভাবে প্রকাশ করা।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speakers",
+"tb": "বক্তা",
+"ex": [
+"She is an articulate speaker.",
+"The student gave an articulate answer."
+],
+"bn": "সে একজন স্পষ্টভাষী বক্তা।"
+},
+{
+"ic": "💭",
+"t": "Expressing ideas",
+"tb": "ভাব প্রকাশ",
+"ex": [
+"He couldn't articulate his feelings.",
+"The policy articulates clear goals."
+],
+"bn": "সে নিজের অনুভূতি গুছিয়ে বলতে পারল না।"
+},
+{
+"ic": "🎓",
+"t": "Interviews",
+"tb": "সাক্ষাৎকার",
+"ex": [
+"Viva boards prefer articulate candidates.",
+"Be articulate and confident."
+],
+"bn": "ভাইভা বোর্ড স্পষ্টভাষী প্রার্থী পছন্দ করে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"articulate",
+"স্পষ্টভাষী",
+"speaker"
+],
+[
+"eloquent",
+"বাগ্মী",
+"orator"
+],
+[
+"fluent",
+"সাবলীল",
+"English"
+],
+[
+"inarticulate / incoherent / tongue-tied",
+"অস্পষ্টভাষী, এলোমেলো (বিপরীত)",
+"speech"
+]
+],
+"ex": [
+[
+"He became tongue-tied in front of the board.",
+"বোর্ডের সামনে সে বাকরুদ্ধ হয়ে গেল।"
+]
+],
+"note": "উচ্চারণ ভিন্ন: adjective ‘আর্টিকুলেট’ (-lət), verb ‘আর্টিকুলেইট’ (-leɪt)।"
+},
+"pat": {
+"rows": [
+[
+"an articulate + speaker/answer",
+"an articulate speaker"
+],
+[
+"articulate + ideas/feelings (verb)",
+"articulate a vision"
+]
+],
+"tip": "Noun: articulation।",
+"forms": [
+[
+"Adjective / Verb",
+"articulate"
+],
+[
+"Noun",
+"articulation"
+]
+]
+},
+"err": [
+[
+"He is articulate; he can't express himself at all.",
+"He is inarticulate; he can't express himself at all.",
+"বিপরীত।"
+],
+[
+"articulete",
+"articulate",
+"বানান।"
+]
+],
+"acad": [
+[
+"Articulate graduates perform better in job interviews and public roles.",
+"স্পষ্টভাষী স্নাতকেরা চাকরির সাক্ষাৎকার ও জনসম্পৃক্ত ভূমিকায় ভালো করেন।"
+],
+[
+"A national plan should articulate clear, measurable goals.",
+"জাতীয় পরিকল্পনায় স্পষ্ট ও পরিমাপযোগ্য লক্ষ্য প্রকাশ করা উচিত।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘articulate’ is —",
+"o": [
+"eloquent",
+"incoherent",
+"tongue-tied"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘articulate’ is —",
+"o": [
+"fluent",
+"inarticulate",
+"clear"
+],
+"a": 1
+},
+{
+"q": "The noun is —",
+"o": [
+"articulation",
+"articulance",
+"articulacy only"
+],
+"a": 0
+}
+],
+"mem": "ARTICLE (ধারা) ধরে ধরে গুছিয়ে কথা বলা = ARTICULATE 🎤।"
+},
+"w-assist": {
+"core": {
+"en": "To help someone or support an activity.",
+"bn": "অর্থাৎ, সাহায্য করা — কাউকে বা কোনো কাজে সহায়তা করা।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Work",
+"tb": "কাজ",
+"ex": [
+"Nurses assist doctors in surgery.",
+"He assisted the manager with the report."
+],
+"bn": "নার্সরা অস্ত্রোপচারে ডাক্তারকে সাহায্য করেন।"
+},
+{
+"ic": "🌊",
+"t": "Relief",
+"tb": "ত্রাণ",
+"ex": [
+"Volunteers assisted flood victims.",
+"The army assisted in rescue operations."
+],
+"bn": "স্বেচ্ছাসেবকেরা বন্যার্তদের সাহায্য করলেন।"
+},
+{
+"ic": "⚽",
+"t": "Sports",
+"tb": "খেলা",
+"ex": [
+"He assisted the winning goal.",
+"She has ten assists this season."
+],
+"bn": "সে জয়সূচক গোলে সহায়তা করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"assist",
+"সাহায্য করা (formal)",
+"doctor, victims"
+],
+[
+"help",
+"সাহায্য করা (সাধারণ)",
+"friend"
+],
+[
+"aid",
+"সহায়তা করা",
+"refugees"
+],
+[
+"hinder / obstruct / impede",
+"বাধা দেওয়া (বিপরীত)",
+"work"
+]
+],
+"ex": [
+[
+"Rain hindered the rescue.",
+"বৃষ্টি উদ্ধারকাজে বাধা দিল।"
+]
+],
+"note": "assist someone IN/WITH something; assist someone TO do। Noun: assistance; person: assistant।"
+},
+"pat": {
+"rows": [
+[
+"assist + someone + with/in + noun/V-ing",
+"assist him with the work"
+],
+[
+"assist in + V-ing",
+"assist in rescuing"
+]
+],
+"tip": "Noun: assistance (uncountable)।",
+"forms": [
+[
+"Verb",
+"assist / assisted"
+],
+[
+"Noun",
+"assistance"
+],
+[
+"Person",
+"assistant"
+]
+]
+},
+"err": [
+[
+"He gave me many assistances.",
+"He gave me a lot of assistance.",
+"uncountable।"
+],
+[
+"assist to him",
+"assist him",
+"object সরাসরি।"
+]
+],
+"acad": [
+[
+"Digital centres assist rural citizens in accessing public services.",
+"ডিজিটাল সেন্টার গ্রামীণ নাগরিকদের সরকারি সেবা পেতে সাহায্য করে।"
+],
+[
+"International organisations assisted Bangladesh in hosting refugees.",
+"আন্তর্জাতিক সংস্থাগুলো শরণার্থী আশ্রয়ে বাংলাদেশকে সহায়তা করেছে।"
+]
+],
+"test": [
+{
+"q": "The synonym of ‘assist’ is —",
+"o": [
+"aid",
+"hinder",
+"impede"
+],
+"a": 0
+},
+{
+"q": "The antonym of ‘assist’ is —",
+"o": [
+"help",
+"obstruct",
+"support"
+],
+"a": 1
+},
+{
+"q": "Volunteers assisted _____ the rescue work.",
+"o": [
+"in",
+"on",
+"at"
+],
+"a": 0
+}
+],
+"mem": "ASSISTANT — যে পাশে দাঁড়িয়ে (sist = দাঁড়ানো) সাহায্য করে 🤝।"
 }
 }
