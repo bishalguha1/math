@@ -1,0 +1,534 @@
+{
+"p-adhere-to": {
+"core": {
+"en": "To follow a rule, law, plan or belief exactly; to stick firmly to something.",
+"bn": "অর্থাৎ, কোনো নিয়ম, আইন, নীতি, পরিকল্পনা বা বিশ্বাস কঠোরভাবে মেনে চলা, তাতে অটল থাকা। আক্ষরিক অর্থে কোনো কিছু আরেকটিতে লেগে থাকা (glue adheres to paper)। Preposition সবসময় to।"
+},
+"ctx": [
+{
+"ic": "📏",
+"t": "Rules and laws",
+"tb": "নিয়ম ও আইন",
+"ex": [
+"All drivers must adhere to traffic rules.",
+"The factory failed to adhere to safety standards."
+],
+"bn": "সব চালককে ট্রাফিক আইন মেনে চলতে হবে।"
+},
+{
+"ic": "📅",
+"t": "Plans and schedules",
+"tb": "পরিকল্পনা ও সময়সূচি",
+"ex": [
+"We must adhere to the deadline.",
+"Patients should adhere to their treatment plan."
+],
+"bn": "রোগীদের চিকিৎসা পরিকল্পনা মেনে চলা উচিত।"
+},
+{
+"ic": "💭",
+"t": "Beliefs and principles",
+"tb": "বিশ্বাস ও নীতি",
+"ex": [
+"He adheres to his principles even under pressure.",
+"The party adheres to secular values."
+],
+"bn": "চাপের মধ্যেও তিনি নিজের নীতিতে অটল থাকেন।"
+},
+{
+"ic": "🧴",
+"t": "Sticking physically",
+"tb": "আক্ষরিকভাবে লেগে থাকা",
+"ex": [
+"The label adheres to any smooth surface.",
+"Mud adhered to his shoes."
+],
+"bn": "কাদা তার জুতায় লেগে রইল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"adhere to",
+"কঠোরভাবে মেনে চলা",
+"rules, plan, principles"
+],
+[
+"abide by",
+"মেনে নেওয়া ও পালন করা",
+"law, decision, rules"
+],
+[
+"comply with",
+"(নির্দেশ/নিয়ম) মান্য করা",
+"order, regulations"
+],
+[
+"conform to",
+"প্রচলিত মানের সাথে খাপ খাওয়ানো",
+"standards, norms"
+],
+[
+"deviate from",
+"বিচ্যুত হওয়া (বিপরীত)",
+"plan, rules"
+]
+],
+"ex": [
+[
+"Everyone must abide by the court's decision.",
+"সবাইকে আদালতের সিদ্ধান্ত মেনে নিতে হবে।"
+],
+[
+"The products comply with international standards.",
+"পণ্যগুলো আন্তর্জাতিক মান মেনে তৈরি।"
+]
+],
+"note": "Preposition মুখস্থ: adhere TO, abide BY, comply WITH, conform TO, deviate FROM — পরীক্ষায় এই সেট বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"adhere to + noun",
+"adhere to the rules"
+],
+[
+"strictly / closely adhere to",
+"strictly adhere to the guidelines"
+],
+[
+"adherence to + noun (noun form)",
+"adherence to the law"
+]
+],
+"tip": "Intransitive verb, তাই to ছাড়া object নেয় না: ✗ adhere the rules। Noun: adherence (মেনে চলা), adherent (অনুসারী)।",
+"forms": [
+[
+"Present",
+"adhere / adheres to"
+],
+[
+"Past / V3",
+"adhered to"
+],
+[
+"Noun",
+"adherence / adherent"
+],
+[
+"Adjective",
+"adhesive (আঠালো)"
+]
+]
+},
+"fam": [
+[
+"adherence",
+"noun",
+"মেনে চলা, আনুগত্য",
+"Strict adherence to the schedule is required."
+],
+[
+"adherent",
+"noun",
+"অনুসারী",
+"He is an adherent of Gandhian ideals."
+],
+[
+"adhesive",
+"adjective/noun",
+"আঠালো; আঠা",
+"Use an adhesive tape."
+]
+],
+"err": [
+[
+"You must adhere the rules.",
+"You must adhere to the rules.",
+"to বাদ দেওয়া যাবে না।"
+],
+[
+"He adhered with his decision.",
+"He adhered to his decision.",
+"adhere-এর সাথে to।"
+]
+],
+"acad": [
+[
+"Strict adherence to building codes could have prevented many tragedies.",
+"বিল্ডিং কোড কঠোরভাবে মেনে চললে অনেক দুর্ঘটনা এড়ানো যেত।"
+],
+[
+"Public servants must adhere to the principles of neutrality and integrity.",
+"সরকারি কর্মচারীদের অবশ্যই নিরপেক্ষতা ও সততার নীতি মেনে চলতে হবে।"
+],
+[
+"Countries that adhere to fiscal discipline attract more investment.",
+"আর্থিক শৃঙ্খলা মেনে চলা দেশগুলো বেশি বিনিয়োগ আকর্ষণ করে।"
+]
+],
+"test": [
+{
+"q": "A good officer adheres _____ the rules.",
+"o": [
+"to",
+"with",
+"by"
+],
+"a": 0
+},
+{
+"q": "We must abide _____ the law.",
+"o": [
+"to",
+"by",
+"with"
+],
+"a": 1
+},
+{
+"q": "The noun form of ‘adhere’ meaning ‘following rules’ is —",
+"o": [
+"adherence",
+"adhesion",
+"adherent"
+],
+"a": 0
+}
+],
+"mem": "ADHERE → আঠার (adhesive) মতো নিয়মের গায়ে (TO) সেঁটে থাকা — একচুলও নড়া নেই।"
+},
+"p-identical-with": {
+"core": {
+"en": "Exactly the same as something else in every detail.",
+"bn": "অর্থাৎ, সবদিক থেকে হুবহু এক, অভিন্ন। ঐতিহ্যগত ব্যাকরণে (এবং বিসিএস উত্তরে) identical with; আধুনিক ইংরেজিতে identical to-ও বহুল প্রচলিত।"
+},
+"ctx": [
+{
+"ic": "🗣️",
+"t": "Opinions and ideas",
+"tb": "মত ও ধারণা",
+"ex": [
+"Your opinion is identical with mine.",
+"His plan is identical with the one we rejected."
+],
+"bn": "তোমার মত আমার মতের সাথে অভিন্ন।"
+},
+{
+"ic": "👯",
+"t": "Things and people",
+"tb": "বস্তু ও মানুষ",
+"ex": [
+"This copy is identical with the original.",
+"The twins are identical."
+],
+"bn": "এই কপিটি মূলটির সাথে হুবহু এক।"
+},
+{
+"ic": "🔬",
+"t": "Science and data",
+"tb": "বিজ্ঞান ও তথ্য",
+"ex": [
+"The two samples were found to be identical.",
+"The results were identical with earlier findings."
+],
+"bn": "ফলাফল আগের গবেষণার সাথে অভিন্ন ছিল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"identical with/to",
+"হুবহু এক",
+"opinion, copy, twins"
+],
+[
+"similar to",
+"প্রায় একই রকম",
+"design, taste"
+],
+[
+"same as",
+"একই (the same as)",
+"colour, price"
+],
+[
+"different from",
+"ভিন্ন (বিপরীত)",
+"opinion, style"
+]
+],
+"ex": [
+[
+"My bag is similar to yours.",
+"আমার ব্যাগ তোমারটার মতো।"
+],
+[
+"His view is different from mine.",
+"তার মত আমার থেকে ভিন্ন।"
+]
+],
+"note": "Preposition: identical WITH (traditional) / TO; similar TO; same AS; different FROM। বিসিএসে উত্তর with।"
+},
+"pat": {
+"rows": [
+[
+"identical with + noun",
+"identical with mine"
+],
+[
+"identical to + noun (modern)",
+"identical to the original"
+],
+[
+"A and B are identical",
+"The two signatures are identical."
+],
+[
+"almost / virtually identical",
+"virtually identical copies"
+]
+],
+"tip": "Adjective। identical twins (অভিন্ন যমজ)। ‘same’-এর আগে the লাগে, identical-এর আগে লাগে না।",
+"forms": [
+[
+"Adjective",
+"identical"
+],
+[
+"Adverb",
+"identically"
+],
+[
+"Related noun",
+"identity"
+]
+]
+},
+"err": [
+[
+"Your answer is identical from mine.",
+"Your answer is identical with mine.",
+"from বসে না।"
+],
+[
+"It is the identical as mine.",
+"It is identical with mine. / It is the same as mine.",
+"গঠন মিশিয়ে ফেলবেন না।"
+]
+],
+"acad": [
+[
+"No two fingerprints are identical with each other.",
+"কোনো দুটি আঙুলের ছাপ পরস্পর অভিন্ন নয়।"
+],
+[
+"The interests of the state are not always identical with those of the ruling party.",
+"রাষ্ট্রের স্বার্থ সবসময় ক্ষমতাসীন দলের স্বার্থের সাথে অভিন্ন নয়।"
+],
+[
+"Identical policies may produce different results in different societies.",
+"একই নীতি ভিন্ন সমাজে ভিন্ন ফল দিতে পারে।"
+]
+],
+"test": [
+{
+"q": "Your opinion is identical _____ mine.",
+"o": [
+"with",
+"from",
+"than"
+],
+"a": 0
+},
+{
+"q": "My result is different _____ yours.",
+"o": [
+"from",
+"with",
+"than"
+],
+"a": 0
+},
+{
+"q": "This pen is similar _____ that one.",
+"o": [
+"to",
+"with",
+"as"
+],
+"a": 0
+}
+],
+"mem": "আইডি কার্ডের (IDENTity) দুটো হুবহু কপি পাশাপাশি — একটার সাথে (WITH) আরেকটা মিলে যায়।"
+},
+"p-married-to": {
+"core": {
+"en": "Being the husband or wife of someone. The correct preposition is ‘to’, not ‘with’.",
+"bn": "অর্থাৎ, কারও সাথে বিবাহিত। বাংলায় ‘সাথে’ বলি বলে অনেকে married with লেখেন — কিন্তু ইংরেজিতে married TO। (married with children = বিবাহিত, সন্তানসহ — এটি আলাদা অর্থ)।"
+},
+"ctx": [
+{
+"ic": "💍",
+"t": "Being married",
+"tb": "বিবাহিত অবস্থা",
+"ex": [
+"She is married to a doctor.",
+"He has been married to Rina for ten years."
+],
+"bn": "তার বিয়ে হয়েছে একজন ডাক্তারের সাথে।"
+},
+{
+"ic": "⛪",
+"t": "The event of marriage",
+"tb": "বিয়ের ঘটনা",
+"ex": [
+"She got married to her classmate.",
+"They were married in 2020."
+],
+"bn": "সে তার সহপাঠীকে বিয়ে করল।"
+},
+{
+"ic": "💼",
+"t": "Figurative — devoted to",
+"tb": "রূপক — কোনো কিছুতে নিবেদিত",
+"ex": [
+"He is married to his job.",
+"The party is married to old ideas."
+],
+"bn": "সে কাজের সাথেই ‘বিবাহিত’ — সারাক্ষণ কাজেই ডুবে থাকে।"
+}
+],
+"cmp": {
+"rows": [
+[
+"be married to + person",
+"কারও সাথে বিবাহিত",
+"She is married to Tom."
+],
+[
+"marry + person (no preposition)",
+"বিয়ে করা",
+"She married Tom."
+],
+[
+"get married to + person",
+"বিয়ে হওয়া",
+"She got married to Tom."
+],
+[
+"married with children",
+"বিবাহিত ও সন্তানসহ",
+"He is married with two kids."
+],
+[
+"divorced from",
+"বিবাহবিচ্ছেদপ্রাপ্ত",
+"divorced from her husband"
+]
+],
+"ex": [
+[
+"He married his cousin.",
+"সে তার চাচাতো বোনকে বিয়ে করল।"
+],
+[
+"He is married with three children.",
+"তিনি বিবাহিত, তিন সন্তানের জনক।"
+]
+],
+"note": "marry-এর পরে কোনো preposition নয়: ✗ married with her ✓ married her।"
+},
+"pat": {
+"rows": [
+[
+"be married to + person",
+"be married to an engineer"
+],
+[
+"get married to + person",
+"got married to him"
+],
+[
+"marry + person",
+"marry someone"
+],
+[
+"be married to + work/idea (fig.)",
+"married to his work"
+]
+],
+"tip": "married TO — সবচেয়ে প্রচলিত ভুল। marry (verb) সরাসরি object নেয়।",
+"forms": [
+[
+"Verb",
+"marry / married / marrying"
+],
+[
+"Adjective",
+"married"
+],
+[
+"Noun",
+"marriage"
+]
+]
+},
+"err": [
+[
+"She was married with a rich man.",
+"She was married to a rich man.",
+"married to।"
+],
+[
+"He married with my sister.",
+"He married my sister.",
+"marry-এর পরে preposition নেই।"
+]
+],
+"acad": [
+[
+"Women married to migrant workers often manage households alone.",
+"প্রবাসী শ্রমিকদের স্ত্রীরা প্রায়ই একা সংসার সামলান।"
+],
+[
+"The law sets the minimum age at which a girl may be married.",
+"আইন মেয়েদের বিয়ের ন্যূনতম বয়স নির্ধারণ করে দেয়।"
+],
+[
+"A bureaucracy married to outdated procedures resists innovation.",
+"পুরোনো পদ্ধতিতে আঁকড়ে থাকা আমলাতন্ত্র উদ্ভাবনে বাধা দেয়।"
+]
+],
+"test": [
+{
+"q": "She was married _____ a rich man.",
+"o": [
+"to",
+"with",
+"by"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"He married her.",
+"He married with her.",
+"He married to her."
+],
+"a": 0
+},
+{
+"q": "He is married _____ two children. (= has two children)",
+"o": [
+"with",
+"to",
+"by"
+],
+"a": 0
+}
+],
+"mem": "বিয়েতে আংটি পরানো হয় আঙুলে (TO the finger) — married TO।"
+}
+}

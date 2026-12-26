@@ -107,3 +107,6 @@ Every vocabulary card (Synonym & Antonym, Idioms, Group Verbs, Prepositions, For
 
 ### English — pronunciation
 Every headword has a 🔊 button and every synonym/antonym chip is clickable; both speak the word with the browser's built-in text-to-speech (Web Speech API — no audio files, works offline once the device has an English voice). Prefers a natural en-US/en-GB voice; tapping the same word again within 4 s plays it slower. Also on flashcards, the review front and the My Quiz explanation. Hidden if the browser has no speech support.
+
+### English — বিস্তারিত দেখুন (word detail)
+Cards with an entry in `content/english/detail/<deck>.json` show a “📖 শব্দটি সম্পর্কে বিস্তারিত দেখুন” button that expands an A-to-Z section inside the card: core idea (English + Bangla), usage contexts with examples, comparison with similar words, sentence patterns and forms, word family, common mistakes, BCS/IELTS-level sentences, a 3-question self-test and a memory image. `detail/index.json` lists which ids have details (loaded at start); the deck file loads on first click. Done so far: all 🔥 most-important items in every section + ‘abandon’.

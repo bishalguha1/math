@@ -1,0 +1,314 @@
+{
+"f-sine-die": {
+"core": {
+"en": "(Latin: ‘without a day’) Adjourned with no date fixed for meeting again.",
+"bn": "অর্থাৎ, লাতিন শব্দবন্ধ, আক্ষরিক অর্থ ‘দিন ছাড়া’। কোনো সভা, অধিবেশন বা মামলা মুলতবি করা কিন্তু পরবর্তী তারিখ ঠিক না করা — ‘অনির্দিষ্টকালের জন্য মুলতবি’। সংসদ ও আদালতের ভাষায় ব্যবহৃত।"
+},
+"ctx": [
+{
+"ic": "🏛️",
+"t": "Parliament",
+"tb": "সংসদ",
+"ex": [
+"The session of Parliament was adjourned sine die.",
+"The Speaker adjourned the House sine die."
+],
+"bn": "সংসদের অধিবেশন অনির্দিষ্টকালের জন্য মুলতবি করা হলো।"
+},
+{
+"ic": "⚖️",
+"t": "Courts and committees",
+"tb": "আদালত ও কমিটি",
+"ex": [
+"The hearing was adjourned sine die.",
+"The committee meeting stood adjourned sine die."
+],
+"bn": "শুনানি অনির্দিষ্টকালের জন্য মুলতবি করা হলো।"
+},
+{
+"ic": "🏫",
+"t": "Institutions",
+"tb": "প্রতিষ্ঠান",
+"ex": [
+"The university was closed sine die after the clashes.",
+"Classes were suspended sine die."
+],
+"bn": "সংঘর্ষের পর বিশ্ববিদ্যালয় অনির্দিষ্টকালের জন্য বন্ধ ঘোষণা করা হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"sine die",
+"অনির্দিষ্টকালের জন্য (মুলতবি)",
+"Parliament, hearing"
+],
+[
+"sine qua non",
+"অপরিহার্য শর্ত",
+"condition, requirement"
+],
+[
+"pro tem (pro tempore)",
+"আপাতত, অস্থায়ীভাবে",
+"chairman"
+],
+[
+"ad hoc",
+"বিশেষ উদ্দেশ্যে, অস্থায়ী",
+"committee"
+]
+],
+"ex": [
+[
+"Hard work is a sine qua non of success.",
+"কঠোর পরিশ্রম সাফল্যের অপরিহার্য শর্ত।"
+],
+[
+"An ad hoc committee was formed.",
+"একটি অস্থায়ী কমিটি গঠন করা হলো।"
+]
+],
+"note": "Sine die আর sine qua non — দুটোই ‘sine’ (= without) দিয়ে শুরু, পরীক্ষায় গুলিয়ে দেওয়া হয়।"
+},
+"pat": {
+"rows": [
+[
+"adjourn + something + sine die",
+"adjourn the session sine die"
+],
+[
+"be adjourned sine die",
+"The meeting was adjourned sine die."
+],
+[
+"close / suspend + sine die",
+"closed sine die"
+]
+],
+"tip": "Adverb হিসেবে বাক্যের শেষে বসে। উচ্চারণ ‘সাই-নি ডাই-ঈ’ বা ‘সি-নে ডি-এ’। ইটালিক করে লেখা ভালো।",
+"forms": [
+[
+"Form",
+"sine die (Latin, fixed)"
+],
+[
+"Literal",
+"without a day"
+]
+]
+},
+"err": [
+[
+"The session was adjourned sine die until next Monday.",
+"The session was adjourned until next Monday.",
+"তারিখ থাকলে sine die নয়।"
+],
+[
+"The meeting was adjourned sine qua non.",
+"The meeting was adjourned sine die.",
+"sine qua non = অপরিহার্য শর্ত।"
+]
+],
+"acad": [
+[
+"After passing the budget, the Speaker adjourned the session sine die.",
+"বাজেট পাসের পর স্পিকার অধিবেশন অনির্দিষ্টকালের জন্য মুলতবি করেন।"
+],
+[
+"Educational institutions closed sine die cause serious learning losses.",
+"অনির্দিষ্টকালের জন্য বন্ধ শিক্ষাপ্রতিষ্ঠান গুরুতর শিখন-ক্ষতি ঘটায়।"
+],
+[
+"The tribunal adjourned the case sine die pending further investigation.",
+"অধিকতর তদন্তের অপেক্ষায় ট্রাইব্যুনাল মামলাটি অনির্দিষ্টকালের জন্য মুলতবি করে।"
+]
+],
+"test": [
+{
+"q": "‘Sine die’ means —",
+"o": [
+"without fixing a date",
+"without delay",
+"without a reason"
+],
+"a": 0
+},
+{
+"q": "The session was adjourned _____.",
+"o": [
+"sine die",
+"sine qua non",
+"ad hoc"
+],
+"a": 0
+},
+{
+"q": "An essential condition is a —",
+"o": [
+"sine qua non",
+"sine die",
+"pro tem"
+],
+"a": 0
+}
+],
+"mem": "সিন (sine) = ছাড়া, ডাই (die) = দিন → ‘দিন ছাড়া’ মুলতবি। স্পিকারের হাতুড়ি ঠুকে ঘোষণা: পরের তারিখ নেই!"
+},
+"f-lingua-franca": {
+"core": {
+"en": "A common language used for communication between people whose first languages are different.",
+"bn": "অর্থাৎ, ভিন্ন ভিন্ন মাতৃভাষার মানুষ যখন নিজেদের মধ্যে যোগাযোগের জন্য একটি সাধারণ ভাষা ব্যবহার করে, সেটাই lingua franca। মূলত ইতালীয় শব্দবন্ধ (‘ফ্রাঙ্কদের ভাষা’)।"
+},
+"ctx": [
+{
+"ic": "🌍",
+"t": "International communication",
+"tb": "আন্তর্জাতিক যোগাযোগ",
+"ex": [
+"English is the lingua franca of international business.",
+"English has become the lingua franca of science."
+],
+"bn": "ইংরেজি বিজ্ঞানের সাধারণ যোগাযোগের ভাষা হয়ে উঠেছে।"
+},
+{
+"ic": "🗺️",
+"t": "Regions and history",
+"tb": "অঞ্চল ও ইতিহাস",
+"ex": [
+"Swahili serves as a lingua franca in East Africa.",
+"Persian was once the lingua franca of the Mughal court."
+],
+"bn": "একসময় মুঘল দরবারের সাধারণ ভাষা ছিল ফারসি।"
+},
+{
+"ic": "💻",
+"t": "Figurative uses",
+"tb": "রূপক ব্যবহার",
+"ex": [
+"Mathematics is the lingua franca of science.",
+"Music is a universal lingua franca."
+],
+"bn": "গণিত বিজ্ঞানের সাধারণ ভাষা।"
+}
+],
+"cmp": {
+"rows": [
+[
+"lingua franca",
+"ভিন্ন ভাষাভাষীদের সাধারণ ভাষা",
+"English, Swahili"
+],
+[
+"mother tongue",
+"মাতৃভাষা",
+"Bangla"
+],
+[
+"official language",
+"রাষ্ট্রীয় সরকারি ভাষা",
+"Bangla in Bangladesh"
+],
+[
+"dialect",
+"আঞ্চলিক ভাষা/উপভাষা",
+"Chattogram dialect"
+]
+],
+"ex": [
+[
+"Bangla is our mother tongue.",
+"বাংলা আমাদের মাতৃভাষা।"
+],
+[
+"Sylheti is a dialect of Bangla.",
+"সিলেটি বাংলার একটি উপভাষা।"
+]
+],
+"note": "Lingua franca কারও মাতৃভাষা না হলেও চলে — মূল কথা ‘সাধারণ যোগাযোগের মাধ্যম’।"
+},
+"pat": {
+"rows": [
+[
+"the lingua franca of + field/region",
+"the lingua franca of aviation"
+],
+[
+"serve as / act as a lingua franca",
+"serves as a lingua franca"
+],
+[
+"become the lingua franca",
+"became the lingua franca"
+]
+],
+"tip": "Noun phrase; বহুবচন lingua francas বা linguae francae (বিরল)।",
+"forms": [
+[
+"Singular",
+"lingua franca"
+],
+[
+"Plural",
+"lingua francas"
+]
+]
+},
+"err": [
+[
+"Bangla is the lingua franca of my family; we all speak only Bangla.",
+"Bangla is the mother tongue of my family.",
+"সবার মাতৃভাষা এক হলে সেটি lingua franca নয়।"
+],
+[
+"English is a lingua frank.",
+"English is a lingua franca.",
+"বানান।"
+]
+],
+"acad": [
+[
+"Proficiency in English, the global lingua franca, enhances employment opportunities abroad.",
+"বৈশ্বিক সাধারণ ভাষা ইংরেজিতে দক্ষতা বিদেশে কর্মসংস্থানের সুযোগ বাড়ায়।"
+],
+[
+"Persian served as the lingua franca of administration in medieval Bengal.",
+"মধ্যযুগীয় বাংলায় প্রশাসনের সাধারণ ভাষা ছিল ফারসি।"
+],
+[
+"Promoting a lingua franca should not come at the cost of mother tongues.",
+"সাধারণ যোগাযোগের ভাষার প্রসার যেন মাতৃভাষার বিনিময়ে না হয়।"
+]
+],
+"test": [
+{
+"q": "‘Lingua franca’ means —",
+"o": [
+"a common language between speakers of different languages",
+"the language of France",
+"a dead language"
+],
+"a": 0
+},
+{
+"q": "English is the _____ of the internet.",
+"o": [
+"lingua franca",
+"sine die",
+"mother tongue"
+],
+"a": 0
+},
+{
+"q": "Your first language is your —",
+"o": [
+"mother tongue",
+"lingua franca",
+"dialect only"
+],
+"a": 0
+}
+],
+"mem": "বিমানবন্দরে জাপানি, ব্রাজিলিয়ান আর বাংলাদেশি যাত্রী — তিনজনই ইংরেজিতে কথা বলছে: lingua franca।"
+}
+}

@@ -1,21 +1,1569 @@
 {
-"g-bear-out":{
- "core":{"en":"To show that something someone said or believed is true — usually with facts, evidence or later events.","bn":"অর্থাৎ, কারও বক্তব্য, দাবি, ধারণা বা আশঙ্কা যে সত্য ছিল — প্রমাণ, তথ্য বা পরের ঘটনা দিয়ে সেটি নিশ্চিত করা। কর্তা সাধারণত মানুষ নয়; facts, evidence, results, history — এরাই কিছু ‘bear out’ করে।"},
- "ctx":[
-  {"ic":"🔍","t":"Evidence and investigation","tb":"প্রমাণ ও তদন্ত","ex":["The CCTV footage bore out the guard's statement.","The forensic report bears out the police theory."],"bn":"ফরেনসিক রিপোর্ট পুলিশের ধারণাকে সমর্থন করে।"},
-  {"ic":"📊","t":"Research and data","tb":"গবেষণা ও তথ্য-উপাত্ত","ex":["Recent data bear out the claim that literacy is rising.","These results are borne out by earlier studies."],"bn":"সাম্প্রতিক তথ্য প্রমাণ করে যে সাক্ষরতা বাড়ছে।"},
-  {"ic":"⏳","t":"Predictions and fears","tb":"ভবিষ্যদ্বাণী ও আশঙ্কা","ex":["Unfortunately, events bore out our worst fears.","His prediction was borne out by the election result."],"bn":"দুর্ভাগ্যবশত, ঘটনাপ্রবাহ আমাদের সবচেয়ে বড় আশঙ্কাকেই সত্য প্রমাণ করল।"},
-  {"ic":"🙋","t":"Supporting a person","tb":"কারও কথার পক্ষে দাঁড়ানো","ex":["My colleague will bear me out on this.","Ask anyone in the office — they'll bear me out."],"bn":"আমার সহকর্মী এ ব্যাপারে আমার কথার সত্যতা নিশ্চিত করবেন।"}
- ],
- "cmp":{"rows":[["bear out","প্রমাণ দিয়ে সত্য বলে নিশ্চিত করা","claim, statement, theory, fears"],["confirm","নিশ্চিত করা (সাধারণ, আনুষ্ঠানিক)","news, booking, report"],["support","সমর্থন করা / পক্ষে থাকা","idea, person, team"],["bear with","ধৈর্য ধরা (সম্পূর্ণ আলাদা অর্থ!)","someone, a delay"],["bear up","কষ্টে ভেঙে না পড়া","under pressure, grief"]],
-  "ex":[["Please bear with me for a moment.","অনুগ্রহ করে এক মুহূর্ত ধৈর্য ধরুন।"],["She is bearing up well after the loss.","শোকের পরও তিনি ভালোভাবে নিজেকে সামলে নিচ্ছেন।"]],
-  "note":"পরীক্ষার ফাঁদ: bear out (প্রমাণ করা), bear with (ধৈর্য ধরা), bear up (সহ্য করে টিকে থাকা), bear down on (চাপ দেওয়া/দ্রুত এগিয়ে আসা) — preposition বদলালেই অর্থ বদলায়।"},
- "pat":{"rows":[["bear out + something","The results bear out his theory."],["bear + something + out","The results bear his theory out."],["bear + pronoun + out","The evidence bears it out. (✗ bears out it)"],["bear + person + out","She will bear me out."],["be borne out (by)","The claim was borne out by the facts."]],
-  "tip":"Separable phrasal verb: object মাঝখানে বা শেষে বসতে পারে। কিন্তু object যদি pronoun (it, them, me) হয়, তা অবশ্যই মাঝখানে বসবে — bear it out।",
-  "forms":[["Present","bear out / bears out"],["Past","bore out"],["Past participle","borne out"],["-ing form","bearing out"]]},
- "err":[["The facts bear out it.","The facts bear it out.","pronoun object মাঝখানে বসে।"],["His claim was born out by the evidence.","His claim was borne out by the evidence.","born = জন্মগ্রহণ; এখানে borne (bear-এর past participle)।"]],
- "acad":[["Official statistics bear out the view that child marriage is declining.","সরকারি পরিসংখ্যান এই মতকে সমর্থন করে যে বাল্যবিবাহ কমছে।"],["The economist's warnings were borne out by the subsequent recession.","পরবর্তী মন্দা অর্থনীতিবিদের সতর্কবাণীকে সত্য প্রমাণ করে।"],["No scientific evidence bears out such superstitions.","কোনো বৈজ্ঞানিক প্রমাণ এমন কুসংস্কারকে সমর্থন করে না।"]],
- "test":[{"q":"The test results bore _____ the doctor's diagnosis.","o":["out","with","up"],"a":0},{"q":"His fears were _____ out by later events.","o":["born","borne","bore"],"a":1},{"q":"Which is correct?","o":["The data bear out it.","The data bear it out.","The data bear it with."],"a":1}],
- "mem":"Bear out = সত্যকে ‘বের করে’ (out) সামনে নিয়ে আসা। কেউ কিছু বলল, পরে প্রমাণ বেরিয়ে এল — ‘ঠিকই বলেছিল!’"
+"g-bear-out": {
+"core": {
+"en": "To show that something someone said or believed is true — usually with facts, evidence or later events.",
+"bn": "অর্থাৎ, কারও বক্তব্য, দাবি, ধারণা বা আশঙ্কা যে সত্য ছিল — প্রমাণ, তথ্য বা পরের ঘটনা দিয়ে সেটি নিশ্চিত করা। কর্তা সাধারণত মানুষ নয়; facts, evidence, results, history — এরাই কিছু ‘bear out’ করে।"
+},
+"ctx": [
+{
+"ic": "🔍",
+"t": "Evidence and investigation",
+"tb": "প্রমাণ ও তদন্ত",
+"ex": [
+"The CCTV footage bore out the guard's statement.",
+"The forensic report bears out the police theory."
+],
+"bn": "ফরেনসিক রিপোর্ট পুলিশের ধারণাকে সমর্থন করে।"
+},
+{
+"ic": "📊",
+"t": "Research and data",
+"tb": "গবেষণা ও তথ্য-উপাত্ত",
+"ex": [
+"Recent data bear out the claim that literacy is rising.",
+"These results are borne out by earlier studies."
+],
+"bn": "সাম্প্রতিক তথ্য প্রমাণ করে যে সাক্ষরতা বাড়ছে।"
+},
+{
+"ic": "⏳",
+"t": "Predictions and fears",
+"tb": "ভবিষ্যদ্বাণী ও আশঙ্কা",
+"ex": [
+"Unfortunately, events bore out our worst fears.",
+"His prediction was borne out by the election result."
+],
+"bn": "দুর্ভাগ্যবশত, ঘটনাপ্রবাহ আমাদের সবচেয়ে বড় আশঙ্কাকেই সত্য প্রমাণ করল।"
+},
+{
+"ic": "🙋",
+"t": "Supporting a person",
+"tb": "কারও কথার পক্ষে দাঁড়ানো",
+"ex": [
+"My colleague will bear me out on this.",
+"Ask anyone in the office — they'll bear me out."
+],
+"bn": "আমার সহকর্মী এ ব্যাপারে আমার কথার সত্যতা নিশ্চিত করবেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"bear out",
+"প্রমাণ দিয়ে সত্য বলে নিশ্চিত করা",
+"claim, statement, theory, fears"
+],
+[
+"confirm",
+"নিশ্চিত করা (সাধারণ, আনুষ্ঠানিক)",
+"news, booking, report"
+],
+[
+"support",
+"সমর্থন করা / পক্ষে থাকা",
+"idea, person, team"
+],
+[
+"bear with",
+"ধৈর্য ধরা (সম্পূর্ণ আলাদা অর্থ!)",
+"someone, a delay"
+],
+[
+"bear up",
+"কষ্টে ভেঙে না পড়া",
+"under pressure, grief"
+]
+],
+"ex": [
+[
+"Please bear with me for a moment.",
+"অনুগ্রহ করে এক মুহূর্ত ধৈর্য ধরুন।"
+],
+[
+"She is bearing up well after the loss.",
+"শোকের পরও তিনি ভালোভাবে নিজেকে সামলে নিচ্ছেন।"
+]
+],
+"note": "পরীক্ষার ফাঁদ: bear out (প্রমাণ করা), bear with (ধৈর্য ধরা), bear up (সহ্য করে টিকে থাকা), bear down on (চাপ দেওয়া/দ্রুত এগিয়ে আসা) — preposition বদলালেই অর্থ বদলায়।"
+},
+"pat": {
+"rows": [
+[
+"bear out + something",
+"The results bear out his theory."
+],
+[
+"bear + something + out",
+"The results bear his theory out."
+],
+[
+"bear + pronoun + out",
+"The evidence bears it out. (✗ bears out it)"
+],
+[
+"bear + person + out",
+"She will bear me out."
+],
+[
+"be borne out (by)",
+"The claim was borne out by the facts."
+]
+],
+"tip": "Separable phrasal verb: object মাঝখানে বা শেষে বসতে পারে। কিন্তু object যদি pronoun (it, them, me) হয়, তা অবশ্যই মাঝখানে বসবে — bear it out।",
+"forms": [
+[
+"Present",
+"bear out / bears out"
+],
+[
+"Past",
+"bore out"
+],
+[
+"Past participle",
+"borne out"
+],
+[
+"-ing form",
+"bearing out"
+]
+]
+},
+"err": [
+[
+"The facts bear out it.",
+"The facts bear it out.",
+"pronoun object মাঝখানে বসে।"
+],
+[
+"His claim was born out by the evidence.",
+"His claim was borne out by the evidence.",
+"born = জন্মগ্রহণ; এখানে borne (bear-এর past participle)।"
+]
+],
+"acad": [
+[
+"Official statistics bear out the view that child marriage is declining.",
+"সরকারি পরিসংখ্যান এই মতকে সমর্থন করে যে বাল্যবিবাহ কমছে।"
+],
+[
+"The economist's warnings were borne out by the subsequent recession.",
+"পরবর্তী মন্দা অর্থনীতিবিদের সতর্কবাণীকে সত্য প্রমাণ করে।"
+],
+[
+"No scientific evidence bears out such superstitions.",
+"কোনো বৈজ্ঞানিক প্রমাণ এমন কুসংস্কারকে সমর্থন করে না।"
+]
+],
+"test": [
+{
+"q": "The test results bore _____ the doctor's diagnosis.",
+"o": [
+"out",
+"with",
+"up"
+],
+"a": 0
+},
+{
+"q": "His fears were _____ out by later events.",
+"o": [
+"born",
+"borne",
+"bore"
+],
+"a": 1
+},
+{
+"q": "Which is correct?",
+"o": [
+"The data bear out it.",
+"The data bear it out.",
+"The data bear it with."
+],
+"a": 1
+}
+],
+"mem": "Bear out = সত্যকে ‘বের করে’ (out) সামনে নিয়ে আসা। কেউ কিছু বলল, পরে প্রমাণ বেরিয়ে এল — ‘ঠিকই বলেছিল!’"
+},
+"g-break-down": {
+"core": {
+"en": "To stop working (of a machine); to fail or collapse (of talks, a system or health); or to lose control of one's feelings and cry. Transitive: to divide something into smaller parts.",
+"bn": "অর্থাৎ, কয়েকটি ব্যবহার: (১) যন্ত্র বিকল হওয়া, (২) আলোচনা বা ব্যবস্থা ভেঙে পড়া/ব্যর্থ হওয়া, (৩) স্বাস্থ্য বা মন ভেঙে পড়া — কান্নায় ভেঙে পড়া, (৪) কোনো কিছু ছোট ছোট অংশে ভাগ করা (break something down)।"
+},
+"ctx": [
+{
+"ic": "🚗",
+"t": "Machines and vehicles",
+"tb": "যন্ত্র ও যানবাহন",
+"ex": [
+"Our bus broke down on the highway.",
+"The lift breaks down almost every week."
+],
+"bn": "মহাসড়কে আমাদের বাস বিকল হয়ে গেল।"
+},
+{
+"ic": "🤝",
+"t": "Talks and systems",
+"tb": "আলোচনা ও ব্যবস্থা",
+"ex": [
+"Peace talks broke down after two days.",
+"Law and order broke down in the city."
+],
+"bn": "দুই দিন পর শান্তি আলোচনা ভেস্তে গেল।"
+},
+{
+"ic": "😢",
+"t": "Emotions and health",
+"tb": "আবেগ ও স্বাস্থ্য",
+"ex": [
+"She broke down when she heard the news.",
+"His health broke down under the pressure of work."
+],
+"bn": "খবরটা শুনে সে কান্নায় ভেঙে পড়ল।"
+},
+{
+"ic": "📊",
+"t": "Dividing into parts (transitive)",
+"tb": "ভাগ করে বিশ্লেষণ",
+"ex": [
+"Let's break the problem down into smaller steps.",
+"The report breaks down expenses by district."
+],
+"bn": "চলো সমস্যাটাকে ছোট ছোট ধাপে ভাগ করি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"break down",
+"বিকল হওয়া; ভেঙে পড়া; ভাগ করা",
+"car, talks, person"
+],
+[
+"break out",
+"হঠাৎ শুরু হওয়া",
+"war, fire, disease"
+],
+[
+"break up",
+"সম্পর্ক ভাঙা; ভিড় ছত্রভঙ্গ হওয়া",
+"couple, meeting"
+],
+[
+"break into",
+"জোর করে ঢোকা",
+"house, shop"
+],
+[
+"break off",
+"হঠাৎ থামা; সম্পর্ক ছিন্ন করা",
+"talks, engagement"
+]
+],
+"ex": [
+[
+"Fire broke out in the market.",
+"বাজারে আগুন লাগল।"
+],
+[
+"Thieves broke into the shop.",
+"চোরেরা দোকানে ঢুকে পড়ল।"
+]
+],
+"note": "break + preposition বদলালেই অর্থ বদলায় — পরীক্ষায় এই সেট বারবার আসে।"
+},
+"pat": {
+"rows": [
+[
+"subject + break down (intransitive)",
+"The car broke down."
+],
+[
+"break down in tears",
+"She broke down in tears."
+],
+[
+"break + something + down",
+"break the data down"
+],
+[
+"break down + something",
+"break down barriers"
+],
+[
+"breakdown (noun)",
+"a nervous breakdown"
+]
+],
+"tip": "অকর্মক অর্থে object লাগে না (The car broke down)। সকর্মক অর্থে separable — pronoun মাঝখানে: break it down।",
+"forms": [
+[
+"Present",
+"break down / breaks down"
+],
+[
+"Past",
+"broke down"
+],
+[
+"Past participle",
+"broken down"
+],
+[
+"Noun",
+"breakdown"
+]
+]
+},
+"err": [
+[
+"The car broke out on the way.",
+"The car broke down on the way.",
+"যন্ত্র বিকল = break down।"
+],
+[
+"Break down it into parts.",
+"Break it down into parts.",
+"pronoun মাঝখানে।"
+]
+],
+"acad": [
+[
+"Negotiations broke down when neither side was willing to compromise.",
+"কোনো পক্ষই ছাড় দিতে রাজি না হওয়ায় আলোচনা ভেস্তে যায়।"
+],
+[
+"Old buses frequently break down, worsening traffic congestion.",
+"পুরোনো বাস প্রায়ই বিকল হয়ে যানজট বাড়ায়।"
+],
+[
+"Complex problems become manageable when we break them down into parts.",
+"জটিল সমস্যাকে অংশে ভাগ করলে তা সামলানো সহজ হয়।"
+]
+],
+"test": [
+{
+"q": "The truck _____ down on the bridge.",
+"o": [
+"broke",
+"break",
+"broken"
+],
+"a": 0
+},
+{
+"q": "War broke _____ in 1939.",
+"o": [
+"down",
+"out",
+"up"
+],
+"a": 1
+},
+{
+"q": "‘Talks broke down’ means the talks —",
+"o": [
+"failed",
+"started",
+"became louder"
+],
+"a": 0
+}
+],
+"mem": "রাস্তার মাঝখানে ধোঁয়া উঠছে, গাড়ি থেমে গেছে — break DOWN, সব নিচে পড়ে গেল।"
+},
+"g-break-out": {
+"core": {
+"en": "(Of something unpleasant like war, fire or disease) to start suddenly; also, to escape from a prison or place.",
+"bn": "অর্থাৎ, অপ্রীতিকর কিছু — যুদ্ধ, আগুন, মহামারি, দাঙ্গা — হঠাৎ শুরু হওয়া বা ছড়িয়ে পড়া। দ্বিতীয় অর্থে জেল বা আটকস্থান থেকে পালানো (break out of)।"
+},
+"ctx": [
+{
+"ic": "🔥",
+"t": "Fire and accidents",
+"tb": "আগুন ও দুর্ঘটনা",
+"ex": [
+"A fire broke out in the garment factory.",
+"Panic broke out when the lights went off."
+],
+"bn": "পোশাক কারখানায় আগুন লাগে।"
+},
+{
+"ic": "⚔️",
+"t": "War and violence",
+"tb": "যুদ্ধ ও সহিংসতা",
+"ex": [
+"The Second World War broke out in 1939.",
+"Clashes broke out between the two groups."
+],
+"bn": "দ্বিতীয় বিশ্বযুদ্ধ শুরু হয় ১৯৩৯ সালে।"
+},
+{
+"ic": "🦠",
+"t": "Disease",
+"tb": "রোগ",
+"ex": [
+"Cholera broke out after the flood.",
+"Dengue broke out in several districts."
+],
+"bn": "বন্যার পর কলেরা ছড়িয়ে পড়ে।"
+},
+{
+"ic": "🏃",
+"t": "Escape",
+"tb": "পালানো",
+"ex": [
+"Three prisoners broke out of jail.",
+"He wanted to break out of his boring routine."
+],
+"bn": "তিন কয়েদি জেল থেকে পালিয়ে গেল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"break out",
+"(যুদ্ধ/আগুন/রোগ) হঠাৎ শুরু",
+"war, fire, disease"
+],
+[
+"break down",
+"বিকল হওয়া, ভেঙে পড়া",
+"machine, talks"
+],
+[
+"break in",
+"জোর করে ঢোকা; কথার মাঝে বাধা",
+"burglar, conversation"
+],
+[
+"die down",
+"ধীরে ধীরে কমে যাওয়া (বিপরীত ভাব)",
+"fire, noise, storm"
+]
+],
+"ex": [
+[
+"The fire died down by morning.",
+"ভোরের মধ্যে আগুন নিভে এল।"
+],
+[
+"Burglars broke in last night.",
+"গত রাতে সিঁধেল চোর ঘরে ঢুকেছিল।"
+]
+],
+"note": "Break out প্রায় সবসময় খারাপ কিছুর শুরু বোঝায়।"
+},
+"pat": {
+"rows": [
+[
+"war / fire / disease + break out",
+"Fire broke out."
+],
+[
+"break out in/at + place",
+"Fire broke out at the warehouse."
+],
+[
+"break out of + prison/place",
+"break out of jail"
+],
+[
+"break out in + spots/sweat",
+"He broke out in a cold sweat."
+],
+[
+"outbreak (noun)",
+"an outbreak of cholera"
+]
+],
+"tip": "Intransitive — object লাগে না; কর্তা হয় যুদ্ধ, আগুন, রোগ। Noun: outbreak (শব্দক্রম উল্টে যায়)।",
+"forms": [
+[
+"Present",
+"break out / breaks out"
+],
+[
+"Past",
+"broke out"
+],
+[
+"Past participle",
+"broken out"
+],
+[
+"Noun",
+"outbreak"
+]
+]
+},
+"err": [
+[
+"The war was broken out in 1971.",
+"The war broke out in 1971.",
+"intransitive — passive হয় না।"
+],
+[
+"An breakout of dengue.",
+"An outbreak of dengue.",
+"রোগের প্রাদুর্ভাব = outbreak।"
+]
+],
+"acad": [
+[
+"Fires frequently break out in factories that ignore safety standards.",
+"নিরাপত্তা মানদণ্ড উপেক্ষাকারী কারখানায় প্রায়ই আগুন লাগে।"
+],
+[
+"Waterborne diseases often break out in the aftermath of floods.",
+"বন্যার পর প্রায়ই পানিবাহিত রোগ ছড়িয়ে পড়ে।"
+],
+[
+"The Liberation War broke out after the Pakistani army's crackdown on 25 March 1971.",
+"১৯৭১ সালের ২৫ মার্চ পাকিস্তানি বাহিনীর হামলার পর মুক্তিযুদ্ধ শুরু হয়।"
+]
+],
+"test": [
+{
+"q": "A fire _____ out in the slum last night.",
+"o": [
+"broke",
+"was broken",
+"breaks"
+],
+"a": 0
+},
+{
+"q": "The noun form for ‘a disease breaking out’ is —",
+"o": [
+"outbreak",
+"breakout only",
+"breakdown"
+],
+"a": 0
+},
+{
+"q": "The prisoners broke out _____ jail.",
+"o": [
+"of",
+"from in",
+"at"
+],
+"a": 0
+}
+],
+"mem": "বন্ধ ঘরে চাপা আগুন হঠাৎ জানালা ফেটে বাইরে (OUT) বেরিয়ে এল — break out!"
+},
+"g-call-off": {
+"core": {
+"en": "To cancel something that was planned, or to stop something that is already happening.",
+"bn": "অর্থাৎ, পরিকল্পিত কিছু বাতিল করা বা চলমান কিছু বন্ধ/প্রত্যাহার করা — ম্যাচ, সভা, ধর্মঘট, বিয়ে, তল্লাশি ইত্যাদি।"
+},
+"ctx": [
+{
+"ic": "🏏",
+"t": "Events and matches",
+"tb": "অনুষ্ঠান ও খেলা",
+"ex": [
+"The match was called off because of rain.",
+"They called off the meeting at the last minute."
+],
+"bn": "বৃষ্টির কারণে ম্যাচটি বাতিল করা হয়।"
+},
+{
+"ic": "✊",
+"t": "Strikes and protests",
+"tb": "ধর্মঘট ও আন্দোলন",
+"ex": [
+"The transport workers called off their strike.",
+"The opposition called off the hartal."
+],
+"bn": "পরিবহন শ্রমিকেরা ধর্মঘট প্রত্যাহার করলেন।"
+},
+{
+"ic": "💍",
+"t": "Personal plans",
+"tb": "ব্যক্তিগত পরিকল্পনা",
+"ex": [
+"They called off the wedding.",
+"We had to call off our trip to Sylhet."
+],
+"bn": "আমাদের সিলেট ভ্রমণ বাতিল করতে হলো।"
+},
+{
+"ic": "🔍",
+"t": "Searches and operations",
+"tb": "তল্লাশি ও অভিযান",
+"ex": [
+"The rescue team called off the search at night.",
+"Call off your dogs!"
+],
+"bn": "রাতে উদ্ধারকারী দল তল্লাশি স্থগিত করল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"call off",
+"বাতিল/প্রত্যাহার করা",
+"match, strike, wedding"
+],
+[
+"put off",
+"স্থগিত করা (পরে হবে)",
+"meeting, exam"
+],
+[
+"call on",
+"দেখা করতে যাওয়া; আহ্বান জানানো",
+"friend; government"
+],
+[
+"call for",
+"দাবি করা; প্রয়োজন হওয়া",
+"action, justice"
+],
+[
+"call in",
+"ডেকে আনা",
+"doctor, army"
+]
+],
+"ex": [
+[
+"The meeting has been put off till Monday.",
+"সভা সোমবার পর্যন্ত স্থগিত করা হয়েছে।"
+],
+[
+"The situation calls for urgent action.",
+"পরিস্থিতি জরুরি পদক্ষেপ দাবি করে।"
+]
+],
+"note": "Call off = একেবারে বাতিল; put off = পিছিয়ে দেওয়া। পরীক্ষার প্রিয় ফাঁদ।"
+},
+"pat": {
+"rows": [
+[
+"call off + something",
+"They called off the strike."
+],
+[
+"call + something + off",
+"They called the strike off."
+],
+[
+"call + it + off",
+"They called it off. (✗ called off it)"
+],
+[
+"be called off (passive)",
+"The match was called off."
+]
+],
+"tip": "Separable phrasal verb — pronoun object মাঝখানে বসে: call it off।",
+"forms": [
+[
+"Present",
+"call off / calls off"
+],
+[
+"Past / V3",
+"called off"
+],
+[
+"-ing",
+"calling off"
+]
+]
+},
+"err": [
+[
+"They called off it.",
+"They called it off.",
+"pronoun মাঝখানে।"
+],
+[
+"The exam was called off till next week.",
+"The exam was put off till next week.",
+"পিছিয়ে দেওয়া = put off।"
+]
+],
+"acad": [
+[
+"The strike was called off after the government agreed to the workers' demands.",
+"সরকার শ্রমিকদের দাবি মেনে নেওয়ার পর ধর্মঘট প্রত্যাহার করা হয়।"
+],
+[
+"Several international events were called off during the pandemic.",
+"মহামারির সময় বেশ কয়েকটি আন্তর্জাতিক অনুষ্ঠান বাতিল করা হয়।"
+],
+[
+"Calling off a hartal at short notice reduces economic losses.",
+"স্বল্প সময়ের নোটিশে হরতাল প্রত্যাহার অর্থনৈতিক ক্ষতি কমায়।"
+]
+],
+"test": [
+{
+"q": "The match was called _____ due to bad light.",
+"o": [
+"off",
+"on",
+"for"
+],
+"a": 0
+},
+{
+"q": "‘Call off’ means —",
+"o": [
+"cancel",
+"postpone",
+"telephone"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"They called it off.",
+"They called off it.",
+"They called it of."
+],
+"a": 0
+}
+],
+"mem": "রেফারি বাঁশি বাজিয়ে হাত তুলে বললেন ‘খেলা শেষ!’ — ডেকে (call) বন্ধ (off) করে দেওয়া।"
+},
+"g-cut-down": {
+"core": {
+"en": "To make a tree fall by cutting it; or to reduce the amount, size or number of something (often ‘cut down on’).",
+"bn": "অর্থাৎ, দুই অর্থ: (১) গাছ কেটে ফেলা, (২) কোনো কিছুর পরিমাণ কমানো — খরচ, চিনি, ধূমপান ইত্যাদি (প্রায়ই cut down on)।"
+},
+"ctx": [
+{
+"ic": "🌳",
+"t": "Trees and forests",
+"tb": "গাছ ও বন",
+"ex": [
+"Many trees were cut down to build the road.",
+"Don't cut down that old banyan tree."
+],
+"bn": "রাস্তা বানাতে অনেক গাছ কেটে ফেলা হয়েছে।"
+},
+{
+"ic": "🍬",
+"t": "Habits and health",
+"tb": "অভ্যাস ও স্বাস্থ্য",
+"ex": [
+"The doctor told him to cut down on sugar.",
+"I'm trying to cut down on screen time."
+],
+"bn": "ডাক্তার তাকে চিনি কম খেতে বললেন।"
+},
+{
+"ic": "💰",
+"t": "Costs and amounts",
+"tb": "খরচ ও পরিমাণ",
+"ex": [
+"The company cut down its expenses.",
+"We need to cut down the length of this essay."
+],
+"bn": "কোম্পানিটি খরচ কমাল।"
+}
+],
+"cmp": {
+"rows": [
+[
+"cut down",
+"(গাছ) কাটা; কমানো",
+"tree; costs"
+],
+[
+"cut down on",
+"কোনো অভ্যাস/খরচ কমানো",
+"sugar, smoking, spending"
+],
+[
+"cut off",
+"বিচ্ছিন্ন করা; সংযোগ কেটে দেওয়া",
+"electricity, supply"
+],
+[
+"cut out",
+"বাদ দেওয়া; কেটে বের করা",
+"sugar entirely; picture"
+],
+[
+"cut back (on)",
+"খরচ কমানো (সমার্থক)",
+"budget, staff"
+]
+],
+"ex": [
+[
+"Our electricity was cut off.",
+"আমাদের বিদ্যুৎ সংযোগ বিচ্ছিন্ন করা হলো।"
+],
+[
+"Cut out junk food completely.",
+"জাঙ্ক ফুড পুরোপুরি বাদ দাও।"
+]
+],
+"note": "Cut down on = কমানো; cut out = পুরোপুরি বাদ দেওয়া।"
+},
+"pat": {
+"rows": [
+[
+"cut down + tree",
+"They cut down the tree."
+],
+[
+"cut + it + down",
+"They cut it down."
+],
+[
+"cut down on + noun",
+"cut down on fat"
+],
+[
+"be cut down (passive)",
+"The forest was cut down."
+]
+],
+"tip": "গাছের অর্থে separable (cut it down)। ‘কমানো’ অর্থে প্রায়ই cut down on + noun (inseparable)।",
+"forms": [
+[
+"Present",
+"cut down / cuts down"
+],
+[
+"Past / V3",
+"cut down (cut–cut–cut)"
+],
+[
+"-ing",
+"cutting down"
+]
+]
+},
+"err": [
+[
+"They cutted down the tree.",
+"They cut down the tree.",
+"cut-এর past cut।"
+],
+[
+"Cut down sugar on.",
+"Cut down on sugar.",
+"cut down on + noun।"
+]
+],
+"acad": [
+[
+"Indiscriminate cutting down of trees has accelerated environmental degradation.",
+"নির্বিচারে গাছ কাটা পরিবেশের অবক্ষয় ত্বরান্বিত করেছে।"
+],
+[
+"Households can cut down on electricity use by switching to LED bulbs.",
+"এলইডি বাল্ব ব্যবহার করে পরিবারগুলো বিদ্যুৎ খরচ কমাতে পারে।"
+],
+[
+"The government plans to cut down unnecessary expenditure in the coming budget.",
+"সরকার আগামী বাজেটে অপ্রয়োজনীয় ব্যয় কমানোর পরিকল্পনা করছে।"
+]
+],
+"test": [
+{
+"q": "You should cut down _____ fried food.",
+"o": [
+"on",
+"off",
+"in"
+],
+"a": 0
+},
+{
+"q": "The old tree was cut _____ last week.",
+"o": [
+"down",
+"out",
+"off"
+],
+"a": 0
+},
+{
+"q": "Our gas supply was cut _____ for repairs.",
+"o": [
+"off",
+"down",
+"on"
+],
+"a": 0
+}
+],
+"mem": "কুড়াল দিয়ে গাছ কাটলে গাছ নিচে (DOWN) পড়ে; খরচ কাটলে খরচও নিচে নামে।"
+},
+"g-get-along-with": {
+"core": {
+"en": "To have a friendly relationship with someone; also, to manage or make progress with something.",
+"bn": "অর্থাৎ, কারও সাথে মিলেমিশে চলা, সদ্ভাব রাখা। দ্বিতীয় অর্থে কোনো কাজে এগোনো বা সামলে নেওয়া (How are you getting along with your studies?)। ব্রিটিশ ইংরেজিতে get on with একই অর্থে।"
+},
+"ctx": [
+{
+"ic": "👫",
+"t": "Relationships",
+"tb": "সম্পর্ক",
+"ex": [
+"I get along well with my neighbours.",
+"She doesn't get along with her stepmother."
+],
+"bn": "আমি প্রতিবেশীদের সাথে মিলেমিশে চলি।"
+},
+{
+"ic": "🏢",
+"t": "Workplace",
+"tb": "কর্মক্ষেত্র",
+"ex": [
+"It is important to get along with your colleagues.",
+"The two managers never got along."
+],
+"bn": "সহকর্মীদের সাথে সদ্ভাব রাখা জরুরি।"
+},
+{
+"ic": "📚",
+"t": "Progress with work",
+"tb": "কাজের অগ্রগতি",
+"ex": [
+"How are you getting along with your preparation?",
+"He is getting along fine in his new job."
+],
+"bn": "তোমার প্রস্তুতি কেমন এগোচ্ছে?"
+}
+],
+"cmp": {
+"rows": [
+[
+"get along with",
+"মিলেমিশে চলা",
+"friends, colleagues"
+],
+[
+"get on with",
+"একই অর্থ (BrE); কাজ চালিয়ে যাওয়া",
+"people; work"
+],
+[
+"get over",
+"কাটিয়ে ওঠা",
+"illness, shock"
+],
+[
+"get through",
+"পার হওয়া, উতরানো",
+"exam, crisis"
+],
+[
+"fall out with",
+"ঝগড়া করে সম্পর্ক নষ্ট (বিপরীত)",
+"friend, partner"
+]
+],
+"ex": [
+[
+"He fell out with his business partner.",
+"ব্যবসায়িক অংশীদারের সাথে তার সম্পর্ক নষ্ট হলো।"
+],
+[
+"She got over the illness quickly.",
+"সে দ্রুত অসুখ কাটিয়ে উঠল।"
+]
+],
+"note": "Get along with ↔ fall out with।"
+},
+"pat": {
+"rows": [
+[
+"get along with + person",
+"get along with her in-laws"
+],
+[
+"get along well/fine with + person",
+"get along well with everyone"
+],
+[
+"A and B get along (no object)",
+"The two brothers get along."
+],
+[
+"get along with + work",
+"get along with the project"
+]
+],
+"tip": "Inseparable three-word verb — object সবসময় শেষে: get along with him।",
+"forms": [
+[
+"Present",
+"get along with / gets along with"
+],
+[
+"Past",
+"got along with"
+],
+[
+"Past participle",
+"got / gotten along with"
+]
+]
+},
+"err": [
+[
+"I get along him well.",
+"I get along well with him.",
+"with বাদ দেওয়া যাবে না।"
+],
+[
+"They get along with each other badly, so they are best friends.",
+"They get along well, so they are best friends.",
+"অর্থের সামঞ্জস্য।"
+]
+],
+"acad": [
+[
+"People from different cultures can get along with one another through mutual respect.",
+"পারস্পরিক শ্রদ্ধার মাধ্যমে ভিন্ন সংস্কৃতির মানুষ মিলেমিশে থাকতে পারে।"
+],
+[
+"Employees who get along with colleagues tend to be more productive.",
+"যেসব কর্মী সহকর্মীদের সাথে সদ্ভাব রাখেন, তাঁরা বেশি উৎপাদনশীল হন।"
+],
+[
+"Neighbouring countries must learn to get along despite their differences.",
+"মতপার্থক্য সত্ত্বেও প্রতিবেশী দেশগুলোকে মিলেমিশে চলতে শিখতে হবে।"
+]
+],
+"test": [
+{
+"q": "Do you get along _____ your roommate?",
+"o": [
+"with",
+"to",
+"for"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘get along with’ is —",
+"o": [
+"fall out with",
+"get on with",
+"get over"
+],
+"a": 0
+},
+{
+"q": "‘How are you getting along with your studies?’ means —",
+"o": [
+"How are your studies progressing?",
+"Who do you study with?",
+"Why are you studying?"
+],
+"a": 0
+}
+],
+"mem": "দুজন পাশাপাশি (ALONG) একসাথে (WITH) হাঁটছে, ঝগড়া নেই — get along with।"
+},
+"g-go-back-on": {
+"core": {
+"en": "To fail to keep a promise, agreement or decision.",
+"bn": "অর্থাৎ, দেওয়া কথা, প্রতিশ্রুতি বা চুক্তি থেকে সরে আসা — কথা রাখতে না পারা বা ইচ্ছা করে ভঙ্গ করা।"
+},
+"ctx": [
+{
+"ic": "🤞",
+"t": "Promises",
+"tb": "প্রতিশ্রুতি",
+"ex": [
+"He went back on his promise to help us.",
+"Never go back on your word."
+],
+"bn": "সে আমাদের সাহায্য করার প্রতিশ্রুতি ভঙ্গ করল।"
+},
+{
+"ic": "📝",
+"t": "Agreements and deals",
+"tb": "চুক্তি ও সমঝোতা",
+"ex": [
+"The company went back on the agreement.",
+"The landlord went back on the deal at the last minute."
+],
+"bn": "শেষ মুহূর্তে বাড়িওয়ালা চুক্তি থেকে সরে এলেন।"
+},
+{
+"ic": "🏛️",
+"t": "Politics and decisions",
+"tb": "রাজনীতি ও সিদ্ধান্ত",
+"ex": [
+"The government went back on its pledge to cut taxes.",
+"Leaders who go back on their word lose public trust."
+],
+"bn": "কথা না রাখা নেতারা জনগণের আস্থা হারান।"
+}
+],
+"cmp": {
+"rows": [
+[
+"go back on",
+"প্রতিশ্রুতি ভঙ্গ করা",
+"promise, word, deal"
+],
+[
+"break (a promise)",
+"প্রতিশ্রুতি ভাঙা (সমার্থক)",
+"promise"
+],
+[
+"back out (of)",
+"অংশগ্রহণ থেকে সরে যাওয়া",
+"deal, contest"
+],
+[
+"keep / stand by",
+"কথা রাখা (বিপরীত)",
+"promise, word"
+]
+],
+"ex": [
+[
+"He backed out of the contest.",
+"সে প্রতিযোগিতা থেকে সরে দাঁড়াল।"
+],
+[
+"She always stands by her word.",
+"সে সবসময় কথা রাখে।"
+]
+],
+"note": "Go back on ↔ keep / stand by (one's promise)।"
+},
+"pat": {
+"rows": [
+[
+"go back on + promise/word/agreement",
+"go back on one's word"
+],
+[
+"went back on (past)",
+"He went back on the deal."
+]
+],
+"tip": "Inseparable — object শেষে: go back on it (✗ go it back on)। Object প্রায় সবসময় promise, word, pledge, agreement, decision।",
+"forms": [
+[
+"Present",
+"go back on / goes back on"
+],
+[
+"Past",
+"went back on"
+],
+[
+"Past participle",
+"gone back on"
+]
+]
+},
+"err": [
+[
+"He went back from his promise.",
+"He went back on his promise.",
+"preposition on।"
+],
+[
+"She went back on her promise and fulfilled it.",
+"She kept her promise and fulfilled it.",
+"অর্থের বিরোধ।"
+]
+],
+"acad": [
+[
+"A government that goes back on its election pledges loses credibility.",
+"নির্বাচনী প্রতিশ্রুতি ভঙ্গকারী সরকার বিশ্বাসযোগ্যতা হারায়।"
+],
+[
+"Developed countries must not go back on their climate finance commitments.",
+"উন্নত দেশগুলোর জলবায়ু অর্থায়নের প্রতিশ্রুতি থেকে সরে আসা উচিত নয়।"
+],
+[
+"Investors are discouraged when authorities go back on agreed terms.",
+"কর্তৃপক্ষ সম্মত শর্ত থেকে সরে এলে বিনিয়োগকারীরা নিরুৎসাহিত হন।"
+]
+],
+"test": [
+{
+"q": "A gentleman never goes back _____ his word.",
+"o": [
+"on",
+"from",
+"to"
+],
+"a": 0
+},
+{
+"q": "‘Go back on’ means —",
+"o": [
+"fail to keep a promise",
+"return home",
+"support someone"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘go back on one's word’ is —",
+"o": [
+"keep one's word",
+"break one's word",
+"back out"
+],
+"a": 0
+}
+],
+"mem": "হাত মিলিয়ে কথা দিল, তারপর পেছন ফিরে (BACK) চলে গেল — কথার ওপর (ON) আর দাঁড়াল না।"
+},
+"g-put-off": {
+"core": {
+"en": "To postpone something to a later time; also, to make someone dislike something or lose interest; (old use) to take off clothes.",
+"bn": "অর্থাৎ, মূল অর্থ: কোনো কাজ বা অনুষ্ঠান পিছিয়ে দেওয়া/স্থগিত করা। অন্য অর্থ: কাউকে বিতৃষ্ণ বা নিরুৎসাহ করা (put someone off), আর পুরোনো ব্যবহারে জুতা/কাপড় খোলা।"
+},
+"ctx": [
+{
+"ic": "📅",
+"t": "Postponing",
+"tb": "স্থগিত করা",
+"ex": [
+"The exam has been put off till next month.",
+"Never put off till tomorrow what you can do today."
+],
+"bn": "আজকের কাজ কালকের জন্য ফেলে রেখো না।"
+},
+{
+"ic": "😖",
+"t": "Discouraging / causing dislike",
+"tb": "নিরুৎসাহ বা বিতৃষ্ণা",
+"ex": [
+"The bad smell put me off the food.",
+"Don't let one failure put you off."
+],
+"bn": "একবারের ব্যর্থতায় নিরুৎসাহ হয়ো না।"
+},
+{
+"ic": "👞",
+"t": "Taking off (old/formal)",
+"tb": "খুলে ফেলা (পুরোনো)",
+"ex": [
+"Put off your shoes before entering the mosque.",
+"(Modern English prefers ‘take off’.)"
+],
+"bn": "মসজিদে ঢোকার আগে জুতা খুলুন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"put off",
+"স্থগিত করা; নিরুৎসাহ করা",
+"meeting, exam"
+],
+[
+"call off",
+"একেবারে বাতিল করা",
+"match, strike"
+],
+[
+"put on",
+"পরিধান করা; অনুষ্ঠান মঞ্চস্থ",
+"clothes; play"
+],
+[
+"put out",
+"নেভানো",
+"fire, light"
+],
+[
+"put up with",
+"সহ্য করা",
+"noise, behaviour"
+]
+],
+"ex": [
+[
+"Put on your coat.",
+"তোমার কোট পরো।"
+],
+[
+"The firefighters put out the fire.",
+"দমকলকর্মীরা আগুন নেভালেন।"
+]
+],
+"note": "Put off (পিছিয়ে দেওয়া) বনাম call off (বাতিল) — সবচেয়ে বেশি ভুল হয়।"
+},
+"pat": {
+"rows": [
+[
+"put off + noun",
+"put off the meeting"
+],
+[
+"put + it + off",
+"Don't put it off."
+],
+[
+"put off + V-ing",
+"He put off going to the doctor."
+],
+[
+"put someone off (+ something)",
+"The price put me off."
+],
+[
+"be put off (passive)",
+"The trip was put off."
+]
+],
+"tip": "Separable। পরে verb এলে -ing: put off doing (✗ put off to do)।",
+"forms": [
+[
+"Present",
+"put off / puts off"
+],
+[
+"Past / V3",
+"put off (put–put–put)"
+],
+[
+"-ing",
+"putting off"
+]
+]
+},
+"err": [
+[
+"He put off to see the doctor.",
+"He put off seeing the doctor.",
+"put off + V-ing।"
+],
+[
+"They put off it.",
+"They put it off.",
+"pronoun মাঝখানে।"
+]
+],
+"acad": [
+[
+"Putting off necessary reforms only increases their eventual cost.",
+"প্রয়োজনীয় সংস্কার পিছিয়ে দিলে শেষ পর্যন্ত খরচ আরও বাড়ে।"
+],
+[
+"Complex procedures often put off small entrepreneurs from registering their businesses.",
+"জটিল প্রক্রিয়া প্রায়ই ক্ষুদ্র উদ্যোক্তাদের ব্যবসা নিবন্ধনে নিরুৎসাহিত করে।"
+],
+[
+"The election was put off because of the cyclone.",
+"ঘূর্ণিঝড়ের কারণে নির্বাচন স্থগিত করা হয়।"
+]
+],
+"test": [
+{
+"q": "The meeting has been put _____ until Sunday.",
+"o": [
+"off",
+"out",
+"on"
+],
+"a": 0
+},
+{
+"q": "Don't put off _____ your homework.",
+"o": [
+"doing",
+"to do",
+"do"
+],
+"a": 0
+},
+{
+"q": "‘Put off’ in ‘The exam was put off’ means —",
+"o": [
+"postponed",
+"cancelled forever",
+"started"
+],
+"a": 0
+}
+],
+"mem": "ক্যালেন্ডারের তারিখটা তুলে (PUT) পরের সপ্তাহে সরিয়ে রাখা (OFF) — পিছিয়ে দেওয়া।"
+},
+"g-put-up-with": {
+"core": {
+"en": "To accept or tolerate something unpleasant without complaining.",
+"bn": "অর্থাৎ, অপ্রীতিকর কিছু বা কাউকে অভিযোগ না করে সহ্য করা, মেনে নেওয়া। tolerate-এর অনানুষ্ঠানিক সমার্থক।"
+},
+"ctx": [
+{
+"ic": "🔊",
+"t": "Noise and conditions",
+"tb": "শব্দ ও পরিবেশ",
+"ex": [
+"I can't put up with this noise any longer.",
+"City people put up with traffic jams every day."
+],
+"bn": "এই শব্দ আমি আর সহ্য করতে পারছি না।"
+},
+{
+"ic": "😠",
+"t": "People and behaviour",
+"tb": "মানুষ ও আচরণ",
+"ex": [
+"How do you put up with his rudeness?",
+"She won't put up with any nonsense."
+],
+"bn": "তুমি ওর অভদ্রতা কীভাবে সহ্য করো?"
+},
+{
+"ic": "⚖️",
+"t": "Injustice",
+"tb": "অন্যায়",
+"ex": [
+"We should not put up with corruption.",
+"Workers refused to put up with unsafe conditions."
+],
+"bn": "আমাদের দুর্নীতি মেনে নেওয়া উচিত নয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"put up with",
+"সহ্য করা (informal)",
+"noise, rudeness"
+],
+[
+"tolerate",
+"সহ্য করা (formal)",
+"dissent, heat"
+],
+[
+"bear / stand",
+"সহ্য করা (প্রায়ই can't-এর সাথে)",
+"pain, him"
+],
+[
+"put up",
+"থাকার জায়গা দেওয়া; টাঙানো",
+"guest; poster"
+],
+[
+"resist / object to",
+"প্রতিবাদ করা (বিপরীত)",
+"injustice"
+]
+],
+"ex": [
+[
+"Can you put me up for the night?",
+"আজ রাতটা কি তোমার কাছে থাকতে পারি?"
+],
+[
+"I can't stand the heat.",
+"গরম আমি সহ্য করতে পারি না।"
+]
+],
+"note": "Put up (থাকতে দেওয়া/টাঙানো) ≠ put up with (সহ্য করা) — with-টাই অর্থ বদলায়।"
+},
+"pat": {
+"rows": [
+[
+"put up with + noun/pronoun",
+"put up with it"
+],
+[
+"can't / won't put up with …",
+"I won't put up with this."
+],
+[
+"put up with + V-ing",
+"put up with waiting for hours"
+]
+],
+"tip": "Inseparable three-word verb — object সবসময় শেষে: put up with him (✗ put him up with)।",
+"forms": [
+[
+"Present",
+"put up with / puts up with"
+],
+[
+"Past / V3",
+"put up with"
+],
+[
+"-ing",
+"putting up with"
+]
+]
+},
+"err": [
+[
+"I can't put up this noise.",
+"I can't put up with this noise.",
+"with বাদ দেওয়া যাবে না।"
+],
+[
+"I can't put him up with.",
+"I can't put up with him.",
+"inseparable।"
+]
+],
+"acad": [
+[
+"Citizens should not have to put up with poor public services.",
+"নাগরিকদের নিম্নমানের জনসেবা সহ্য করতে বাধ্য হওয়া উচিত নয়।"
+],
+[
+"Many workers put up with low wages because they lack alternatives.",
+"বিকল্প না থাকায় অনেক শ্রমিক কম মজুরি মেনে নেন।"
+],
+[
+"A democratic society must not put up with intimidation of voters.",
+"গণতান্ত্রিক সমাজ ভোটারদের ভয়ভীতি প্রদর্শন মেনে নিতে পারে না।"
+]
+],
+"test": [
+{
+"q": "I can't put up _____ his bad manners.",
+"o": [
+"with",
+"on",
+"off"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘put up with’ is —",
+"o": [
+"tolerate",
+"postpone",
+"extinguish"
+],
+"a": 0
+},
+{
+"q": "Which is correct?",
+"o": [
+"I can't put up with it.",
+"I can't put it up with.",
+"I can't put up it with."
+],
+"a": 0
+}
+],
+"mem": "গরমে, জ্যামে, হর্নের শব্দে মুখ বুজে বসে থাকা — সবকিছু ‘সাথে নিয়ে’ (WITH) টিকে থাকা।"
 }
 }

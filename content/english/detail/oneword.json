@@ -322,5 +322,1536 @@
 }
 ],
 "mem": "নতুন এমপি প্রথমবার সংসদে দাঁড়িয়ে, হাত কাঁপছে — maiden (প্রথম) speech।"
+},
+"o-extempore": {
+"core": {
+"en": "Spoken or done without any preparation or practice beforehand.",
+"bn": "অর্থাৎ, আগে থেকে কোনো প্রস্তুতি ছাড়াই, তাৎক্ষণিকভাবে বলা বা করা — বিশেষ করে বক্তৃতা। One-word substitution-এ: ‘a speech made without previous preparation’ = extempore speech।"
+},
+"ctx": [
+{
+"ic": "🎤",
+"t": "Speeches",
+"tb": "বক্তৃতা",
+"ex": [
+"He delivered an extempore speech at the meeting.",
+"She spoke extempore for twenty minutes."
+],
+"bn": "তিনি প্রস্তুতি ছাড়াই বিশ মিনিট বক্তব্য দিলেন।"
+},
+{
+"ic": "🏫",
+"t": "Competitions and classes",
+"tb": "প্রতিযোগিতা ও ক্লাস",
+"ex": [
+"Our school holds an extempore speech competition every year.",
+"The teacher asked us to speak extempore on any topic."
+],
+"bn": "আমাদের স্কুলে প্রতিবছর উপস্থিত বক্তৃতা প্রতিযোগিতা হয়।"
+},
+{
+"ic": "🎵",
+"t": "Performance",
+"tb": "পরিবেশনা",
+"ex": [
+"The singer added an extempore verse.",
+"The actors performed an extempore scene."
+],
+"bn": "গায়ক তাৎক্ষণিকভাবে একটি পঙ্‌ক্তি যোগ করলেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"extempore",
+"প্রস্তুতিহীন (adj/adv)",
+"speech, remarks"
+],
+[
+"impromptu",
+"হঠাৎ, পূর্বপরিকল্পনাহীন",
+"party, speech"
+],
+[
+"off the cuff",
+"তাৎক্ষণিক (informal)",
+"remark, answer"
+],
+[
+"ad-lib",
+"মুখে মুখে বানিয়ে বলা",
+"actor, joke"
+],
+[
+"prepared / rehearsed",
+"প্রস্তুত (বিপরীত)",
+"speech"
+]
+],
+"ex": [
+[
+"We had an impromptu party.",
+"আমরা হঠাৎ একটা পার্টি করলাম।"
+],
+[
+"His off-the-cuff remark caused a storm.",
+"তার তাৎক্ষণিক মন্তব্যে ঝড় উঠল।"
+]
+],
+"note": "Extempore ও impromptu প্রায় সমার্থক; বাংলায় ‘উপস্থিত বক্তৃতা’ = extempore speech।"
+},
+"pat": {
+"rows": [
+[
+"an extempore + speech/talk/remark",
+"an extempore speech"
+],
+[
+"speak extempore (adverb)",
+"He spoke extempore."
+]
+],
+"tip": "Adjective ও adverb — দুই রূপেই একই বানান। উচ্চারণ ‘এক্স-টেম-পা-রি’ (শেষের e উচ্চারিত)।",
+"forms": [
+[
+"Adjective / Adverb",
+"extempore"
+],
+[
+"Verb",
+"extemporize"
+],
+[
+"Adjective",
+"extemporaneous"
+]
+]
+},
+"fam": [
+[
+"extemporize",
+"verb",
+"প্রস্তুতি ছাড়া বলা",
+"He had to extemporize when the microphone failed."
+]
+],
+"err": [
+[
+"He read his extempore speech from notes.",
+"He read his prepared speech from notes.",
+"নোট দেখে পড়লে extempore নয়।"
+],
+[
+"She spoke extemporely.",
+"She spoke extempore.",
+"adverb রূপও extempore।"
+]
+],
+"acad": [
+[
+"Extempore speaking develops confidence and quick thinking among students.",
+"উপস্থিত বক্তৃতা শিক্ষার্থীদের আত্মবিশ্বাস ও দ্রুত চিন্তাশক্তি বাড়ায়।"
+],
+[
+"Viva boards often ask candidates to speak extempore on current issues.",
+"ভাইভা বোর্ড প্রায়ই প্রার্থীদের সমসাময়িক বিষয়ে তাৎক্ষণিক বক্তব্য দিতে বলে।"
+],
+[
+"Leaders who speak extempore must choose their words carefully.",
+"যেসব নেতা প্রস্তুতি ছাড়া বক্তব্য দেন, তাঁদের শব্দচয়নে সতর্ক থাকতে হয়।"
+]
+],
+"test": [
+{
+"q": "A speech made without previous preparation is —",
+"o": [
+"extempore",
+"verbose",
+"maiden"
+],
+"a": 0
+},
+{
+"q": "The synonym of ‘extempore’ is —",
+"o": [
+"impromptu",
+"rehearsed",
+"prepared"
+],
+"a": 0
+},
+{
+"q": "He spoke _____ when asked suddenly.",
+"o": [
+"extempore",
+"extemporely",
+"extemporing"
+],
+"a": 0
+}
+],
+"mem": "EX (বাইরে) + TEMPORE (সময়) → নির্ধারিত সময়ের বাইরে, হঠাৎ — মাইক হাতে ধরিয়ে দিল, প্রস্তুতি ছাড়াই বলতে হলো!"
+},
+"o-epicurean": {
+"core": {
+"en": "A person devoted to pleasure, especially fine food and drink — whose attitude is ‘eat, drink and be merry’. Also an adjective.",
+"bn": "অর্থাৎ, ভোগবাদী — যে মানুষ জীবনের আনন্দ, বিশেষ করে ভালো খাবার-দাবার ও আরাম-আয়েশকে সবচেয়ে বেশি গুরুত্ব দেয়। গ্রিক দার্শনিক এপিকিউরাসের নাম থেকে, যদিও তাঁর নিজের দর্শন ছিল সংযত আনন্দের।"
+},
+"ctx": [
+{
+"ic": "🍷",
+"t": "Food and lifestyle",
+"tb": "খাদ্য ও জীবনযাপন",
+"ex": [
+"He is an epicurean who loves fine dining.",
+"The restaurant offers an epicurean feast."
+],
+"bn": "তিনি একজন ভোজনরসিক, ভালো খাবার খেতে ভালোবাসেন।"
+},
+{
+"ic": "🎉",
+"t": "Attitude to life",
+"tb": "জীবনদর্শন",
+"ex": [
+"An epicurean thinks only of pleasure.",
+"His epicurean lifestyle left him in debt."
+],
+"bn": "তার ভোগবাদী জীবনযাপন তাকে ঋণে ডুবিয়ে দিল।"
+},
+{
+"ic": "📜",
+"t": "Philosophy",
+"tb": "দর্শন",
+"ex": [
+"Epicurean philosophy taught that pleasure is the highest good.",
+"The Stoics and the Epicureans held opposite views."
+],
+"bn": "এপিকিউরীয় দর্শন শিক্ষা দেয় যে আনন্দই সর্বোচ্চ কল্যাণ।"
+}
+],
+"cmp": {
+"rows": [
+[
+"epicurean",
+"ভোগবাদী, ভোজনরসিক",
+"person, feast"
+],
+[
+"gourmet",
+"খাবারের সমঝদার",
+"chef, food lover"
+],
+[
+"glutton",
+"অতিভোজী, পেটুক (নিন্দাসূচক)",
+"person"
+],
+[
+"hedonist",
+"আনন্দবাদী",
+"person, culture"
+],
+[
+"ascetic",
+"সন্ন্যাসী, ভোগবিমুখ (বিপরীত)",
+"monk, life"
+]
+],
+"ex": [
+[
+"The monk led an ascetic life.",
+"সন্ন্যাসী কৃচ্ছ্রসাধনার জীবন কাটালেন।"
+],
+[
+"He eats like a glutton.",
+"সে পেটুকের মতো খায়।"
+]
+],
+"note": "Epicurean ↔ ascetic / stoic। One-word: ‘one whose attitude is eat, drink and be merry’ = epicurean।"
+},
+"pat": {
+"rows": [
+[
+"an epicurean (noun)",
+"He is an epicurean."
+],
+[
+"epicurean + taste/feast/lifestyle (adj)",
+"epicurean tastes"
+]
+],
+"tip": "Noun ও adjective দুই রূপেই। দার্শনিক মতবাদ বোঝাতে বড় হাতের E: Epicurean।",
+"forms": [
+[
+"Noun / Adjective",
+"epicurean"
+],
+[
+"Philosophy",
+"Epicureanism"
+],
+[
+"Founder",
+"Epicurus"
+]
+]
+},
+"err": [
+[
+"The ascetic monk was an epicurean.",
+"The monk was an ascetic.",
+"ভোগবিমুখ = ascetic।"
+],
+[
+"He is very epicure.",
+"He is an epicure / epicurean.",
+"epicure (noun) = খাবারের সমঝদার।"
+]
+],
+"acad": [
+[
+"Consumer culture promotes an epicurean attitude towards life.",
+"ভোগবাদী সংস্কৃতি জীবনের প্রতি এক ভোগবাদী মনোভাব উৎসাহিত করে।"
+],
+[
+"An epicurean lifestyle beyond one's means leads to financial ruin.",
+"সামর্থ্যের বাইরে ভোগবাদী জীবনযাপন আর্থিক বিপর্যয় ডেকে আনে।"
+],
+[
+"Epicurean and Stoic thinkers offered contrasting views of happiness.",
+"এপিকিউরীয় ও স্টোয়িক চিন্তাবিদেরা সুখ সম্পর্কে বিপরীত মত দিয়েছেন।"
+]
+],
+"test": [
+{
+"q": "One whose attitude is ‘eat, drink and be merry’ is —",
+"o": [
+"an epicurean",
+"an ascetic",
+"a stoic"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘epicurean’ is —",
+"o": [
+"ascetic",
+"hedonist",
+"gourmet"
+],
+"a": 0
+},
+{
+"q": "‘Epicurean’ comes from the name of a —",
+"o": [
+"philosopher",
+"king",
+"river"
+],
+"a": 0
+}
+],
+"mem": "বিয়েবাড়ির ভোজে পাঁচ প্লেট বিরিয়ানির পর আবার রসমালাই — ‘খাও, পিও, মজা করো!’"
+},
+"o-benevolence": {
+"core": {
+"en": "The quality of being kind and wanting to help others; an inclination to do charitable acts.",
+"bn": "অর্থাৎ, বদান্যতা ও পরোপকারী মনোভাব — অন্যের মঙ্গল চাওয়া এবং দান-সাহায্য করার প্রবণতা। noun; বিশেষণ benevolent।"
+},
+"ctx": [
+{
+"ic": "🤲",
+"t": "Charity",
+"tb": "দান",
+"ex": [
+"The orphanage runs on the benevolence of local people.",
+"We thanked him for his benevolence."
+],
+"bn": "এতিমখানাটি স্থানীয়দের বদান্যতায় চলে।"
+},
+{
+"ic": "👑",
+"t": "Rulers and leaders",
+"tb": "শাসক ও নেতা",
+"ex": [
+"The king was known for his benevolence.",
+"A benevolent ruler cares for the poor."
+],
+"bn": "রাজা তাঁর বদান্যতার জন্য পরিচিত ছিলেন।"
+},
+{
+"ic": "🏥",
+"t": "Organisations",
+"tb": "সংগঠন",
+"ex": [
+"The hospital was built through the benevolence of a businessman.",
+"The Benevolent Fund helps retired staff."
+],
+"bn": "এক ব্যবসায়ীর বদান্যতায় হাসপাতালটি নির্মিত হয়।"
+}
+],
+"cmp": {
+"rows": [
+[
+"benevolence",
+"পরোপকারী মনোভাব",
+"person, ruler"
+],
+[
+"philanthropy",
+"বড় পরিসরে মানবকল্যাণে দান",
+"foundation, billionaire"
+],
+[
+"charity",
+"দান; দাতব্য প্রতিষ্ঠান",
+"donation, organisation"
+],
+[
+"malevolence",
+"বিদ্বেষ, অন্যের ক্ষতি চাওয়া (বিপরীত)",
+"enemy"
+]
+],
+"ex": [
+[
+"His philanthropy built many schools.",
+"তাঁর জনহিতৈষণায় অনেক স্কুল তৈরি হয়েছে।"
+],
+[
+"Her eyes were full of malevolence.",
+"তার চোখে ছিল বিদ্বেষ।"
+]
+],
+"note": "BENE (ভালো) + VOLENCE (ইচ্ছা) ↔ MALE (খারাপ) + VOLENCE — benevolence ↔ malevolence।"
+},
+"pat": {
+"rows": [
+[
+"the benevolence of + person/group",
+"the benevolence of donors"
+],
+[
+"through / thanks to someone's benevolence",
+"thanks to his benevolence"
+],
+[
+"benevolent + person/fund (adj)",
+"a benevolent society"
+]
+],
+"tip": "Uncountable noun। Adjective benevolent, adverb benevolently।",
+"forms": [
+[
+"Noun",
+"benevolence"
+],
+[
+"Adjective",
+"benevolent"
+],
+[
+"Adverb",
+"benevolently"
+]
+]
+},
+"fam": [
+[
+"benevolent",
+"adjective",
+"পরোপকারী, দয়ালু",
+"a benevolent old man"
+]
+],
+"err": [
+[
+"He showed great benevolent.",
+"He showed great benevolence.",
+"noun লাগবে।"
+],
+[
+"The cruel king was famous for his benevolence.",
+"The kind king was famous for his benevolence.",
+"অর্থের সামঞ্জস্য।"
+]
+],
+"acad": [
+[
+"Social welfare cannot depend solely on the benevolence of the rich.",
+"সমাজকল্যাণ শুধু ধনীদের বদান্যতার ওপর নির্ভর করতে পারে না।"
+],
+[
+"Many schools in rural Bengal were founded through the benevolence of local landlords.",
+"গ্রামবাংলার অনেক স্কুল স্থানীয় জমিদারদের বদান্যতায় প্রতিষ্ঠিত হয়েছিল।"
+],
+[
+"Institutional support is more sustainable than individual benevolence.",
+"ব্যক্তিগত বদান্যতার চেয়ে প্রাতিষ্ঠানিক সহায়তা বেশি টেকসই।"
+]
+],
+"test": [
+{
+"q": "An inclination to do kind or charitable acts is —",
+"o": [
+"benevolence",
+"malevolence",
+"violence"
+],
+"a": 0
+},
+{
+"q": "The opposite of ‘benevolence’ is —",
+"o": [
+"malevolence",
+"charity",
+"philanthropy"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘benevolence’ is —",
+"o": [
+"benevolent",
+"benevolous",
+"benevolential"
+],
+"a": 0
+}
+],
+"mem": "BENE = ভালো (benefit) + VOL = ইচ্ছা (voluntary) → ‘ভালো চাওয়ার মন’।"
+},
+"o-choir": {
+"core": {
+"en": "An organised group of singers, especially one that sings in a church or performs together.",
+"bn": "অর্থাৎ, সংগঠিত গায়কদল — বিশেষ করে গির্জায় সমবেত সংগীত পরিবেশনকারী দল। উচ্চারণ ‘কোয়ায়ার’ (ch = ক)।"
+},
+"ctx": [
+{
+"ic": "⛪",
+"t": "Church",
+"tb": "গির্জা",
+"ex": [
+"The choir sang carols on Christmas Eve.",
+"She sings in the church choir."
+],
+"bn": "সে গির্জার গায়কদলে গান গায়।"
+},
+{
+"ic": "🏫",
+"t": "Schools and events",
+"tb": "স্কুল ও অনুষ্ঠান",
+"ex": [
+"The school choir performed the national anthem.",
+"A children's choir opened the ceremony."
+],
+"bn": "স্কুলের গায়কদল জাতীয় সংগীত পরিবেশন করল।"
+},
+{
+"ic": "🎼",
+"t": "Music",
+"tb": "সংগীত",
+"ex": [
+"The choir has forty members.",
+"The song was arranged for choir and orchestra."
+],
+"bn": "গায়কদলটিতে চল্লিশজন সদস্য আছেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"choir",
+"গায়কদল (বিশেষত গির্জার)",
+"church, school"
+],
+[
+"chorus",
+"সমবেত সংগীত; গানের ধুয়া",
+"song, opera"
+],
+[
+"orchestra",
+"বাদ্যযন্ত্রী দল",
+"symphony"
+],
+[
+"quire",
+"choir-এর পুরোনো বানান; কাগজের দিস্তা",
+"paper (24 sheets)"
+]
+],
+"ex": [
+[
+"Everyone joined in the chorus.",
+"সবাই ধুয়ায় গলা মেলাল।"
+],
+[
+"The orchestra played beautifully.",
+"বাদ্যদল চমৎকার বাজাল।"
+]
+],
+"note": "Group of singers = choir; group of musicians = orchestra/band — collective noun প্রশ্নে আসে।"
+},
+"pat": {
+"rows": [
+[
+"sing in a choir",
+"She sings in a choir."
+],
+[
+"church / school / children's choir",
+"the school choir"
+],
+[
+"choir + verb (singular or plural)",
+"The choir is/are singing."
+]
+],
+"tip": "Collective noun — দল হিসেবে singular verb, সদস্যদের আলাদাভাবে বোঝালে plural (BrE)।",
+"forms": [
+[
+"Singular",
+"choir"
+],
+[
+"Plural",
+"choirs"
+],
+[
+"Related",
+"choral (adj), chorister (member)"
+]
+]
+},
+"fam": [
+[
+"choral",
+"adjective",
+"সমবেত সংগীতবিষয়ক",
+"choral music"
+],
+[
+"chorister",
+"noun",
+"গায়কদলের সদস্য",
+"a young chorister"
+]
+],
+"err": [
+[
+"A choir of musicians played the violin.",
+"An orchestra played the violin.",
+"বাদকদল = orchestra।"
+],
+[
+"She sings in the church chore.",
+"She sings in the church choir.",
+"chore = ঘরের কাজ।"
+]
+],
+"acad": [
+[
+"A combined choir of students performed at the Victory Day celebration.",
+"বিজয় দিবসের অনুষ্ঠানে শিক্ষার্থীদের সম্মিলিত গায়কদল সংগীত পরিবেশন করে।"
+],
+[
+"Singing in a choir teaches cooperation and discipline.",
+"গায়কদলে গান গাওয়া সহযোগিতা ও শৃঙ্খলা শেখায়।"
+],
+[
+"The church choir has preserved traditional hymns for generations.",
+"গির্জার গায়কদল প্রজন্ম ধরে প্রথাগত স্তোত্র সংরক্ষণ করেছে।"
+]
+],
+"test": [
+{
+"q": "A group of singers in a church is called a —",
+"o": [
+"choir",
+"crew",
+"troupe"
+],
+"a": 0
+},
+{
+"q": "A group of musicians playing instruments is an —",
+"o": [
+"orchestra",
+"choir",
+"audience"
+],
+"a": 0
+},
+{
+"q": "‘Choir’ is pronounced like —",
+"o": [
+"kwaiər (কোয়ায়ার)",
+"chore (চোর)",
+"cheer (চিয়ার)"
+],
+"a": 0
+}
+],
+"mem": "বড়দিনের রাতে গির্জায় সাদা পোশাকে সারি বেঁধে দাঁড়ানো গায়কদল — CHOIR (কোয়ায়ার)।"
+},
+"o-philanthropist": {
+"core": {
+"en": "A person who loves humanity and helps others, especially by giving large amounts of money to good causes.",
+"bn": "অর্থাৎ, মানবহিতৈষী — যিনি মানুষকে ভালোবেসে মানবকল্যাণে কাজ করেন, বিশেষ করে বিপুল অর্থ দান করে স্কুল, হাসপাতাল, দাতব্য প্রতিষ্ঠান গড়ে তোলেন।"
+},
+"ctx": [
+{
+"ic": "🏥",
+"t": "Building institutions",
+"tb": "প্রতিষ্ঠান গড়া",
+"ex": [
+"A local philanthropist built the hospital.",
+"The college was founded by a philanthropist."
+],
+"bn": "এক স্থানীয় মানবহিতৈষী হাসপাতালটি নির্মাণ করেন।"
+},
+{
+"ic": "🎓",
+"t": "Education and scholarships",
+"tb": "শিক্ষা ও বৃত্তি",
+"ex": [
+"The philanthropist funds scholarships for poor students.",
+"He is remembered as a great philanthropist."
+],
+"bn": "ওই মানবহিতৈষী গরিব শিক্ষার্থীদের বৃত্তির অর্থ জোগান।"
+},
+{
+"ic": "🌍",
+"t": "Global giving",
+"tb": "বৈশ্বিক দান",
+"ex": [
+"Many billionaires have become philanthropists.",
+"The philanthropist donated millions to fight malaria."
+],
+"bn": "ম্যালেরিয়া প্রতিরোধে তিনি লাখ লাখ ডলার দান করেন।"
+}
+],
+"cmp": {
+"rows": [
+[
+"philanthropist",
+"মানবহিতৈষী, বড় দাতা",
+"donor, founder"
+],
+[
+"altruist",
+"নিঃস্বার্থ পরোপকারী",
+"person"
+],
+[
+"patron",
+"পৃষ্ঠপোষক",
+"arts, artist"
+],
+[
+"misanthrope",
+"মানববিদ্বেষী (বিপরীত)",
+"person"
+],
+[
+"misogynist",
+"নারীবিদ্বেষী",
+"person"
+]
+],
+"ex": [
+[
+"He became a misanthrope after many betrayals.",
+"বহু বিশ্বাসঘাতকতার পর সে মানববিদ্বেষী হয়ে গেল।"
+],
+[
+"She is a patron of the arts.",
+"তিনি শিল্পকলার পৃষ্ঠপোষক।"
+]
+],
+"note": "PHIL (ভালোবাসা) ↔ MIS (ঘৃণা): philanthropist ↔ misanthrope — one-word প্রশ্নে জোড়ায় আসে।"
+},
+"pat": {
+"rows": [
+[
+"a (great/generous) philanthropist",
+"a generous philanthropist"
+],
+[
+"philanthropy (noun)",
+"his philanthropy"
+],
+[
+"philanthropic + work/organisation (adj)",
+"philanthropic work"
+]
+],
+"tip": "উচ্চারণ ‘ফি-ল্যান-থ্রো-পিস্ট’। কাজ = philanthropy; বিশেষণ philanthropic।",
+"forms": [
+[
+"Person",
+"philanthropist"
+],
+[
+"Noun",
+"philanthropy"
+],
+[
+"Adjective",
+"philanthropic"
+]
+]
+},
+"fam": [
+[
+"philanthropy",
+"noun",
+"জনহিতৈষণা",
+"His philanthropy changed thousands of lives."
+],
+[
+"philanthropic",
+"adjective",
+"জনহিতকর",
+"philanthropic organisations"
+]
+],
+"err": [
+[
+"One who hates mankind is a philanthropist.",
+"One who hates mankind is a misanthrope.",
+"ঘৃণা = misanthrope।"
+],
+[
+"He did many philanthropist works.",
+"He did much philanthropic work.",
+"বিশেষণ philanthropic।"
+]
+],
+"acad": [
+[
+"Philanthropists like R. P. Saha established hospitals and schools in rural Bengal.",
+"আর. পি. সাহার মতো মানবহিতৈষীরা গ্রামবাংলায় হাসপাতাল ও স্কুল প্রতিষ্ঠা করেছেন।"
+],
+[
+"Tax incentives can encourage more businesspeople to become philanthropists.",
+"কর প্রণোদনা আরও ব্যবসায়ীকে জনহিতৈষী হতে উৎসাহিত করতে পারে।"
+],
+[
+"True philanthropy addresses the root causes of poverty, not just its symptoms.",
+"প্রকৃত জনহিতৈষণা দারিদ্র্যের উপসর্গ নয়, মূল কারণ নিয়ে কাজ করে।"
+]
+],
+"test": [
+{
+"q": "One who loves and serves mankind is a —",
+"o": [
+"philanthropist",
+"misanthrope",
+"misogynist"
+],
+"a": 0
+},
+{
+"q": "One who hates mankind is a —",
+"o": [
+"misanthrope",
+"philanthropist",
+"philatelist"
+],
+"a": 0
+},
+{
+"q": "The adjective of ‘philanthropy’ is —",
+"o": [
+"philanthropic",
+"philanthropous",
+"philanthropal"
+],
+"a": 0
+}
+],
+"mem": "PHIL (ভালোবাসা) + ANTHROPOS (মানুষ) = মানুষকে ভালোবাসেন যিনি — হাসপাতালের ফলকে দাতার নাম।"
+},
+"o-martyr": {
+"core": {
+"en": "A person who is killed or suffers greatly because of their beliefs or for a noble cause.",
+"bn": "অর্থাৎ, শহীদ — যিনি কোনো মহৎ উদ্দেশ্য, দেশ বা বিশ্বাসের জন্য জীবন উৎসর্গ করেন। রূপকভাবে, যে নিজের কষ্ট দেখিয়ে সহানুভূতি চায় (‘Don't be a martyr’)।"
+},
+"ctx": [
+{
+"ic": "🇧🇩",
+"t": "Nation and history",
+"tb": "জাতি ও ইতিহাস",
+"ex": [
+"We honour the martyrs of the Language Movement.",
+"Three million martyrs gave their lives in 1971."
+],
+"bn": "আমরা ভাষা আন্দোলনের শহীদদের শ্রদ্ধা জানাই।"
+},
+{
+"ic": "🕯️",
+"t": "Faith and cause",
+"tb": "বিশ্বাস ও আদর্শ",
+"ex": [
+"He died a martyr for freedom.",
+"Many early reformers became martyrs for their ideas."
+],
+"bn": "তিনি স্বাধীনতার জন্য শহীদ হলেন।"
+},
+{
+"ic": "😮‍💨",
+"t": "Figurative",
+"tb": "রূপক",
+"ex": [
+"Stop playing the martyr and ask for help.",
+"She makes a martyr of herself over the housework."
+],
+"bn": "শহীদ সাজা বন্ধ করো, সাহায্য চাও।"
+}
+],
+"cmp": {
+"rows": [
+[
+"martyr",
+"আদর্শের জন্য প্রাণ উৎসর্গকারী",
+"nation, cause"
+],
+[
+"victim",
+"ক্ষতিগ্রস্ত/নিহত ব্যক্তি",
+"accident, crime"
+],
+[
+"hero",
+"বীর",
+"war, rescue"
+],
+[
+"traitor",
+"বিশ্বাসঘাতক (বিপরীত মূল্যবোধ)",
+"country"
+]
+],
+"ex": [
+[
+"The accident victims were taken to hospital.",
+"দুর্ঘটনার শিকারদের হাসপাতালে নেওয়া হলো।"
+],
+[
+"Mir Jafar is remembered as a traitor.",
+"মীর জাফর বিশ্বাসঘাতক হিসেবে স্মরণীয়।"
+]
+],
+"note": "Victim কোনো উদ্দেশ্য ছাড়াই ক্ষতিগ্রস্ত হতে পারে; martyr-এ ‘মহৎ উদ্দেশ্যে আত্মত্যাগ’ থাকে।"
+},
+"pat": {
+"rows": [
+[
+"die a martyr (for + cause)",
+"died a martyr for the country"
+],
+[
+"the martyrs of + event",
+"the martyrs of 1952"
+],
+[
+"martyrdom (noun)",
+"the martyrdom of the freedom fighters"
+],
+[
+"be martyred (passive verb)",
+"He was martyred in 1971."
+]
+],
+"tip": "Noun ও verb (martyr someone = শহীদ করা)। Noun: martyrdom (শাহাদাত)। Shaheed Minar = Martyrs' Monument (Central)।",
+"forms": [
+[
+"Noun",
+"martyr / martyrs"
+],
+[
+"Abstract noun",
+"martyrdom"
+],
+[
+"Verb",
+"martyr / martyred"
+]
+]
+},
+"fam": [
+[
+"martyrdom",
+"noun",
+"শাহাদাত",
+"the martyrdom of the language heroes"
+],
+[
+"martyred",
+"adjective/verb",
+"শহীদ (হওয়া)",
+"martyred intellectuals"
+]
+],
+"err": [
+[
+"He was martyr in 1971.",
+"He was martyred in 1971.",
+"passive verb-এ martyred।"
+],
+[
+"The martyr's monument",
+"The Martyrs' Monument",
+"বহুবচন possessive: martyrs'।"
+]
+],
+"acad": [
+[
+"The sacrifice of the martyrs of 1952 led to the recognition of Bangla as a state language.",
+"১৯৫২ সালের শহীদদের আত্মত্যাগ বাংলাকে রাষ্ট্রভাষার স্বীকৃতি এনে দেয়।"
+],
+[
+"The nation remembers the martyred intellectuals every 14 December.",
+"প্রতি ১৪ ডিসেম্বর জাতি শহীদ বুদ্ধিজীবীদের স্মরণ করে।"
+],
+[
+"The spirit of the martyrs should guide our pursuit of justice.",
+"শহীদদের চেতনা ন্যায়বিচারের সংগ্রামে আমাদের পথ দেখাক।"
+]
+],
+"test": [
+{
+"q": "One who sacrifices his life for a noble cause is a —",
+"o": [
+"martyr",
+"victim",
+"traitor"
+],
+"a": 0
+},
+{
+"q": "The noun ‘martyrdom’ means —",
+"o": [
+"শাহাদাত",
+"বিশ্বাসঘাতকতা",
+"বীরত্ব পুরস্কার"
+],
+"a": 0
+},
+{
+"q": "Many intellectuals were _____ on 14 December 1971.",
+"o": [
+"martyred",
+"martyrs",
+"martyrdom"
+],
+"a": 0
+}
+],
+"mem": "শহীদ মিনারে ফুল হাতে খালি পায়ে প্রভাতফেরি — MARTYRS-দের স্মরণে।"
+},
+"o-omnipotent": {
+"core": {
+"en": "Having unlimited power; able to do anything.",
+"bn": "অর্থাৎ, সর্বশক্তিমান — যার ক্ষমতার কোনো সীমা নেই। প্রধানত স্রষ্টা/ঈশ্বর সম্পর্কে; রূপকভাবে অসীম ক্ষমতাধর শাসক বা প্রতিষ্ঠান।"
+},
+"ctx": [
+{
+"ic": "🙏",
+"t": "Religion",
+"tb": "ধর্ম",
+"ex": [
+"Believers say God is omnipotent.",
+"They prayed to the omnipotent Creator."
+],
+"bn": "বিশ্বাসীরা বলেন, স্রষ্টা সর্বশক্তিমান।"
+},
+{
+"ic": "👑",
+"t": "Rulers and power",
+"tb": "শাসক ও ক্ষমতা",
+"ex": [
+"The dictator behaved as if he were omnipotent.",
+"No government should be omnipotent."
+],
+"bn": "স্বৈরশাসক এমন আচরণ করতেন যেন তিনি সর্বশক্তিমান।"
+},
+{
+"ic": "🏢",
+"t": "Organisations (figurative)",
+"tb": "প্রতিষ্ঠান (রূপক)",
+"ex": [
+"The company seemed omnipotent in the market.",
+"Social media is not omnipotent."
+],
+"bn": "বাজারে কোম্পানিটিকে সর্বশক্তিমান মনে হতো।"
+}
+],
+"cmp": {
+"rows": [
+[
+"omnipotent",
+"সর্বশক্তিমান",
+"God, ruler"
+],
+[
+"omniscient",
+"সর্বজ্ঞ, সব জানেন",
+"God, narrator"
+],
+[
+"omnipresent",
+"সর্বব্যাপী, সর্বত্র বিদ্যমান",
+"God, mobile phones"
+],
+[
+"omnivorous",
+"সর্বভুক",
+"animals"
+],
+[
+"powerless / impotent",
+"ক্ষমতাহীন (বিপরীত)",
+"person, body"
+]
+],
+"ex": [
+[
+"God is omniscient — He knows everything.",
+"স্রষ্টা সর্বজ্ঞ — সব জানেন।"
+],
+[
+"Plastic is omnipresent in our lives.",
+"প্লাস্টিক আমাদের জীবনে সর্বব্যাপী।"
+]
+],
+"note": "OMNI (সব) + POTENT (শক্তিমান) / SCIENT (জ্ঞানী) / PRESENT (বিদ্যমান) / VOROUS (ভোজী) — চারটির পার্থক্য পরীক্ষার প্রিয় প্রশ্ন।"
+},
+"pat": {
+"rows": [
+[
+"omnipotent + God/ruler/state",
+"an omnipotent ruler"
+],
+[
+"be / seem omnipotent",
+"He seemed omnipotent."
+],
+[
+"omnipotence (noun)",
+"the omnipotence of God"
+]
+],
+"tip": "Adjective; উচ্চারণ ‘অম-নি-পো-টেন্ট’ (জোর ‘নি’-তে)। Noun omnipotence।",
+"forms": [
+[
+"Adjective",
+"omnipotent"
+],
+[
+"Noun",
+"omnipotence"
+]
+]
+},
+"fam": [
+[
+"omnipotence",
+"noun",
+"সর্বশক্তিমত্তা",
+"belief in divine omnipotence"
+]
+],
+"err": [
+[
+"God knows everything; He is omnipotent.",
+"God knows everything; He is omniscient.",
+"সব জানা = omniscient।"
+],
+[
+"God is present everywhere; He is omnipotent.",
+"God is present everywhere; He is omnipresent.",
+"সর্বত্র = omnipresent।"
+]
+],
+"acad": [
+[
+"Democracy prevents any individual from becoming omnipotent.",
+"গণতন্ত্র কোনো ব্যক্তিকে সর্বশক্তিমান হয়ে ওঠা থেকে বিরত রাখে।"
+],
+[
+"An omnipotent executive weakens the system of checks and balances.",
+"সর্বশক্তিমান নির্বাহী বিভাগ ক্ষমতার ভারসাম্য দুর্বল করে।"
+],
+[
+"No technology is omnipotent; it must be guided by human judgement.",
+"কোনো প্রযুক্তিই সর্বশক্তিমান নয়; একে মানুষের বিবেচনায় পরিচালিত হতে হয়।"
+]
+],
+"test": [
+{
+"q": "Having unlimited power is —",
+"o": [
+"omnipotent",
+"omniscient",
+"omnipresent"
+],
+"a": 0
+},
+{
+"q": "One who knows everything is —",
+"o": [
+"omniscient",
+"omnipotent",
+"omnivorous"
+],
+"a": 0
+},
+{
+"q": "Present everywhere is —",
+"o": [
+"omnipresent",
+"omnipotent",
+"omniscient"
+],
+"a": 0
+}
+],
+"mem": "OMNI = সব + POTENT = শক্তিশালী → POWER সব তাঁর হাতে। ‘P’ for Power = omniPotent।"
+},
+"o-omnivorous": {
+"core": {
+"en": "Eating all kinds of food — both plants and meat. Figuratively, taking in everything available (e.g. an omnivorous reader).",
+"bn": "অর্থাৎ, সর্বভুক — উদ্ভিদ ও প্রাণী উভয় ধরনের খাবার খায়। রূপকভাবে, যে সব ধরনের জিনিস আগ্রহ নিয়ে গ্রহণ করে — omnivorous reader = সব বিষয়ের বই পড়েন এমন পাঠক।"
+},
+"ctx": [
+{
+"ic": "🐦",
+"t": "Animals",
+"tb": "প্রাণী",
+"ex": [
+"Crows are omnivorous birds.",
+"Bears and pigs are omnivorous."
+],
+"bn": "কাক সর্বভুক পাখি।"
+},
+{
+"ic": "🧑",
+"t": "Humans and diet",
+"tb": "মানুষ ও খাদ্যাভ্যাস",
+"ex": [
+"Humans are naturally omnivorous.",
+"An omnivorous diet includes vegetables, fish and meat."
+],
+"bn": "মানুষ প্রকৃতিগতভাবে সর্বভুক।"
+},
+{
+"ic": "📚",
+"t": "Reading and interests (figurative)",
+"tb": "পড়া ও আগ্রহ",
+"ex": [
+"She is an omnivorous reader.",
+"He has an omnivorous curiosity about the world."
+],
+"bn": "তিনি সব বিষয়ের বই পড়া পাঠক।"
+}
+],
+"cmp": {
+"rows": [
+[
+"omnivorous",
+"সর্বভুক",
+"crow, bear, human"
+],
+[
+"herbivorous",
+"তৃণভোজী",
+"cow, goat, deer"
+],
+[
+"carnivorous",
+"মাংসাশী",
+"tiger, lion"
+],
+[
+"insectivorous",
+"কীটপতঙ্গভোজী",
+"frog, some plants"
+]
+],
+"ex": [
+[
+"Cows are herbivorous.",
+"গরু তৃণভোজী।"
+],
+[
+"Tigers are carnivorous.",
+"বাঘ মাংসাশী।"
+]
+],
+"note": "-VOROUS = ভোজী: omni (সব), herbi (ঘাস), carni (মাংস), insecti (পোকা) — one-word প্রশ্নে চারটি একসাথে আসে।"
+},
+"pat": {
+"rows": [
+[
+"omnivorous + animal/bird",
+"an omnivorous animal"
+],
+[
+"be omnivorous",
+"Pigs are omnivorous."
+],
+[
+"an omnivore (noun)",
+"Humans are omnivores."
+]
+],
+"tip": "Adjective; noun omnivore (সর্বভুক প্রাণী)।",
+"forms": [
+[
+"Adjective",
+"omnivorous"
+],
+[
+"Noun",
+"omnivore"
+]
+]
+},
+"fam": [
+[
+"omnivore",
+"noun",
+"সর্বভুক প্রাণী",
+"Bears are omnivores."
+]
+],
+"err": [
+[
+"Cows are omnivorous; they eat only grass.",
+"Cows are herbivorous; they eat only grass.",
+"শুধু ঘাস = herbivorous।"
+],
+[
+"Tigers are omnivorous.",
+"Tigers are carnivorous.",
+"শুধু মাংস = carnivorous।"
+]
+],
+"acad": [
+[
+"Omnivorous species adapt more easily to changing environments.",
+"সর্বভুক প্রজাতি পরিবর্তিত পরিবেশে সহজে খাপ খাইয়ে নেয়।"
+],
+[
+"Crows thrive in cities because they are omnivorous scavengers.",
+"সর্বভুক ময়লাভুক হওয়ায় কাক শহরে ভালোভাবে টিকে থাকে।"
+],
+[
+"An omnivorous reader develops a broad understanding of the world.",
+"সব বিষয়ের পাঠক বিশ্ব সম্পর্কে বিস্তৃত ধারণা অর্জন করেন।"
+]
+],
+"test": [
+{
+"q": "Eating all kinds of food is —",
+"o": [
+"omnivorous",
+"herbivorous",
+"carnivorous"
+],
+"a": 0
+},
+{
+"q": "Animals that eat only plants are —",
+"o": [
+"herbivorous",
+"carnivorous",
+"omnivorous"
+],
+"a": 0
+},
+{
+"q": "The noun for an omnivorous animal is —",
+"o": [
+"omnivore",
+"omnivora",
+"omnivorist"
+],
+"a": 0
+}
+],
+"mem": "OMNI (সব) + VORE (খাওয়া — voracious) → কাক: ভাত, মাছ, পোকা, ডাস্টবিনের সব খায়!"
+},
+"o-syntax": {
+"core": {
+"en": "The rules of grammar that govern how words are arranged to form phrases and sentences.",
+"bn": "অর্থাৎ, বাক্যতত্ত্ব — ব্যাকরণের যে অংশে শব্দ কীভাবে সাজিয়ে বাক্য গঠন করা হয়, সেই নিয়ম নিয়ে আলোচনা। কম্পিউটার প্রোগ্রামিংয়েও কোড লেখার নিয়ম বোঝাতে (syntax error)।"
+},
+"ctx": [
+{
+"ic": "📖",
+"t": "Grammar and linguistics",
+"tb": "ব্যাকরণ ও ভাষাতত্ত্ব",
+"ex": [
+"Syntax deals with the arrangement of words in a sentence.",
+"English and Bangla have different syntax."
+],
+"bn": "বাক্যতত্ত্ব বাক্যে শব্দের বিন্যাস নিয়ে আলোচনা করে।"
+},
+{
+"ic": "✍️",
+"t": "Writing",
+"tb": "লেখালেখি",
+"ex": [
+"His syntax is often awkward.",
+"Good writers vary their syntax."
+],
+"bn": "তার বাক্যগঠন প্রায়ই খাপছাড়া।"
+},
+{
+"ic": "💻",
+"t": "Programming",
+"tb": "প্রোগ্রামিং",
+"ex": [
+"The program failed because of a syntax error.",
+"Each programming language has its own syntax."
+],
+"bn": "একটি সিনট্যাক্স ভুলের কারণে প্রোগ্রামটি চলেনি।"
+}
+],
+"cmp": {
+"rows": [
+[
+"syntax",
+"বাক্যগঠনের নিয়ম",
+"sentence structure"
+],
+[
+"morphology",
+"শব্দগঠনতত্ত্ব",
+"prefixes, suffixes"
+],
+[
+"phonology",
+"ধ্বনিতত্ত্ব",
+"sounds"
+],
+[
+"semantics",
+"অর্থতত্ত্ব",
+"meaning"
+],
+[
+"etymology",
+"শব্দের উৎপত্তি-ইতিহাস",
+"word origin"
+]
+],
+"ex": [
+[
+"Morphology studies how words are formed.",
+"শব্দগঠনতত্ত্ব শব্দ কীভাবে গঠিত হয় তা আলোচনা করে।"
+],
+[
+"Semantics deals with meaning.",
+"অর্থতত্ত্ব অর্থ নিয়ে আলোচনা করে।"
+]
+],
+"note": "বাংলা ব্যাকরণের চার ভাগের সাথে মেলান: ধ্বনিতত্ত্ব (phonology), রূপতত্ত্ব (morphology), বাক্যতত্ত্ব (syntax), অর্থতত্ত্ব (semantics)।"
+},
+"pat": {
+"rows": [
+[
+"the syntax of + language",
+"the syntax of English"
+],
+[
+"syntax error",
+"a syntax error in the code"
+],
+[
+"syntactic (adj)",
+"syntactic rules"
+]
+],
+"tip": "Uncountable noun। Adjective syntactic / syntactical।",
+"forms": [
+[
+"Noun",
+"syntax"
+],
+[
+"Adjective",
+"syntactic / syntactical"
+]
+]
+},
+"fam": [
+[
+"syntactic",
+"adjective",
+"বাক্যতাত্ত্বিক",
+"syntactic structure"
+]
+],
+"err": [
+[
+"Syntax studies the sounds of a language.",
+"Phonology studies the sounds of a language.",
+"ধ্বনি = phonology।"
+],
+[
+"Syntax deals with word meanings.",
+"Semantics deals with word meanings.",
+"অর্থ = semantics।"
+]
+],
+"acad": [
+[
+"Understanding English syntax helps learners avoid literal translation from Bangla.",
+"ইংরেজি বাক্যতত্ত্ব বোঝা শিক্ষার্থীদের বাংলা থেকে আক্ষরিক অনুবাদ এড়াতে সাহায্য করে।"
+],
+[
+"Bangla follows subject-object-verb syntax, while English follows subject-verb-object.",
+"বাংলায় কর্তা-কর্ম-ক্রিয়া আর ইংরেজিতে কর্তা-ক্রিয়া-কর্ম বাক্যগঠন অনুসৃত হয়।"
+],
+[
+"Programming requires strict attention to syntax.",
+"প্রোগ্রামিংয়ে সিনট্যাক্সের প্রতি কঠোর মনোযোগ দিতে হয়।"
+]
+],
+"test": [
+{
+"q": "The part of grammar that deals with sentence formation is —",
+"o": [
+"syntax",
+"phonology",
+"morphology"
+],
+"a": 0
+},
+{
+"q": "The study of meaning is —",
+"o": [
+"semantics",
+"syntax",
+"phonetics"
+],
+"a": 0
+},
+{
+"q": "The study of word formation is —",
+"o": [
+"morphology",
+"syntax",
+"etymology"
+],
+"a": 0
+}
+],
+"mem": "SYN (একসাথে) + TAXIS (সাজানো) = শব্দগুলো একসাথে সাজানো → বাক্যের ইট গাঁথুনি।"
 }
 }
