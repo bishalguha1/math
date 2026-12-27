@@ -1,5 +1,6 @@
-/* দৈনিক গণিত টেস্ট: 10 problems per set, book problems first (content/math/test/chNN.json),
-   then endless variants from gen.js. Progress is kept in this browser (localStorage). */
+/* দৈনিক গণিত টেস্ট: 10 problems per set, only real problems from Khairul's book (content/math/test/chNN.json).
+   When every problem of a chapter has been seen, a new round starts (wrong ones first).
+   gen.js is kept only so old saved sets that contain generated items still open. Progress is kept in localStorage. */
 {
 const {bn,esc,M,load}=window.SITE;
 const B='content/math/test/';
@@ -28,18 +29,28 @@ async function item(id){
 }
 /* all used ids across every key, so the mixed test and chapter tests never repeat a book problem */
 const usedAll=()=>{const u=new Set();Object.values(S.t).forEach(t=>t.used.forEach(i=>u.add(i)));return u};
-async function nextFrom(n,used){
+/* ids the user marked wrong in any finished set (latest mark wins) */
+function wrongIds(){const w=new Map();Object.values(S.t).forEach(t=>t.sets.forEach(s=>Object.entries(s.mk).forEach(([k,v])=>w.set(k,v))));return new Set([...w].filter(([k,v])=>v===0).map(([k])=>k))}
+async function nextFrom(n,used,cur){
   const d=await chData(n);
-  const pool=shuffled(d.items.map(x=>x.id),S.seed+n*97).filter(id=>!used.has(id));
-  if(pool.length){used.add(pool[0]);return pool[0]}
-  const id='g'+n+'-'+(S.seed%100000*1000+(S.gseq++));used.add(id);return id;
+  const rd=(S.rd||{})[n]||0;
+  let pool=shuffled(d.items.map(x=>x.id),S.seed+n*97+rd*7919).filter(id=>!used.has(id));
+  if(rd){const wr=wrongIds();pool=pool.filter(id=>wr.has(id)).concat(pool.filter(id=>!wr.has(id)))}
+  if(pool.length){used.add(pool[0]);cur.add(pool[0]);return pool[0]}
+  /* every book problem of this chapter already seen: start a new round, wrong ones first */
+  S.rd=S.rd||{};const r=S.rd[n]=(S.rd[n]||0)+1,wr=wrongIds();
+  const all=shuffled(d.items.map(x=>x.id),S.seed+n*131+r*7919).filter(id=>!cur.has(id));
+  if(!all.length)return null;
+  const pick=all.find(id=>wr.has(id))||all[0];cur.add(pick);
+  Object.values(S.t).forEach(t=>{t.used=t.used.filter(i=>chOf(i)!==n||i===pick)});used.clear();usedAll().forEach(i=>used.add(i));cur.forEach(i=>used.add(i));
+  return pick;
 }
 async function newSet(key){
-  const t=T(key),used=usedAll(),ids=[];
+  const t=T(key),used=usedAll(),ids=[],cur=new Set();
   if(key==='mix'){
-    const chs=IDX.chapters.map(c=>c.n),r=rng(S.seed+t.sets.length*31+Date.now()%997);
-    for(let i=0;i<10;i++)ids.push(await nextFrom(chs[Math.floor(r()*chs.length)],used));
-  }else{const n=+key.slice(2);for(let i=0;i<10;i++)ids.push(await nextFrom(n,used))}
+    const chs=IDX.chapters.filter(c=>c.count).map(c=>c.n),r=rng(S.seed+t.sets.length*31+Date.now()%997);
+    for(let i=0;i<10;i++){const id=await nextFrom(chs[Math.floor(r()*chs.length)],used,cur);id&&ids.push(id)}
+  }else{const n=+key.slice(2);for(let i=0;i<10;i++){const id=await nextFrom(n,used,cur);id&&ids.push(id)}}
   ids.forEach(i=>t.used.push(i));
   t.sets.push({d:today(),items:ids,mk:{},op:{}});save();
 }
@@ -60,11 +71,11 @@ function home(){
   drawRail('home');
   const all=Object.values(S.t).flatMap(t=>t.sets),fin=all.filter(s=>marked(s)===s.items.length),solved=fin.reduce((a,s)=>a+s.items.length,0),right=fin.reduce((a,s)=>a+score(s),0);
   const tot=IDX.chapters.reduce((a,c)=>a+c.count,0);
-  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">পাটিগণিত · '+bn(IDX.chapters.length)+'টি অধ্যায় · বইয়ের '+bn(tot)+'টি অঙ্ক + অসীম নতুন অঙ্ক</div></div></div>'+
+  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">পাটিগণিত · '+bn(IDX.chapters.length)+'টি অধ্যায় · বইয়ের '+bn(tot)+'টি আসল অঙ্ক</div></div></div>'+
    '<div class="stats"><div class="stat"><b>'+bn(streak())+'</b><span>দিনের ধারাবাহিকতা</span></div><div class="stat"><b>'+bn(fin.length)+'</b><span>সেট সম্পন্ন</span></div><div class="stat"><b>'+bn(solved)+'</b><span>অঙ্ক করা হয়েছে</span></div><div class="stat"><b>'+(solved?bn(Math.round(right*100/solved))+'%':'—')+'</b><span>সঠিকের হার</span></div></div>'+
    '<a class="mix" href="#t-mix"><div><h3>আজকের মিশ্র টেস্ট</h3><p>সব অধ্যায় থেকে এলোমেলো ১০টি অঙ্ক — প্রতিদিনের অনুশীলনের জন্য সবচেয়ে ভালো।</p></div><span class="go">শুরু করুন →</span></a>'+
-   '<p class="lead">অথবা একটি অধ্যায় বেছে নিন। প্রথমে বইয়ের অঙ্কগুলো (বিভিন্ন নিয়োগ পরীক্ষায় আসা) একটির পর একটি আসবে; বইয়ের অঙ্ক শেষ হলে একই ধরনের নতুন অঙ্ক তৈরি হবে, সংখ্যা বদলে — তাই টেস্ট কখনো শেষ হবে না।</p>'+
-   '<div class="tcs">'+IDX.chapters.map(c=>{const t=S.t['ch'+c.n],u=t?t.used.filter(i=>i[0]==='b').length:0;return '<a class="tc" href="#t-ch'+c.n+'"><div class="n">'+bn(c.n)+'</div><h3>'+esc(c.t)+'</h3><div class="m">বইয়ের অঙ্ক: '+bn(u)+'/'+bn(c.count)+' দেখা হয়েছে'+(t?' · '+bn(t.sets.length)+' সেট':'')+'</div><div class="bar2"><i style="width:'+(c.count?Math.round(u*100/c.count):0)+'%"></i></div></a>'}).join('')+'</div>'+
+   '<p class="lead">অথবা একটি অধ্যায় বেছে নিন। প্রতিটি সেটে খায়রুল বেসিক ম্যাথের আসল অঙ্ক আসবে (বিভিন্ন নিয়োগ পরীক্ষায় আসা প্রশ্ন, Practice Part, Model Test ও লিখিত অংশ) — একটিও বানানো অঙ্ক নয়। অধ্যায়ের সব অঙ্ক দেখা শেষ হলে নতুন রাউন্ড শুরু হবে, আগে যেগুলো ভুল করেছিলেন সেগুলো আগে আসবে।</p>'+
+   '<div class="tcs">'+IDX.chapters.map(c=>{const t=S.t['ch'+c.n],u=t?new Set(t.used.filter(i=>i[0]!=='g')).size:0;return '<a class="tc" href="#t-ch'+c.n+'"><div class="n">'+bn(c.n)+'</div><h3>'+esc(c.t)+'</h3><div class="m">বইয়ের অঙ্ক: '+bn(u)+'/'+bn(c.count)+' দেখা হয়েছে'+(t?' · '+bn(t.sets.length)+' সেট':'')+'</div><div class="bar2"><i style="width:'+(c.count?Math.round(u*100/c.count):0)+'%"></i></div></a>'}).join('')+'</div>'+
    '<p class="note" style="margin-top:18px">অগ্রগতি এই ব্রাউজারেই সংরক্ষিত থাকে। অন্য ডিভাইস বা ব্রাউজারে খুললে নতুন করে শুরু হবে।</p>';
   window.scrollTo(0,0);
 }
@@ -72,11 +83,15 @@ async function qCard(it,i,s,ro){
   const k=it.id,m=s.mk[k],op=s.op[k]||0;
   const src=it.src?'<span class="chip src">'+bn(esc(it.src))+'</span>':'';
   const gen=it.gen?'<span class="chip gen">নতুন অঙ্ক (বইয়ের ধরনে)</span>':'';
+  const part={p:'Practice Part',m:'Model Test',w:'লিখিত অংশ'}[k[0]];
+  const pc=part?'<span class="chip ch">'+part+'</span>':'';
+  const L='কখগঘঙ',opts=it.o?'<ol class="opts">'+it.o.map((o,j)=>'<li><b>'+L[j]+'.</b> '+M(o)+'</li>').join('')+'</ol>':'';
+  const ob=it.o?(it.ov?opts:'<details class="optd"><summary>অপশন দেখুন</summary>'+opts+'</details>'):'';
   const ch=s.mixed?'<span class="chip ch">'+esc(IDX.chapters.find(c=>c.n===chOf(k)).t)+'</span>':'';
-  return '<article class="q'+(m===1?' ok':m===0?' no':'')+'" id="q-'+i+'" data-k="'+esc(k)+'"><div class="qh"><span class="qn">'+bn(i+1)+'</span><div class="qt">'+M(it.q)+'<div>'+ch+src+gen+'</div></div></div>'+
+  return '<article class="q'+(m===1?' ok':m===0?' no':'')+'" id="q-'+i+'" data-k="'+esc(k)+'"><div class="qh"><span class="qn">'+bn(i+1)+'</span><div class="qt">'+M(it.q)+ob+'<div>'+ch+pc+src+gen+'</div></div></div>'+
    '<div class="acts"><button class="btn" data-a="ans" aria-expanded="'+(op>=1)+'">উত্তর দেখুন</button><button class="btn" data-a="sol" aria-expanded="'+(op>=2)+'">সমাধান দেখুন</button></div>'+
    '<div class="rev"'+(op>=1?'':' hidden')+' data-r="ans"><span class="ansbox">উত্তর: '+M(it.a)+'</span></div>'+
-   '<div class="rev"'+(op>=2?'':' hidden')+' data-r="sol">'+(it.w?'<div class="wr"><b class="wl">সমাধান (লিখিত পদ্ধতি):</b>'+solH(it.w,it.a)+'</div><details class="sc"><summary>MCQ-এর জন্য দ্রুত পদ্ধতি</summary>'+solH(it.s,'')+'</details>':solH(it.s,it.a))+'</div>'+
+   '<div class="rev"'+(op>=2?'':' hidden')+' data-r="sol">'+(it.w?'<div class="wr"><b class="wl">সমাধান (লিখিত পদ্ধতি):</b>'+solH(it.w,it.a)+'</div>'+(it.s&&it.s.length?'<details class="sc"><summary>MCQ-এর জন্য দ্রুত পদ্ধতি</summary>'+solH(it.s,'')+'</details>':''):solH(it.s,it.a))+'</div>'+
    (ro?'':'<div class="mkq">নিজের উত্তর মিলিয়ে চিহ্ন দিন: <button class="btn ok'+(m===1?' on':'')+'" data-a="ok">✓ পেরেছি</button><button class="btn no'+(m===0?' on':'')+'" data-a="no">✗ পারিনি</button></div>')+'</article>';
 }
 async function setView(key,idx,ro){
