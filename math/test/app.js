@@ -71,10 +71,10 @@ function home(){
   drawRail('home');
   const all=Object.values(S.t).flatMap(t=>t.sets),fin=all.filter(s=>marked(s)===s.items.length),solved=fin.reduce((a,s)=>a+s.items.length,0),right=fin.reduce((a,s)=>a+score(s),0);
   const tot=IDX.chapters.reduce((a,c)=>a+c.count,0);
-  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">পাটিগণিত · '+bn(IDX.chapters.length)+'টি অধ্যায় · বইয়ের '+bn(tot)+'টি আসল অঙ্ক</div></div></div>'+
+  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">পাটিগণিত · '+bn(IDX.chapters.length)+'টি অধ্যায় · মোট '+bn(tot)+'টি অঙ্ক</div></div></div>'+
    '<div class="stats"><div class="stat"><b>'+bn(streak())+'</b><span>দিনের ধারাবাহিকতা</span></div><div class="stat"><b>'+bn(fin.length)+'</b><span>সেট সম্পন্ন</span></div><div class="stat"><b>'+bn(solved)+'</b><span>অঙ্ক করা হয়েছে</span></div><div class="stat"><b>'+(solved?bn(Math.round(right*100/solved))+'%':'—')+'</b><span>সঠিকের হার</span></div></div>'+
    '<a class="mix" href="#t-mix"><div><h3>আজকের মিশ্র টেস্ট</h3><p>সব অধ্যায় থেকে এলোমেলো ১০টি অঙ্ক — প্রতিদিনের অনুশীলনের জন্য সবচেয়ে ভালো।</p></div><span class="go">শুরু করুন →</span></a>'+
-   '<p class="lead">অথবা একটি অধ্যায় বেছে নিন। প্রতিটি সেটে খায়রুল বেসিক ম্যাথের আসল অঙ্ক আসবে (বিভিন্ন নিয়োগ পরীক্ষায় আসা প্রশ্ন, Practice Part, Model Test ও লিখিত অংশ) — একটিও বানানো অঙ্ক নয়। অধ্যায়ের সব অঙ্ক দেখা শেষ হলে নতুন রাউন্ড শুরু হবে, আগে যেগুলো ভুল করেছিলেন সেগুলো আগে আসবে।</p>'+
+   '<p class="lead">অথবা একটি অধ্যায় বেছে নিন। প্রতিটি সেটে বিভিন্ন নিয়োগ পরীক্ষার ধরনের অঙ্ক আসবে, প্রতিটির সাথে লিখিত সমাধান। অধ্যায়ের সব অঙ্ক দেখা শেষ হলে নতুন রাউন্ড শুরু হবে, আগে যেগুলো ভুল করেছিলেন সেগুলো আগে আসবে।</p>'+
    '<div class="tcs">'+IDX.chapters.map(c=>{const t=S.t['ch'+c.n],u=t?new Set(t.used.filter(i=>i[0]!=='g')).size:0;return '<a class="tc" href="#t-ch'+c.n+'"><div class="n">'+bn(c.n)+'</div><h3>'+esc(c.t)+'</h3><div class="m">বইয়ের অঙ্ক: '+bn(u)+'/'+bn(c.count)+' দেখা হয়েছে'+(t?' · '+bn(t.sets.length)+' সেট':'')+'</div><div class="bar2"><i style="width:'+(c.count?Math.round(u*100/c.count):0)+'%"></i></div></a>'}).join('')+'</div>'+
    '<p class="note" style="margin-top:18px">অগ্রগতি এই ব্রাউজারেই সংরক্ষিত থাকে। অন্য ডিভাইস বা ব্রাউজারে খুললে নতুন করে শুরু হবে।</p>';
   window.scrollTo(0,0);
