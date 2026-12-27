@@ -83,7 +83,7 @@ async function qCard(it,i,s,ro){
   const k=it.id,m=s.mk[k],op=s.op[k]||0;
   const src=it.src?'<span class="chip src">'+bn(esc(it.src))+'</span>':'';
   const gen=it.gen?'<span class="chip gen">নতুন অঙ্ক (বইয়ের ধরনে)</span>':'';
-  const part={p:'Practice Part',m:'Model Test',w:'লিখিত অংশ'}[k[0]];
+  const part={p:'Practice Part',m:'Model Test',w:'লিখিত অংশ',e:'উদাহরণ'}[k[0]];
   const pc=part?'<span class="chip ch">'+part+'</span>':'';
   const L='কখগঘঙ',opts=it.o?'<ol class="opts">'+it.o.map((o,j)=>'<li><b>'+L[j]+'.</b> '+M(o)+'</li>').join('')+'</ol>':'';
   const ob=it.o?(it.ov?opts:'<details class="optd"><summary>অপশন দেখুন</summary>'+opts+'</details>'):'';
