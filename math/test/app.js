@@ -1,4 +1,4 @@
-/* দৈনিক গণিত টেস্ট: 10 problems per set, only real problems from Khairul's book (content/math/test/chNN.json).
+/* দৈনিক গণিত টেস্ট: 10 problems per set from content/math/test/chNN.json (পাটিগণিত 1-21, বীজগণিত 101+, grouped by chapter 'sec').
    When every problem of a chapter has been seen, a new round starts (wrong ones first).
    gen.js is kept only so old saved sets that contain generated items still open. Progress is kept in localStorage. */
 {
@@ -13,6 +13,8 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const T=k=>S.t[k]||(S.t[k]={sets:[],used:[]});
 const chOf=id=>+id.slice(1,id.indexOf('-'));
+const secs=()=>{const m=new Map();IDX.chapters.forEach(c=>{const k=c.sec||'পাটিগণিত';m.has(k)||m.set(k,[]);m.get(k).push(c)});return [...m]};
+const ALG='বীজগণিত';
 const solH=(s,a)=>'<div class="sol">'+s.map(l=>'<span class="ln">'+M(l)+'</span>').join('')+(a?'<span class="ln"><span class="ans">উত্তর: '+M(a)+'</span></span>':'')+'</div>';
 function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function shuffled(arr,seed){const a=arr.slice(),r=rng(seed);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -47,8 +49,8 @@ async function nextFrom(n,used,cur){
 }
 async function newSet(key){
   const t=T(key),used=usedAll(),ids=[],cur=new Set();
-  if(key==='mix'){
-    const chs=IDX.chapters.filter(c=>c.count).map(c=>c.n),r=rng(S.seed+t.sets.length*31+Date.now()%997);
+  if(key==='mix'||key==='mixb'){
+    const chs=IDX.chapters.filter(c=>c.count&&(key==='mix'||c.sec===ALG)).map(c=>c.n),r=rng(S.seed+t.sets.length*31+Date.now()%997);
     for(let i=0;i<10;i++){const id=await nextFrom(chs[Math.floor(r()*chs.length)],used,cur);id&&ids.push(id)}
   }else{const n=+key.slice(2);for(let i=0;i<10;i++){const id=await nextFrom(n,used,cur);id&&ids.push(id)}}
   ids.forEach(i=>t.used.push(i));
@@ -58,24 +60,24 @@ const score=s=>Object.values(s.mk).filter(v=>v===1).length;
 const marked=s=>Object.keys(s.mk).length;
 function streak(){const ds=new Set(S.days);let n=0;const d=new Date();if(!ds.has(today()))d.setDate(d.getDate()-1);
   while(true){const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(ds.has(k)){n++;d.setDate(d.getDate()-1)}else break}return n}
-const name=k=>k==='mix'?'সব অধ্যায় — মিশ্র টেস্ট':IDX.chapters.find(c=>'ch'+c.n===k).t;
+const name=k=>k==='mix'?'সব অধ্যায় — মিশ্র টেস্ট':k==='mixb'?'বীজগণিত — মিশ্র টেস্ট':IDX.chapters.find(c=>'ch'+c.n===k).t;
 
 function drawRail(cur){
   const row=(k,no,t)=>{const tt=S.t[k],n=tt?tt.sets.filter(s=>marked(s)===s.items.length).length:0;
     return '<a href="#t-'+k+'" class="'+(cur===k?'on':'')+'"><span class="no">'+no+'</span><span class="nm">'+esc(t)+'</span><span class="pc'+(n?' done':'')+'">'+(n?bn(n)+' সেট':'')+'</span></a>'};
   rail.innerHTML='<a href="#home" class="'+(cur==='home'?'on':'')+'"><span class="no">⌂</span><span class="nm">টেস্টের সূচি</span></a>'+row('mix','✦','মিশ্র টেস্ট (সব অধ্যায়)')+
-   '<h4>পাটিগণিত — অধ্যায়</h4>'+IDX.chapters.map(c=>row('ch'+c.n,bn(c.n),c.t)).join('');
+   secs().map(([sn,cs])=>'<h4>'+esc(sn)+' — অধ্যায়</h4>'+(sn===ALG?row('mixb','✦','বীজগণিত মিশ্র টেস্ট'):'')+cs.map(c=>row('ch'+c.n,bn(c.no||c.n),c.t)).join('')).join('');
   const a=rail.querySelector('.on');a&&a.scrollIntoView({block:'nearest',inline:'nearest'});
 }
 function home(){
   drawRail('home');
   const all=Object.values(S.t).flatMap(t=>t.sets),fin=all.filter(s=>marked(s)===s.items.length),solved=fin.reduce((a,s)=>a+s.items.length,0),right=fin.reduce((a,s)=>a+score(s),0);
   const tot=IDX.chapters.reduce((a,c)=>a+c.count,0);
-  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">পাটিগণিত · '+bn(IDX.chapters.length)+'টি অধ্যায় · মোট '+bn(tot)+'টি অঙ্ক</div></div></div>'+
+  main.innerHTML='<div class="chead"><div><h2>দৈনিক গণিত টেস্ট</h2><div class="en">'+secs().map(([sn,cs])=>esc(sn)+' '+bn(cs.length)+'টি অধ্যায়').join(' · ')+' · মোট '+bn(tot)+'টি অঙ্ক</div></div></div>'+
    '<div class="stats"><div class="stat"><b>'+bn(streak())+'</b><span>দিনের ধারাবাহিকতা</span></div><div class="stat"><b>'+bn(fin.length)+'</b><span>সেট সম্পন্ন</span></div><div class="stat"><b>'+bn(solved)+'</b><span>অঙ্ক করা হয়েছে</span></div><div class="stat"><b>'+(solved?bn(Math.round(right*100/solved))+'%':'—')+'</b><span>সঠিকের হার</span></div></div>'+
    '<a class="mix" href="#t-mix"><div><h3>আজকের মিশ্র টেস্ট</h3><p>সব অধ্যায় থেকে এলোমেলো ১০টি অঙ্ক — প্রতিদিনের অনুশীলনের জন্য সবচেয়ে ভালো।</p></div><span class="go">শুরু করুন →</span></a>'+
    '<p class="lead">অথবা একটি অধ্যায় বেছে নিন। প্রতিটি সেটে বিভিন্ন নিয়োগ পরীক্ষার ধরনের অঙ্ক আসবে, প্রতিটির সাথে লিখিত সমাধান। অধ্যায়ের সব অঙ্ক দেখা শেষ হলে নতুন রাউন্ড শুরু হবে, আগে যেগুলো ভুল করেছিলেন সেগুলো আগে আসবে।</p>'+
-   '<div class="tcs">'+IDX.chapters.map(c=>{const t=S.t['ch'+c.n],u=t?new Set(t.used.filter(i=>i[0]!=='g')).size:0;return '<a class="tc" href="#t-ch'+c.n+'"><div class="n">'+bn(c.n)+'</div><h3>'+esc(c.t)+'</h3><div class="m">বইয়ের অঙ্ক: '+bn(u)+'/'+bn(c.count)+' দেখা হয়েছে'+(t?' · '+bn(t.sets.length)+' সেট':'')+'</div><div class="bar2"><i style="width:'+(c.count?Math.round(u*100/c.count):0)+'%"></i></div></a>'}).join('')+'</div>'+
+   secs().map(([sn,cs])=>'<h3 class="sech">'+esc(sn)+'</h3>'+(sn===ALG?'<a class="mix mixb" href="#t-mixb"><div><h3>বীজগণিত মিশ্র টেস্ট</h3><p>বীজগণিতের সব অধ্যায় থেকে এলোমেলো ১০টি অঙ্ক</p></div><span class="go">শুরু করুন →</span></a>':'')+'<div class="tcs">'+cs.map(c=>{const t=S.t['ch'+c.n],u=t?new Set(t.used.filter(i=>i[0]!=='g')).size:0;return '<a class="tc" href="#t-ch'+c.n+'"><div class="n">'+bn(c.no||c.n)+'</div><h3>'+esc(c.t)+'</h3><div class="m">অঙ্ক: '+bn(u)+'/'+bn(c.count)+' দেখা হয়েছে'+(t?' · '+bn(t.sets.length)+' সেট':'')+'</div><div class="bar2"><i style="width:'+(c.count?Math.round(u*100/c.count):0)+'%"></i></div></a>'}).join('')+'</div>').join('')+
    '<p class="note" style="margin-top:18px">অগ্রগতি এই ব্রাউজারেই সংরক্ষিত থাকে। অন্য ডিভাইস বা ব্রাউজারে খুললে নতুন করে শুরু হবে।</p>';
   window.scrollTo(0,0);
 }
@@ -102,7 +104,7 @@ async function setView(key,idx,ro){
     if(!last||(marked(last)===last.items.length&&last.d!==today()))await newSet(key);
     idx=t.sets.length-1;
   }
-  const s=t.sets[idx];s.mixed=key==='mix';
+  const s=t.sets[idx];s.mixed=key==='mix'||key==='mixb';
   drawRail(key);
   const items=await Promise.all(s.items.map(item));
   const complete=marked(s)===s.items.length;
@@ -131,8 +133,8 @@ async function setView(key,idx,ro){
 }
 function go(h){
   if(!h||h==='home')return home();
-  let m=h.match(/^t-(mix|ch\d+)$/);if(m)return setView(m[1]);
-  m=h.match(/^h-(mix|ch\d+)-(\d+)$/);if(m){const t=S.t[m[1]];if(t&&t.sets[+m[2]])return setView(m[1],+m[2],true)}
+  let m=h.match(/^t-(mixb|mix|ch\d+)$/);if(m)return setView(m[1]);
+  m=h.match(/^h-(mixb|mix|ch\d+)-(\d+)$/);if(m){const t=S.t[m[1]];if(t&&t.sets[+m[2]])return setView(m[1],+m[2],true)}
   home();
 }
 load(B+'index.json').then(d=>{IDX=d;addEventListener('hashchange',()=>go(location.hash.slice(1)));go(location.hash.slice(1))})

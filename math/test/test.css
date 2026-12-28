@@ -61,3 +61,6 @@ details.sc .sol{margin-top:4px}
 details.optd{margin:8px 0 2px}
 details.optd summary{cursor:pointer;font-size:13.5px;color:var(--soft);display:inline-block;padding:2px 0}
 details.optd[open] summary{margin-bottom:2px}
+
+.sech{font-size:20px;margin:26px 0 10px;border-bottom:2px solid var(--line);padding-bottom:6px}
+.mix.mixb{margin-bottom:12px}
