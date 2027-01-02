@@ -1,5 +1,5 @@
 /* দৈনিক টেস্ট (বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি): 20 MCQ per set, by chapter, by topic, or mixed.
-   Data: content/<sub>/test/index.json + one file per chapter. Every item is a question asked in a BCS preliminary exam (b:1).
+   Data: content/<sub>/test/index.json + one file per chapter. Every item was asked in a real exam: BCS preliminary (b:1) or another job/admission exam (b:0).
    A set never repeats a question; across sets nothing repeats until the pool is used up, then a new round starts with wrong ones first.
    BCS questions (b:1) are always drawn before questions from other exams. Progress is kept in localStorage. */
 {
@@ -70,7 +70,7 @@ function home(){
   const all=Object.values(S.t).flatMap(t=>t.sets),fin=all.filter(s=>picked(s)===s.items.length),ans=all.reduce((a,s)=>a+picked(s),0);
   const ok=Object.values(S.w).filter(v=>v===1).length,tried=Object.keys(S.w).length;
   const tot=IDX.chapters.reduce((a,c)=>a+c.count,0);
-  main.innerHTML='<div class="chead"><div><h2>'+esc(TITLE)+' — দৈনিক টেস্ট</h2><div class="en">'+bn(IDX.chapters.length)+'টি অধ্যায় · '+bn(IDX.chapters.reduce((a,c)=>a+c.topics.filter(t=>t.count).length,0))+'টি টপিক · বিসিএস প্রিলিমিনারিতে আসা '+bn(tot)+'টি প্রশ্ন</div></div></div>'+
+  main.innerHTML='<div class="chead"><div><h2>'+esc(TITLE)+' — দৈনিক টেস্ট</h2><div class="en">'+bn(IDX.chapters.length)+'টি অধ্যায় · '+bn(IDX.chapters.reduce((a,c)=>a+c.topics.filter(t=>t.count).length,0))+'টি টপিক · পরীক্ষায় আসা '+bn(tot)+'টি প্রশ্ন (বিসিএস প্রিলিমিনারির '+bn(IDX.chapters.reduce((a,c)=>a+(c.bcs||0),0))+'টি)</div></div></div>'+
    '<div class="stats"><div class="stat"><b>'+bn(streak())+'</b><span>দিনের ধারাবাহিকতা</span></div><div class="stat"><b>'+bn(fin.length)+'</b><span>সেট সম্পন্ন</span></div><div class="stat"><b>'+bn(tried)+'</b><span>আলাদা প্রশ্নের উত্তর দিয়েছেন</span></div><div class="stat"><b>'+(tried?bn(Math.round(ok*100/tried))+'%':'—')+'</b><span>সঠিকের হার</span></div></div>'+
    '<a class="mix" href="#mix"><div><h3>আজকের মিশ্র টেস্ট</h3><p>সব অধ্যায় থেকে এলোমেলো '+bn(N)+'টি প্রশ্ন, প্রতিদিনের অনুশীলনের জন্য।</p></div><span class="go">শুরু করুন →</span></a>'+
    '<p class="lead">অথবা অধ্যায় বা টপিক বেছে নিন। প্রতিটি সেটে '+bn(N)+'টি বহুনির্বাচনী প্রশ্ন; অপশনে ক্লিক করলেই সঠিক উত্তর আর পরীক্ষার নাম দেখাবে। একই সেটে কোনো প্রশ্ন দুবার আসবে না, আর সব প্রশ্ন শেষ না হওয়া পর্যন্ত আগের প্রশ্ন ফিরে আসবে না। পরের রাউন্ডে আগে ভুল করা প্রশ্নগুলো আগে আসবে।</p>'+
